@@ -1,0 +1,14 @@
+[
+{"id": "4a491dec2875", "fact": "yes", "defect": "unclear", "why": "Tekstai skiriasi (apibrėžties dalis dingo), bet pastabose nurodytas XII-1695; ar tai tylus pataisymas, neaišku."},
+{"id": "4e91ccb43fa3", "fact": "yes", "defect": "no", "why": "Skirtumas tikras (pridėtas sakinys); pakeitimas nurodytas akte XII-2699, todėl ne tylus."},
+{"id": "53127ef5e708", "fact": "yes", "defect": "unclear", "why": "Turinys pasikeitęs, bet susijusio akto nėra; ar tylus pataisymas ar etapinis pakeitimas, neaišku."},
+{"id": "69739519d03a", "fact": "yes", "defect": "yes", "why": "Pakeitime ta pati 2 dalis pasikartoja su skirtingais terminais (15, 10, 7 d.) be akto – rengimo klaida tikėtina."},
+{"id": "725e29842beb", "fact": "yes", "defect": "no", "why": "Pridėta Reglamento 2020/852 nuoroda; pakeitimas nurodytas aktams XIV-802, XIII-2362."},
+{"id": "8352edc281a7", "fact": "yes", "defect": "no", "why": "Formuluotė pasikeitė (pridėta 2020/852, „Nr.“); pastabose nurodyti aktai XIV-802, XIII-2658, XIII-2362."},
+{"id": "86936bbc7974", "fact": "yes", "defect": "unclear", "why": "Nuostata „neteko galios“ pakeista pilnu tekstu, bet susijusio akto nėra; neaišku, ar tai etapinis pakeitimas."},
+{"id": "b535179ba279", "fact": "yes", "defect": "unclear", "why": "Pridėtas naujas sakinys, bet susijusio akto nėra; tylus pataisymas neatmestinas, neaišku."},
+{"id": "de01fa5cec28", "fact": "yes", "defect": "no", "why": "Pridėtas 6 punktas ir pakeistas 5 dalies tekstas; pakeitimas priskirtas aktams XIV-107, XIV-1691."},
+{"id": "e033bd09b903", "fact": "yes", "defect": "no", "why": "Pridėta Reglamento 2020/852 nuoroda; pakeitimas priskirtas aktui XIV-802."},
+{"id": "e4fa0f4e2d1b", "fact": "yes", "defect": "no", "why": "Pridėtas 4 punktas nuo 2018-11-01; pakeitimas priskirtas aktui XIII-769 ir atitinka galiojimo datą."},
+{"id": "f4b3c81c8970", "fact": "unclear", "defect": "unclear", "why": "Ištraukos nutrūksta viduryje sakinio; ar 20 darbo dienų frazė išnyko, iš kortelės nesimato, nėra aktų."}
+]

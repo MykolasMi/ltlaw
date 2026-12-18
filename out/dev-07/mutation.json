@@ -1,0 +1,34 @@
+{
+ "seeded": {
+  "part": 581,
+  "article": 524
+ },
+ "strong": {
+  "article": 402,
+  "part": 484
+ },
+ "candidate": {
+  "part": 97,
+  "article": 121
+ },
+ "missed": {
+  "article": 1
+ },
+ "weak": {
+  "citing_law_spent": 76,
+  "inherited_designator": 40,
+  "ctx_entry": 48,
+  "ctx_final": 58,
+  "ctx_repeal": 17,
+  "citing_structure": 65,
+  "citing_law_irregular": 3,
+  "ctx_dated": 2
+ },
+ "missed_outcome": {
+  "self_noun_mismatch": 1
+ },
+ "split": "dev",
+ "per_law": 5,
+ "seed": "1",
+ "laws_with_candidates": 259
+}

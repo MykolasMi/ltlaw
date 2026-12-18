@@ -1,0 +1,10 @@
+[
+{"id": "0c6d5871af18", "fact": "yes", "defect": "yes", "why": "Article 48 shows two full part 5 units with no repeal marker; duplicate numbering is fixable."},
+{"id": "3af29300db92", "fact": "no", "defect": "no", "why": "Second part 6 copy is only a repealed marker; just one valid unit."},
+{"id": "3c504264ae4a", "fact": "no", "defect": "no", "why": "Part 10 shows one valid unit and one repealed marker; numbers 8, 9, 11 not shown."},
+{"id": "74644175550e", "fact": "no", "defect": "no", "why": "Part 4 duplicate is a repealed marker; only one valid unit remains."},
+{"id": "a0e2907ede7e", "fact": "yes", "defect": "unclear", "why": "Three article starts numbered 256 are shown; cannot tell which are in force."},
+{"id": "edc53d46a288", "fact": "no", "defect": "no", "why": "Both article 3 texts are versions of one article; older wording is superseded by redaction."},
+{"id": "fc2f1f175965", "fact": "yes", "defect": "yes", "why": "Two full part 2 units shown with no repeal marker; duplicate numbering is fixable."},
+{"id": "fdc2fb69c5c1", "fact": "no", "defect": "no", "why": "First point 2 is older wording with an amendment note; superseded by the newer point 2."}
+]

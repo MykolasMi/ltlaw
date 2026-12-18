@@ -1,0 +1,145 @@
+{
+ "run": "pilot-01",
+ "date": "2026-12-11",
+ "code_commit_frozen_before_test_half": "ffa7743",
+ "inputs": {
+  "corpus.csv": "38fd32c72832de8373ba1af8dad814e846c5aa586adb0009350cb47ad64e5acf",
+  "secondary.csv": "0f163c4955cc835ea5a95d26da15acd5ff376ae75861045a279a14d32a3c20c1",
+  "titles.csv": "c0ae4970bed277c85d5236cf6fa7eb2f41d99df34e4babdbfa6a5d38a74850a3",
+  "institutions_activity.csv": "e0d9009090a1823916115e9c9a91ca471ceda048030546254e0b8070bc7a960a"
+ },
+ "on_disk": {
+  "secondary_pages": 247,
+  "edition_pages": 810,
+  "act_pages": 49
+ },
+ "outputs": {
+  "cards/adjudication.md": "33fa71d6ed002b661dd9632ffaf197983f58abd0e65dd42d0d792e37cec3c535",
+  "cards/forma-01.md": "24343d1c9e31767e4829a688ddc803775699d2c4339b1f2be124db23511bb664",
+  "cards/institucijos-01.md": "98f90d7b5ce81d7a671fc51839ab9c64ccccce351eaf0b29ec598c5490343794",
+  "cards/istatymai-01.md": "1201c1eaba5d78a700bef202edc90f77eefe2123f387523d333a469afa2812f8",
+  "cards/nuorodos-01.md": "1efe1077ac74a28aec4dadc2fc13de42cfdb669db5d812f3e1eee9608c7fc3d1",
+  "cards/pagrindas-01.md": "7d58c21860edc7e62874ab1c18bdba9fad825887a01930f186e6f87ffc4cbadb",
+  "cards/pagrindas-02.md": "9595433d35b68399bfd1509443c25a0fec48455bc73a2d5efbc312faf2c39f36",
+  "cards/perkelta-01.md": "0fc409507f407bcf12cbbd95577e7a89c54fc4da6d8a2c397ea0893fd48e63b0",
+  "cards/ratas-01.md": "b79adae0f0f0433e02c007f04ed826a588fc9a1bee61f2dc68e71042599bc3cc",
+  "cards/redakcijos-01.md": "9321835bc2458f9286677a422bced0cabdfb90ce55b90c8eb6819c2a3b171c6c",
+  "cards/savokos-01.md": "b0d02befba2815ce5a247a5f4c02a86a77ff74894f5c31672524d9765ead832c",
+  "verdicts/haiku/forma-01.json": "e057cbbc22222a2ec10ad73982973be83dd85835c758a6d9ab1a0a2932c82d58",
+  "verdicts/haiku/institucijos-01.json": "1bbe37e4ba939aec7c3ccdd3aadc3976d743dcf28e930266a6c545a22c10dc99",
+  "verdicts/haiku/istatymai-01.json": "88228064f792efb13d2337d591190c51c3e6cba4f2619695cb79427b9d66a186",
+  "verdicts/haiku/nuorodos-01.json": "8d41d57b919ca1b6a55ba5c649ce36146bd880d759752568121d77d755df14e0",
+  "verdicts/haiku/pagrindas-01.json": "2bbc3c015fb72af38412b2d8574004d7fb4d83fb00fceb8cc055d8650a3a6ad4",
+  "verdicts/haiku/pagrindas-02.json": "aacb1c4e3d492cd4a01eea7da1757ed05a6d6cbe4aa7afe75d6f040029b02e63",
+  "verdicts/haiku/perkelta-01.json": "4db66257cd96c64d8827249e72503f826427a475a68097c79e6491e35ccce4d6",
+  "verdicts/haiku/ratas-01.json": "ee4ebdb88bff42ac5c28eedae3e2183ea8dc38f5ad3fd0ed00f3bcb2771c8d8e",
+  "verdicts/haiku/redakcijos-01.json": "3d6a5906d6a027535a040952bf45c5552e6e9eba3685cf06466321c30976ced8",
+  "verdicts/haiku/savokos-01.json": "4db5eaa1f1e446d7cb6346b791b64b5a08b32398f9b469650ed8a3c13e24e078",
+  "verdicts/judge/adjudication.json": "8636866c108a1927d81297b69e4e4efdb654965d6eca06591d47849f67d7b21d",
+  "verdicts/sonnet/forma-01.json": "dd565d30e1830a47fdcdb7abdc4c3d9a8b007bd92e132852159fd3bbd781a687",
+  "verdicts/sonnet/institucijos-01.json": "80ce04c568c400d206990aa060e63b27b3576f694105b9074dffc07c4f1b011f",
+  "verdicts/sonnet/istatymai-01.json": "249fd2b843f8471ec74341840d6c447c341f8a0ac1b10a508188497045524b3f",
+  "verdicts/sonnet/nuorodos-01.json": "a3686e81408e6f09371fa1a6752131547d8290706106606a5b7577cd2185295a",
+  "verdicts/sonnet/pagrindas-01.json": "7f3e62d9f6de02a6918a6319b6e309bd5dff9402bb13dd5c0dc0f68054619383",
+  "verdicts/sonnet/pagrindas-02.json": "82715fa8f5fec08179a70695c5d2006c791d704dc16cd59cdeb798fa8eec77e8",
+  "verdicts/sonnet/perkelta-01.json": "fed49a7b4b3670fa60408bba7cd793f0051c17015ac4fe9bdcc4e182f58ea31a",
+  "verdicts/sonnet/ratas-01.json": "ddfae719859939d33cfef6d7d01c5a43d0b75d301c0a923165803a31fd48782a",
+  "verdicts/sonnet/redakcijos-01.json": "fb79e812c1967a40e3a6cee560046a609cfa94960e3b5e90c1af3a9171a3b70a",
+  "verdicts/sonnet/savokos-01.json": "f5223c1f195ade502304eebcb5299d91454841958f5da77e4259917ecc016a36",
+  "verification.json": "bb480d071100f0a0dfe6891a787cbf35e5ca25fa792ec17ad1980daef47cf4e0",
+  "consol.jsonl": "8b1a55ac7739c109b6c34b94243b44cc9d9c35077cc2231fdbbd319dbbfbd947",
+  "findings.jsonl": "206fca8b2f239b125b94c6e9bf6adba5a1f80b00c94867c93100b6c55a7431c6",
+  "from_tuning_half.jsonl": "177f5dc2eca839aeee5e6e12ca9858c75caef5f22b524520b54990f51cb48255",
+  "origin.jsonl": "0c7506451f79ca0705de0acb03b175e0d92d9a688533a45b3ac5cdfa31b5fb91",
+  "serious.jsonl": "f78562910a913d7e7cb5beda83136412f665044ca5ab2b2c8afba59fe4dde163"
+ },
+ "editions_fin_test": {
+  "role": "fin-test",
+  "budget": 110,
+  "laws_with_full_edition_history": [
+   "TAR.291FFED8D558",
+   "TAR.D38B48DC3EF0",
+   "TAR.2C94E75C224B",
+   "TAR.4961DA7FA79F",
+   "TAR.3BAADED2C30B",
+   "TAR.4A05AB3730DD",
+   "e68da860903411e4bb408baba2bdddf3",
+   "TAR.3E5A0E0D14C8",
+   "TAR.C6C5599DD9A1"
+  ],
+  "histories": {
+   "TAR.291FFED8D558": 5,
+   "TAR.D38B48DC3EF0": 5,
+   "TAR.2C94E75C224B": 10,
+   "TAR.4961DA7FA79F": 10,
+   "TAR.3BAADED2C30B": 11,
+   "TAR.4A05AB3730DD": 11,
+   "e68da860903411e4bb408baba2bdddf3": 16,
+   "TAR.3E5A0E0D14C8": 17,
+   "TAR.C6C5599DD9A1": 18,
+   "TAR.8447F63760E9": 23,
+   "TAR.29EEB33AFCD0": 29,
+   "TAR.C44837068B55": 35
+  }
+ },
+ "notes": [
+  "serious.py, consol.py, cards.py changed after the freeze commit: legal-basis date check (in_force_soon_after, unreadable_then), card excerpt length, origin label for re-enacted laws; no rule that decides what is a finding was changed",
+  "S2 cards include 23 findings from the tuning half (file from_tuning_half.jsonl), marked half=tuning",
+  "after the run the id rule in serious.py was changed (the sentence is now part of the id); ids in this run's files were made with the earlier rule, under which 4 S2 findings shared one id"
+ ],
+ "code_sha256_at_run": {
+  "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cards.py": "43755eb1d14853d4cca2570e9758daf9b221a049d36db1c104b48d4951a2f15f",
+  "check.py": "128171da4da0c45a8427f794b2b990c4d0359716d077c66c31a98d30a4370da9",
+  "consol.py": "beb454bf9cece6979c8008aecc4f1ba9b7cb3af59e90845c70d9d3d2cd40da72",
+  "corpus.py": "eabac31f3a4ded7867641398a6958f7bf41c76d18e89af48640004784d168a7b",
+  "download.py": "10556855b38b0a9f994a7581cca401fee5bed74eb17fac6e46f28f88e62702ce",
+  "fetch.py": "41c3188bc4caa7c21b3e2b04b11f9a5e68d21a12c9da15229af5350a91eb925e",
+  "history.py": "5aa1f4d546de1d8f66a186dc58a7564502c1fd8d9c6825f0b449467110c48be2",
+  "mutate.py": "f3ea0f8cdafbe1eedaf2b832ee866cb0d9143ca0980d1479915152a291546a56",
+  "parse.py": "0243ccb1e9c6256c5319026b5ab1d58d79ec87f277f39259866f3812e8b1ca3e",
+  "pilot_fetch.py": "bd110ea491c554fa17b4db795c6e0f8fdcf5fd992d1da7e0c9779f2a0c31de10",
+  "refs.py": "5bb34ff23e5e99cdfc29d9d8ea24ca37f46b7a1c57491c7cc60593c764eb0084",
+  "report.py": "64d43c33b70bd16425ff7b2cd959ce58476f76f7e2cae397406d53ac825ce444",
+  "run_check.py": "97c3b92f4910a39870bcb3af457312303785ebf65ce8bbb877d83c747d6dc0bd",
+  "serious.py": "8df8c33082c3a7ca358ff4e102756dd31107aafb6d26905c4e2bc0dc35cef3b1",
+  "verify.py": "17d2398a7f5cae08e9a0c88a976054bf75c17c587a01b2111a9074ce896d467c"
+ },
+ "verification": {
+  "verifiers": [
+   "Claude Sonnet agent",
+   "Claude Haiku agent"
+  ],
+  "adjudicator": "Claude Sonnet agent (blind to earlier answers)",
+  "cards": 95,
+  "distinct_findings": 92,
+  "agree_fact": 82,
+  "agree_defect": 67,
+  "kappa_fact": 0.65,
+  "kappa_defect": 0.56,
+  "adjudicated": 29,
+  "subagent_tokens_approx": 900000
+ },
+ "after_run": {
+  "date": "2026-12-11",
+  "what": "card 6aba93e86c7e re-issued as cards/recheck-01.md after a fault in the card builder (second reader did not accept article numbers such as 6.923); verified again by two readers and a third; verification.json, pilot_report.md, cards/index.json and review.html rewritten. Earlier card and votes are kept.",
+  "labels_before": {
+   "yes": 47,
+   "no": 32,
+   "unclear": 13
+  },
+  "labels_after": {
+   "yes": 48,
+   "no": 31,
+   "unclear": 13
+  },
+  "files": {
+   "cards/index.json": "2477af5586a3db70de68475bc9b925e38495b2778725df51bd68f477739503e4",
+   "cards/recheck-01.md": "4cc80cb7ea0ef0d57d14c8c112bb7abe3d4d1089798fa5926fe414ee4776d053",
+   "verdicts/haiku/recheck-01.json": "9be30ba5a729be4a914cffeb93f7b2bf52ffda51550a42fcada358b9aa48378f",
+   "verdicts/judge/recheck-01.json": "a7abdae13e441dbd5514a8eebdaf9fa04724bbf97d93863e516b00c41594109b",
+   "verdicts/sonnet/recheck-01.json": "9b92c50f58db1b3dab7879cc7f967cfc8c7d6b749cca16e0b0cd25eca7bf10cf",
+   "verification.json": "a86d3b770b1956b9e994b090b7f20136810244c3b0c3b55182476120279db831"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+{"law": "L1", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L2", "art": "II skyriaus antraštė", "kind": "text", "quote": "PRIIMANČIOSios organizacijos IR KOORDINUOJANČIOSios ORGAniZACIJOS", "against": "", "why": "Garbled letter case in the chapter heading (mixed capitals inside words); should be a plain uppercase heading.", "sure": "medium"}
+{"law": "L2", "art": "13 str. 2 d. 3 p.", "kind": "contradiction", "quote": "ilgiau negu 4 darbo valandas per dieną", "against": "ne trumpesnė kaip 4 valandos per dieną", "why": "Part 2 requires more than 4 hours a day for the same expenses; part 4 accepts at least 4 hours, so exactly 4 hours fits only one part.", "sure": "medium"}
+{"law": "L3", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L4", "art": "3 str.", "kind": "text", "quote": "yra 475 litai", "against": "450 litų", "why": "Grammar: 475 takes the genitive plural litų, not litai; the same article uses litų for 450.", "sure": "medium"}
+{"law": "L4", "art": "2 str.", "kind": "date", "quote": "Šiuo įstatymu nustatytas bazinis dydis taikomas", "against": "", "why": "Present-tense provision for a 2009 period long expired; the law reads as current although its only dates are in 2009.", "sure": "low"}

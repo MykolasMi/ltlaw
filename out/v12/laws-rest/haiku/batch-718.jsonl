@@ -1,0 +1,11 @@
+{"law": "L1", "art": "priedas, pajamų kodai 01, 03, 04", "kind": "numbering", "quote": "Privalomojo sveikatos draudimo įmokos", "against": "", "why": "Income codes run 01, 03, 04 to 08; code 02 is missing with no note that it was repealed.", "sure": "medium"}
+{"law": "L2", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L3", "art": "1 straipsnis; priedas", "kind": "contradiction", "quote": "2 587 188 tūkst. eurų įplaukų ir 2 489 496 tūkst. eurų išlaidų", "against": "Privalomojo sveikatos draudimo fondo biudžeto rezervui papildyti (sudaryti) 37 173", "why": "Income 2 587 188 does not equal expenses 2 489 496 plus reserve addition 37 173 (2 526 669); the budget does not balance.", "sure": "high"}
+{"law": "L3", "art": "priedas, lėšų likučiai pagal 2021 m. gruodžio 31 d.", "kind": "contradiction", "quote": "Numatomas Privalomojo sveikatos draudimo fondo biudžeto rezervas", "against": "Privalomojo sveikatos draudimo fondo biudžeto rezervui papildyti (sudaryti) 37 173", "why": "A reserve addition of 37 173 is budgeted, but the 31 December reserve (297 937) equals the 1 January figure.", "sure": "low"}
+{"law": "L4", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L5", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L6", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L7", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L8", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L9", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L10", "art": "1 straipsnis, 3 straipsnio 1 dalis", "kind": "body", "quote": "Regionų apygardos administracinio teismo reorganizavimo sąlygų aprašas", "against": "Vilniaus apygardos administracinio teismo ir Regionų apygardos administracinio teismo reorganizavimo sąlygų aprašas", "why": "The annex is named differently in Art 3(1) and in its own heading and Annex 1, which names both courts.", "sure": "low"}

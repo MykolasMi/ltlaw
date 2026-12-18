@@ -1,0 +1,20 @@
+{
+ "zhPPleeOzx": {
+  "converter": "office.py 1",
+  "fetched_at": "2026-12-13T13:18:09",
+  "file": "zhPPleeOzx.docx",
+  "format": "MSO2010_DOCX",
+  "notes": {
+   "chars_carried": 37009,
+   "italic_paragraphs": 21,
+   "paragraphs": 608,
+   "pictures": 5,
+   "tables": 7,
+   "text_not_carried": 0
+  },
+  "page_sha256": "91860d5c4012139633982c79a2747a1b5c727877dd21314e8f373ad655446055",
+  "source_bytes": 2665054,
+  "source_sha256": "815165e7da0b7916c95cbbe21edbe15bdc9f76f3506689258c42902a2409eb85",
+  "url": "https://www.e-tar.lt/rs/actualedition/8020cab2a58911ef90b5ee8931e5ce5e/zhPPleeOzx/format/MSO2010_DOCX/"
+ }
+}

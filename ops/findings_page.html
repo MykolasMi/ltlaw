@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visos klaidos – ltlaw</title>
+<meta name="description" content="13 488 galimos klaidos Lietuvos įstatymuose ir kituose teisės aktuose. Ieškokite pagal įstatymą, straipsnį ar klaidos rūšį.">
+%FONTS%
+<style>
+%SITE_CSS%
+.page-head { padding: 5rem 0 0; }
+h1 { font-family: var(--serif); font-variation-settings: "opsz" 22; font-weight: 400; font-size: clamp(2.5rem, 4.6vw, 3.8rem); line-height: 1.03; letter-spacing: -.02em; color: var(--ink); }
+.page-head p { max-width: 38rem; margin-top: 1.2rem; font-size: 1.12rem; line-height: 1.5; color: #222; }
+
+/* what each status means; a click shows only that status */
+.sts { margin-top: 2.75rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.st { display: flex; flex-direction: column; align-items: flex-start; padding: 1.5rem 1.5rem 1.6rem; border: 2px solid transparent; border-radius: 16px; background: var(--grey); color: var(--ink); font: inherit; text-align: left; cursor: pointer; transition: background .2s; }
+.st:hover { background: #e9ebee; }
+.st[aria-pressed="true"] { border-color: var(--ink); background: #fff; }
+.st .big { font-family: var(--serif); font-variation-settings: "opsz" 22; font-size: clamp(2.3rem, 3.6vw, 3rem); line-height: 1; letter-spacing: -.02em; }
+.st .nm { display: flex; align-items: center; gap: .5rem; margin-top: .9rem; font-size: 1.1rem; font-weight: 500; line-height: 1.3; }
+.st .nm i, .e .s i { flex: none; width: 10px; height: 10px; border-radius: 2px; }
+.st .df { margin-top: .6rem; font-size: .95rem; line-height: 1.45; color: #3a3d40; }
+
+.find { margin-top: 2.75rem; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .75rem; }
+.find input, .find select { min-width: 0; font: inherit; font-size: 1rem; line-height: 1.3; padding: .85rem 1.25rem; border: 1px solid #c9cdd2; border-radius: 999px; background: #fff; color: var(--ink); }
+.find select { padding-right: 2.6rem; appearance: none; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23222' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 1.1rem center; cursor: pointer; }
+.find input::placeholder { color: #777c82; }
+.find input:focus, .find select:focus { outline: 2px solid var(--ink); outline-offset: -1px; }
+.tys { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .45rem; }
+.tys button { font: inherit; font-size: .92rem; line-height: 1.3; padding: .48rem .95rem; border: 1px solid #d5d9de; border-radius: 999px; background: #fff; color: var(--ink); white-space: nowrap; cursor: pointer; }
+.tys button span { color: #777c82; font-variant-numeric: tabular-nums; }
+.tys button:hover { border-color: var(--ink); }
+.tys button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.tys button[aria-pressed="true"] span { color: #c9cdd2; }
+.tys button.none { opacity: .4; }
+
+.count { margin-top: 2.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 2rem; padding-bottom: .9rem; border-bottom: 1px solid var(--ink); font-size: .95rem; color: #555a60; }
+.count b { font-weight: 500; color: var(--ink); }
+.count button, .more button { font: inherit; padding: 0; border: 0; background: none; color: #555a60; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.count button:hover { color: var(--ink); }
+#list { min-height: 60vh; padding-bottom: 5rem; }
+
+/* one entry: the status, where it is, what is wrong, what kind of mistake */
+.e { border-bottom: 1px solid var(--line); }
+.e > summary { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 11.5rem 1.2rem; gap: .2rem 1.5rem; padding: 1.15rem 0 1.2rem; list-style: none; cursor: pointer; }
+.e > summary::-webkit-details-marker { display: none; }
+.e > summary::after { content: "+"; grid-area: 1 / 4; justify-self: end; font-family: var(--serif); font-size: 1.4rem; line-height: 1; color: #777c82; }
+.e[open] > summary::after { content: "\2013"; }
+.e > summary:hover .t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.e .s { display: flex; align-items: center; gap: .5rem; align-self: start; padding-top: .12rem; font-size: .9rem; line-height: 1.4; color: #3a3d40; white-space: nowrap; }
+.e .k { grid-area: 1 / 3; padding-top: .12rem; font-size: .9rem; line-height: 1.4; color: #3a3d40; }
+.e .m { min-width: 0; overflow-wrap: anywhere; }
+.e .t { display: block; font-size: 1.05rem; font-weight: 500; line-height: 1.4; color: var(--ink); }
+.e:not([open]) .t { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.e .p { font-weight: 400; color: #555a60; }
+.e .w { display: block; margin-top: .3rem; font-size: 1rem; line-height: 1.5; color: #222; }
+.e .w.q { font-family: var(--serif); font-size: 1.04rem; }
+.e:not([open]) .w { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.e .in { display: flex; flex-direction: column; gap: 1.1rem; padding: .4rem 2.7rem 2.2rem 11rem; }
+.e .in .wait { color: #777c82; font-size: .95rem; }
+.wrong { max-width: 48rem; font-size: 1rem; line-height: 1.6; color: #222; }
+.wrong b { font-weight: 600; color: var(--ink); }
+.go { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-size: .95rem; }
+.go a { color: var(--ink); text-underline-offset: 3px; }
+.go .nr { color: #777c82; }
+.more { padding: 2rem 0 0; text-align: center; }
+.none-found { padding: 3rem 0; font-size: 1.1rem; color: #555a60; }
+sup { font-size: .68em; line-height: 0; }
+
+%ENTRY_CSS%
+@media (max-width: 1000px) {
+  .e > summary { grid-template-columns: auto minmax(0, 1fr) 1.2rem; gap: .45rem 1.2rem; }
+  .e > summary::after { grid-area: 1 / 3; }
+  .e .k { grid-area: 1 / 2; }
+  .e .m { grid-area: 2 / 1 / 3 / 4; }
+  .e .in { padding: .2rem 0 2rem; }
+}
+@media (max-width: 700px) {
+  .page-head { padding-top: 3rem; }
+  .sts { grid-template-columns: 1fr; gap: .6rem; margin-top: 2rem; }
+  .st { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem 1rem; padding: 1.1rem 1.15rem 1.15rem; }
+  .st .big { grid-area: 1 / 2; font-size: 1.6rem; }
+  .st .nm { grid-area: 1 / 1; margin: 0; }
+  .st .df { grid-area: 2 / 1 / 3 / 3; margin: 0; }
+  .find { grid-template-columns: 1fr; }
+  .tys { flex-wrap: nowrap; overflow-x: auto; margin-right: -1.25rem; padding-right: 1.25rem; scrollbar-width: none; }
+  .txt { --ap: .8rem; }
+  .rows { grid-template-columns: minmax(0, 1fr); gap: .15rem; }
+  .rows dd { margin-bottom: .55rem; }
+}
+</style>
+</head>
+<body>
+%PEN%
+%TOPNAV%
+<main>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Visos klaidos</h1>
+      <p>13&nbsp;488 galimos klaidos 908 įstatymuose ir kodeksuose bei kituose teisės aktuose. Prie kiekvienos parašyta, kiek ji patikima.</p>
+    </header>
+
+    <div class="sts" role="group" aria-label="Patikimumas">%CARDS%
+    </div>
+
+    <div class="find">
+      <input id="q" type="search" placeholder="Įstatymas, straipsnis ar žodis" aria-label="Ieškoti" autocomplete="off">
+      <select id="src" aria-label="Kur ieškoti">
+        <option value="">Visi teisės aktai</option>
+        <option value="0">Tik įstatymai ir kodeksai</option>
+        <option value="1">Tik kiti teisės aktai</option>
+      </select>
+    </div>
+    <div class="tys" role="group" aria-label="Klaidos rūšis">%PILLS%</div>
+
+    <div class="count"><span id="n" role="status">Kraunama…</span><button type="button" id="ne" aria-pressed="false">Vietos, kurias patikros atmetė (%NE%)</button></div>
+    <noscript><p class="none-found">Sąrašui parodyti reikia „JavaScript“.</p></noscript>
+    <div id="list"></div>
+  </div>
+</main>
+%FOOTER%
+<script>
+(function () {
+  var ST = %STS%, TY = %TYNAMES%, KEY = %TYKEYS%, SK = ["patikrinta", "tiketina", "ziureti", "atmesta"], STEP = 40;
+  var $ = function (id) { return document.getElementById(id); };
+  var q = $("q"), src = $("src"), list = $("list"), n = $("n"), ne = $("ne");
+  var stB = [].slice.call(document.querySelectorAll(".st")), tyB = [].slice.call(document.querySelectorAll(".tys button"));
+  var rows = [], parts = [], keys = [], show = [], drawn = 0, st = null, ty = null, one = null, io = null, timer;
+  var fold = function (s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); };
+  var num = function (x) { return String(x).replace(/\B(?=(\d{3})+$)/g, "\u00a0"); };
+
+  function row(i) {
+    var r = rows[i], s = ST[r[0]];
+    return '<details class="e" data-i="' + i + '"><summary><span class="s"><i style="background:' + s[1] + '"></i>' + s[0] + '</span><span class="m"><span class="t">' + r[3] +
+      (r[4] ? ' <span class="p">' + r[4] + "</span>" : "") + (r[5] ? ' <span class="p">(' + r[5] + ")</span>" : "") + '</span><span class="w' + (r[6].charAt(0) === "„" ? " q" : "") + '">' + r[6] +
+      '</span></span><span class="k">' + TY[r[1]] + '</span></summary><div class="in"></div></details>';
+  }
+  function draw() {
+    var end = Math.min(drawn + STEP, show.length), h = "", m = list.querySelector(".more");
+    if (m) m.remove();
+    for (; drawn < end; drawn++) h += row(show[drawn]);
+    if (drawn < show.length) h += '<div class="more"><button type="button">Rodyti daugiau</button></div>';
+    list.insertAdjacentHTML("beforeend", h);
+    m = list.querySelector(".more");
+    if (m && window.IntersectionObserver) {
+      if (io) io.disconnect();
+      io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); draw(); } }, { rootMargin: "700px" });
+      io.observe(m);
+    }
+  }
+  function run() {
+    var words = fold(q.value).split(/\s+/).filter(Boolean), per = TY.map(function () { return 0; });
+    show = [];
+    rows.forEach(function (r, i) {
+      if (one !== null) { if (r[7] === one) show.push(i); return; }
+      if (st === null ? r[0] === 3 : r[0] !== st) return;
+      if (src.value !== "" && r[2] !== +src.value) return;
+      for (var k = 0; k < words.length; k++) if (keys[i].indexOf(words[k]) < 0) return;
+      per[r[1]]++;
+      if (ty === null || r[1] === ty) show.push(i);
+    });
+    stB.forEach(function (b, i) { b.setAttribute("aria-pressed", st === i); });
+    ne.setAttribute("aria-pressed", st === 3);
+    ne.textContent = st === 3 ? "Grįžti prie klaidų" : "Vietos, kurias patikros atmetė (" + num(%NE_RAW%) + ")";
+    tyB.forEach(function (b, i) { b.setAttribute("aria-pressed", ty === i); b.lastChild.textContent = one !== null ? "" : num(per[i]); b.classList.toggle("none", one === null && !per[i]); });
+    n.innerHTML = one !== null ? "Rodoma viena klaida, Nr. " + one + '. <button type="button" id="all">Rodyti visas</button>' : (st === 3 ? "Atmesta, ne klaidos: <b>" : "Rodoma: <b>") + num(show.length) + "</b>";
+    list.innerHTML = show.length ? "" : '<p class="none-found">Nieko neradome. Pabandykite trumpesnį žodį arba kitą rūšį.</p>';
+    drawn = 0;
+    if (show.length) draw();
+    if (one !== null && show.length) list.querySelector(".e").open = true;
+  }
+  function hash() {
+    var h = one !== null ? "nr-" + one : [st === null ? "" : SK[st], ty === null ? "" : KEY[ty]].filter(Boolean).join(",");
+    history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
+  }
+  function read() {
+    var h = decodeURIComponent(location.hash.slice(1)), m = /^nr-(N?\d+)$/.exec(h);
+    one = m ? m[1] : null; st = ty = null;
+    h.split(",").forEach(function (p) { if (SK.indexOf(p) >= 0) st = SK.indexOf(p); if (KEY.indexOf(p) >= 0) ty = KEY.indexOf(p); });
+  }
+  function change() { one = null; hash(); run(); }
+  stB.forEach(function (b, i) { b.addEventListener("click", function () { st = st === i ? null : i; change(); }); });
+  tyB.forEach(function (b, i) { b.addEventListener("click", function () { ty = ty === i ? null : i; change(); }); });
+  ne.addEventListener("click", function () { st = st === 3 ? null : 3; change(); });
+  src.addEventListener("change", change);
+  q.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(change, 160); });
+  window.addEventListener("hashchange", function () { read(); run(); });
+
+  var got = {};
+  function json(u) { return got[u] || (got[u] = fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(function (e) { delete got[u]; throw e; })); }
+  function text(t) {
+    return json("tekstai/" + Math.floor(t / 100) + ".json").then(function (o) {
+      if (o.list) return o.list;
+      var b = Uint8Array.from(atob(o.gz), function (c) { return c.charCodeAt(0); });
+      return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("gzip"))).json().then(function (a) { return (o.list = a); });
+    }).then(function (a) { return a[t % 100]; });
+  }
+  list.addEventListener("toggle", function (e) {
+    var d = e.target;
+    if (!d.classList.contains("e") || !d.open) return;
+    var box = d.querySelector(".in"), i = +d.getAttribute("data-i"), k = parts.length - 1;
+    if (box.firstChild) return;
+    while (parts[k] > i) k--;
+    box.innerHTML = '<p class="wait">Kraunama…</p>';
+    json("radiniai/" + k + ".json").then(function (a) {
+      box.innerHTML = a[i - parts[k]];
+      var f = box.querySelector("[data-t]");
+      if (f) { f.innerHTML = '<p class="wait">Kraunamas visas tekstas…</p>'; text(+f.getAttribute("data-t")).then(function (h) { f.innerHTML = h; }, function () { f.remove(); }); }
+    }, function () { box.innerHTML = '<p class="wait">Nepavyko įkelti. Uždarykite ir atidarykite dar kartą.</p>'; d.addEventListener("toggle", function x() { if (!d.open) { box.innerHTML = ""; d.removeEventListener("toggle", x); } }); });
+  }, true);
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest(".gap, .more button, #all") : null;
+    if (!b) return;
+    if (b.id === "all") { one = null; change(); } else if (b.classList.contains("gap")) b.parentNode.classList.add("open"); else draw();
+  });
+  fetch("radiniai/sarasas.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (o) {
+    rows = o.rows; parts = o.parts;
+    keys = rows.map(function (r) { return fold((r[3] + " " + r[4] + " " + r[5] + " " + r[6] + (r[7] ? " nr. " + r[7] : "")).replace(/<[^>]+>/g, "").replace(/&amp;/g, "&")); });
+    read(); run();
+  }).catch(function () { n.textContent = "Sąrašo įkelti nepavyko. Perkraukite puslapį."; });
+})();
+</script>
+</body>
+</html>

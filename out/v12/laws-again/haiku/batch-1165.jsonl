@@ -1,0 +1,11 @@
+{"law": "L1", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L2", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L3", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L4", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L5", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L6", "art": "1 straipsnis", "kind": "text", "quote": "visiškai išmokėjęs pajų už (gyvenamąją patalpą)", "against": "visiškai išmokėjęs pajų už butą (gyvenamąją patalpą)", "why": "Word 'butą' is missing in the main text; the amendment quoted in the same article has it.", "sure": "medium"}
+{"law": "L6", "art": "3 straipsnis", "kind": "text", "quote": "(kai pajus neišmokėtas), , taip pat", "against": "", "why": "Doubled comma with a stray space between two parts of the same sentence.", "sure": "high"}
+{"law": "L7", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L8", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L9", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L10", "art": "12 punktas (211 straipsnis)", "kind": "term", "quote": "Seniūnų sueigą", "against": "Seimo seniūnų sueiga", "why": "The same body (Seimo seniūnų sueiga) is named in two different ways within one provision.", "sure": "low"}

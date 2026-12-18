@@ -1,0 +1,28 @@
+{
+ "created": "2026-12-11T12:57:59",
+ "split": "pilot:fin-dev",
+ "python": "3.11.9",
+ "code": {
+  "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cards.py": "4d25c7049e6842a3d10d373e429c6609a0f74fab84a9cbc25600a1bdecc1262a",
+  "check.py": "128171da4da0c45a8427f794b2b990c4d0359716d077c66c31a98d30a4370da9",
+  "consol.py": "a1fad52adb16bef15d82b131247d572645f4f7334b40432b4c1fec462ca358ca",
+  "corpus.py": "eabac31f3a4ded7867641398a6958f7bf41c76d18e89af48640004784d168a7b",
+  "download.py": "10556855b38b0a9f994a7581cca401fee5bed74eb17fac6e46f28f88e62702ce",
+  "fetch.py": "41c3188bc4caa7c21b3e2b04b11f9a5e68d21a12c9da15229af5350a91eb925e",
+  "history.py": "5aa1f4d546de1d8f66a186dc58a7564502c1fd8d9c6825f0b449467110c48be2",
+  "mutate.py": "f3ea0f8cdafbe1eedaf2b832ee866cb0d9143ca0980d1479915152a291546a56",
+  "parse.py": "0243ccb1e9c6256c5319026b5ab1d58d79ec87f277f39259866f3812e8b1ca3e",
+  "pilot_fetch.py": "f32be06611f0b08972ca59fccf86d7142f538aa0d00b33f118c5fafba6e17c56",
+  "refs.py": "5bb34ff23e5e99cdfc29d9d8ea24ca37f46b7a1c57491c7cc60593c764eb0084",
+  "report.py": "64d43c33b70bd16425ff7b2cd959ce58476f76f7e2cae397406d53ac825ce444",
+  "run_check.py": "97c3b92f4910a39870bcb3af457312303785ebf65ce8bbb877d83c747d6dc0bd",
+  "serious.py": "eec56ed57200fcd66607000d71157efa50a3940b05d3ec07b03610e637ab8027"
+ },
+ "corpus_csv": "38fd32c72832de8373ba1af8dad814e846c5aa586adb0009350cb47ad64e5acf",
+ "titles_csv": "c0ae4970bed277c85d5236cf6fa7eb2f41d99df34e4babdbfa6a5d38a74850a3",
+ "laws_checked": 17,
+ "laws_read_as_targets_only": 22,
+ "raw_snapshot_sha256": "c926f9f6953c311bdcac89845e31a57e08336adc5759c42ffb0ec772c80b2efc",
+ "findings_sha256": "5a44547039b17b5783eba08fe0ae04270ef189b61add84ac6cb78646da482b4b"
+}

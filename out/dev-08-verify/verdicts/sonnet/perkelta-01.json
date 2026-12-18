@@ -1,0 +1,22 @@
+[
+{"id":"0bb8c37d2715","fact":"yes","defect":"yes","why":"Priemonių tekstas perkeltas į 67 str. 4 d.; dabartinė 3 d. kalba apie privalomų nurodymų pagrindus."},
+{"id":"28928cb001c3","fact":"yes","defect":"no","why":"Senasis 3 d. tekstas dabar 5 d., bet dabartinė 3 d. (kitos reikmės) sakiniui tinka; miškai jau nurodyti 5 d."},
+{"id":"3c0a9a4c69e9","fact":"yes","defect":"yes","why":"Akcijų įsigijimo straipsnis dabar 11 str.; 10 str. dabar apie akcininkų susirinkimą, netinka."},
+{"id":"3cee1c7cd2c3","fact":"yes","defect":"yes","why":"Priemonių nuostata perkelta į 67 str. 4 d.; dabartinė 3 d. kitokio turinio."},
+{"id":"3f42d16fc2ec","fact":"yes","defect":"no","why":"Senasis 4 p. dabar 5 p., bet dabartinis 4 p. (disbalanso atleidimas, 4 d. sąlygos) sakiniui tinka."},
+{"id":"658509887e8f","fact":"yes","defect":"yes","why":"Dopingo kontrabanda iš 199 str. 2 d. perkelta į 276^4 str. 1 d.; dabartinė 199 str. 2 d. kita."},
+{"id":"7732deb262a5","fact":"unclear","defect":"unclear","why":"Dabartinis 59^1 straipsnis kortelėje nerastas, todėl palyginti negalima."},
+{"id":"8e75cd6b5691","fact":"yes","defect":"no","why":"Miško biomasės tekstas dabar 12 d., bet dabartinė 10 d. kalba apie teisės aktus ir stebėsenos sistemas, tinka."},
+{"id":"9032528b4588","fact":"no","defect":"no","why":"Senasis 2 p. (sutarties sąlygų keitimas) tebėra 2 p.; 1 p. dabar kitas tekstas (sutarties nutraukimas)."},
+{"id":"9098f7099998","fact":"yes","defect":"yes","why":"2015 m. 67 str. 3 d. tekstas dabar 4 d.; dabartinė 3 d. kitokia, sąlygų nenurodo."},
+{"id":"9784b5cb2e34","fact":"yes","defect":"no","why":"Senasis 15 d. tekstas dabar 14 d., bet dabartinė 15 d. apibrėžia asmenis, kuriuos sakinys mini."},
+{"id":"9a8491059bdf","fact":"unclear","defect":"unclear","why":"Dabartinis 59^1 straipsnis kortelėje nerastas; nėra ko palyginti su senuoju 7 d."},
+{"id":"9ee5cfdeca89","fact":"yes","defect":"no","why":"Senasis 4 p. dabar 6 p., bet dabartinis 4 p. kalba apie vartotojų duomenų perdavimą, sakiniui tinka."},
+{"id":"9f1e99cc3aca","fact":"yes","defect":"yes","why":"Analogiškų priemonių tekstas perkeltas į 67 str. 4 d.; dabartinė 3 d. kita."},
+{"id":"aa24cdd89c01","fact":"yes","defect":"yes","why":"Priemonių tekstas dabar 67 str. 4 d.; dabartinė 3 d. apie privalomų nurodymų pagrindus."},
+{"id":"bd25b47dd4e5","fact":"yes","defect":"yes","why":"Sutikimo neskelbiamoms deryboms punktas dabar 7 p.; dabartinis 6 p. kitas (įpareigojimai)."},
+{"id":"d241459d2bab","fact":"yes","defect":"yes","why":"Priemonių tekstas perkeltas į 67 str. 4 d.; dabartinė 3 d. kitokia."},
+{"id":"eb129b0099d1","fact":"yes","defect":"no","why":"Senasis 5 d. tekstas dabar 4 d., bet dabartinė 5 d. nurodo aplinkybes teisei panaikinti, tinka."},
+{"id":"fa7d8be63a41","fact":"yes","defect":"yes","why":"Sutikimo neskelbiamoms deryboms punktas dabar 7 p.; dabartinis 6 p. kitas."},
+{"id":"fb678c4a43f5","fact":"yes","defect":"yes","why":"Fotografavimo ir dokumentų kopijų punktas dabar 4 p.; dabartinis 3 p. apie kontrolinius patikrinimus netinka."}
+]

@@ -1,0 +1,12 @@
+[
+{"id":"08533da0cb30","fact":"yes","defect":"yes","why":"Then-8 p. text (procurement heads, initiators) equals now-10 p.; now-8 p. is about public body boards, not fitting."},
+{"id":"2ea3f97c7605","fact":"yes","defect":"unclear","why":"Then-1 d. (stay of execution) now sits in 140^26; unclear whether sentence itself now belongs under 140^26."},
+{"id":"69284fa814e8","fact":"yes","defect":"no","why":"Text moved to 3 d., but current 2 d. contains the income condition the sentence refers to; fits."},
+{"id":"6cb790747a9d","fact":"yes","defect":"no","why":"Then-20 d. now 24 d.; current 20 d. (non-removable causes) fits the exception in the sentence."},
+{"id":"842df99189fc","fact":"yes","defect":"yes","why":"Duties list moved from 22/10 to 22/11; current 10 d. is a single designation duty, poor fit for 'pareigų'."},
+{"id":"a751ea687536","fact":"yes","defect":"yes","why":"Drunk/narcotic driving paragraph moved to 4 d.; current 3 d. is repeat offence, not matching confiscation context."},
+{"id":"b301eae8cc2f","fact":"yes","defect":"yes","why":"Unapproved budget execution article moved from 29 to 24; current 29 is about Government rights."},
+{"id":"c78dffcb6a24","fact":"yes","defect":"no","why":"Then-5 d. now 6 d., but current 5 d. also deals with enforcement in another bailiff's territory; fits."},
+{"id":"cf984a71580d","fact":"yes","defect":"yes","why":"Consent for negotiated procedure moved from 5 p. to 6 p.; current 5 p. is about obliging termination of procedures."},
+{"id":"d366b45454ff","fact":"yes","defect":"no","why":"Condition text moved to 3 d. is the duty; current 2 d. holds the income condition, which sentence refers to."}
+]

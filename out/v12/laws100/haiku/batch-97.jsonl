@@ -1,0 +1,3 @@
+{"art": "27 str. 1 d.", "kind": "ref", "quote": "25 straipsnio 5, 6 ir 7 dalis", "against": "7. Neteko galios 2019-05-01.", "why": "Refers to 25 art. part 7 for decisions, but that part was repealed (Neteko galios 2019-05-01).", "sure": "high"}
+{"art": "21 str. 1 d. 2 p.", "kind": "text", "quote": "šių reikalavimu", "against": "", "why": "Wrong case: after 'šių' the genitive plural 'reikalavimų' is required.", "sure": "high"}
+{"art": "25 str. 14 d.", "kind": "contradiction", "quote": "ne vėliau kaip prieš 14 darbo dienų", "against": "ne vėliau kaip prieš 14 kalendorinių dienų", "why": "Same kind of pre-hearing notice period given in working days here and in calendar days in part 15; units may be inconsistent.", "sure": "low"}

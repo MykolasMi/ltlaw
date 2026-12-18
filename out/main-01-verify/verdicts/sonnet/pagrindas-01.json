@@ -1,0 +1,22 @@
+[
+{"id":"0977ef573016","fact":"yes","defect":"unclear","why":"Art. 36 part 2 point 3 absent now, but one-off resolution for year 2000 is spent."},
+{"id":"0d9937733a69","fact":"yes","defect":"yes","why":"Kredito unijų įstatymas art. 52 repealed from 2023-01-01; preamble still relies on it."},
+{"id":"14233cc9820b","fact":"yes","defect":"unclear","why":"Komercinių bankų įstatymas repealed 2004, but 1999 bank-specific decision is likely spent."},
+{"id":"14b37d3140be","fact":"yes","defect":"yes","why":"Art. 42 part 3 now has no points; point 1 cited as basis is absent."},
+{"id":"3430c7b96bf3","fact":"yes","defect":"yes","why":"Kredito unijų įstatymas art. 69 cited in preamble repealed from 2024-01-01."},
+{"id":"349bd2303de2","fact":"yes","defect":"yes","why":"Statybos įstatymas art. 37 now has only parts 1, 1^1, 2; part 8 absent."},
+{"id":"6ade29d84524","fact":"yes","defect":"yes","why":"Lietuvos banko įstatymas art. 46^1 no longer exists among articles."},
+{"id":"6f260232f126","fact":"yes","defect":"yes","why":"Art. 42 part 3 now has no points, so cited point 1 is absent."},
+{"id":"71a5512f6116","fact":"yes","defect":"yes","why":"Informuotiesiems investuotojams įstatymas art. 40 has only parts 1, 2; part 5 absent."},
+{"id":"7a2da08a1111","fact":"yes","defect":"yes","why":"Art. 8 part 1 now has points 1-5 only; point 9 absent."},
+{"id":"7c9f6b539ca3","fact":"yes","defect":"yes","why":"Art. 42 part 3 now has no points; cited point 1 absent."},
+{"id":"ab65f513248e","fact":"yes","defect":"yes","why":"Finansinių priemonių rinkų įstatymas art. 20 part 3 absent now, only unnumbered text."},
+{"id":"b4a25068d1b3","fact":"yes","defect":"unclear","why":"Cites 2009-era e-money law; successor of same name since 2012, card does not show provision status."},
+{"id":"beb719268849","fact":"yes","defect":"unclear","why":"Cites 2009-era e-money law; successor of same name since 2012, card does not show provision status."},
+{"id":"c5e6e8b1770e","fact":"yes","defect":"yes","why":"Vartojimo kredito įstatymas art. 21^1 no longer exists among articles."},
+{"id":"c745d3cd4dee","fact":"yes","defect":"yes","why":"Art. 42 part 3 now has no points; cited point 1 absent."},
+{"id":"c9c56bffc220","fact":"yes","defect":"yes","why":"Art. 42 part 3 now has no points; cited point 1 absent."},
+{"id":"cc1c5af37728","fact":"yes","defect":"yes","why":"Art. 8 part 1 now has points 1-5 only; point 9 absent."},
+{"id":"d48859e92f86","fact":"yes","defect":"yes","why":"Vartojimo kredito įstatymas art. 21^1 no longer exists among articles."},
+{"id":"e31224620574","fact":"yes","defect":"yes","why":"Statybos įstatymas art. 37 now has only parts 1, 1^1, 2; part 8 absent."}
+]

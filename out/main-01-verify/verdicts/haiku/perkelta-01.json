@@ -1,0 +1,12 @@
+[
+{"id": "08533da0cb30", "fact": "yes", "defect": "yes", "why": "Old 8th point text now sits at 10th; current 8th point covers public-institution board members, not the procurement persons the sentence means."},
+{"id": "2ea3f97c7605", "fact": "yes", "defect": "no", "why": "Old text moved to 140^26; current 140^25 part 1 (complaints against listed decisions) fits the court-decision sentence."},
+{"id": "69284fa814e8", "fact": "yes", "defect": "no", "why": "Same obligations moved to 31 art. part 3; the renumbered reference to part 2 now defines the third-state company, so it fits."},
+{"id": "6cb790747a9d", "fact": "yes", "defect": "no", "why": "Old part 20 text is now part 24 with 'darbo' added; current part 20 (unremovable risk reasons) fits the excepted-case wording."},
+{"id": "842df99189fc", "fact": "yes", "defect": "unclear", "why": "Old part 10 duty list is now part 11; current part 10 names a responsible person, also a duty, so fit is arguable."},
+{"id": "a751ea687536", "fact": "yes", "defect": "yes", "why": "Drug-precursor confiscation for drug-impaired driving now sits in part 4; current part 3 is a repeat-offence rule."},
+{"id": "b301eae8cc2f", "fact": "yes", "defect": "yes", "why": "Old text now sits in art. 24; current art. 29 covers Government powers, so the referenced procedure is wrong."},
+{"id": "c78dffcb6a24", "fact": "yes", "defect": "no", "why": "Current art. 590 part 5 (enforcement in another bailiff's territory) matches the sentence exactly; reference is correct."},
+{"id": "cf984a71580d", "fact": "yes", "defect": "yes", "why": "Consent for negotiated procedure is now art. 9 part 2 point 6; current point 5 is a different power."},
+{"id": "d366b45454ff", "fact": "yes", "defect": "no", "why": "Old obligations text now in art. 31 part 3; current part 2 sets the revenue condition the sentence cites."}
+]

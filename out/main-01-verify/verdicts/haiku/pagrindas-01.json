@@ -1,0 +1,22 @@
+[
+{"id": "0977ef573016", "fact": "yes", "defect": "yes", "why": "Cites article 36 part 2 point 3, which the current text lacks; the basis is gone."},
+{"id": "0d9937733a69", "fact": "yes", "defect": "yes", "why": "Cites credit union law article 52, shown as repealed from 2023-01-01."},
+{"id": "14233cc9820b", "fact": "yes", "defect": "yes", "why": "Cites the commercial banks law, repealed 2004-05-01; the basis is outdated."},
+{"id": "14b37d3140be", "fact": "yes", "defect": "yes", "why": "Cites article 42 part 3 point 1; the current part 3 has no numbered points."},
+{"id": "3430c7b96bf3", "fact": "yes", "defect": "yes", "why": "Cites credit union law article 69, shown as repealed from 2024-01-01."},
+{"id": "349bd2303de2", "fact": "yes", "defect": "yes", "why": "Cites building law article 37 part 8, which the current article lacks."},
+{"id": "6ade29d84524", "fact": "yes", "defect": "yes", "why": "Cites Lietuvos bankas law article 46^1, which is absent from the current text."},
+{"id": "6f260232f126", "fact": "yes", "defect": "yes", "why": "Cites article 42 part 3 point 1, absent from the current text; basis outdated."},
+{"id": "71a5512f6116", "fact": "yes", "defect": "yes", "why": "Cites article 40 part 5 of the investment law, which the current article lacks."},
+{"id": "7a2da08a1111", "fact": "yes", "defect": "yes", "why": "Cites article 8 part 1 point 9 of the central bank law, absent from the current text."},
+{"id": "7c9f6b539ca3", "fact": "yes", "defect": "yes", "why": "Cites article 42 part 3 point 1, absent from the current text; basis outdated."},
+{"id": "ab65f513248e", "fact": "yes", "defect": "yes", "why": "Cites article 20 part 3 of the financial instruments law, shown absent from the current text."},
+{"id": "b4a25068d1b3", "fact": "unclear", "defect": "unclear", "why": "Cites a predecessor law of the same name; card does not show whether the cited part still exists."},
+{"id": "beb719268849", "fact": "unclear", "defect": "unclear", "why": "Cites a predecessor law of the same name; card does not show whether article 27^1 part 2 still exists."},
+{"id": "c5e6e8b1770e", "fact": "yes", "defect": "yes", "why": "Cites consumer credit law article 21^1, absent from the current text; basis outdated."},
+{"id": "c745d3cd4dee", "fact": "yes", "defect": "yes", "why": "Cites article 42 part 3 point 1, absent from the current text; basis outdated."},
+{"id": "c9c56bffc220", "fact": "yes", "defect": "yes", "why": "Cites article 42 part 3 point 1, absent from the current text; basis outdated."},
+{"id": "cc1c5af37728", "fact": "yes", "defect": "yes", "why": "Cites article 8 part 1 point 9 of the central bank law, absent from the current text."},
+{"id": "d48859e92f86", "fact": "yes", "defect": "yes", "why": "Cites consumer credit law article 21^1, absent from the current text; basis outdated."},
+{"id": "e31224620574", "fact": "yes", "defect": "yes", "why": "Cites building law article 37 part 8, which the current article lacks."}
+]

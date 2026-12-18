@@ -1,0 +1,1858 @@
+{
+"1aa0a6bd87a1": {
+"run": "v3-dev",
+"type": "P",
+"doc": "d9e48600feb911ec8fa7d02a65c371ad",
+"target_doc": "418f26f0082b11edb4cae1b158f98ea5",
+"target": "rinkimų kodekso",
+"same": [
+"34c5f665bc6c",
+"99d3a02dd786",
+"5e0ca1ec0cd2",
+"9037fae8b88a",
+"ede1b3919e47",
+"d7ba9a902a6c"
+]
+},
+"dcc6c0d634a9": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "f512d3d02cd811e88ea9fc46d2024961",
+"target_doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"target": "589 str. 1 d. 73 p.",
+"same": []
+},
+"c125f6f3c684": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "17dd3b605f9211eabee4a336e7e6fdab",
+"target_doc": "5468a25089ef11e4a98a9f2247652cf4",
+"target": "5 str. 1 d. 1 p.",
+"same": []
+},
+"f227c18d2f96": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "17dd3b605f9211eabee4a336e7e6fdab",
+"target_doc": "5468a25089ef11e4a98a9f2247652cf4",
+"target": "5 str. 1 d. 5 p.",
+"same": []
+},
+"ca4af5fdbac4": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "b6b4ffe03ae111eb8d9fe110e148c770",
+"target_doc": "9116a35030a011e78397ae072f58c508",
+"target": "39 str. 5 d.",
+"same": [
+"2323503be5b9"
+]
+},
+"f6b0237a8f38": {
+"run": "v3-dev",
+"type": "L",
+"doc": "TAR.CFC2446FCF78",
+"target_doc": "TAR.0808D5C392B2",
+"target": "įmonių bankroto įstatymo",
+"same": []
+},
+"dde82ccb8b63": {
+"run": "v3-test1",
+"type": "V3",
+"doc": "1c106e80f3b111e88568e724760eeafa",
+"target_doc": "TAR.0AE0464E0EDE",
+"target": "10 str. 6 d.",
+"same": []
+},
+"e8a117e745e9": {
+"run": "v3-test1",
+"type": "V3",
+"doc": "1c106e80f3b111e88568e724760eeafa",
+"target_doc": "TAR.0AE0464E0EDE",
+"target": "10 str. 7 d.",
+"same": []
+},
+"e6b2f7b04a18": {
+"run": "v3-test2",
+"type": "V3",
+"doc": "TAR.1D9312E026BE",
+"target_doc": "TAR.0F9036415DBD",
+"target": "3 str. 5 d.",
+"same": []
+},
+"7d3e373e0c01": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "bd0bc1c06cb811edbc04912defe897d1",
+"target_doc": "TAR.1E52802BE548",
+"target": "17 str. 8 d.",
+"same": []
+},
+"1fdd106cca51": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "ec40c170834d11ecbd43a994b3e2e1cb",
+"target_doc": "TAR.1E52802BE548",
+"target": "81",
+"same": []
+},
+"a8011a20733e": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "0811aa20592911edbc04912defe897d1",
+"target_doc": "TAR.1E52802BE548",
+"target": "81",
+"same": []
+},
+"ce758f39bea9": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "cb0acd00592811edbc04912defe897d1",
+"target_doc": "TAR.1E52802BE548",
+"target": "81",
+"same": []
+},
+"1a1aa220b7ed": {
+"run": "v3-test1",
+"type": "V1",
+"doc": "f8c39790526211e7846ef01bfffb9b64",
+"target_doc": "TAR.1F58348F79F7",
+"target": "6",
+"same": []
+},
+"1d45053f1092": {
+"run": "v3-test1",
+"type": "V1",
+"doc": "818f7620885211eab005936df725feed",
+"target_doc": "TAR.1F58348F79F7",
+"target": "6",
+"same": []
+},
+"dec961f308d8": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "1ad3df20dc0711f08918e1adc7c5b1ec",
+"target_doc": "TAR.1F58348F79F7",
+"target": "6",
+"same": []
+},
+"76926b793814": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "24150e92e64f11f08918e1adc7c5b1ec",
+"target_doc": "TAR.1F58348F79F7",
+"target": "6",
+"same": []
+},
+"72f4d4da0e77": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.27BC3A65C3F5",
+"target_doc": "TAR.1F58348F79F7",
+"target": "15 str. 6 d.",
+"same": []
+},
+"c6e49d413d16": {
+"run": "v3-dev",
+"type": "V2",
+"doc": "ba5b5db0f6aa11e39cfacd978b6fd9bb",
+"target_doc": "TAR.26B563184529",
+"target": "18 str. 8 d.",
+"same": []
+},
+"7c789143e4b9": {
+"run": "v3-test2",
+"type": "P",
+"doc": "TAR.4470CB6ACBDD",
+"target_doc": "TAR.2B866DFF7D43",
+"target": "baudžiamojo kodekso",
+"same": [
+"0134aba4ad47"
+]
+},
+"1037b2ba2bcf": {
+"run": "v3-dev",
+"type": "L",
+"doc": "TAR.44D5AD82917D",
+"target_doc": "TAR.2C523B544966",
+"target": "referendumo įstatymo",
+"same": []
+},
+"2ac9319a20ae": {
+"run": "v3-test2",
+"type": "L",
+"doc": "TAR.18FFE2431BF0",
+"target_doc": "TAR.2CE9084B15DA",
+"target": "darbo sutarties įstatymo",
+"same": []
+},
+"f634e4c66a8a": {
+"run": "v3-test2",
+"type": "P",
+"doc": "TAR.0FF773B6F7E2",
+"target_doc": "TAR.2E7C18F61454",
+"target": "civilinio proceso kodekso",
+"same": []
+},
+"303fde8a1ddc": {
+"run": "v3-test1",
+"type": "P",
+"doc": "TAR.DE912D8927AF",
+"target_doc": "TAR.2E7C18F61454",
+"target": "civilinio proceso kodekso",
+"same": []
+},
+"fbfce04a9d61": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.0CBF26FDA6F5",
+"target_doc": "TAR.2E7C18F61454",
+"target": "civilinio proceso kodekso",
+"same": []
+},
+"3d34218f3f24": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.E9E7F10EC010",
+"target_doc": "TAR.303FC0152D04",
+"target": "14 str. 1 d. 1 p.",
+"same": []
+},
+"115ad2ce2220": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.00EC52976377",
+"target_doc": "TAR.303FC0152D04",
+"target": "14 str. 1 d. 1 p.",
+"same": []
+},
+"84b81be090e3": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.1C2CC72CFD44",
+"target_doc": "TAR.303FC0152D04",
+"target": "14 str. 1 d. 1 p.",
+"same": []
+},
+"7f4647ab1d16": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.E1C2E0DDF8E0",
+"target_doc": "TAR.303FC0152D04",
+"target": "14 str. 1 d. 1 p.",
+"same": []
+},
+"5c241d0f12ff": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.3AA2A67CEA3C",
+"target_doc": "TAR.303FC0152D04",
+"target": "22 str. 9 d.",
+"same": []
+},
+"96457dbe3b68": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.3AA2A67CEA3C",
+"target_doc": "TAR.303FC0152D04",
+"target": "22 str. 6 d.",
+"same": [
+"d03b9e890030"
+]
+},
+"45094f1f232a": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.9594C34E1299",
+"target_doc": "TAR.303FC0152D04",
+"target": "22 str. 6 d.",
+"same": []
+},
+"ae68dd84db33": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.8EED20F75FC8",
+"target_doc": "TAR.303FC0152D04",
+"target": "22 str. 6 d.",
+"same": []
+},
+"abc714be0e0d": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.2888BBD79D4C",
+"target_doc": "TAR.389CB90C666D",
+"target": "ginklų ir šaudmenų kontrolės įstatymo",
+"same": []
+},
+"1835880c48b3": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "6881c2e06cac11e99989e603c54a3595",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 7 p.",
+"same": []
+},
+"3bc5792e5e02": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "ccedcb306d7811e99989e603c54a3595",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 7 p.",
+"same": []
+},
+"6a781db60d1a": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "ccedcb306d7811e99989e603c54a3595",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 4 p.",
+"same": []
+},
+"f193a5854600": {
+"run": "v3-test2",
+"type": "V1",
+"doc": "e30feee0929711e9ae2e9d61b1f977b3",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 4 p.",
+"same": [
+"9240524333a2"
+]
+},
+"8acb013178e6": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "a2b5a4005f8a11eabee4a336e7e6fdab",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 4 p.",
+"same": []
+},
+"f5ee19463cd3": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "3db30350908a11ea9515f752ff221ec9",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 4 p.",
+"same": []
+},
+"a54bfa16f1be": {
+"run": "v3-test1",
+"type": "V1",
+"doc": "934837f0b70311eab9d9cd0c85e0b745",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 4 p.",
+"same": []
+},
+"47746f89d992": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "2519aa90ae5e11eba871a26c1fc3fbc1",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 4 p.",
+"same": []
+},
+"74df9b7e2a18": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "32d571a0ae5e11eba871a26c1fc3fbc1",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 4 p.",
+"same": []
+},
+"2043498512b7": {
+"run": "v3-test2",
+"type": "V1",
+"doc": "e97ec8c0cabe11ec8d9390588bf2de65",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 1 p.",
+"same": []
+},
+"5cfeafa322c0": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "d6553c70cabe11ec8d9390588bf2de65",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 4 p.",
+"same": []
+},
+"83e1561e1198": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "066a8050cabf11ec8d9390588bf2de65",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 4 p.",
+"same": []
+},
+"d8871892aa07": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "066a8050cabf11ec8d9390588bf2de65",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 1 p.",
+"same": []
+},
+"dd856932f08d": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "d6553c70cabe11ec8d9390588bf2de65",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 1 p.",
+"same": []
+},
+"df55266e1714": {
+"run": "v3-test2",
+"type": "V1",
+"doc": "e97ec8c0cabe11ec8d9390588bf2de65",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 4 p.",
+"same": []
+},
+"7e62dd851cee": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "bf913c00ea6b11ed9978886e85107ab2",
+"target_doc": "TAR.3A756D83A99B",
+"target": "4 str. 3 d. 4 p.",
+"same": []
+},
+"79b60a07aa48": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.537330DF7763",
+"target_doc": "TAR.3A756D83A99B",
+"target": "14 str. 8 d.",
+"same": []
+},
+"7727a5219e28": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "7b56ae00f9d411e68034be159a964f47",
+"target_doc": "TAR.3A756D83A99B",
+"target": "14 str. 6 d.",
+"same": []
+},
+"32beebf47c16": {
+"run": "v3-test2",
+"type": "V1",
+"doc": "TAR.F65025D024BA",
+"target_doc": "TAR.3DF892F52616",
+"target": "46",
+"same": []
+},
+"d09a1657b78e": {
+"run": "v3-test1",
+"type": "P",
+"doc": "TAR.3E3D9339AA30",
+"target_doc": "TAR.3EB34933E485",
+"target": "mokesčių administravimo įstatymo",
+"same": []
+},
+"7c5bc018a49f": {
+"run": "v3-test2",
+"type": "P",
+"doc": "TAR.38022DF1C5F7",
+"target_doc": "TAR.3EB34933E485",
+"target": "mokesčių administravimo įstatymo",
+"same": []
+},
+"9f747249b9c3": {
+"run": "v3-test2",
+"type": "P",
+"doc": "TAR.B4C610E533FE",
+"target_doc": "TAR.3EB34933E485",
+"target": "mokesčių administravimo įstatymo",
+"same": [
+"784671554521"
+]
+},
+"aba83479e60d": {
+"run": "v3-test2",
+"type": "P",
+"doc": "TAR.E82F14B861ED",
+"target_doc": "TAR.3EB34933E485",
+"target": "mokesčių administravimo įstatymo",
+"same": []
+},
+"d96205045618": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "dc5408e02bd611e78397ae072f58c508",
+"target_doc": "TAR.438A78A26F38",
+"target": "23 str. 4 d.",
+"same": [
+"56607431c67c"
+]
+},
+"27e402c9e60d": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.AD5D3CB64B1D",
+"target_doc": "TAR.44235B485568",
+"target": "11 str. 2 d.",
+"same": []
+},
+"5f8d1767e208": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.975C840151F9",
+"target_doc": "TAR.44235B485568",
+"target": "energetikos įstatymo",
+"same": []
+},
+"2474a80567b4": {
+"run": "v3-test1",
+"type": "P",
+"doc": "SAV.494800",
+"target_doc": "TAR.44235B485568",
+"target": "energetikos įstatymo",
+"same": []
+},
+"ab6a04b6a2aa": {
+"run": "v3-test2",
+"type": "L",
+"doc": "TAR.45E3B7181912",
+"target_doc": "TAR.4FB9F4D3ED6B",
+"target": "įmonių įstatymo",
+"same": []
+},
+"2c1f1386db21": {
+"run": "v3-test1",
+"type": "L",
+"doc": "TAR.4CE7433C52F4",
+"target_doc": "TAR.4FB9F4D3ED6B",
+"target": "įmonių įstatymo",
+"same": []
+},
+"7aff48d96a82": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "TAR.4EF9ED7C4B40",
+"target_doc": "TAR.5368B592234C",
+"target": "25 str. 2 d.",
+"same": []
+},
+"93deb80c7fd6": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.ECD794B993C2",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 2 p.",
+"same": []
+},
+"14f45fe6481b": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.AD3FC0BCE365",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 2 p.",
+"same": []
+},
+"71f5ac45a585": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.AD3FC0BCE365",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 5 p.",
+"same": []
+},
+"a0dd0907279d": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.AD3FC0BCE365",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 3 p.",
+"same": [
+"2b78aed3650f",
+"62561f0511e3"
+]
+},
+"c4f266c09117": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.AD3FC0BCE365",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 4 p.",
+"same": []
+},
+"7a3f5549198e": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.5CB4FF95E079",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 5 p.",
+"same": []
+},
+"8d5a8be91f9b": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.5CB4FF95E079",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 7 p.",
+"same": []
+},
+"8e474cb59054": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.5CB4FF95E079",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 2 p.",
+"same": [
+"e4ec0f064a69"
+]
+},
+"a14b1de085b2": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.5CB4FF95E079",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 6 p.",
+"same": [
+"5bc294e4f92e"
+]
+},
+"163f080b4757": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.6E4865CB4DD0",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 7 p.",
+"same": []
+},
+"a373ac7cec41": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.6E4865CB4DD0",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 3 p.",
+"same": [
+"3931dc76a3b8"
+]
+},
+"bc51eccb914d": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.6E4865CB4DD0",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 4 p.",
+"same": []
+},
+"e72fae5d4079": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.6E4865CB4DD0",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 2 p.",
+"same": []
+},
+"e8bada244f2a": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.6E4865CB4DD0",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 1 p.",
+"same": []
+},
+"4c3f191d46bc": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.E23FB639C5C4",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 3 p.",
+"same": []
+},
+"84ddf6c4f3be": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.E23FB639C5C4",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 6 p.",
+"same": []
+},
+"01fb8ae0d139": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.F13E3239550A",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 3 p.",
+"same": []
+},
+"06146032e815": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.F13E3239550A",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 12 p.",
+"same": []
+},
+"2d6a1c9053d6": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.F13E3239550A",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 11 p.",
+"same": []
+},
+"610059c5eef8": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.F13E3239550A",
+"target_doc": "TAR.817CC58C1A54",
+"target": "4 str. 1 d. 7 p.",
+"same": []
+},
+"9f7beda37258": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.798073C0461F",
+"target_doc": "TAR.82D8168D3049",
+"target": "49 str. 8 d.",
+"same": []
+},
+"0fac7633c1fc": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.550069B4EFF7",
+"target_doc": "TAR.82D8168D3049",
+"target": "49 str. 8 d.",
+"same": [
+"181a475ceb1c"
+]
+},
+"5142a86ce61a": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.D102D696FAE4",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"19f7f1995511": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.43F631C388EE",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"04bd922718c3": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.2812079BC5E8",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"f0cc7c3f59f7": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.C0DF5E69C7C7",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"e60431c4bacc": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.6235654E6BDB",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"393181aa6e52": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.A82B798B6378",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"436aa8676b88": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.8CADEB2E31D6",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"0cb942cb8d9e": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.388DBDE6FBFE",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"2020171863aa": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.236B7AA2E13F",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"6baf44ec0bfe": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.A204BAA8DBF4",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"0c54016702c4": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.311F4C551DB7",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"ab8149f5e78a": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.BFD0B9D625B9",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"fce7966ba94b": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.24F3D4BF20DA",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"408e6dd10701": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.9811365BAEAF",
+"target_doc": "TAR.82D8168D3049",
+"target": "51 str. 11 d.",
+"same": []
+},
+"62e301f48c2b": {
+"run": "v3-test1",
+"type": "P",
+"doc": "TAR.FAE62057DC16",
+"target_doc": "TAR.8447F63760E9",
+"target": "draudimo įstatymo",
+"same": []
+},
+"4c4893434746": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.DEBADDCF48F1",
+"target_doc": "TAR.8447F63760E9",
+"target": "182 str. 7 d.",
+"same": []
+},
+"75baa0f68cc7": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.173CFFE05041",
+"target_doc": "TAR.8447F63760E9",
+"target": "182 str. 7 d.",
+"same": []
+},
+"47b73b760501": {
+"run": "v3-test2",
+"type": "P",
+"doc": "TAR.AFDF107F88AC",
+"target_doc": "TAR.8A39C83848CB",
+"target": "civilinio kodekso",
+"same": []
+},
+"60e9886e01da": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.A56EAE97D2D3",
+"target_doc": "TAR.8A39C83848CB",
+"target": "civilinio kodekso",
+"same": []
+},
+"9bdde7f97638": {
+"run": "v3-test1",
+"type": "P",
+"doc": "TAR.AA0BDC36F9C8",
+"target_doc": "TAR.8A39C83848CB",
+"target": "civilinio kodekso",
+"same": []
+},
+"94c7052ebd9c": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.8E8AC787EF40",
+"target_doc": "TAR.8A39C83848CB",
+"target": "civilinio kodekso",
+"same": []
+},
+"aafb76b90f15": {
+"run": "v3-test1",
+"type": "P",
+"doc": "TAR.E97E2B6BD63A",
+"target_doc": "TAR.8A39C83848CB",
+"target": "civilinio kodekso",
+"same": []
+},
+"7f76b267da47": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.AE50AD53C2D9",
+"target_doc": "TAR.8A39C83848CB",
+"target": "civilinio kodekso",
+"same": [
+"77ce5bf9d047"
+]
+},
+"c80165e51310": {
+"run": "v3-dev",
+"type": "L",
+"doc": "aad9dcb0838e11e993ffd4361ddf8976",
+"target_doc": "TAR.8F098889C62F",
+"target": "kultūros rėmimo fondo įstatymo",
+"same": [
+"bdc98b31b14e",
+"a12fc22d4b54"
+]
+},
+"284338982f7b": {
+"run": "v3-test2",
+"type": "P",
+"doc": "TAR.1CD5358E8E88",
+"target_doc": "TAR.96A68BFC9E82",
+"target": "vyriausybės įstatymo",
+"same": []
+},
+"bc18706d0662": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.2AF4A861A424",
+"target_doc": "TAR.96A68BFC9E82",
+"target": "vyriausybės įstatymo",
+"same": []
+},
+"f1014bc5af1f": {
+"run": "v3-test2",
+"type": "P",
+"doc": "TAR.21A68558FE48",
+"target_doc": "TAR.96A68BFC9E82",
+"target": "vyriausybės įstatymo",
+"same": []
+},
+"d52a625bea70": {
+"run": "v3-test1",
+"type": "P",
+"doc": "TAR.2E95BB9ED08F",
+"target_doc": "TAR.96A68BFC9E82",
+"target": "vyriausybės įstatymo",
+"same": []
+},
+"bc07ef528589": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.04FA189B4593",
+"target_doc": "TAR.96A68BFC9E82",
+"target": "vyriausybės įstatymo",
+"same": []
+},
+"18a80ad96d5e": {
+"run": "v3-test1",
+"type": "P",
+"doc": "TAR.7EA8C34E0885",
+"target_doc": "TAR.96A68BFC9E82",
+"target": "vyriausybės įstatymo",
+"same": []
+},
+"acd2eb26f054": {
+"run": "v3-test2",
+"type": "P",
+"doc": "TAR.B064D0A2E6B0",
+"target_doc": "TAR.96A68BFC9E82",
+"target": "vyriausybės įstatymo",
+"same": []
+},
+"de7e67208a6d": {
+"run": "v3-test1",
+"type": "P",
+"doc": "TAR.11D349855C32",
+"target_doc": "TAR.96A68BFC9E82",
+"target": "vyriausybės įstatymo",
+"same": []
+},
+"2b5094ee8b43": {
+"run": "v3-test2",
+"type": "L",
+"doc": "TAR.8DF9E68893A0",
+"target_doc": "TAR.99FC1E963265",
+"target": "valstybės kontrolės departamento įstatymo",
+"same": []
+},
+"ba27f9bd5038": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "SAV.507828",
+"target_doc": "TAR.9E5C5C16B6E6",
+"target": "34 str. 20 d. 7 p.",
+"same": []
+},
+"53a3720a8849": {
+"run": "v3-test1",
+"type": "P",
+"doc": "TAR.6B750D3951EA",
+"target_doc": "TAR.9F4371AB03A3",
+"target": "advokatūros įstatymo",
+"same": [
+"aaafe5610212"
+]
+},
+"c44bcd000d0b": {
+"run": "v3-dev",
+"type": "L",
+"doc": "9aec5e70f94e11ec8fa7d02a65c371ad",
+"target_doc": "TAR.A6429E5114B3",
+"target": "darbo apmokėjimo įstatymo",
+"same": [
+"e5d05fb896e4",
+"e568bf470824",
+"5b241f7bccb9"
+]
+},
+"04ab76556a54": {
+"run": "v3-test2",
+"type": "V1",
+"doc": "TAR.F65025D024BA",
+"target_doc": "TAR.AB7AFE2F35B2",
+"target": "83",
+"same": []
+},
+"ce1706260e51": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.ABB41A42A033",
+"target_doc": "TAR.B8B6AFC2BFF1",
+"target": "konkurencijos įstatymo",
+"same": [
+"bdc4ead2c691",
+"32491254b1e9",
+"74b67f449726",
+"74b67f449726",
+"170722270ad4",
+"233dbfb15a33",
+"3c16b0b78f13",
+"1ac00c461f4c",
+"d6e8a06693c6",
+"577723c4d6cd",
+"44e902aa870c",
+"93ad3e7455e8",
+"aaece7feb059"
+]
+},
+"c47b4ce768c7": {
+"run": "v3-test1",
+"type": "L",
+"doc": "TAR.29067E75B888",
+"target_doc": "TAR.BC2C14866E37",
+"target": "politinių kampanijų finansavimo kontrolės įstatymo",
+"same": []
+},
+"cf11b04a927e": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "b6b4ffe03ae111eb8d9fe110e148c770",
+"target_doc": "TAR.C54AFFAA7622",
+"target": "27 str. 5 d.",
+"same": [
+"78e8669310f8"
+]
+},
+"f9f24ea1bdf4": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "SAV.489789",
+"target_doc": "TAR.C54AFFAA7622",
+"target": "39 str. 2 d. 2 p.",
+"same": [
+"f9f24ea1bdf4"
+]
+},
+"fcf7c2b43cc4": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "SAV.489788",
+"target_doc": "TAR.C54AFFAA7622",
+"target": "39 str. 2 d. 2 p.",
+"same": []
+},
+"72a3dbbddbef": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "SAV.489792",
+"target_doc": "TAR.C54AFFAA7622",
+"target": "39 str. 2 d. 2 p.",
+"same": []
+},
+"2586fd10a560": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.39DE2B8F4E7B",
+"target_doc": "TAR.C54AFFAA7622",
+"target": "73 str. 1 d. 4 p.",
+"same": []
+},
+"140780d1432a": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "SAV.494497",
+"target_doc": "TAR.C54AFFAA7622",
+"target": "116",
+"same": []
+},
+"b4cfd9f90d2b": {
+"run": "v3-dev",
+"type": "L",
+"doc": "TAR.1F7599FDF67C",
+"target_doc": "TAR.CB5AF955F76E",
+"target": "įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo tvarkos įstatymo",
+"same": []
+},
+"d0c08a211b3d": {
+"run": "v3-test1",
+"type": "P",
+"doc": "TAR.3488F528FE57",
+"target_doc": "TAR.CC10C5274343",
+"target": "žemės įstatymo",
+"same": []
+},
+"8ba840c8d9c9": {
+"run": "v3-dev",
+"type": "V3",
+"doc": "TAR.FD487AA80AAD",
+"target_doc": "TAR.CC10C5274343",
+"target": "45 str. 6 d.",
+"same": []
+},
+"67e4b9cb88ee": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "ccdfca2008fb11e588da8908dfa91cac",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 28 p.",
+"same": [
+"67e4b9cb88ee",
+"44ea1cd93509",
+"67e4b9cb88ee"
+]
+},
+"72c29ac85888": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "c0242e30361111e78397ae072f58c508",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 21 p.",
+"same": []
+},
+"8a48091693a1": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "250bd6303f9111e7b66ae890e1368363",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 40 p.",
+"same": []
+},
+"7f7ae31c6e1b": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "7b591cd0579611ea931dbf3357b5b1c0",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 21 p.",
+"same": []
+},
+"b321ca4e562c": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "a2b5a4005f8a11eabee4a336e7e6fdab",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 21 p.",
+"same": []
+},
+"10636676628e": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "621d94b06cce11eabee4a336e7e6fdab",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 21 p.",
+"same": []
+},
+"2e35b1e348bc": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "b1047a50a98411ebbcbbc2971cdac3cb",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 21 p.",
+"same": []
+},
+"bcd3d283cd09": {
+"run": "v3-test2",
+"type": "V1",
+"doc": "0701d130db2311eb9f09e7df20500045",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 21 p.",
+"same": []
+},
+"fb754b4d514d": {
+"run": "v3-test1",
+"type": "V1",
+"doc": "ae07d960a63c11ea9515f752ff221ec9",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 21 p.",
+"same": []
+},
+"d772b70f5d1b": {
+"run": "v3-test1",
+"type": "V1",
+"doc": "934837f0b70311eab9d9cd0c85e0b745",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 21 p.",
+"same": []
+},
+"6f0a1f33dde6": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "569ae480a69d11ebbcbbc2971cdac3cb",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 40 p.",
+"same": [
+"9a8262b0d644"
+]
+},
+"7cb3ba28cb8d": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "a0aed220a69d11ebbcbbc2971cdac3cb",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 40 p.",
+"same": [
+"a6b817167d3c"
+]
+},
+"26c30694864a": {
+"run": "v3-test2",
+"type": "V1",
+"doc": "e97ec8c0cabe11ec8d9390588bf2de65",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 21 p.",
+"same": []
+},
+"3d12468c7e1d": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "066a8050cabf11ec8d9390588bf2de65",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 21 p.",
+"same": []
+},
+"f9e9d5cd08a4": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "d6553c70cabe11ec8d9390588bf2de65",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 21 p.",
+"same": []
+},
+"d31bf603a4fd": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "516038f0e25911ec8d9390588bf2de65",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 19 p.",
+"same": []
+},
+"0afd9d4c9eec": {
+"run": "v3-test2",
+"type": "V1",
+"doc": "f9171e60f92911ec8fa7d02a65c371ad",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 21 p.",
+"same": []
+},
+"0157e3e8365d": {
+"run": "v3-dev",
+"type": "V2",
+"doc": "10d837d0d46e11ed9978886e85107ab2",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "16 str. 2 d. 19 p.",
+"same": []
+},
+"9b3df48b7f87": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "7495bbf0b77811eab9d9cd0c85e0b745",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "27 str. 9 d.",
+"same": []
+},
+"6c93262ca73e": {
+"run": "v3-test2",
+"type": "V2",
+"doc": "df899a2061c611eebc77e58877a83c4e",
+"target_doc": "TAR.D0CD0966D67F",
+"target": "27 str. 1 d. 2 p.",
+"same": []
+},
+"56909b80a637": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "TAR.BEE7E3ADA4FE",
+"target_doc": "TAR.D3ED3792F52B",
+"target": "4 str. 4 d.",
+"same": []
+},
+"5b2a375e4e96": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "TAR.3486C0D03F8A",
+"target_doc": "TAR.D3ED3792F52B",
+"target": "10 str. 1 d. 6 p.",
+"same": []
+},
+"ab3d6331e0ed": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.EEE265768E0B",
+"target_doc": "TAR.D3ED3792F52B",
+"target": "41 str. 2 d.",
+"same": []
+},
+"7c955d51820c": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "7f0815e0a9f811e88f64a5ecc703f89b",
+"target_doc": "TAR.D3ED3792F52B",
+"target": "41 str. 4 d.",
+"same": []
+},
+"03c746d61a5b": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.18F8442A3E11",
+"target_doc": "TAR.D3ED3792F52B",
+"target": "43",
+"same": []
+},
+"593b39c5689b": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.EEE265768E0B",
+"target_doc": "TAR.D3ED3792F52B",
+"target": "43",
+"same": []
+},
+"c2aa4cf8c308": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.B3C334D47F71",
+"target_doc": "TAR.D3ED3792F52B",
+"target": "44",
+"same": []
+},
+"ed68e83861d4": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "TAR.A5955023D029",
+"target_doc": "TAR.D3ED3792F52B",
+"target": "44",
+"same": []
+},
+"06d548b25f6f": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "TAR.FC4DBA2F5126",
+"target_doc": "TAR.D3ED3792F52B",
+"target": "44",
+"same": []
+},
+"3d1d189ef0ac": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "SAV.512118",
+"target_doc": "TAR.D3ED3792F52B",
+"target": "46",
+"same": []
+},
+"f3c3c352e355": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.AD792BD45143",
+"target_doc": "TAR.D3ED3792F52B",
+"target": "48",
+"same": []
+},
+"dad9fccdef09": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "TAR.25659401923B",
+"target_doc": "TAR.D3ED3792F52B",
+"target": "68",
+"same": [
+"ff38d14f818b",
+"8d0bf63818df"
+]
+},
+"d30a35344e2a": {
+"run": "v3-test1",
+"type": "V1b",
+"doc": "897d73d0957511e4862ed7d5b632e0aa",
+"target_doc": "TAR.D5496D69DF98",
+"target": "8 str. 1 d. 1 p.",
+"same": []
+},
+"112166e8c593": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.EE3B15567916",
+"target_doc": "TAR.DC31692BA9D2",
+"target": "poligrafo naudojimo įstatymo",
+"same": [
+"2535f01d267f",
+"3b0842af4fc9",
+"a56c2d410e09",
+"c8a909dc514e"
+]
+},
+"3b9c347039c8": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "SAV.492766",
+"target_doc": "TAR.DD80CF948782",
+"target": "6 str. 1 d. 5 p.",
+"same": []
+},
+"a2d278cd1db9": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "5bb647d0d5bc11e7910a89ac20768b0f",
+"target_doc": "TAR.DEBA0718FB0F",
+"target": "27",
+"same": []
+},
+"76f8993dd825": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "6a09aca0cb9411ec8d9390588bf2de65",
+"target_doc": "TAR.DEBA0718FB0F",
+"target": "27",
+"same": []
+},
+"09222f36b570": {
+"run": "v3-test1",
+"type": "L",
+"doc": "TAR.A76544D6E082",
+"target_doc": "TAR.E17A6C7BB3AF",
+"target": "apskrities valdymo įstatymo",
+"same": []
+},
+"45adc93bb1f5": {
+"run": "v3-test1",
+"type": "V2",
+"doc": "758256a0400e11ee9de9e7e0fd363afc",
+"target_doc": "TAR.E2B2957B9182",
+"target": "70",
+"same": []
+},
+"18c9a09adc1b": {
+"run": "v3-test2",
+"type": "L",
+"doc": "4d09822094bf11e3859da90b93120379",
+"target_doc": "TAR.E39827DBDE34",
+"target": "prezidento rinkimų įstatymo",
+"same": [
+"82ba9467e249",
+"ff57b36e591c"
+]
+},
+"ec83406f7087": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.DFCC5BF3AD7B",
+"target_doc": "TAR.E5509883EBB4",
+"target": "26 str. 4 d. 1 p.",
+"same": []
+},
+"29f53ca6e495": {
+"run": "v3-dev",
+"type": "L",
+"doc": "TAR.0E697072A7D2",
+"target_doc": "TAR.E803358CC7B7",
+"target": "specialiojo ugdymo įstatymo",
+"same": []
+},
+"491a7a4089fd": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.2A743B1C0DA5",
+"target_doc": "TAR.EBB4FD337ADE",
+"target": "8 str. 6 d.",
+"same": []
+},
+"7e69ce033bfb": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.2A743B1C0DA5",
+"target_doc": "TAR.EBB4FD337ADE",
+"target": "8 str. 7 d.",
+"same": []
+},
+"87d695f58354": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.6510E31ADADF",
+"target_doc": "TAR.EC588C321777",
+"target": "407",
+"same": []
+},
+"9e774e053b4b": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.18F8442A3E11",
+"target_doc": "TAR.EC588C321777",
+"target": "407",
+"same": []
+},
+"c58d0796b27e": {
+"run": "v3-dev",
+"type": "V2",
+"doc": "0b12e1f08d2411eea5a28c81c82193a8",
+"target_doc": "TAR.F0E2E67B1F2F",
+"target": "6 str. 5 d.",
+"same": []
+},
+"75192c776a23": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "TAR.5969B9EA8E34",
+"target_doc": "TAR.F0E2E67B1F2F",
+"target": "7 str. 8 d.",
+"same": []
+},
+"356e37efb59c": {
+"run": "v3-dev",
+"type": "V1",
+"doc": "TAR.D2E4D673096B",
+"target_doc": "TAR.F31E79DEC55D",
+"target": "20 str. 1 d. 9 p.",
+"same": []
+},
+"a9acdb9a0d8e": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.3E88492AC9A2",
+"target_doc": "TAR.F628061443C6",
+"target": "pilietybės įstatymo",
+"same": []
+},
+"c89909c8620a": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.781EFD45BC2B",
+"target_doc": "TAR.F628061443C6",
+"target": "pilietybės įstatymo",
+"same": []
+},
+"d3a0b46db89c": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.3EA043DB9C29",
+"target_doc": "TAR.F628061443C6",
+"target": "pilietybės įstatymo",
+"same": []
+},
+"bf8e846f5c7c": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.A8C25262DEBB",
+"target_doc": "TAR.F628061443C6",
+"target": "pilietybės įstatymo",
+"same": []
+},
+"2173a1ef9a2b": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.5F5B829B3E29",
+"target_doc": "TAR.F628061443C6",
+"target": "pilietybės įstatymo",
+"same": []
+},
+"25076f5b2983": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.D619F33D401B",
+"target_doc": "TAR.F628061443C6",
+"target": "pilietybės įstatymo",
+"same": []
+},
+"ee00ba6a239b": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.0950592B82C8",
+"target_doc": "TAR.F628061443C6",
+"target": "pilietybės įstatymo",
+"same": []
+},
+"ceb32640a147": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.FC5A3E2C7E43",
+"target_doc": "TAR.F628061443C6",
+"target": "pilietybės įstatymo",
+"same": []
+},
+"3c7de03db4b5": {
+"run": "v3-test2",
+"type": "L",
+"doc": "f0a3e13099bb11eea5a28c81c82193a8",
+"target_doc": "TAR.FC2B71C84492",
+"target": "administracinių teisės pažeidimų kodekso",
+"same": []
+},
+"ed255be903e3": {
+"run": "v3-test2",
+"type": "L",
+"doc": "TAR.3CE124CF8485",
+"target_doc": "TAR.FC2B71C84492",
+"target": "administracinių teisės pažeidimų kodekso",
+"same": [
+"f97e74fc5133"
+]
+},
+"3d40dc8bad3a": {
+"run": "v3-dev",
+"type": "L",
+"doc": "TAR.A8AA556DFDEE",
+"target_doc": "TAR.FC2B71C84492",
+"target": "administracinių teisės pažeidimų kodekso",
+"same": []
+},
+"67c5dbb009c7": {
+"run": "v3-dev",
+"type": "L",
+"doc": "c2fd63b0d93a11ed9978886e85107ab2",
+"target_doc": "TAR.FC2B71C84492",
+"target": "administracinių teisės pažeidimų kodekso",
+"same": []
+},
+"d2801dd755c6": {
+"run": "v3-test1",
+"type": "L",
+"doc": "b0269790a19f11e69ad4c8713b612d0f",
+"target_doc": "TAR.FC2B71C84492",
+"target": "administracinių teisės pažeidimų kodekso",
+"same": [
+"d800a63141c7"
+]
+},
+"03e191ab9340": {
+"run": "v3-test2",
+"type": "L",
+"doc": "TAR.84CAB79D15A9",
+"target_doc": "TAR.FC2B71C84492",
+"target": "administracinių teisės pažeidimų kodekso",
+"same": [
+"c6d49c9281a9",
+"ffef3a7f927d"
+]
+},
+"30f8cb337872": {
+"run": "v3-dev",
+"type": "L",
+"doc": "TAR.63879E5FD7ED",
+"target_doc": "TAR.FC2B71C84492",
+"target": "administracinių teisės pažeidimų kodekso",
+"same": []
+},
+"8541c59da9a9": {
+"run": "v3-test1",
+"type": "L",
+"doc": "TAR.8F606F7D582B",
+"target_doc": "TAR.FE3C428580B8",
+"target": "rinkimų į europos parlamentą įstatymo",
+"same": [
+"4d5410386082"
+]
+},
+"057001414afb": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.17006891857C",
+"target_doc": "TAR.FF00B0EA2F0E",
+"target": "asociacijų įstatymo",
+"same": []
+},
+"23e3f4c41c08": {
+"run": "v3-dev",
+"type": "P",
+"doc": "d9e48600feb911ec8fa7d02a65c371ad",
+"target_doc": "e58cadd035b811edb4cae1b158f98ea5",
+"target": "politinių organizacijų įstatymo",
+"same": [
+"d85e7e3fd1c6"
+]
+},
+"1303996fe1de": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "3e5324a481c611f1a2d8bd5283b9c6f3",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "23 str. 7 d.",
+"same": []
+},
+"3cad11b8527f": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "3e5324a481c611f1a2d8bd5283b9c6f3",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "23 str. 6 d.",
+"same": []
+},
+"61360a63c5be": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "3e5324a481c611f1a2d8bd5283b9c6f3",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "23 str. 8 d.",
+"same": []
+},
+"78de5854253a": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "3e5324a481c611f1a2d8bd5283b9c6f3",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "23 str. 4 d.",
+"same": [
+"995378271d55",
+"086bd75ab5cf",
+"6d7efd471af3",
+"d37c3c94b7b7"
+]
+},
+"9c72a4404f68": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "3e5324a481c611f1a2d8bd5283b9c6f3",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "23 str. 11 d.",
+"same": [
+"b1643350854f"
+]
+},
+"f4abe4ad94dc": {
+"run": "v3-test2",
+"type": "V1b",
+"doc": "3e5324a481c611f1a2d8bd5283b9c6f3",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "23 str. 3 d.",
+"same": []
+},
+"0f11e123f663": {
+"run": "v3-dev",
+"type": "V1b",
+"doc": "4fcece50c14a11f1baf5938282b7b257",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "23 str. 4 d.",
+"same": []
+},
+"ff243e1dc4cf": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.1E56EDBAF957",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "darbo kodekso",
+"same": []
+},
+"a194283c4596": {
+"run": "v3-test1",
+"type": "P",
+"doc": "TAR.7A5D2C40C561",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "darbo kodekso",
+"same": [
+"0d1afb34a371"
+]
+},
+"5e9560e44c2c": {
+"run": "v3-test2",
+"type": "P",
+"doc": "SAV.520044",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "darbo kodekso",
+"same": []
+},
+"7729db417134": {
+"run": "v3-test2",
+"type": "P",
+"doc": "SAV.520499",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "darbo kodekso",
+"same": []
+},
+"6a8917356dab": {
+"run": "v3-dev",
+"type": "P",
+"doc": "SAV.520535",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "darbo kodekso",
+"same": []
+},
+"6f7d703c1514": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.B538D481BFEA",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "darbo kodekso",
+"same": []
+},
+"994a1038cd9f": {
+"run": "v3-dev",
+"type": "P",
+"doc": "232fa790a95811e5be7fbe3f919a1ebe",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "darbo kodekso",
+"same": []
+},
+"227dca48bb0a": {
+"run": "v3-dev",
+"type": "P",
+"doc": "6ad7cce06f3b11e6a014b8463e530a88",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "darbo kodekso",
+"same": []
+},
+"97214a594ce2": {
+"run": "v3-test2",
+"type": "P",
+"doc": "SAV.504178",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "darbo kodekso",
+"same": [
+"fcb8fcad7701",
+"c6256b273ef9",
+"b187a571ac09",
+"33ec6969e1b6",
+"bd91badd6bfe"
+]
+},
+"167746f5ebf6": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.886C4BF5C95F",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "darbo kodekso",
+"same": []
+},
+"eb200874e8ed": {
+"run": "v3-dev",
+"type": "P",
+"doc": "TAR.17E321F83223",
+"target_doc": "f6d686707e7011e6b969d7ae07280e89",
+"target": "darbo kodekso",
+"same": []
+}
+}

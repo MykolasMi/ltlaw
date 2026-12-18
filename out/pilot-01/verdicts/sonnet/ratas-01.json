@@ -1,0 +1,11 @@
+[
+{"id":"10e22024a675","fact":"yes","defect":"no","why":"Abipusė nuoroda tarp 4 str. 2 d. 3 p. ir 5 str. 8 d.; įprasta, norma veikia."},
+{"id":"3659fb0f2704","fact":"yes","defect":"no","why":"Abipusė nuoroda tarp informavimo ir atsisakymo teisės normų; įprasta, norma veikia."},
+{"id":"47bdf37ff23c","fact":"yes","defect":"no","why":"Abipusė nuoroda tarp 5 str. 4 d. ir 19 str. 1 d.; įprasta, prasmė aiški."},
+{"id":"749ffa477a67","fact":"yes","defect":"no","why":"Punktas nukreipia į 3 dalį, o ši atgal į 1 dalį; įprasta struktūra, klaidos nėra."},
+{"id":"7d065950a9b5","fact":"yes","defect":"no","why":"1 dalis nukreipia į 4 dalies išimtį, 4 dalis atgal į 1 dalies reikalavimus; įprasta."},
+{"id":"92f362e0933a","fact":"yes","defect":"no","why":"Punktas 54 str. 1 d. nurodo tos pačios dalies poveikio priemones; įprasta nuoroda, norma veikia."},
+{"id":"bb9cc48c3f1b","fact":"yes","defect":"no","why":"Abipusė nuoroda tarp 6 d. 1 p. ir 7 d.; įprasta, norma veikia."},
+{"id":"d04cb6a964c6","fact":"yes","defect":"no","why":"4 dalis turi išimtį 5 dalyje, 5 dalis nurodo 4 dalį; įprasta abipusė nuoroda."},
+{"id":"fa1561d1bac1","fact":"yes","defect":"no","why":"24 str. 3 d. ir 25 str. 1 d. nuorodos viena į kitą yra tikslios ir įprastos."}
+]

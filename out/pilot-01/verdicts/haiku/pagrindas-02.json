@@ -1,0 +1,10 @@
+[
+  {"id": "cf35d13e29a9", "fact": "yes", "defect": "yes", "why": "Nurodytas 42 str. 3 d. 1 p. dabartiniame tekste nerastas, punktų nėra; pagrindas pasenęs."},
+  {"id": "d48859e92f86", "fact": "yes", "defect": "yes", "why": "Nurodytas 21^1 str. 7 d. dabartiniame tekste nerastas; pagrindas pasenęs, verta peržiūrėti."},
+  {"id": "d5169587342c", "fact": "yes", "defect": "yes", "why": "Nurodytas 8 str. 1 d. 9 p., bet dabartiniame tekste rasti tik 1–5 punktai; pagrindas pasenęs."},
+  {"id": "e042e9d2bb5d", "fact": "yes", "defect": "yes", "why": "Nurodytas 8 str. 1 d. 7 p., bet dabartiniame tekste rasti tik 1–5 punktai; pagrindas pasenęs."},
+  {"id": "e86ce3b53ca3", "fact": "unclear", "defect": "unclear", "why": "Kortelėje nėra cituojamo straipsnio teksto; vien registro data nepakanka išvadai."},
+  {"id": "eadb9cd77d1e", "fact": "yes", "defect": "yes", "why": "Nurodytas 8 str. 1 d. 9 p., bet dabartiniame tekste rasti tik 1–5 punktai; pagrindas pasenęs."},
+  {"id": "ee76a72be894", "fact": "yes", "defect": "yes", "why": "Nurodytas 20 str. 5 d., kurios dabartiniame tekste nėra; priimant galiojo, dabar pasenęs."},
+  {"id": "fa3dbb95968c", "fact": "yes", "defect": "yes", "why": "Nurodytas 42 str. 3 d. 1 p., kurio dabartinėje redakcijoje nėra; priimant galiojo, dabar pasenęs."}
+]

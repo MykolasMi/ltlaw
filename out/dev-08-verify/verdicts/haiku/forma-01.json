@@ -1,0 +1,16 @@
+[
+  {"id": "056d22354c2d", "fact": "unclear", "defect": "unclear", "why": "Kortelėje nėra citatos su dviem vienetais; negalima patikrinti."},
+  {"id": "2efd2ae641df", "fact": "unclear", "defect": "unclear", "why": "Kortelėje nėra citatos su dviem vienetais; negalima patikrinti."},
+  {"id": "4e7d5591966f", "fact": "no", "defect": "no", "why": "Viena kopija tik žyma „neteko galios“; dviejų galiojančių vienetų nėra."},
+  {"id": "76271ecc2614", "fact": "unclear", "defect": "unclear", "why": "Viena 5 dalis (dubliuota citata) ir 5) punktai; lygmenys nesutampa, neaišku."},
+  {"id": "7d05fa828b58", "fact": "no", "defect": "no", "why": "Viena kopija – „Neteko galios nuo 2026-07-01“; galioja tik vienas punktas 12."},
+  {"id": "98d2a47951e7", "fact": "unclear", "defect": "unclear", "why": "Kortelėje nėra citatos su dviem vienetais; negalima patikrinti."},
+  {"id": "ad70c532e69a", "fact": "unclear", "defect": "unclear", "why": "Abi „14.“ kopijos turi tekstą, bet kortelėje nenurodyta, kuri galioja."},
+  {"id": "affa62476be1", "fact": "no", "defect": "no", "why": "Viena kopija tik žyma „neteko galios“; dviejų galiojančių vienetų nėra."},
+  {"id": "bd8e078e0257", "fact": "yes", "defect": "yes", "why": "Abi „4.“ dalys turi tekstą be „neteko galios“ žymos; numeris dubliuojasi."},
+  {"id": "d4ca6aad6e9f", "fact": "unclear", "defect": "unclear", "why": "Abi citatos identiškos; neaišku, ar tai du skirtingi vienetai."},
+  {"id": "e0bb3d49c682", "fact": "yes", "defect": "yes", "why": "Citata rodo „birželio 31 d.“; birželis turi 30 dienų, data neįmanoma."},
+  {"id": "fa6d8496fab0", "fact": "no", "defect": "no", "why": "Viena „10.“ dalis – „neteko galios nuo 2015-05-01“; galioja tik viena."},
+  {"id": "fb2229ebe432", "fact": "no", "defect": "no", "why": "Viena „49.“ dalis – „neteko galios nuo 2018-12-22“; galioja tik viena."},
+  {"id": "fbe22b554c78", "fact": "yes", "defect": "yes", "why": "Abi „15)“ punktai turi tekstą be „neteko galios“ žymos; numeris dubliuojasi."}
+]

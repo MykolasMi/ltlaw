@@ -1,0 +1,141 @@
+{
+ "places": 15744,
+ "dropped": 1674,
+ "places_by_kind": {
+  "V4": {
+   "teisininkui": 11978,
+   "tiketina_ne": 39
+  },
+  "Xo": {
+   "perziureti": 320,
+   "tiketina_ne": 3
+  },
+  "kita": {
+   "teisininkui": 1286,
+   "tiketina_ne": 8
+  },
+  "V1bo": {
+   "perziureti": 243
+  },
+  "L-1": {
+   "perziureti": 111,
+   "tiketina_ne": 126,
+   "silpna": 96
+  },
+  "V1b": {
+   "perziureti": 248
+  },
+  "A": {
+   "tiketina_ne": 79
+  },
+  "V2": {
+   "radinys": 153
+  },
+  "P": {
+   "tiketina_ne": 8,
+   "silpna": 39,
+   "perziureti": 64
+  },
+  "V3": {
+   "radinys": 196
+  },
+  "H": {
+   "tiketina_ne": 13
+  },
+  "T": {
+   "tiketina_ne": 26
+  },
+  "L-m": {
+   "radinys": 44
+  },
+  "Xn": {
+   "silpna": 441,
+   "tiketina_ne": 8
+  },
+  "V1": {
+   "radinys": 185
+  },
+  "L-mo": {
+   "perziureti": 30
+  }
+ },
+ "acts_by_kind": {
+  "V4": {
+   "teisininkui": 9773,
+   "tiketina_ne": 37
+  },
+  "Xo": {
+   "perziureti": 256,
+   "tiketina_ne": 3
+  },
+  "kita": {
+   "teisininkui": 882,
+   "tiketina_ne": 8
+  },
+  "V1bo": {
+   "perziureti": 200
+  },
+  "L-1": {
+   "perziureti": 70,
+   "silpna": 54,
+   "tiketina_ne": 111
+  },
+  "V1b": {
+   "perziureti": 138
+  },
+  "A": {
+   "tiketina_ne": 16
+  },
+  "V2": {
+   "radinys": 138
+  },
+  "P": {
+   "perziureti": 35,
+   "silpna": 23,
+   "tiketina_ne": 7
+  },
+  "V3": {
+   "radinys": 172
+  },
+  "H": {
+   "tiketina_ne": 11
+  },
+  "T": {
+   "tiketina_ne": 22
+  },
+  "L-m": {
+   "radinys": 26
+  },
+  "Xn": {
+   "silpna": 148,
+   "tiketina_ne": 4
+  },
+  "V1": {
+   "radinys": 82
+  },
+  "L-mo": {
+   "perziureti": 10
+  }
+ },
+ "reasons": {
+  "teisininkui | pagrindas dingo po priėmimo": 12003,
+  "perziureti | nepavyko patikrinti laiko ašyje": 320,
+  "teisininkui | įstatymas, kuriuo aktas pagrįstas, nebegalioja arba pakeistas kitu": 1261,
+  "perziureti | nuoroda kito niekada nekeisto akto tekste į nuostatą, kurios įstatyme nebėra": 243,
+  "perziureti | niekada nekeisto akto tekste – įstatymas, kuris nebegalioja": 111,
+  "perziureti | nuoroda niekada nekeistų taisyklių (aprašo, nuostatų) tekste į nuostatą, kurios įstatyme nebėra": 248,
+  "tiketina_ne | keičiančio įstatymo ar jo projekto pavadinimas": 79,
+  "tiketina_ne | vienkartinis, jau įvykdytas aktas (matyti iš pavadinimo)": 131,
+  "radinys | nuostatos nebebuvo jau akto priėmimo dieną": 153,
+  "tiketina_ne | nuoroda yra kito akto pavadinime „Dėl …“": 87,
+  "radinys | supainiotas vienetas: nurodyta dalis, nors straipsnis turi tik punktus": 196,
+  "silpna | niekada nekeisto akto tekste – įstatymas, kuris nebegalioja": 96,
+  "silpna | akto tekste – ankstesnis to paties pavadinimo įstatymas": 39,
+  "tiketina_ne | aktas pats nurodo ankstesnę redakciją": 13,
+  "perziureti | akto tekste – ankstesnis to paties pavadinimo įstatymas": 64,
+  "radinys | prižiūrimų taisyklių (aprašo, nuostatų) tekste – įstatymas, kuris nebegalioja": 44,
+  "silpna | prižiūrimame akte greičiausiai turėtas omenyje naujasis įstatymas": 441,
+  "radinys | gyva nuoroda prižiūrimame akte į nuostatą, kurios įstatyme nebėra": 185,
+  "perziureti | kito prižiūrimo akto tekste – įstatymas, kuris nebegalioja": 30
+ }
+}

@@ -1,0 +1,2 @@
+{"id": "c5ae42b80b4e", "fact": "yes", "defect": "yes", "quote": "34 59 977", "why": "The IŠ VISO row of annex 1 prints the third column total as 34 59 977, an invalid digit grouping. Small typo, likely 3 459 977.", "more": "", "other": ""}
+{"id": "ff66f2810f96", "fact": "yes", "defect": "yes", "quote": "Lietuvių literatūros ir tautosakos institutas", "why": "Annex 2 says Lietuvių literatūros ir tautosakos institutas, annex 1 says Lietuvos literatūros ir tautosakos institutas. Same body, two names. Small.", "more": "", "other": ""}

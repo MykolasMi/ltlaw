@@ -1,0 +1,11 @@
+{"law": "L1", "art": "4 str. 2 d.", "kind": "contradiction", "quote": "išnuomojami zonos valdymo bendrovei 99 metams", "against": "Zona steigiama 49 metams.", "why": "Zone plots are leased to the zone company for 99 years, but the zone itself is set up for only 49 years.", "sure": "low"}
+{"law": "L2", "art": "7 str. 2 d. 2 p.", "kind": "date", "quote": "bet ne ilgiau kaip iki 2020 m. sausio 1 d., taikomas 1 procento bazinis mokesčio tarifas", "against": "", "why": "The 2020 end date is long expired, yet the 1% rate is still written as applying.", "sure": "medium"}
+{"law": "L3", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L4", "art": "5 str. 1 d.", "kind": "date", "quote": "netaikomas iki 2007 m. spalio 1 d.", "against": "", "why": "The 2007 exemption deadline is long expired, but the provision reads as if still in force.", "sure": "low"}
+{"law": "L4", "art": "6 str.", "kind": "date", "quote": "netaikomi iki 2003 m. liepos 1 d.", "against": "", "why": "The 2003 deadline is long expired, but the provision reads as if still current.", "sure": "low"}
+{"law": "L5", "art": "3 str. 11 p.", "kind": "text", "quote": "Administracinių nusižengimų kodekse", "against": "Lietuvos Respublikos administracinių nusižengimų kodekse", "why": "The same code name is capitalised here but written in lower case in item 2.", "sure": "low"}
+{"law": "L6", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L7", "art": "2 str.", "kind": "date", "quote": "Vyriausybė iki 1998 m. lapkričio 1 d. parengia ir pateikia Seimui", "against": "", "why": "The 1998 deadline for this one-time duty is long expired, but the sentence still reads as a future obligation.", "sure": "medium"}
+{"law": "L7", "art": "1 str. 1 p.", "kind": "date", "quote": "kurie įsigalios nuo 1999 m. birželio 1 d.", "against": "", "why": "The 1999 entry-into-force date is long past, yet the provision reads as if still to come.", "sure": "low"}
+{"law": "L8", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L9", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

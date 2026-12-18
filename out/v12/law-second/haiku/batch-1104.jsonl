@@ -1,0 +1,3 @@
+{"id": "46b1556a0767", "fact": "yes", "defect": "yes", "quote": "Teritorinio planavimo darbai", "why": "Row shows total 1774, but its other columns 1774 and 750 sum to 2524; other rows add up, so a figure is wrong.", "more": "", "other": ""}
+{"id": "5f27890bbf82", "fact": "yes", "defect": "yes", "quote": "Biudžetų 1997 metais negautoms pajamoms padengti", "why": "Annex 6 heading says 1997 shortfall; art. 11 point 2 a) says 1998 shortfall. The years conflict.", "more": "", "other": ""}
+{"id": "ddd952f4872d", "fact": "yes", "defect": "yes", "quote": "Iš jų:melioracijai ir dirvų kalkinimui", "why": "Small: missing space after the colon; the same heading elsewhere in the annex has one.", "more": "", "other": ""}

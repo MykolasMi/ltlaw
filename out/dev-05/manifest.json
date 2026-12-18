@@ -1,0 +1,22 @@
+{
+ "created": "2026-12-11T11:33:11",
+ "split": "dev",
+ "python": "3.11.9",
+ "code": {
+  "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "check.py": "18b9fe12576aa974d746385460e6affd8b76e9aa3ba653f1c5bf11a3071fda73",
+  "corpus.py": "eabac31f3a4ded7867641398a6958f7bf41c76d18e89af48640004784d168a7b",
+  "download.py": "10556855b38b0a9f994a7581cca401fee5bed74eb17fac6e46f28f88e62702ce",
+  "fetch.py": "41c3188bc4caa7c21b3e2b04b11f9a5e68d21a12c9da15229af5350a91eb925e",
+  "history.py": "764e0e4e33ad591d28d1551cf1d4127b7d07f6aca16a18f103432cfbc4dda226",
+  "parse.py": "8b1a4c384d2ecb463cedbb0c770afa5d39cf57c60bdfc063d0c4c1f7b15b037b",
+  "refs.py": "d051ade50813d7d6c1b310c4d267c683ef3db7c37f0288bed822d30686df576f",
+  "run_check.py": "57647115bd277318b78baacb96582293d06476ab8f5f8a0b1d48a74f898b40f1"
+ },
+ "corpus_csv": "379c1354d5acc44794ce7cc5851d09de1b8890556a434be246108dc88615c58b",
+ "titles_csv": "c0ae4970bed277c85d5236cf6fa7eb2f41d99df34e4babdbfa6a5d38a74850a3",
+ "laws_checked": 351,
+ "laws_read_as_targets_only": 16,
+ "raw_snapshot_sha256": "58c9b0be22a277f9f3eeb5a10be3bb3d3d14510cf3d73c8e672f98ed96112fc0",
+ "findings_sha256": "5fd4a2ea9db0c4505085703b9d57f7152278dc078ecd986e872c0347b7f87b5b"
+}

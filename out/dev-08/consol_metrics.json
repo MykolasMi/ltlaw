@@ -1,0 +1,22 @@
+{
+ "role": "dev",
+ "tally": {
+  "laws": 351,
+  "editions": 2639,
+  "edition_pairs": 2379,
+  "articles_compared": 232228,
+  "articles_changed": 10268,
+  "articles_changed_with_new_act": 9448,
+  "explained_by_named_act": 533,
+  "S3a": 285,
+  "pairs_skipped_whole_law_reenacted": 65,
+  "editions_unreadable": 2,
+  "articles_changed_trivially": 2,
+  "laws_taken_from_an_earlier_start": 0
+ },
+ "acts": {
+  "failed_404": 1,
+  "linked_under_an_id_the_register_serves_no_text_for": 16,
+  "stopped_after_5_failures_in_a_row": false
+ }
+}

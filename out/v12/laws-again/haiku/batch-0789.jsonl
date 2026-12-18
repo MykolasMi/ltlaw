@@ -1,0 +1,1 @@
+{"law": "L1", "art": "5 straipsnis, 1 dalis, 4 punktas", "kind": "text", "quote": "gimimo datą ir vietą) ir dokumentus", "against": "vadovų asmens duomenis (asmens vardą, pavardę, asmens kodą", "why": "Parenthesis opened before 'asmens vardą' is never closed; the inner bracket closes after 'vietą', so the outer one is missing its ')'.", "sure": "medium"}

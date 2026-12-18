@@ -1,0 +1,4 @@
+{"law": "L1", "art": "", "kind": "text", "quote": "LIETUVOS RESPUBLIKOS POLICIJos ĮSTATYMAS", "against": "", "why": "Mixed case in the title: 'POLICIJos' should be all capitals like the rest of the heading.", "sure": "high"}
+{"law": "L1", "art": "10 str. 5 p.", "kind": "text", "quote": "leidžia policijos generaliniam komisaru siųsti", "against": "", "why": "Verb 'leidžia' takes dative: 'generaliniam komisarui'; 'komisaru' is the wrong case form.", "sure": "medium"}
+{"law": "L1", "art": "19 str. 1 d. 9 p.", "kind": "text", "quote": "nustatytoms funkcijos atlikti", "against": "", "why": "Wrong case: 'nustatytoms funkcijoms atlikti' (dative plural) is required after 'nustatytoms'.", "sure": "medium"}
+{"law": "L1", "art": "2 str. 9 d.", "kind": "text", "quote": "psichinę ar (ar) fizinę prievartą", "against": "", "why": "Conjunction doubled in a list: 'ar (ar)' repeats the same word; looks like a drafting slip.", "sure": "low"}

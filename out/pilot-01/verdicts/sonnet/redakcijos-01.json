@@ -1,0 +1,14 @@
+[
+{"id":"4a491dec2875","fact":"yes","defect":"unclear","why":"Draudimo įmonės apibrėžimas pašalintas; be keičiančio akto teksto neaišku, ar klaida, ar numatytas pakeitimas."},
+{"id":"4e91ccb43fa3","fact":"yes","defect":"unclear","why":"Pridėtas sakinys apie diferencijavimą; 2017-02-01 data gali rodyti atidėtą įsigaliojimą, neaišku."},
+{"id":"53127ef5e708","fact":"yes","defect":"unclear","why":"Straipsnis iš esmės pakeistas; naujo akto nėra, bet 2016-01-01 gali būti įstatymo numatytas etapinis įsigaliojimas."},
+{"id":"69739519d03a","fact":"yes","defect":"no","why":"Išmokų terminai 20/15/10/7 darbo dienų – aiškiai etapiniai, įstatymo numatyti; ne rengimo klaida."},
+{"id":"725e29842beb","fact":"yes","defect":"unclear","why":"Pridėta nuoroda į Reglamentą 2020/852; 2022-01-01 data rodo galimą atidėtą įsigaliojimą, neaišku."},
+{"id":"8352edc281a7","fact":"yes","defect":"unclear","why":"Pridėta nuoroda į Reglamentą 2020/852; data 2022-01-01 gali būti etapinio įsigaliojimo, neaišku."},
+{"id":"86936bbc7974","fact":"yes","defect":"unclear","why":"Netekęs galios straipsnis gavo naują tekstą be nurodyto akto; galėjo būti teisėtas pakeitimas, neaišku."},
+{"id":"b535179ba279","fact":"yes","defect":"unclear","why":"Pridėtas sakinys apie Bendros pertvarkymo valdybos įmokas; 2016-01-01 gali būti etapinis įsigaliojimas, neaišku."},
+{"id":"de01fa5cec28","fact":"yes","defect":"unclear","why":"Pridėtas 6 punktas; 2024-01-01 data gali būti atidėto įsigaliojimo, iš kortelės neaišku."},
+{"id":"e033bd09b903","fact":"yes","defect":"unclear","why":"Pridėta nuoroda į Reglamentą 2020/852; 2022-01-01 data gali būti etapinio įsigaliojimo, neaišku."},
+{"id":"e4fa0f4e2d1b","fact":"yes","defect":"no","why":"Pridėtas punktas pats nurodo datą nuo 2018-11-01; tai etapinis limitų didinimas, ne klaida."},
+{"id":"f4b3c81c8970","fact":"yes","defect":"no","why":"Išnyko 20 darbo dienų terminas; atitinka etapinę išmokų terminų lentelę, pasibaigus pereinamajam laikotarpiui."}
+]

@@ -1,0 +1,580 @@
+{
+ "fc90014e4212": {
+  "from_": "2027-01-01",
+  "group": "radinys",
+  "ai": null,
+  "law": " pašarų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "3",
+   "part": "16",
+   "point": null
+  },
+  "target": "5 str. 4 d.",
+  "text": "4. Pašarų ūkio subjektų registro informacinės sistemos duomenys tvarkomi valstybinės pašarų priežiūros tikslais, laikant"
+ },
+ "fc6b97847ea0": {
+  "from_": "2027-01-01",
+  "group": "radinys",
+  "ai": null,
+  "law": " pašarų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "3",
+   "part": "17",
+   "point": null
+  },
+  "target": "5 str. 4 d.",
+  "text": "4. Pašarų ūkio subjektų registro informacinės sistemos duomenys tvarkomi valstybinės pašarų priežiūros tikslais, laikant"
+ },
+ "9f58611e760a": {
+  "from_": "2027-01-01",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " administracinių nusižengimų kodekso patvirtinimo, įsigalioj",
+  "at": {
+   "seg": 1,
+   "art": "256",
+   "part": "8",
+   "point": null
+  },
+  "target": "256 str. 7 d.",
+  "text": "7. Ūkinės ir (ar) kitokios veiklos vykdymas paviršiniuose vandens telkiniuose pažeidžiant šiuose vandens telkiniuose tai"
+ },
+ "c7f1afaf8e1b": {
+  "from_": "2027-01-01",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " azartinių lošimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "11",
+   "part": "3",
+   "point": null
+  },
+  "target": "6 str. 1 d. 3^2 p.",
+  "text": "3^2) duomenys apie fizinius asmenis, juridinius asmenis, organizacijas, neturinčias juridinio asmens teisių, ar jų filia"
+ },
+ "374fdd457f6f": {
+  "from_": "2027-01-01",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " azartinių lošimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "6",
+   "part": "5",
+   "point": "2"
+  },
+  "target": "6 str. 1 d. 3^2 p.",
+  "text": "3^2) duomenys apie fizinius asmenis, juridinius asmenis, organizacijas, neturinčias juridinio asmens teisių, ar jų filia"
+ },
+ "d78a7f6c96b5": {
+  "from_": "2027-01-01",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " azartinių lošimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "6",
+   "part": "5",
+   "point": "3"
+  },
+  "target": "6 str. 1 d. 3^2 p.",
+  "text": "3^2) duomenys apie fizinius asmenis, juridinius asmenis, organizacijas, neturinčias juridinio asmens teisių, ar jų filia"
+ },
+ "f7c387844899": {
+  "from_": "2027-01-01",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " azartinių lošimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "6",
+   "part": "5^1",
+   "point": null
+  },
+  "target": "6 str. 1 d. 3^2 p.",
+  "text": "3^2) duomenys apie fizinius asmenis, juridinius asmenis, organizacijas, neturinčias juridinio asmens teisių, ar jų filia"
+ },
+ "ef6fc7f544f1": {
+  "from_": "2027-01-01",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " azartinių lošimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "7^4",
+   "part": "10",
+   "point": null
+  },
+  "target": "6 str. 1 d. 3^2 p.",
+  "text": "3^2) duomenys apie fizinius asmenis, juridinius asmenis, organizacijas, neturinčias juridinio asmens teisių, ar jų filia"
+ },
+ "a2016705c649": {
+  "from_": "2027-01-01",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " azartinių lošimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "7^4",
+   "part": "10",
+   "point": null
+  },
+  "target": "6 str. 1 d. 3^2 p.",
+  "text": "3^2) duomenys apie fizinius asmenis, juridinius asmenis, organizacijas, neturinčias juridinio asmens teisių, ar jų filia"
+ },
+ "cf1182206a73": {
+  "from_": "2027-01-01",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " azartinių lošimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "7^4",
+   "part": "10",
+   "point": null
+  },
+  "target": "6 str. 1 d. 3^2 p.",
+  "text": "3^2) duomenys apie fizinius asmenis, juridinius asmenis, organizacijas, neturinčias juridinio asmens teisių, ar jų filia"
+ },
+ "0233c97142cf": {
+  "from_": "2030-01-10",
+  "group": "tiketina_ne",
+  "ai": null,
+  "law": " akcinių bendrovių įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "78",
+   "part": "1",
+   "point": null
+  },
+  "target": "26^2",
+  "text": "Akcinės bendrovės, kurios akcijomis leista prekiauti reguliuojamoje rinkoje, informacijos ir dokumentų paskelbimas inter"
+ },
+ "46ff8dee6d2e": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "10",
+   "point": null
+  },
+  "target": "15 str. 3 d.",
+  "text": "Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nustatytos pro"
+ },
+ "9bba1d4a2865": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "11",
+   "point": null
+  },
+  "target": "15 str. 10 d.",
+  "text": "Valstybės ir savivaldybės institucija ir įstaiga, planuojamai ūkinei veiklai, kuriai atliktas poveikio aplinkai vertinim"
+ },
+ "863e8e7edc4a": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "4",
+   "point": null
+  },
+  "target": "15 str. 3 d.",
+  "text": "Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nustatytos pro"
+ },
+ "606be64dfba6": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "5",
+   "point": null
+  },
+  "target": "15 str. 3 d.",
+  "text": "Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nustatytos pro"
+ },
+ "43cf643eea04": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "6",
+   "point": null
+  },
+  "target": "15 str. 3 d.",
+  "text": "Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nustatytos pro"
+ },
+ "56a2ade35977": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "8",
+   "point": null
+  },
+  "target": "15 str. 3 d.",
+  "text": "Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nustatytos pro"
+ },
+ "bb860e40b959": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  },
+  "target": "90 str. 1 d.",
+  "text": "Nepavojingųjų atliekų išmetimas į aplinką, kai išmestas 0,1 kubinio metro ir didesnis, bet mažesnis kaip 1 kubinio metro"
+ },
+ "de398e8f8857": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  },
+  "target": "90 str. 2 d.",
+  "text": "Nepavojingųjų atliekų išmetimas į aplinką, kai išmestas 1 kubinio metro ir didesnis, bet mažesnis kaip 5 kubinių metrų n"
+ },
+ "d0a1d20a397e": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  },
+  "target": "90 str. 5 d.",
+  "text": "Nepavojingųjų atliekų išmetimas į aplinką, padarytas pakartotinai, kai išmestas 1 kubinio metro ir didesnis, bet mažesni"
+ },
+ "4a4e2c464c51": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  },
+  "target": "90 str. 6 d.",
+  "text": "Nepavojingųjų atliekų išmetimas į aplinką, padarytas pakartotinai, kai išmestas 5 kubinių metrų ir didesnis, bet mažesni"
+ },
+ "f2a1eea253a3": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  },
+  "target": "91 str. 1 d.",
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, kai išmestas mažesnis kaip 0,1 kubinio metro pavojingųjų atliekų kiekis, užtrau"
+ },
+ "42245b344600": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  },
+  "target": "91 str. 2 d.",
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, kai išmestas 0,1 kubinio metro ir didesnis, bet mažesnis kaip 1 kubinio metro p"
+ },
+ "2f1955ec9040": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  },
+  "target": "91 str. 6 d.",
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, padarytas pakartotinai, kai išmestas 0,1 kubinio metro ir didesnis, bet mažesni"
+ },
+ "4cc9af2a0cf5": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  },
+  "target": "91 str. 7 d.",
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, padarytas pakartotinai, kai išmestas 1 kubinio metro ir didesnis, bet mažesnis "
+ },
+ "b82f130557e0": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "2",
+   "point": "3"
+  },
+  "target": "90 str. 3 d.",
+  "text": "Nepavojingųjų atliekų išmetimas į aplinką, kai išmestas 5 kubinių metrų ir didesnis, bet mažesnis kaip 15 kubinių metrų "
+ },
+ "a7031f0ad3bb": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "2",
+   "point": "3"
+  },
+  "target": "90 str. 7 d.",
+  "text": "Už šio straipsnio antrojoje ir penktojoje dalyse numatytus pažeidimus gali būti skiriamas transporto priemonės, iš kurio"
+ },
+ "0e56e8366555": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "2",
+   "point": "3"
+  },
+  "target": "91 str. 3 d.",
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, kai išmestas 1 kubinio metro ir didesnis, bet mažesnis kaip 5 kubinių metrų pav"
+ },
+ "ae88e9f08f72": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "2",
+   "point": "3"
+  },
+  "target": "91 str. 4 d.",
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, kai išmestas 5 kubinių metrų ir didesnis, bet mažesnis kaip 7 kubinių metrų pav"
+ },
+ "32cd9223cc39": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "2",
+   "point": "3"
+  },
+  "target": "91 str. 8 d.",
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, padarytas pakartotinai, kai išmestas 5 kubinių metrų ir didesnis, bet mažesnis "
+ },
+ "89096f732a3b": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "2",
+   "point": "3"
+  },
+  "target": "91 str. 9 d.",
+  "text": "Už šio straipsnio antrojoje ir šeštojoje dalyse numatytus pažeidimus gali būti skiriamas transporto priemonės, iš kurios"
+ },
+ "7ff2e5ae3189": {
+  "from_": "2027-01-01",
+  "group": "tiketina_ne",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "53",
+   "part": "2",
+   "point": null
+  },
+  "target": "53 str. 1 d.",
+  "text": "Vykdydamas nutarimą dėl ekonominės sankcijos skyrimo, juridinis asmuo jame nurodytą baudą sumoka į nutarime skirti ekono"
+ },
+ "1792565fac9d": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "53",
+   "part": "3",
+   "point": null
+  },
+  "target": "53 str. 1 d.",
+  "text": "Vykdydamas nutarimą dėl ekonominės sankcijos skyrimo, juridinis asmuo jame nurodytą baudą sumoka į nutarime skirti ekono"
+ },
+ "5efd95603842": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "53",
+   "part": "3",
+   "point": null
+  },
+  "target": "53 str. 2 d.",
+  "text": "Jeigu yra pažeidimą padariusio juridinio asmens prašymas, nutarimą skirti ekonominę sankciją priėmęs pareigūnas gali pri"
+ },
+ "9e4588eee2ee": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": null,
+  "law": " aplinkos apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "94",
+   "part": "3",
+   "point": null
+  },
+  "target": "94 str. 2 d.",
+  "text": "Alyvos, apmokestinamųjų gaminių, elektros ir elektroninės įrangos, transporto priemonių apskaitos tvarkymas nesilaikant "
+ },
+ "c55b9cb65b38": {
+  "from_": "2027-01-01",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "law": " įstatymas dėl transeuropinio transporto tinklo įgyvendinimo",
+  "at": {
+   "seg": 0,
+   "art": "6",
+   "part": "1",
+   "point": null
+  },
+  "target": "15 str. 1 d.",
+  "text": "Planuojant vykdyti ūkinę veiklą, kuriai reikia atlikti Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme n"
+ },
+ "e789c9542c9c": {
+  "from_": "2028-01-01",
+  "group": "radinys",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "no"
+  },
+  "law": " pensijų kaupimo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "21",
+   "part": "6",
+   "point": null
+  },
+  "target": "7^1",
+  "text": "Profesinės civilinės atsakomybės rizikos valdymo priemonės"
+ }
+}

@@ -1,0 +1,2 @@
+{"id": "04a6ec2864c5", "fact": "yes", "defect": "yes", "quote": "75200000-8; 75231200-6", "why": "Code 75200000-8 is listed in category 1 and also starts the category 10 range 75200000-8 to 75231000-4, so one code sits in two categories.", "more": "", "other": ""}
+{"id": "1517e70dba97", "fact": "yes", "defect": "yes", "quote": "794300000-7", "why": "Small: this CPV code has nine digits before the check digit, while all other codes in the annex have eight; likely a typo.", "more": "", "other": ""}

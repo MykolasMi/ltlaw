@@ -1,0 +1,63 @@
+{
+ "verifiers": [
+  "sonnet",
+  "haiku",
+  null
+ ],
+ "per_class": {
+  "A1": {
+   "n": 1,
+   "fact_yes": 1,
+   "defect_unclear": 1,
+   "adjudicated": 0
+  },
+  "G1": {
+   "n": 1,
+   "fact_yes": 1,
+   "defect_yes": 1,
+   "adjudicated": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "15987de52dd6",
+   "class": "A1",
+   "fact": "yes",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "94 straipsnis neteko galios, bet intervalas 90-94 buvo teisingas ir apima galiojančius straipsnius; kortelė nerodo būtinybės taisyti."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Kortelė rodo 94 str. netekusį galios; nematyti, ar 90-93 galioja ir ar nuoroda taisytina."
+    }
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "bd8e078e0257",
+   "class": "G1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Straipsnyje dvi dalys sunumeruotos 4; po 2025 dalies numeracijos pakeitimo juridinio asmens dalis liko 4, turėtų būti 5."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Straipsnyje 266^1 du galiojantys vienetai pažymėti 4 dalimi; tai matyti tekste, taisytina numeracija."
+    }
+   },
+   "adjudicated": false,
+   "reissued": true
+  }
+ ]
+}

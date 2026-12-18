@@ -1,0 +1,7 @@
+[
+  {"id": "3c322667d57c", "fact": "unclear", "defect": "unclear", "why": "Kortelėje nerodomas apibrėžimų sąrašas; terminas tekste pavartotas 129 kartus, nepakanka."},
+  {"id": "427b2c78f857", "fact": "yes", "defect": "yes", "why": "Junginys Juridinių asmenų nemokumo įstatyme nepavartotas, todėl nuoroda į apibrėžimą klaidinga."},
+  {"id": "a6b16359021a", "fact": "yes", "defect": "yes", "why": "Junginys Juridinių asmenų nemokumo įstatyme nepavartotas, todėl nuoroda į apibrėžimą klaidinga."},
+  {"id": "cc66ac19c267", "fact": "unclear", "defect": "unclear", "why": "Terminas tekste pavartotas 241 kartą; kortelėje nerodomas apibrėžimas, todėl nesprendžiama."},
+  {"id": "e4e52b5875ef", "fact": "unclear", "defect": "unclear", "why": "Terminas tekste pavartotas 241 kartą; kortelėje nerodomas apibrėžimas, todėl nesprendžiama."}
+]

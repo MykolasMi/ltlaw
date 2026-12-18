@@ -1,0 +1,10 @@
+[
+{"id":"03a7beebe13c","fact":"yes","defect":"unclear","why":"Sentence refers to Užimtumo įstatymas definition; tool found none among 6 terms, cannot confirm otherwise."},
+{"id":"3ca3ccbd77c3","fact":"yes","defect":"no","why":"Tool's phrase is inflected form; 'laidojantis asmuo' likely defined, term used 3 times."},
+{"id":"67e693b24801","fact":"yes","defect":"no","why":"'Perkančioji organizacija' is a VPĮ defined term; tool matched an odd phrase."},
+{"id":"780841d500fc","fact":"yes","defect":"unclear","why":"Refers to Valstybės tarnybos įstatymas for reputation; not in definitions list, may be elsewhere."},
+{"id":"86b8d3173804","fact":"yes","defect":"yes","why":"Cited 3 str. 2 d. defines controlled company, not participation; wrong paragraph likely."},
+{"id":"b2ede3d3ed18","fact":"no","defect":"no","why":"Refers to laws listed in 1 str. 2 d., not definitions in that paragraph; reading is fine."},
+{"id":"d6e88a0af57a","fact":"no","defect":"no","why":"Point 55(1)(1) sets the economically most advantageous tender criteria; term is there."},
+{"id":"e7ce92f81f65","fact":"yes","defect":"no","why":"'Būtinoji medicinos pagalba' likely defined in Sveikatos sistemos įstatymas; tool missed inflected form."}
+]

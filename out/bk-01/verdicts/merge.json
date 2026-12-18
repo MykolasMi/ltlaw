@@ -1,0 +1,14 @@
+{
+ "cards": 2,
+ "judged_by_both": 2,
+ "missing": {
+  "sonnet": 0,
+  "haiku": 0
+ },
+ "agree_fact": 2,
+ "agree_defect": 2,
+ "kappa_fact": 1.0,
+ "kappa_defect": 1.0,
+ "disagreements": 0,
+ "ids": []
+}

@@ -1,0 +1,6 @@
+{"law": "L1", "art": "31 str. 4 d.", "kind": "text", "quote": "Čekio i?rašymo data", "against": "", "why": "Stray question mark inside the word išrašymo (garbled character); should read išrašymo.", "sure": "high"}
+{"law": "L1", "art": "45 str. 3 d.", "kind": "text", "quote": "gali būti i?ieškotos iš visų čekyje pasirašiusiųjų", "against": "", "why": "Stray question mark inside the word išieškotos (garbled character); should read išieškotos.", "sure": "high"}
+{"law": "L1", "art": "8 str. 1 d.", "kind": "contradiction", "quote": "Čekis gali būti išrašytas davėjo įsakymu.", "against": "Čekis negali būti išrašytas pačiam davėjui", "why": "Part 1 allows a cheque drawn to the drawer's own order; part 3 forbids a cheque drawn to the drawer himself, except between branches.", "sure": "medium"}
+{"law": "L2", "art": "3 str. 1 d. 1 p.", "kind": "contradiction", "quote": "iki 7 metų imtinai", "against": "nuo 7 metų iki 15 metų imtinai", "why": "Both ranges include exactly 7 years but give different reductions (one third, max 2 years, vs one fifth, max 1.5 years).", "sure": "medium"}
+{"law": "L3", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L4", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

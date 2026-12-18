@@ -1,0 +1,22 @@
+[
+  {"id": "0bb8c37d2715", "fact": "yes", "defect": "unclear", "why": "Dabartinis 3 d. nustato privalomų nurodymų pagrindus; sakinys mini „priemones“, kortelė neleidžia tikrai nustatyti."},
+  {"id": "28928cb001c3", "fact": "yes", "defect": "no", "why": "Dabartinė 3 d. kalba apie perdavimą savivaldybėms kitoms reikmėms, kaip ir sakinyje."},
+  {"id": "3c0a9a4c69e9", "fact": "yes", "defect": "yes", "why": "Dabartinis 10 str. kalba apie susirinkimo terminus, o sakinys – apie įsigijimo vertinimo terminus."},
+  {"id": "3cee1c7cd2c3", "fact": "yes", "defect": "unclear", "why": "Dabartinė 67 str. 3 d. – privalomų nurodymų pagrindai; sakinys mini „priemones“, neaišku, ar tinka."},
+  {"id": "3f42d16fc2ec", "fact": "yes", "defect": "no", "why": "Dabartinis 2 d. 4 p. – skatinimo priemonė elektros gamintojams, kaip ir sakinyje; tinka."},
+  {"id": "658509887e8f", "fact": "yes", "defect": "yes", "why": "Sakinys rašytas dopingo kontrabandai (buvęs 199 str. 2 d.); dabartinis 199 str. 2 d. – muitinės kontrabanda."},
+  {"id": "7732deb262a5", "fact": "unclear", "defect": "unclear", "why": "Dabartinio 59^1 straipsnio tekstas kortelėje nerastas (NĖRA), nėra ko palyginti."},
+  {"id": "8e75cd6b5691", "fact": "yes", "defect": "no", "why": "Dabartinis 10 d. mini teisės aktus ir stebėsenos sistemas, kaip sakinyje; tinka."},
+  {"id": "9032528b4588", "fact": "no", "defect": "unclear", "why": "Buvęs 2 p. draudė keisti sąlygas, dabartinis 1 p. – nutraukti sutartį; dabartinis 2 p. nerodomas."},
+  {"id": "9098f7099998", "fact": "yes", "defect": "no", "why": "Sakinys mini 67 str. 3 d. sąlygas; dabartinė 3 d. nustato privalomų nurodymų pagrindus, tinka."},
+  {"id": "9784b5cb2e34", "fact": "yes", "defect": "no", "why": "Dabartinis 15 d. išvardija asmenis (sutuoktinį, tėvus, išlaikytinius), kaip sakinyje; tinka."},
+  {"id": "9a8491059bdf", "fact": "unclear", "defect": "unclear", "why": "Dabartinio 59^1 straipsnio tekstas kortelėje nerastas (NĖRA), nėra ko palyginti."},
+  {"id": "9ee5cfdeca89", "fact": "no", "defect": "no", "why": "Datos (2025 ir 2029) ir punkto nuorodos skiriasi; dabartinis 3 d. 4 p. apie nutraukimą tinka sakiniui."},
+  {"id": "9f1e99cc3aca", "fact": "yes", "defect": "unclear", "why": "Sakinys mini 67 str. 3 d. „priemones“; dabartinė 3 d. – pagrindai, kortelė neleidžia nuspręsti."},
+  {"id": "aa24cdd89c01", "fact": "yes", "defect": "unclear", "why": "Sakinys mini 67 str. 3 d. „priemones“; dabartinė 3 d. – privalomų nurodymų pagrindai, neaišku."},
+  {"id": "bd25b47dd4e5", "fact": "yes", "defect": "yes", "why": "Sakinys mini sutikimą neskelbiamoms deryboms; dabartinis 2 d. 6 p. kalba apie pirkimų nutraukimą."},
+  {"id": "d241459d2bab", "fact": "yes", "defect": "unclear", "why": "Sakinys mini 67 str. 3 d. „priemones“; dabartinė 3 d. – pagrindai, neaišku, ar tos pačios priemonės."},
+  {"id": "eb129b0099d1", "fact": "yes", "defect": "no", "why": "Dabartinis 5 d. išvardija teisės panaikinimo aplinkybes, kaip sakinyje; tinka."},
+  {"id": "fa7d8be63a41", "fact": "yes", "defect": "yes", "why": "Sakinys mini sutikimą neskelbiamoms deryboms; dabartinis 2 d. 6 p. kalba apie pirkimų nutraukimą."},
+  {"id": "fb678c4a43f5", "fact": "yes", "defect": "yes", "why": "Sakinys mini papildomus veiksmus (fotografavimą, įrašus, kopijas); dabartinis 3 p. – patikrinimas."}
+]

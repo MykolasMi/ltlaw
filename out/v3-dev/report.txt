@@ -1,0 +1,192 @@
+POPULATION
+    82751  acts
+    51148  acts citing a named law
+    23232  acts with a flagged place
+    15151  maintained acts (>= 2 editions)
+
+BY ISSUER LEVEL   acts / cite a law / flagged
+  1 Vyriausybė                      12622   6574   2368
+  2 ministerijos                    21902   7723   1474
+  3 Lietuvos bankas                   185    137     31
+  4 kitos valstybės institucijos    17662   8764   2233
+  5 savivaldybių tarybos            20452  18936  11482
+  7 savivaldybių administracijos     9826   8951   5630
+  8 kita savivaldybių                 102     63     14
+
+TYPES   places / acts / of them places in a weak law
+  A title of an amending law                      164     32     48
+  H earlier edition named in the act               32     25      1
+  L law not in force                             2884   1756      0
+  P predecessor law                               661    464      0
+  V1 live reference, maintained act               668    227    388
+  V1b body reference, act never amended          1138    649    263
+  V2 gone before adoption                         276    250     27
+  V3 unit mix-up                                  339    306     19
+  V4 basis stale later                          24133  19636   1303
+  V4b basis, provision appeared after adoption     61     54      9
+  X current edition of the act not read           101     77      4
+  X edition history gap                           147    120      0
+  X edition not reliably read                      14     12      0
+  X never found in any edition                    137    119     57
+  X newer law may be meant (maintained act)       957    284      0
+  X no law text for the day                       246    179    139
+  X provision found on second look                 34     32      3
+  X unnumbered parts (old law)                     61     55      6
+
+== A title of an amending law: 164 places in 32 acts
+  by level (places / acts): Vyriausybė 144/26; ministerijos 1/1; kitos valstybės institucijos 19/5
+  most places in one act: 30, 17, 17; acts with one place: 17
+  gone over a year ago: 125 places in 26 acts
+  place: body/one text 162; basis/one text 2
+  title: other title 145; normative title 19
+  laws: branduolinės energijos įstatymas 19; aviacijos įstatymas 17; žuvininkystės įstatymas 15; bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykd 14; farmacijos įstatymas 11; valstybės tarnybos įstatymas 10; biudžeto sandaros įstatymas 9; krašto apsaugos sistemos organizavimo ir karo tarnybos įstat 7
+  gone since: 2026 24; 2017 23; 2023 17; 2020 17; 2024 16; 2011 15; 2022 14; 2025 6; 2018 5; 2013 4
+
+== H earlier edition named in the act: 32 places in 25 acts
+  by level (places / acts): Vyriausybė 2/2; ministerijos 6/2; savivaldybių tarybos 23/20; savivaldybių administracijos 1/1
+  most places in one act: 5, 3, 2; acts with one place: 22
+  gone over a year ago: 5 places in 5 acts
+  act amended after the loss, reference kept: 1 places in 1 acts
+  place: basis/one text 25; body/maintained 6; basis/maintained 1
+  title: normative title 21; other title 11
+  laws: vietos savivaldos įstatymas 23; pensijų kaupimo įstatymas 5; viešojo sektoriaus atskaitomybės įstatymas 1; viešųjų įstaigų įstatymas 1; biudžeto sandaros įstatymas 1; pridėtinės vertės mokesčio įstatymas 1
+  gone since: 2026 5; 2024 2; 2023 2; 2021 1
+
+== L law not in force: 2884 places in 1756 acts
+  by level (places / acts): Vyriausybė 585/400; ministerijos 419/322; kitos valstybės institucijos 1470/788; savivaldybių tarybos 360/219; savivaldybių administracijos 50/27
+  most places in one act: 47, 24, 14; acts with one place: 1055
+  place: basis/one text 1876; body/one text 702; basis/maintained 140; body/maintained 115; body_basis/one text 43; body_basis/maintained 8
+  title: other title 1938; normative title 946
+  laws: savivaldybių tarybų rinkimų įstatymas 843; administracinių teisės pažeidimų kodeksas 269; telekomunikacijų įstatymas 220; Seimo rinkimų įstatymas 195; užimtumo rėmimo įstatymas 160; darbo sutarties įstatymas 144; aukštojo mokslo įstatymas 78; vyriausiosios rinkimų komisijos įstatymas 76
+
+== P predecessor law: 661 places in 464 acts
+  by level (places / acts): Vyriausybė 168/102; ministerijos 167/134; kitos valstybės institucijos 209/136; savivaldybių tarybos 58/37; savivaldybių administracijos 59/55
+  most places in one act: 32, 17, 16; acts with one place: 396
+  place: basis/one text 358; body/one text 203; body/maintained 53; basis/maintained 36; body_basis/one text 11
+  title: other title 397; normative title 264
+  laws: darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įst 272; pilietybės įstatymas 161; mokesčių administravimo įstatymas 62; mokslo ir studijų įstatymas 24; pridėtinės vertės mokesčio įstatymas 23; baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas.  21; konkurencijos įstatymas 20; civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo 12
+
+== V1 live reference, maintained act: 668 places in 227 acts
+  by level (places / acts): Vyriausybė 57/26; ministerijos 414/100; Lietuvos bankas 5/3; kitos valstybės institucijos 51/27; savivaldybių tarybos 74/50; savivaldybių administracijos 67/21
+  most places in one act: 242, 10, 9; acts with one place: 148
+  act amended after the loss, reference kept: 131 places in 78 acts
+  gone over a year ago: 604 places in 199 acts
+  place: body/maintained 668
+  title: normative title 371; other title 297
+  laws: korupcijos prevencijos įstatymas 244; viešųjų pirkimų įstatymas 55; valstybės tarnybos įstatymas 52; vietos savivaldos įstatymas 43; biudžeto sandaros įstatymas 16; socialinių paslaugų įstatymas 16; viešojo administravimo įstatymas 14; statybos įstatymas 14
+  gone since: 2022 256; 2024 127; 2017 71; 2023 59; 2026 49; 2020 21; 2021 15; 2025 14; 2018 12; 2019 11
+
+== V1b body reference, act never amended: 1138 places in 649 acts
+  by level (places / acts): Vyriausybė 143/80; ministerijos 187/131; Lietuvos bankas 1/1; kitos valstybės institucijos 356/201; savivaldybių tarybos 311/177; savivaldybių administracijos 129/52; kita savivaldybių 11/7
+  most places in one act: 66, 20, 17; acts with one place: 488
+  gone over a year ago: 1035 places in 632 acts
+  act amended after the loss, reference kept: 1 places in 1 acts
+  place: body/one text 1138
+  title: normative title 623; other title 515
+  laws: valstybės tarnybos įstatymas 154; vietos savivaldos įstatymas 132; nepilnamečių apsaugos nuo neigiamo viešosios informacijos po 88; viešųjų pirkimų įstatymas 66; akcizų įstatymas 66; produktų saugos įstatymas 65; biudžetinių įstaigų įstatymas 55; socialinių paslaugų įstatymas 37
+  gone since: 2024 332; 2023 143; 2017 115; 2004 92; 2010 91; 2022 47; 2018 44; 2026 35; 2020 32; 2019 30
+
+== V2 gone before adoption: 276 places in 250 acts
+  by level (places / acts): Vyriausybė 20/17; ministerijos 12/9; Lietuvos bankas 1/1; kitos valstybės institucijos 15/13; savivaldybių tarybos 162/148; savivaldybių administracijos 66/62
+  most places in one act: 6, 3, 3; acts with one place: 232
+  place: basis/one text 203; basis/maintained 33; body/one text 32; body_basis/maintained 4; body_basis/one text 2; body/maintained 2
+  title: normative title 193; other title 83
+  laws: vietos savivaldos įstatymas 110; biudžetinių įstaigų įstatymas 83; biudžeto sandaros įstatymas 13; korupcijos prevencijos įstatymas 7; šilumos ūkio įstatymas 7; visuomenės informavimo įstatymas 5; mokslo ir studijų įstatymas 4; viešojo sektoriaus atskaitomybės įstatymas 4
+  gone since: 2023 96; 2025 72; 2024 33; 2019 10; 2000 9; 2013 9; 2022 8; 2017 6; 2006 6; 2014 5
+
+== V3 unit mix-up: 339 places in 306 acts
+  by level (places / acts): Vyriausybė 4/4; ministerijos 21/14; Lietuvos bankas 1/1; kitos valstybės institucijos 7/6; savivaldybių tarybos 254/234; savivaldybių administracijos 52/47
+  most places in one act: 8, 3, 3; acts with one place: 282
+  gone over a year ago: 1 places in 1 acts
+  place: basis/one text 231; basis/maintained 88; body/one text 13; body_basis/one text 4; body/maintained 3
+  title: normative title 261; other title 78
+  laws: vietos savivaldos įstatymas 263; geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymas 19; produktų saugos įstatymas 8; sveikatos priežiūros įstaigų įstatymas 4; veterinarijos įstatymas 4; valstybės ir savivaldybių turto valdymo, naudojimo ir dispon 3; švietimo įstatymas 3; smulkiojo ir vidutinio verslo plėtros įstatymas 2
+  gone since: 2018 1; 2026 1
+
+== V4 basis stale later: 24133 places in 19636 acts
+  by level (places / acts): Vyriausybė 2091/1614; ministerijos 731/591; Lietuvos bankas 31/26; kitos valstybės institucijos 1324/937; savivaldybių tarybos 14092/10979; savivaldybių administracijos 5858/5483; kita savivaldybių 6/6
+  most places in one act: 9, 8, 7; acts with one place: 16195
+  gone over a year ago: 22578 places in 18620 acts
+  act amended after the loss, reference kept: 1508 places in 1273 acts
+  place: basis/one text 18991; basis/maintained 4885; body_basis/one text 162; body_basis/maintained 95
+  title: normative title 12543; other title 11590
+  laws: vietos savivaldos įstatymas 16691; valstybės ir savivaldybių turto valdymo, naudojimo ir dispon 1703; biudžetinių įstaigų įstatymas 1138; biudžeto sandaros įstatymas 647; socialinių paslaugų įstatymas 409; nekilnojamojo kultūros paveldo apsaugos įstatymas 261; valstybės tarnybos įstatymas 256; reklamos įstatymas 256
+  gone since: 2023 16764; 2024 2614; 2026 1541; 2014 625; 2017 483; 2019 447; 2013 329; 2012 211; 2022 154; 2006 137
+
+== V4b basis, provision appeared after adoption: 61 places in 54 acts
+  by level (places / acts): Vyriausybė 24/18; ministerijos 18/17; kitos valstybės institucijos 7/7; savivaldybių tarybos 12/12
+  most places in one act: 4, 2, 2; acts with one place: 49
+  gone over a year ago: 42 places in 40 acts
+  act amended after the loss, reference kept: 6 places in 6 acts
+  place: basis/maintained 44; basis/one text 16; body_basis/one text 1
+  title: normative title 42; other title 19
+  laws: vietos savivaldos įstatymas 11; valstybės ir savivaldybių turto valdymo, naudojimo ir dispon 5; kelių priežiūros ir plėtros programos finansavimo įstatymas 4; biudžetinių įstaigų įstatymas 3; valstybės tarnybos įstatymas 2; branduolinės energijos įstatymas 2; lygių galimybių įstatymas 2; sporto įstatymas 2
+  gone since: 2023 13; 2024 13; 2026 11; 2025 3; 2018 3; 2017 3; 2011 2; 2019 2; 2010 1; 2021 1
+
+== X current edition of the act not read: 101 places in 77 acts
+  by level (places / acts): Vyriausybė 21/10; ministerijos 11/9; kitos valstybės institucijos 9/7; savivaldybių tarybos 55/46; savivaldybių administracijos 5/5
+  most places in one act: 6, 3, 3; acts with one place: 61
+  gone over a year ago: 71 places in 60 acts
+  place: basis/maintained 68; body/maintained 15; basis/one text 15; body/one text 2; body_basis/maintained 1
+  title: normative title 78; other title 23
+  laws: vietos savivaldos įstatymas 48; valstybės informacinių išteklių valdymo įstatymas 10; biudžetinių įstaigų įstatymas 8; veterinarinių vaistų įstatymas 5; valstybės ir savivaldybių turto privatizavimo įstatymas 3; valstybės ir savivaldybių turto valdymo, naudojimo ir dispon 3; specialiųjų žemės naudojimo sąlygų įstatymas 3; mokesčių administravimo įstatymas 2
+  gone since: 2023 42; 2024 15; 2019 5; 2026 2; 2012 2; 2014 2; 2016 1; 2011 1; 2022 1; 2005 1
+
+== X edition history gap: 147 places in 120 acts
+  by level (places / acts): Vyriausybė 24/22; kitos valstybės institucijos 109/84; savivaldybių tarybos 14/14
+  most places in one act: 3, 3, 3; acts with one place: 98
+  place: body_basis/one text 87; basis/one text 31; body/one text 22; basis/maintained 7
+  title: other title 130; normative title 17
+  laws: valstybės ir savivaldybių turto privatizavimo įstatymas 146; savivaldybių aplinkos apsaugos rėmimo specialiosios programo 1
+
+== X edition not reliably read: 14 places in 12 acts
+  by level (places / acts): Vyriausybė 1/1; savivaldybių tarybos 12/10; savivaldybių administracijos 1/1
+  most places in one act: 3, 1, 1; acts with one place: 11
+  gone over a year ago: 9 places in 8 acts
+  act amended after the loss, reference kept: 4 places in 4 acts
+  place: basis/one text 9; basis/maintained 5
+  title: normative title 12; other title 2
+  laws: piniginės socialinės paramos nepasiturintiems gyventojams įs 13; biudžeto sandaros įstatymas 1
+  gone since: 2015 8; 2026 5; 2024 1
+
+== X never found in any edition: 137 places in 119 acts
+  by level (places / acts): Vyriausybė 5/4; ministerijos 27/20; Lietuvos bankas 1/1; kitos valstybės institucijos 29/21; savivaldybių tarybos 46/45; savivaldybių administracijos 28/27; kita savivaldybių 1/1
+  most places in one act: 4, 3, 3; acts with one place: 105
+  place: basis/one text 60; body/one text 35; body/maintained 22; basis/maintained 14; body_basis/one text 5; body_basis/maintained 1
+  title: normative title 97; other title 40
+  laws: vietos savivaldos įstatymas 40; civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo 13; švietimo įstatymas 7; baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas.  6; viešųjų pirkimų įstatymas 4; teritorijų planavimo įstatymas 4; apsaugos nuo smurto artimoje aplinkoje įstatymas 4; energetikos įstatymas 4
+
+== X newer law may be meant (maintained act): 957 places in 284 acts
+  by level (places / acts): Vyriausybė 376/86; ministerijos 409/136; Lietuvos bankas 7/2; kitos valstybės institucijos 139/40; savivaldybių tarybos 17/16; savivaldybių administracijos 9/4
+  most places in one act: 37, 35, 28; acts with one place: 152
+  place: body/maintained 705; basis/maintained 230; body_basis/maintained 17; basis/one text 4; body/one text 1
+  title: normative title 893; other title 64
+  laws: darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įst 94; administracinių nusižengimų kodekso patvirtinimo, įsigalioji 66; veterinarinių vaistų įstatymas 66; valstybės informacinių išteklių valdymo įstatymas 58; užimtumo įstatymas 45; specialiųjų žemės naudojimo sąlygų įstatymas 44; mokesčių administravimo įstatymas 37; alternatyviųjų degalų įstatymas 34
+
+== X no law text for the day: 246 places in 179 acts
+  by level (places / acts): Vyriausybė 55/31; ministerijos 75/64; kitos valstybės institucijos 103/80; savivaldybių tarybos 2/2; savivaldybių administracijos 11/2
+  most places in one act: 19, 10, 6; acts with one place: 158
+  place: basis/one text 107; body/one text 92; basis/maintained 19; body/maintained 16; body_basis/one text 12
+  title: other title 202; normative title 44
+  laws: mokslo ir studijų įstatymas 80; elektroninių ryšių įstatymas 51; valstybės tarnybos įstatymas 39; sveikatos sistemos įstatymas 20; civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo 17; draudimo įstatymas 9; finansinių priemonių rinkų įstatymas 5; baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas.  4
+
+== X provision found on second look: 34 places in 32 acts
+  by level (places / acts): Vyriausybė 21/21; ministerijos 4/3; kitos valstybės institucijos 3/3; savivaldybių tarybos 4/4; savivaldybių administracijos 2/1
+  most places in one act: 2, 2, 1; acts with one place: 30
+  gone over a year ago: 2 places in 1 acts
+  place: basis/one text 29; body/one text 5
+  title: other title 31; normative title 3
+  laws: valstybinių pensijų įstatymas 21; gamtinių dujų įstatymas 3; piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą at 3; koncesijų įstatymas 2; žemės įstatymas 2; principinės kariuomenės struktūros 2008 metais, planuojamos  1; principinės kariuomenės struktūros 2009 metais, planuojamos  1; vietos savivaldos įstatymas 1
+  gone since: 2018 2
+
+== X unnumbered parts (old law): 61 places in 55 acts
+  by level (places / acts): Vyriausybė 35/33; ministerijos 8/7; kitos valstybės institucijos 12/9; savivaldybių tarybos 5/5; savivaldybių administracijos 1/1
+  most places in one act: 3, 2, 2; acts with one place: 50
+  gone over a year ago: 3 places in 3 acts
+  act amended after the loss, reference kept: 1 places in 1 acts
+  place: basis/one text 35; basis/maintained 12; body/one text 9; body/maintained 5
+  title: other title 41; normative title 20
+  laws: valstybinių pensijų įstatymas 28; baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas.  7; viešojo administravimo įstatymas 4; nekilnojamojo kultūros paveldo apsaugos įstatymas 3; vietos savivaldos įstatymas 2; alkoholio kontrolės įstatymas 2; strateginio valdymo įstatymas 2; teismų įstatymas 1
+  gone since: 2026 8; 2018 2; 2024 1
+
+V2 gap between loss and adoption: up to 30 days 83; 181-365 days 69; 31-180 days 59; 1-5 years 44; over 5 years 21

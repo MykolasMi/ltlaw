@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="lt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radinių peržiūra – bk-01</title><style>
+:root{--bg:#f5f4f0;--card:#fff;--ink:#1d1c1a;--mute:#6a6964;--line:#dfddd6;--yes:#b3261e;--unc:#9a5b00;--no:#73777c;--acc:#1f4e79;--mark:#ffe27a;--q:#faf9f5;--on:#1d1c1a;--onink:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#151514;--card:#1f1f1d;--ink:#ecebe6;--mute:#a3a29c;--line:#383733;--yes:#ff8f85;--unc:#f0b35a;--no:#9aa0a6;--acc:#8ab4f8;--mark:#6a5500;--q:#191918;--on:#ecebe6;--onink:#151514}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:0 18px 80px}
+h1{font-size:26px;line-height:1.2;margin:28px 0 8px}.lead{color:var(--mute);max-width:72ch;margin:0 0 16px}
+.tiles{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-width:120px}
+.tile b{display:block;font-size:22px;line-height:1.2}.tile span{color:var(--mute);font-size:13px}.tile.yes b{color:var(--yes)}.tile.unclear b{color:var(--unc)}.tile.no b{color:var(--no)}
+details.legend{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0 0 14px}
+details.legend summary{cursor:pointer;font-weight:600}.legend ol{margin:10px 0 4px;padding-left:22px}.legend li{margin:0 0 8px}.legend small{color:var(--mute);display:block}
+.legend .cnt{color:var(--mute);font-weight:400}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:none;color:var(--ink);padding:6px 11px;font:inherit;cursor:pointer}.seg button+button{border-left:1px solid var(--line)}
+.seg button.on{background:var(--on);color:var(--onink)}
+select{max-width:200px}select,input[type=search],.btn{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+input[type=search]{flex:1;min-width:150px}.btn{cursor:pointer}.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+@media(prefers-color-scheme:dark){.btn.pri{color:#10151c}}
+.meta{width:100%;color:var(--mute);font-size:13px;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+section.grp>h2{font-size:20px;margin:30px 0 2px}section.grp>p{color:var(--mute);margin:0 0 4px}
+section.lvl>h3{font-size:16px;margin:22px 0 2px}section.lvl>p{color:var(--mute);font-size:13.5px;margin:0 0 10px;max-width:80ch}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--no);border-radius:10px;padding:14px 16px;margin:0 0 14px}
+.card.s-yes{border-left-color:var(--yes)}.card.s-unclear{border-left-color:var(--unc)}.card.done{box-shadow:inset 0 0 0 1px var(--acc)}
+.chead{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.num{font-weight:700;margin-right:4px;font-variant-numeric:tabular-nums}
+.badge{font-size:12px;border-radius:999px;padding:1px 9px;border:1px solid var(--line);white-space:nowrap}.badge.cls{font-weight:600}
+.badge.st-yes{color:var(--yes);border-color:var(--yes)}.badge.st-unclear{color:var(--unc);border-color:var(--unc)}.badge.st-no{color:var(--no)}.badge.soft{color:var(--mute)}
+.card h4{font-size:15.5px;margin:8px 0 4px;line-height:1.35;overflow-wrap:anywhere}.claim{margin:0 0 10px;font-weight:600}
+.lab{font-size:12.5px;color:var(--mute);margin:10px 0 3px}
+blockquote{margin:0;background:var(--q);border:1px solid var(--line);border-radius:8px;padding:9px 12px;font:15px/1.55 Georgia,"Times New Roman",serif;overflow-wrap:anywhere}
+mark{background:var(--mark);color:inherit;padding:0 2px;border-radius:3px}.absent{color:var(--yes);font-weight:700;font-family:system-ui,sans-serif;font-size:14px}
+.note{font-size:13.5px;color:var(--mute);margin:8px 0 0}
+table.votes{width:100%;border-collapse:collapse;margin:12px 0 0;font-size:13.5px}.votes th,.votes td{text-align:left;vertical-align:top;padding:5px 10px 5px 0;border-top:1px solid var(--line)}
+.votes th{white-space:nowrap;font-weight:600}.votes td:nth-child(2),.votes td:nth-child(3){white-space:nowrap}
+.mine{margin:12px 0 0;padding:10px 12px;border:1px dashed var(--line);border-radius:8px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.mt{width:100%;font-size:12.5px;color:var(--mute)}.q{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.q span{font-size:13.5px}
+.q button{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:2px 12px;cursor:pointer}
+.q button.on{background:var(--on);color:var(--onink);border-color:var(--on)}
+.why{flex:1;min-width:220px;font:inherit;font-size:13.5px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 10px}
+.links{margin:10px 0 0;font-size:13px;color:var(--mute)}.links a{color:var(--acc)}.id{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+body.compact .card .body{display:none}.empty{color:var(--mute);padding:30px 0}[hidden]{display:none!important}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(max-width:600px){.votes td:nth-child(2),.votes td:nth-child(3){white-space:normal}h1{font-size:22px}}
+</style></head>
+<body data-run="bk-01"><div class="wrap">
+<h1>Radinių peržiūra · bk-01</h1>
+<p class="lead">Visi bandomojo paleidimo radiniai vienoje vietoje, nuo rimčiausio iki mažiausiai reikšmingo. Prie kiekvieno – oficialaus teksto ištraukos, nuoroda į e-tar.lt ir DI tikrintojų atsakymai. Žymos „patvirtinta“ ir „atmesta“ yra kalbos modelių, ne teisininko; rankinis vertinimas žymimas kiekvienos kortelės apačioje.</p>
+<div class="tiles"><div class="tile"><b>2</b><span>kortelės (2 skirtingi radiniai)</span></div>
+<div class="tile yes"><b>1</b><span>patvirtinta</span></div><div class="tile unclear"><b>1</b><span>neaišku</span></div>
+<div class="tile no"><b>0</b><span>atmesta</span></div><div class="tile"><b id="tdone">0</b><span>pažymėta ranka</span></div></div>
+<details class="legend"><summary>Kaip surikiuota</summary>
+<p>Pirmiausia pagal tikrintojų išvadą: patvirtinti, tada neaiškūs, tada atmesti. Kiekvienoje grupėje – pagal tai, kiek trūkumas keičia tai, ką sako teisės aktas (sąrašas žemiau, nuo rimčiausio). To paties lygio radiniuose pirmi tie, dėl kurių abu tikrintojai sutarė iš karto. Ši tvarka yra autorių siūlymas, ne išmatuotas dydis.</p>
+<ol><li><b>Suvestinė redakcija pasikeitė be keičiančio akto</b> <span class="cnt">– patvirtinta 0, neaišku 0, atmesta 0</span><small>Oficialus galiojantis tekstas skirtųsi nuo to, ką priėmė Seimas. Jei pasitvirtintų, tai būtų rimčiausias atvejis.</small></li><li><b>Nuoroda veda į kitą turinį</b> <span class="cnt">– patvirtinta 0, neaišku 0, atmesta 0</span><small>Nuoroda formaliai veikia, bet po pakeitimų tuo numeriu yra kita nuostata. Skaitytojas klaidos nemato, o norma reiškia nebe tai, kas buvo priimta.</small></li><li><b>Nuoroda į nuostatą, kurios nėra arba kuri neteko galios</b> <span class="cnt">– patvirtinta 0, neaišku 1, atmesta 0</span><small>Įstatymas siunčia į vietą, kurioje nieko nėra. Klaida matoma, bet normos turinys lieka neapibrėžtas.</small></li><li><b>Du vienetai tuo pačiu numeriu</b> <span class="cnt">– patvirtinta 1, neaišku 0, atmesta 0</span><small>Tame pačiame straipsnyje dvi skirtingos dalys tuo pačiu numeriu: cituojant neaišku, kuri turima omenyje.</small></li><li><b>Sąvoka apibrėžiama per įstatymą, kuriame jos nėra</b> <span class="cnt">– patvirtinta 0, neaišku 0, atmesta 0</span><small>Sąvokos turinys liktų neapibrėžtas.</small></li><li><b>Įstatymas mini nebegaliojantį įstatymą</b> <span class="cnt">– patvirtinta 0, neaišku 0, atmesta 0</span><small>Nurodytas įstatymas panaikintas. Jį pakeitusį aktą dažniausiai galima rasti, todėl pasekmė mažesnė.</small></li><li><b>Nutarimo teisinio pagrindo nebuvo jau priėmimo dieną</b> <span class="cnt">– patvirtinta 0, neaišku 0, atmesta 0</span><small>Poįstatyminis aktas remiasi nuostata, kurios jo priėmimo dienos redakcijoje nerasta.</small></li><li><b>Nutarimo teisinis pagrindas – nebegaliojantis įstatymas arba galios netekusi nuostata</b> <span class="cnt">– patvirtinta 0, neaišku 0, atmesta 0</span><small>Pagrindas buvo, bet vėliau panaikintas, o nutarimas tebegalioja su senąja preambule.</small></li><li><b>Nutarimo teisinio pagrindo nuostatos dabartinėje redakcijoje nebėra</b> <span class="cnt">– patvirtinta 0, neaišku 0, atmesta 0</span><small>Priėmimo dieną pagrindas egzistavo; vėliau įstatymas pernumeruotas ar pakeistas, o preambulė – ne. Ar tai klaida, yra teisės klausimas.</small></li><li><b>Minima institucija, kuri nebeleidžia teisės aktų</b> <span class="cnt">– patvirtinta 0, neaišku 0, atmesta 0</span><small>Gali būti pasenęs institucijos pavadinimas, bet dažnai tai tiesiog pareigybė ar asmenų kategorija.</small></li><li><b>Nuoroda į save arba abipusis nukreipimas</b> <span class="cnt">– patvirtinta 0, neaišku 0, atmesta 0</span><small>Formali ypatybė; dažniausiai nekenksminga.</small></li></ol></details>
+<div class="bar">
+<div class="seg" id="fstatus" role="group" aria-label="Tikrintojų išvada"><button type="button" class="on" data-v="all">Visi</button><button type="button" data-v="yes">Patvirtinti</button><button type="button" data-v="unclear">Neaiškūs</button><button type="button" data-v="no">Atmesti</button></div>
+<select id="fcls" aria-label="Klasė"><option value="">Visos klasės</option><option value="A1">A1 – nuoroda į galios netekusį vienetą (tas pats įstatymas)</option><option value="G1">G1 – pasikartojantis numeris</option></select>
+<select id="fmine" aria-label="Mano žymos"><option value="">Visos kortelės</option><option value="todo">Dar nepažymėtos</option><option value="done">Mano pažymėtos</option><option value="diff">Mano išvada kitokia nei tikrintojų</option></select>
+<input type="search" id="fq" placeholder="Ieškoti tekste (aktas, straipsnis, žodis)" aria-label="Paieška">
+<div class="meta"><span>Rodoma <b id="shown">0</b> iš 2</span><span>Pažymėta ranka: <b id="done">0</b></span>
+<button type="button" class="btn" id="compact">Slėpti tekstus</button><button type="button" class="btn pri" id="export">Išsaugoti mano žymas</button>
+<label class="btn">Įkelti žymas<input type="file" id="import" accept="application/json,.json" hidden></label></div>
+</div>
+<div id="outwrap" hidden><p class="note">Žymos atsisiųstos kaip <b>manual-verdicts.json</b>. Jei failas neatsisiuntė, tekstą galima nukopijuoti iš čia. Failą dėti į <code>out/bk-01/verdicts/&lt;vardas&gt;/</code> – tokį formatą skaito tikrinimo žingsnis.</p>
+<textarea id="out" rows="6" style="width:100%;font:12px ui-monospace,Consolas,monospace" readonly></textarea></div>
+<main id="list"><section class="grp"><h2>Tikrintojų patvirtinti · 1</h2><p>Abu DI tikrintojai (arba dauguma iš trijų) sutiko, kad tai taisytinas trūkumas.</p><section class="lvl"><h3>Du vienetai tuo pačiu numeriu · 1</h3><p>Tame pačiame straipsnyje dvi skirtingos dalys tuo pačiu numeriu: cituojant neaišku, kuri turima omenyje.</p><article class="card s-yes" id="c-bd8e078e0257" data-key="bd8e078e0257" data-id="bd8e078e0257" data-n="1" data-class="G1" data-status="yes"><div class="chead"><span class="num">1</span><span class="badge cls" title="pasikartojantis numeris">G1</span><span class="badge st-yes">patvirtinta</span><span class="badge soft" title="Pirmoje kortelėje buvo įrankio klaida; kortelė pataisyta ir patikrinta iš naujo">tikrinta iš naujo</span></div><h4>Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas — 266<sup>1</sup> str.</h4><p class="claim">tame pačiame straipsnyje keli galiojantys vienetai pažymėti tuo pačiu numeriu: 4</p><div class="body"><div class="blk"><div class="lab">Vienetai tuo numeriu, kiekvienas visas (antrasis skaitytuvas)</div><blockquote><span class="ln">4. Tas, kas nepateikdamas muitinės kontrolei ar kitaip jos išvengdamas arba neturėdamas leidimo per Lietuvos Respublikos valstybės sieną gabeno ar siuntė labai didelį kiekį pirmos kategorijos narkotinių ar psichotropinių medžiagų pirmtakų (prekursorių), | baudžiamas laisvės atėmimu nuo septynerių iki dvylikos metų. | Straipsnio dalies numeracijos pakeitimas: | Nr. XV-655, 2025-12-11, paskelbta TAR 2025-12-15, i. k. 2025-21483</span></blockquote></div><div class="blk"><blockquote><span class="ln">4. Už šiame straipsnyje numatytas veikas atsako ir juridinis asmuo. | Papildyta straipsniu: | Nr. XIV-1925, 2023-04-27, paskelbta TAR 2023-05-04, i. k. 2023-08475</span></blockquote></div><p class="note">Įrankio duomenys: vieta {&#x27;art&#x27;: &#x27;266<sup>1</sup>&#x27;, &#x27;part&#x27;: None}, lygmuo part, pasikartojantys numeriai [&#x27;4&#x27;]</p><p class="note">Straipsnio antraštė: «266<sup>1</sup> straipsnis. Pirmos kategorijos narkotinių ar psichotropinių medžiagų pirmtakų (prekursorių) kontrabanda». Numeruotų eilučių numeriai iš eilės: 1, 2, 3, 4, 4</p><table class="votes"><tr><th>Sonnet</th><td>faktas: <b>taip</b></td><td>trūkumas: <b>taip</b></td><td>Straipsnyje dvi dalys sunumeruotos 4; po 2025 dalies numeracijos pakeitimo juridinio asmens dalis liko 4, turėtų būti 5.</td></tr><tr><th>Haiku</th><td>faktas: <b>taip</b></td><td>trūkumas: <b>taip</b></td><td>Straipsnyje 266<sup>1</sup> du galiojantys vienetai pažymėti 4 dalimi; tai matyti tekste, taisytina numeracija.</td></tr></table></div><div class="mine"><div class="mt">Mano vertinimas</div><div class="q"><span>Įrankio teiginys apie tekstą teisingas?</span><button type="button" data-f="fact" data-v="yes">taip</button><button type="button" data-f="fact" data-v="no">ne</button><button type="button" data-f="fact" data-v="unclear">neaišku</button></div><div class="q"><span>Taisytinas trūkumas?</span><button type="button" data-f="defect" data-v="yes">taip</button><button type="button" data-f="defect" data-v="no">ne</button><button type="button" data-f="defect" data-v="unclear">neaišku</button></div><input class="why" type="text" placeholder="Pastaba (nebūtina)" aria-label="Pastaba"></div><div class="links"><a href="https://www.e-tar.lt/portal/lt/legalAct/TAR.2B866DFF7D43/asr" target="_blank" rel="noopener">Atidaryti aktą e-tar.lt</a> · <span class="id">bd8e078e0257</span></div></article></section></section><section class="grp"><h2>Neaiškūs · 1</h2><p>Iš kortelės teksto tikrintojai negalėjo nuspręsti. Čia rankinė peržiūra reikalingiausia.</p><section class="lvl"><h3>Nuoroda į nuostatą, kurios nėra arba kuri neteko galios · 1</h3><p>Įstatymas siunčia į vietą, kurioje nieko nėra. Klaida matoma, bet normos turinys lieka neapibrėžtas.</p><article class="card s-unclear" id="c-15987de52dd6" data-key="15987de52dd6" data-id="15987de52dd6" data-n="1" data-class="A1" data-status="unclear"><div class="chead"><span class="num">2</span><span class="badge cls" title="nuoroda į galios netekusį vienetą (tas pats įstatymas)">A1</span><span class="badge st-unclear">neaišku</span></div><h4>Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas — 81 str. 2 d.</h4><p class="claim">nurodytas vienetas neteko galios → Baudžiamasis kodeksas 94</p><div class="body"><div class="blk"><div class="lab">Sakinys oficialiame puslapyje (antrasis skaitytuvas)</div><blockquote><span class="ln">2. Šio kodekso <mark>90-94 straipsnių</mark> nuostatos, taip pat 82 straipsnio 1 dalies 1, 2, 3 ir 5 punktuose numatytos auklėjamojo poveikio priemonės gali būti taikomos asmeniui, kuriam nusikalstamos veikos padarymo metu buvo suėję aštuoniolika metų, tačiau nebuvo suėję dvidešimt vieneri metai, jeigu teismas, atsižvelgęs į padarytos nusikalstamos veikos pobūdį, motyvus bei kitas bylos aplinkybes, o prireikus – į specialisto paaiškinimus ar išvadą, nusprendžia, kad toks asmuo pagal socialinę brandą prilygsta nepilnamečiui ir baudžiamosios atsakomybės ypatumų taikymas jam atitiktų šio kodekso 80 straipsnyje numatytą paskirtį.</span></blockquote></div><div class="blk"><div class="lab">Nurodyta vieta dabar (Baudžiamasis kodeksas)</div><blockquote><span class="ln">94 straipsnis. Neteko galios nuo 2012-07-01.</span><br><span class="ln">Straipsnio pakeitimai: | Nr. XI-1861, 2011-12-22, Žin., 2012, Nr. 5-138 (2012-01-07) | XII SKYRIUS</span></blockquote></div><p class="note"><b>Papildomai:</b> istorija: nuoroda buvo teisinga, tikslas panaikintas vėliau; kilmė: sakinys toks pat pirminiame priimtame tekste; įrankio abejonės: range_endpoint</p><table class="votes"><tr><th>Sonnet</th><td>faktas: <b>taip</b></td><td>trūkumas: <b>neaišku</b></td><td>94 straipsnis neteko galios, bet intervalas 90-94 buvo teisingas ir apima galiojančius straipsnius; kortelė nerodo būtinybės taisyti.</td></tr><tr><th>Haiku</th><td>faktas: <b>taip</b></td><td>trūkumas: <b>neaišku</b></td><td>Kortelė rodo 94 str. netekusį galios; nematyti, ar 90-93 galioja ir ar nuoroda taisytina.</td></tr></table></div><div class="mine"><div class="mt">Mano vertinimas</div><div class="q"><span>Įrankio teiginys apie tekstą teisingas?</span><button type="button" data-f="fact" data-v="yes">taip</button><button type="button" data-f="fact" data-v="no">ne</button><button type="button" data-f="fact" data-v="unclear">neaišku</button></div><div class="q"><span>Taisytinas trūkumas?</span><button type="button" data-f="defect" data-v="yes">taip</button><button type="button" data-f="defect" data-v="no">ne</button><button type="button" data-f="defect" data-v="unclear">neaišku</button></div><input class="why" type="text" placeholder="Pastaba (nebūtina)" aria-label="Pastaba"></div><div class="links"><a href="https://www.e-tar.lt/portal/lt/legalAct/TAR.2B866DFF7D43/asr" target="_blank" rel="noopener">Atidaryti aktą e-tar.lt</a> · <span class="id">15987de52dd6</span></div></article></section></section><p class="empty" id="empty" hidden>Pagal šiuos filtrus kortelių nėra.</p></main>
+</div><script>
+(function(){
+var KEY='ltlaw-review-'+document.body.dataset.run, S={};
+try{S=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){S={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+var cards=[].slice.call(document.querySelectorAll('.card')), F={status:'all',cls:'',mine:'',q:''};
+function marked(k){var m=S[k];return !!(m&&(m.fact||m.defect))}
+function paint(c){var m=S[c.dataset.key]||{};
+  [].forEach.call(c.querySelectorAll('.q button'),function(b){b.classList.toggle('on',m[b.dataset.f]===b.dataset.v);b.setAttribute('aria-pressed',m[b.dataset.f]===b.dataset.v)});
+  var w=c.querySelector('.why');if(document.activeElement!==w)w.value=m.why||'';
+  c.classList.toggle('done',marked(c.dataset.key))}
+function apply(){var shown=0,done=0,q=F.q.toLowerCase();
+  cards.forEach(function(c){var k=c.dataset.key,m=S[k]||{},ok=true;
+    if(F.status!=='all'&&c.dataset.status!==F.status)ok=false;
+    if(F.cls&&c.dataset.class!==F.cls)ok=false;
+    if(F.mine==='todo'&&marked(k))ok=false;
+    if(F.mine==='done'&&!marked(k))ok=false;
+    if(F.mine==='diff'&&!(m.defect&&m.defect!==c.dataset.status))ok=false;
+    if(q&&c.textContent.toLowerCase().indexOf(q)<0)ok=false;
+    c.hidden=!ok;if(ok)shown++;if(marked(k))done++});
+  [].forEach.call(document.querySelectorAll('section.lvl,section.grp'),function(s){s.hidden=!s.querySelector('.card:not([hidden])')});
+  document.getElementById('shown').textContent=shown;document.getElementById('done').textContent=done;
+  document.getElementById('tdone').textContent=done;document.getElementById('empty').hidden=shown>0}
+document.getElementById('list').addEventListener('click',function(e){var b=e.target.closest('.q button');if(!b)return;
+  var c=b.closest('.card'),k=c.dataset.key,m=S[k]||(S[k]={});
+  if(m[b.dataset.f]===b.dataset.v)delete m[b.dataset.f];else m[b.dataset.f]=b.dataset.v;
+  if(!m.fact&&!m.defect&&!m.why)delete S[k];save();paint(c);apply()});
+document.getElementById('list').addEventListener('input',function(e){if(!e.target.classList.contains('why'))return;
+  var c=e.target.closest('.card'),k=c.dataset.key,m=S[k]||(S[k]={});m.why=e.target.value;
+  if(!m.fact&&!m.defect&&!m.why)delete S[k];save()});
+[].forEach.call(document.querySelectorAll('#fstatus button'),function(b){b.addEventListener('click',function(){
+  F.status=b.dataset.v;[].forEach.call(document.querySelectorAll('#fstatus button'),function(x){x.classList.toggle('on',x===b)});apply()})});
+document.getElementById('fcls').addEventListener('change',function(e){F.cls=e.target.value;apply()});
+document.getElementById('fmine').addEventListener('change',function(e){F.mine=e.target.value;apply()});
+document.getElementById('fq').addEventListener('input',function(e){F.q=e.target.value;apply()});
+document.getElementById('compact').addEventListener('click',function(e){var on=document.body.classList.toggle('compact');e.target.textContent=on?'Rodyti tekstus':'Slėpti tekstus'});
+function rows(){return cards.filter(function(c){return marked(c.dataset.key)}).map(function(c){var m=S[c.dataset.key];
+  return {id:c.dataset.id,n:+c.dataset.n,'class':c.dataset.class,fact:m.fact||'unclear',defect:m.defect||'unclear',why:m.why||''}})}
+document.getElementById('export').addEventListener('click',function(){var t=JSON.stringify(rows(),null,1),box=document.getElementById('out');
+  box.value=t;document.getElementById('outwrap').hidden=false;
+  try{var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'application/json'}));a.download='manual-verdicts.json';document.body.appendChild(a);a.click();a.remove()}catch(e){}});
+document.getElementById('import').addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();
+  r.onload=function(){try{JSON.parse(r.result).forEach(function(x){var k=x.n>1?x.id+'~'+x.n:x.id;S[k]={fact:x.fact,defect:x.defect,why:x.why||''}});save();cards.forEach(paint);apply()}catch(err){alert('Failo nepavyko perskaityti')}};
+  r.readAsText(f)});
+cards.forEach(paint);apply();
+})();
+</script></body></html>

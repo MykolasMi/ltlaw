@@ -1,0 +1,3 @@
+{"art": "37^2 straipsnis 7 dalis", "kind": "text", "quote": "dėl mokesčio mokėtojo pateikto prašymo", "against": "", "why": "Wrong genitive: taxpayer should be 'mokesčių mokėtojo'; 'mokesčio' means the tax, so the phrase is wrong.", "sure": "medium"}
+{"art": "42^1 straipsnis", "kind": "numbering", "quote": "42, 42^2, 42^3, 42^4", "against": "42^1^ straipsnis", "why": "Article 42^1 is in the text (heading, and cited by art 40 point 10) but missing from the list of all articles.", "sure": "medium"}
+{"art": "40^1 straipsnis 4 dalis", "kind": "numbering", "quote": "188^1, 188^3, 188^4", "against": "", "why": "Article 188^2 is skipped in the list of Administracinių nusižengimų kodekso articles; may be repealed, cannot check here.", "sure": "low"}

@@ -1,0 +1,21 @@
+{
+ "role": "test",
+ "tally": {
+  "laws": 545,
+  "editions": 3075,
+  "edition_pairs": 2637,
+  "articles_compared": 421915,
+  "articles_changed": 11320,
+  "S3a": 327,
+  "articles_changed_with_new_act": 10537,
+  "pairs_skipped_whole_law_reenacted": 135,
+  "explained_by_named_act": 456,
+  "editions_unreadable": 2,
+  "laws_taken_from_an_earlier_start": 541
+ },
+ "acts": {
+  "fetched": 2,
+  "linked_under_an_id_the_register_serves_no_text_for": 9,
+  "stopped_after_5_failures_in_a_row": false
+ }
+}

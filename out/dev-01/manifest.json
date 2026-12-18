@@ -1,0 +1,21 @@
+{
+ "created": "2026-12-11T11:20:18",
+ "split": "dev",
+ "python": "3.11.9",
+ "code": {
+  "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "check.py": "e965e3b424acecc4329697904edebfb79e4fc71f3d02060228a494a0e89db6f5",
+  "corpus.py": "eabac31f3a4ded7867641398a6958f7bf41c76d18e89af48640004784d168a7b",
+  "download.py": "10556855b38b0a9f994a7581cca401fee5bed74eb17fac6e46f28f88e62702ce",
+  "fetch.py": "41c3188bc4caa7c21b3e2b04b11f9a5e68d21a12c9da15229af5350a91eb925e",
+  "parse.py": "ff721333e73e06ede20dcbc686c06caa5fe83f4fca06917c6077b53c3f1d5ac0",
+  "refs.py": "4384efb2a82ac004d6c4332f0b4e4e38b5bc24e02d1034f6d9962c68e02106cc",
+  "run_check.py": "ded9b4f8edb52ab4f343b17be985952d32334bd318514c78fd55c8be043a3dd6"
+ },
+ "corpus_csv": "379c1354d5acc44794ce7cc5851d09de1b8890556a434be246108dc88615c58b",
+ "titles_csv": "c0ae4970bed277c85d5236cf6fa7eb2f41d99df34e4babdbfa6a5d38a74850a3",
+ "laws_checked": 224,
+ "laws_read_as_targets_only": 0,
+ "raw_snapshot_sha256": "40bf192580c083dd72c5cb1532b599a137e44b41f2bd7d024b312af626636632",
+ "findings_sha256": "99e8aaeddbce31c0644e9550cb7464491b2ca8fa61c629f93c12d4e3e421ee6d"
+}

@@ -1,0 +1,127 @@
+[
+ {
+  "id": "c8bc6dfdeb43",
+  "verdict": "likely",
+  "reason": "Part 15 sets the resumed term by reference to part 10 (the extension rule), while the base one-month term for an inquiry is in part 9, so the cross-reference points at the wrong paragraph."
+ },
+ {
+  "id": "5f092f4472bd",
+  "verdict": "doubtful",
+  "reason": "Item 5 adds 'arba pateikia Seimui' after a list governed by 'parengia ir patvirtina', so the verb is not parallel, but the alternative is clear enough that it is a style point rather than a demonstrable legal error."
+ },
+ {
+  "id": "06eda1145a7b",
+  "verdict": "doubtful",
+  "reason": "Part 10 says the Government prepares the transfer act and part 4 says the Environment Ministry prepares the drafts for the same transfers, which can be read as the ministry preparing on the Government's behalf, so the text does not settle it."
+ },
+ {
+  "id": "ce1b03c01159",
+  "verdict": "likely",
+  "reason": "The article heading 'Pasiūlymas Vyriausybei' (proposal to the Government) does not match the text, which imposes a binding duty on the Government to adopt implementing acts."
+ },
+ {
+  "id": "10b81e0b0f0d",
+  "verdict": "likely",
+  "reason": "Part 10 refuses a licence for not providing documents under art 50(3), but art 50(3) requires annual information, while the documents meant are listed in art 49(8), so the reference points to the wrong provision."
+ },
+ {
+  "id": "f619d1eaf63a",
+  "verdict": "no",
+  "reason": "The law text never says 'generalinis direktorius'; the head of the State Security Department is named only as 'Valstybės saugumo departamento vadovas', so the claimed inconsistency does not exist."
+ },
+ {
+  "id": "6af3e47cf493",
+  "verdict": "likely",
+  "reason": "Art 73 gives the European application its prior-art effect, which art 6(3) (earlier application) describes, yet both places cite art 6(2), which only defines prior art by publication."
+ },
+ {
+  "id": "960fe496ce52",
+  "verdict": "doubtful",
+  "reason": "Art 21(1) puts all connection costs on the plant builder, while art 20^1(11) splits DSO costs between consumer-producers; the two can be read as different cost categories, but the text gives no carve-out to settle it."
+ },
+ {
+  "id": "ba5e747c1d6e",
+  "verdict": "likely",
+  "reason": "Annex 6 para 10 ties PB's ongoing contributions to para 7, which only says no law makes participants or investors liable; the contributions are governed by para 18, so the reference is misdirected."
+ },
+ {
+  "id": "dd203dd10c62",
+  "verdict": "doubtful",
+  "reason": "Part 10 grants the power to order payment stops without repeating part 9's court-permission step, but it says the power is exercised under this article's provisions, so the text can be read as subject to part 9."
+ },
+ {
+  "id": "f2e09da4fb26",
+  "verdict": "no",
+  "reason": "The amendment note is the amending law's own entry-into-force clause for points of art 6(3) it enacted, a historical note on a 2010 date rather than an error in the printed text."
+ },
+ {
+  "id": "7562a95cebae",
+  "verdict": "likely",
+  "reason": "Art 56(2) covers detained or imprisoned persons with an EIO copy, but the procedure cited in art 13 covers only convicted persons with a certificate, so the cross-reference fits a different case."
+ },
+ {
+  "id": "1b9e0bcf6586",
+  "verdict": "likely",
+  "reason": "The article concerns cohabitants (sugyventiniai) throughout, so 'vieno iš sutuoktinių nuomos' uses the spouse term in the wrong place."
+ },
+ {
+  "id": "3b3f7ab6a112",
+  "verdict": "no",
+  "reason": "The deadline of three months before 1 January 2003 has long passed; the wording is an ordinary, now-expired duty, not an error."
+ },
+ {
+  "id": "45158b2b9f1f",
+  "verdict": "no",
+  "reason": "The note is a register editorial 'TAR pastaba' giving an entry date, a label added by the register rather than a legal error."
+ },
+ {
+  "id": "867bb43b80da",
+  "verdict": "likely",
+  "reason": "The term 'subtiekėjai' is defined twice in one article: first as the ūkio subjektai alone, then as subtiekėjas plus ūkio subjektai, so one term carries two meanings."
+ },
+ {
+  "id": "c1d0b942e870",
+  "verdict": "error",
+  "reason": "The reference contains a letter 'X' where a part number should be, an unfilled placeholder left in the text."
+ },
+ {
+  "id": "7dda21f2f4e2",
+  "verdict": "no",
+  "reason": "The note is a TAR editorial remark giving an entry date that has passed; notes added by the register are not legal errors."
+ },
+ {
+  "id": "5d08a41e58ac",
+  "verdict": "error",
+  "reason": "Item 3 repeats 'pateiktas dokumentas' and the words 'kuris nebuvo įregistruotas arba yra išregistruotas' twice, so the sentence is garbled with no clear predicate."
+ },
+ {
+  "id": "36c502c73dc5",
+  "verdict": "no",
+  "reason": "The cited points are in article 7(2) of the amending law itself, a transitional provision for firearms held before the act, so it is an amendment note about the amending law's own article."
+ },
+ {
+  "id": "ac31247a6f2d",
+  "verdict": "doubtful",
+  "reason": "The amendment note says art 18 lost force, yet art 18 appears in full in the consolidated text and art 20(2)(4) relies on it, so the sources conflict and a reinstatement not shown here could explain it."
+ },
+ {
+  "id": "a682e54e251e",
+  "verdict": "no",
+  "reason": "The 31 October 1998 deadline has long passed; it is an expired duty, not an error in the text."
+ },
+ {
+  "id": "5b5a300dbbcf",
+  "verdict": "error",
+  "reason": "Two articles are both numbered 25^1 in the article list, one repealed and one in force, so the numbering clashes."
+ },
+ {
+  "id": "2b1dd69a6b4c",
+  "verdict": "likely",
+  "reason": "Art 16(1) names the contracting body 'savivaldybės institucija ar tarnyba', while art 15(3) and 8(1) say 'savivaldybės administracija' for the same contracts, so the term shifts."
+ },
+ {
+  "id": "1456eccdc20f",
+  "verdict": "likely",
+  "reason": "Art 2(1) defines birth as expulsion of a living fetus, but art 4(1) makes the criterion the appearance of a viable fetus, so the two tests for the same moment differ."
+ }
+]

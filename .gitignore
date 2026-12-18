@@ -1,0 +1,14 @@
+# downloaded official pages: large, re-downloadable; their SHA-256 and fetch time stay in the .json sidecars
+data/raw/*.html
+data/editions/**/*.html
+data/pilot/**/*.html
+__pycache__/
+.pytest_cache/
+*.pyc
+data/secondary/*.html
+data/acts/*.html
+.claude/launch.json
+# compressed pages and the local pointer to the folder that holds them (see ltlaw/store.py)
+*.html.gz
+*.gz.part
+data/pages.path

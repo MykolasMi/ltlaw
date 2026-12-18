@@ -1,0 +1,4452 @@
+{
+"batch-01": {
+"doc": "TAR.D0CD0966D67F",
+"law": "Lietuvos Respublikos vietos savivaldos įstatymas",
+"rank": 1,
+"part": 1,
+"parts": 5,
+"first": "1",
+"last": "14",
+"letters": 41140
+},
+"batch-02": {
+"doc": "TAR.D0CD0966D67F",
+"law": "Lietuvos Respublikos vietos savivaldos įstatymas",
+"rank": 1,
+"part": 2,
+"parts": 5,
+"first": "15",
+"last": "22",
+"letters": 46249
+},
+"batch-03": {
+"doc": "TAR.D0CD0966D67F",
+"law": "Lietuvos Respublikos vietos savivaldos įstatymas",
+"rank": 1,
+"part": 3,
+"parts": 5,
+"first": "23",
+"last": "37",
+"letters": 45169
+},
+"batch-04": {
+"doc": "TAR.D0CD0966D67F",
+"law": "Lietuvos Respublikos vietos savivaldos įstatymas",
+"rank": 1,
+"part": 4,
+"parts": 5,
+"first": "38",
+"last": "66",
+"letters": 41812
+},
+"batch-05": {
+"doc": "TAR.D0CD0966D67F",
+"law": "Lietuvos Respublikos vietos savivaldos įstatymas",
+"rank": 1,
+"part": 5,
+"parts": 5,
+"first": "67",
+"last": "75",
+"letters": 39065
+},
+"batch-06": {
+"doc": "TAR.D5496D69DF98",
+"law": "Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymas",
+"rank": 2,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "18",
+"letters": 42274
+},
+"batch-07": {
+"doc": "TAR.D5496D69DF98",
+"law": "Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymas",
+"rank": 2,
+"part": 2,
+"parts": 3,
+"first": "19",
+"last": "25",
+"letters": 47523
+},
+"batch-08": {
+"doc": "TAR.D5496D69DF98",
+"law": "Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymas",
+"rank": 2,
+"part": 3,
+"parts": 3,
+"first": "26",
+"last": "27",
+"letters": 15563
+},
+"batch-09": {
+"doc": "TAR.3A756D83A99B",
+"law": "Lietuvos Respublikos biudžetinių įstaigų įstatymas",
+"rank": 3,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "27",
+"letters": 49728
+},
+"batch-10": {
+"doc": "TAR.712BBBFA3D41",
+"law": "Lietuvos Respublikos biudžeto sandaros įstatymas",
+"rank": 4,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "24",
+"letters": 47943
+},
+"batch-11": {
+"doc": "TAR.712BBBFA3D41",
+"law": "Lietuvos Respublikos biudžeto sandaros įstatymas",
+"rank": 4,
+"part": 2,
+"parts": 2,
+"first": "25",
+"last": "32",
+"letters": 24309
+},
+"batch-12": {
+"doc": "TAR.D3ED3792F52B",
+"law": "Lietuvos Respublikos valstybės tarnybos įstatymas",
+"rank": 5,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "17",
+"letters": 46141
+},
+"batch-13": {
+"doc": "TAR.D3ED3792F52B",
+"law": "Lietuvos Respublikos valstybės tarnybos įstatymas",
+"rank": 5,
+"part": 2,
+"parts": 4,
+"first": "18",
+"last": "31",
+"letters": 45694
+},
+"batch-14": {
+"doc": "TAR.D3ED3792F52B",
+"law": "Lietuvos Respublikos valstybės tarnybos įstatymas",
+"rank": 5,
+"part": 3,
+"parts": 4,
+"first": "32",
+"last": "40",
+"letters": 30110
+},
+"batch-15": {
+"doc": "TAR.D3ED3792F52B",
+"law": "Lietuvos Respublikos valstybės tarnybos įstatymas",
+"rank": 5,
+"part": 4,
+"parts": 4,
+"first": "41",
+"last": "41",
+"letters": 28204
+},
+"batch-16": {
+"doc": "TAR.91609F53E29E",
+"law": "Lietuvos Respublikos socialinių paslaugų įstatymas",
+"rank": 6,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "20",
+"letters": 41321
+},
+"batch-17": {
+"doc": "TAR.91609F53E29E",
+"law": "Lietuvos Respublikos socialinių paslaugų įstatymas",
+"rank": 6,
+"part": 2,
+"parts": 3,
+"first": "21",
+"last": "30",
+"letters": 42445
+},
+"batch-18": {
+"doc": "TAR.91609F53E29E",
+"law": "Lietuvos Respublikos socialinių paslaugų įstatymas",
+"rank": 6,
+"part": 3,
+"parts": 3,
+"first": "31",
+"last": "43",
+"letters": 49105
+},
+"batch-19": {
+"doc": "TAR.C595FF45F869",
+"law": "Lietuvos Respublikos mokslo ir studijų įstatymas",
+"rank": 7,
+"part": 1,
+"parts": 6,
+"first": "1",
+"last": "24^1",
+"letters": 47405
+},
+"batch-20": {
+"doc": "TAR.C595FF45F869",
+"law": "Lietuvos Respublikos mokslo ir studijų įstatymas",
+"rank": 7,
+"part": 2,
+"parts": 6,
+"first": "24^2",
+"last": "47",
+"letters": 45230
+},
+"batch-21": {
+"doc": "TAR.C595FF45F869",
+"law": "Lietuvos Respublikos mokslo ir studijų įstatymas",
+"rank": 7,
+"part": 3,
+"parts": 6,
+"first": "48",
+"last": "68",
+"letters": 46922
+},
+"batch-22": {
+"doc": "TAR.C595FF45F869",
+"law": "Lietuvos Respublikos mokslo ir studijų įstatymas",
+"rank": 7,
+"part": 4,
+"parts": 6,
+"first": "69",
+"last": "76^2",
+"letters": 41790
+},
+"batch-23": {
+"doc": "TAR.C595FF45F869",
+"law": "Lietuvos Respublikos mokslo ir studijų įstatymas",
+"rank": 7,
+"part": 5,
+"parts": 6,
+"first": "77",
+"last": "86",
+"letters": 45428
+},
+"batch-24": {
+"doc": "TAR.C595FF45F869",
+"law": "Lietuvos Respublikos mokslo ir studijų įstatymas",
+"rank": 7,
+"part": 6,
+"parts": 6,
+"first": "87",
+"last": "90",
+"letters": 10684
+},
+"batch-25": {
+"doc": "f6d686707e7011e6b969d7ae07280e89",
+"law": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+"rank": 8,
+"part": 1,
+"parts": 9,
+"first": "1",
+"last": "32",
+"letters": 46608
+},
+"batch-26": {
+"doc": "f6d686707e7011e6b969d7ae07280e89",
+"law": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+"rank": 8,
+"part": 2,
+"parts": 9,
+"first": "33",
+"last": "56",
+"letters": 47859
+},
+"batch-27": {
+"doc": "f6d686707e7011e6b969d7ae07280e89",
+"law": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+"rank": 8,
+"part": 3,
+"parts": 9,
+"first": "57",
+"last": "80",
+"letters": 47886
+},
+"batch-28": {
+"doc": "f6d686707e7011e6b969d7ae07280e89",
+"law": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+"rank": 8,
+"part": 4,
+"parts": 9,
+"first": "81",
+"last": "117",
+"letters": 46538
+},
+"batch-29": {
+"doc": "f6d686707e7011e6b969d7ae07280e89",
+"law": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+"rank": 8,
+"part": 5,
+"parts": 9,
+"first": "118",
+"last": "149",
+"letters": 47634
+},
+"batch-30": {
+"doc": "f6d686707e7011e6b969d7ae07280e89",
+"law": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+"rank": 8,
+"part": 6,
+"parts": 9,
+"first": "150",
+"last": "181",
+"letters": 46264
+},
+"batch-31": {
+"doc": "f6d686707e7011e6b969d7ae07280e89",
+"law": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+"rank": 8,
+"part": 7,
+"parts": 9,
+"first": "182",
+"last": "210",
+"letters": 46679
+},
+"batch-32": {
+"doc": "f6d686707e7011e6b969d7ae07280e89",
+"law": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+"rank": 8,
+"part": 8,
+"parts": 9,
+"first": "211",
+"last": "245",
+"letters": 47740
+},
+"batch-33": {
+"doc": "f6d686707e7011e6b969d7ae07280e89",
+"law": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+"rank": 8,
+"part": 9,
+"parts": 9,
+"first": "246",
+"last": "260",
+"letters": 18598
+},
+"batch-34": {
+"doc": "TAR.9BC8AEE9D9F8",
+"law": "Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymas",
+"rank": 9,
+"part": 1,
+"parts": 6,
+"first": "1",
+"last": "13",
+"letters": 45975
+},
+"batch-35": {
+"doc": "TAR.9BC8AEE9D9F8",
+"law": "Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymas",
+"rank": 9,
+"part": 2,
+"parts": 6,
+"first": "14",
+"last": "27",
+"letters": 45152
+},
+"batch-36": {
+"doc": "TAR.9BC8AEE9D9F8",
+"law": "Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymas",
+"rank": 9,
+"part": 3,
+"parts": 6,
+"first": "28",
+"last": "32",
+"letters": 44250
+},
+"batch-37": {
+"doc": "TAR.9BC8AEE9D9F8",
+"law": "Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymas",
+"rank": 9,
+"part": 4,
+"parts": 6,
+"first": "33",
+"last": "34",
+"letters": 25037
+},
+"batch-38": {
+"doc": "TAR.9BC8AEE9D9F8",
+"law": "Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymas",
+"rank": 9,
+"part": 5,
+"parts": 6,
+"first": "35",
+"last": "44",
+"letters": 46553
+},
+"batch-39": {
+"doc": "TAR.9BC8AEE9D9F8",
+"law": "Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymas",
+"rank": 9,
+"part": 6,
+"parts": 6,
+"first": "45",
+"last": "48",
+"letters": 17935
+},
+"batch-40": {
+"doc": "TAR.C54AFFAA7622",
+"law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+"rank": 10,
+"part": 1,
+"parts": 9,
+"first": "1",
+"last": "10",
+"letters": 47545
+},
+"batch-41": {
+"doc": "TAR.C54AFFAA7622",
+"law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+"rank": 10,
+"part": 2,
+"parts": 9,
+"first": "11",
+"last": "27",
+"letters": 46832
+},
+"batch-42": {
+"doc": "TAR.C54AFFAA7622",
+"law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+"rank": 10,
+"part": 3,
+"parts": 9,
+"first": "28",
+"last": "42",
+"letters": 47849
+},
+"batch-43": {
+"doc": "TAR.C54AFFAA7622",
+"law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+"rank": 10,
+"part": 4,
+"parts": 9,
+"first": "43",
+"last": "50",
+"letters": 46748
+},
+"batch-44": {
+"doc": "TAR.C54AFFAA7622",
+"law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+"rank": 10,
+"part": 5,
+"parts": 9,
+"first": "51",
+"last": "65",
+"letters": 47387
+},
+"batch-45": {
+"doc": "TAR.C54AFFAA7622",
+"law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+"rank": 10,
+"part": 6,
+"parts": 9,
+"first": "66",
+"last": "79",
+"letters": 44209
+},
+"batch-46": {
+"doc": "TAR.C54AFFAA7622",
+"law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+"rank": 10,
+"part": 7,
+"parts": 9,
+"first": "80",
+"last": "91",
+"letters": 47444
+},
+"batch-47": {
+"doc": "TAR.C54AFFAA7622",
+"law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+"rank": 10,
+"part": 8,
+"parts": 9,
+"first": "92",
+"last": "107",
+"letters": 42050
+},
+"batch-48": {
+"doc": "TAR.C54AFFAA7622",
+"law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+"rank": 10,
+"part": 9,
+"parts": 9,
+"first": "108",
+"last": "108",
+"letters": 40984
+},
+"batch-49": {
+"doc": "TAR.1E52802BE548",
+"law": "Lietuvos Respublikos viešųjų įstaigų įstatymas",
+"rank": 11,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "19",
+"letters": 41990
+},
+"batch-50": {
+"doc": "TAR.1E52802BE548",
+"law": "Lietuvos Respublikos viešųjų įstaigų įstatymas",
+"rank": 11,
+"part": 2,
+"parts": 2,
+"first": "20",
+"last": "29",
+"letters": 38330
+},
+"batch-51": {
+"doc": "TAR.A845E65C32A2",
+"law": "Lietuvos Respublikos produktų saugos įstatymas",
+"rank": 12,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "24",
+"letters": 42843
+},
+"batch-52": {
+"doc": "TAR.065AB8483E1E",
+"law": "Lietuvos Respublikos visuomenės informavimo įstatymas",
+"rank": 13,
+"part": 1,
+"parts": 7,
+"first": "1",
+"last": "18",
+"letters": 41223
+},
+"batch-53": {
+"doc": "TAR.065AB8483E1E",
+"law": "Lietuvos Respublikos visuomenės informavimo įstatymas",
+"rank": 13,
+"part": 2,
+"parts": 7,
+"first": "19",
+"last": "27",
+"letters": 39405
+},
+"batch-54": {
+"doc": "TAR.065AB8483E1E",
+"law": "Lietuvos Respublikos visuomenės informavimo įstatymas",
+"rank": 13,
+"part": 3,
+"parts": 7,
+"first": "28",
+"last": "33",
+"letters": 47252
+},
+"batch-55": {
+"doc": "TAR.065AB8483E1E",
+"law": "Lietuvos Respublikos visuomenės informavimo įstatymas",
+"rank": 13,
+"part": 4,
+"parts": 7,
+"first": "34",
+"last": "40^3",
+"letters": 42800
+},
+"batch-56": {
+"doc": "TAR.065AB8483E1E",
+"law": "Lietuvos Respublikos visuomenės informavimo įstatymas",
+"rank": 13,
+"part": 5,
+"parts": 7,
+"first": "40^4",
+"last": "47",
+"letters": 40463
+},
+"batch-57": {
+"doc": "TAR.065AB8483E1E",
+"law": "Lietuvos Respublikos visuomenės informavimo įstatymas",
+"rank": 13,
+"part": 6,
+"parts": 7,
+"first": "48",
+"last": "49",
+"letters": 35148
+},
+"batch-58": {
+"doc": "TAR.065AB8483E1E",
+"law": "Lietuvos Respublikos visuomenės informavimo įstatymas",
+"rank": 13,
+"part": 7,
+"parts": 7,
+"first": "50",
+"last": "54",
+"letters": 31148
+},
+"batch-59": {
+"doc": "TAR.F62AD965997D",
+"law": "Lietuvos Respublikos šilumos ūkio įstatymas",
+"rank": 14,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "10^1",
+"letters": 46189
+},
+"batch-60": {
+"doc": "TAR.F62AD965997D",
+"law": "Lietuvos Respublikos šilumos ūkio įstatymas",
+"rank": 14,
+"part": 2,
+"parts": 3,
+"first": "10^2",
+"last": "28",
+"letters": 46982
+},
+"batch-61": {
+"doc": "TAR.F62AD965997D",
+"law": "Lietuvos Respublikos šilumos ūkio įstatymas",
+"rank": 14,
+"part": 3,
+"parts": 3,
+"first": "29",
+"last": "37",
+"letters": 41214
+},
+"batch-62": {
+"doc": "TAR.A7991130B5FA",
+"law": "Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymas",
+"rank": 15,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "25",
+"letters": 34334
+},
+"batch-63": {
+"doc": "TAR.E2CE2C82DA9E",
+"law": "Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymas",
+"rank": 16,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "20",
+"letters": 47179
+},
+"batch-64": {
+"doc": "TAR.E2CE2C82DA9E",
+"law": "Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymas",
+"rank": 16,
+"part": 2,
+"parts": 2,
+"first": "21",
+"last": "22",
+"letters": 7334
+},
+"batch-65": {
+"doc": "TAR.F628061443C6",
+"law": "Lietuvos Respublikos pilietybės įstatymas",
+"rank": 17,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "35",
+"letters": 47948
+},
+"batch-66": {
+"doc": "TAR.F628061443C6",
+"law": "Lietuvos Respublikos pilietybės įstatymas",
+"rank": 17,
+"part": 2,
+"parts": 2,
+"first": "36",
+"last": "46",
+"letters": 27286
+},
+"batch-67": {
+"doc": "TAR.0AE0464E0EDE",
+"law": "Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymas",
+"rank": 18,
+"part": 1,
+"parts": 5,
+"first": "1",
+"last": "12",
+"letters": 47217
+},
+"batch-68": {
+"doc": "TAR.0AE0464E0EDE",
+"law": "Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymas",
+"rank": 18,
+"part": 2,
+"parts": 5,
+"first": "13",
+"last": "19",
+"letters": 42841
+},
+"batch-69": {
+"doc": "TAR.0AE0464E0EDE",
+"law": "Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymas",
+"rank": 18,
+"part": 3,
+"parts": 5,
+"first": "20",
+"last": "31",
+"letters": 46350
+},
+"batch-70": {
+"doc": "TAR.0AE0464E0EDE",
+"law": "Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymas",
+"rank": 18,
+"part": 4,
+"parts": 5,
+"first": "32",
+"last": "36",
+"letters": 44550
+},
+"batch-71": {
+"doc": "TAR.0AE0464E0EDE",
+"law": "Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymas",
+"rank": 18,
+"part": 5,
+"parts": 5,
+"first": "37",
+"last": "41",
+"letters": 25405
+},
+"batch-72": {
+"doc": "TAR.9A3AD08EA5D0",
+"law": "Lietuvos Respublikos švietimo įstatymas",
+"rank": 19,
+"part": 1,
+"parts": 5,
+"first": "1",
+"last": "22",
+"letters": 44239
+},
+"batch-73": {
+"doc": "TAR.9A3AD08EA5D0",
+"law": "Lietuvos Respublikos švietimo įstatymas",
+"rank": 19,
+"part": 2,
+"parts": 5,
+"first": "23",
+"last": "38",
+"letters": 46508
+},
+"batch-74": {
+"doc": "TAR.9A3AD08EA5D0",
+"law": "Lietuvos Respublikos švietimo įstatymas",
+"rank": 19,
+"part": 3,
+"parts": 5,
+"first": "39",
+"last": "50",
+"letters": 47661
+},
+"batch-75": {
+"doc": "TAR.9A3AD08EA5D0",
+"law": "Lietuvos Respublikos švietimo įstatymas",
+"rank": 19,
+"part": 4,
+"parts": 5,
+"first": "51",
+"last": "68",
+"letters": 47666
+},
+"batch-76": {
+"doc": "TAR.9A3AD08EA5D0",
+"law": "Lietuvos Respublikos švietimo įstatymas",
+"rank": 19,
+"part": 5,
+"parts": 5,
+"first": "69",
+"last": "83",
+"letters": 29819
+},
+"batch-77": {
+"doc": "TAR.44235B485568",
+"law": "Lietuvos Respublikos energetikos įstatymas",
+"rank": 20,
+"part": 1,
+"parts": 6,
+"first": "1",
+"last": "7",
+"letters": 27282
+},
+"batch-78": {
+"doc": "TAR.44235B485568",
+"law": "Lietuvos Respublikos energetikos įstatymas",
+"rank": 20,
+"part": 2,
+"parts": 6,
+"first": "8",
+"last": "18",
+"letters": 47107
+},
+"batch-79": {
+"doc": "TAR.44235B485568",
+"law": "Lietuvos Respublikos energetikos įstatymas",
+"rank": 20,
+"part": 3,
+"parts": 6,
+"first": "18^1",
+"last": "21",
+"letters": 38074
+},
+"batch-80": {
+"doc": "TAR.44235B485568",
+"law": "Lietuvos Respublikos energetikos įstatymas",
+"rank": 20,
+"part": 4,
+"parts": 6,
+"first": "22",
+"last": "24^1",
+"letters": 46036
+},
+"batch-81": {
+"doc": "TAR.44235B485568",
+"law": "Lietuvos Respublikos energetikos įstatymas",
+"rank": 20,
+"part": 5,
+"parts": 6,
+"first": "24^2",
+"last": "34",
+"letters": 47199
+},
+"batch-82": {
+"doc": "TAR.44235B485568",
+"law": "Lietuvos Respublikos energetikos įstatymas",
+"rank": 20,
+"part": 6,
+"parts": 6,
+"first": "34^1",
+"last": "37",
+"letters": 31030
+},
+"batch-83": {
+"doc": "TAR.85C510BA700A",
+"law": "Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymas",
+"rank": 21,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "11",
+"letters": 41269
+},
+"batch-84": {
+"doc": "TAR.85C510BA700A",
+"law": "Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymas",
+"rank": 21,
+"part": 2,
+"parts": 3,
+"first": "12",
+"last": "27",
+"letters": 46550
+},
+"batch-85": {
+"doc": "TAR.85C510BA700A",
+"law": "Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymas",
+"rank": 21,
+"part": 3,
+"parts": 3,
+"first": "28",
+"last": "47",
+"letters": 35637
+},
+"batch-86": {
+"doc": "TAR.82D8168D3049",
+"law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+"rank": 22,
+"part": 1,
+"parts": 10,
+"first": "1",
+"last": "5",
+"letters": 41193
+},
+"batch-87": {
+"doc": "TAR.82D8168D3049",
+"law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+"rank": 22,
+"part": 2,
+"parts": 10,
+"first": "6",
+"last": "15",
+"letters": 41145
+},
+"batch-88": {
+"doc": "TAR.82D8168D3049",
+"law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+"rank": 22,
+"part": 3,
+"parts": 10,
+"first": "16",
+"last": "23",
+"letters": 43118
+},
+"batch-89": {
+"doc": "TAR.82D8168D3049",
+"law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+"rank": 22,
+"part": 4,
+"parts": 10,
+"first": "24",
+"last": "33",
+"letters": 40131
+},
+"batch-90": {
+"doc": "TAR.82D8168D3049",
+"law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+"rank": 22,
+"part": 5,
+"parts": 10,
+"first": "34",
+"last": "39",
+"letters": 38252
+},
+"batch-91": {
+"doc": "TAR.82D8168D3049",
+"law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+"rank": 22,
+"part": 6,
+"parts": 10,
+"first": "40",
+"last": "50",
+"letters": 46568
+},
+"batch-92": {
+"doc": "TAR.82D8168D3049",
+"law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+"rank": 22,
+"part": 7,
+"parts": 10,
+"first": "51",
+"last": "61",
+"letters": 46816
+},
+"batch-93": {
+"doc": "TAR.82D8168D3049",
+"law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+"rank": 22,
+"part": 8,
+"parts": 10,
+"first": "62",
+"last": "78",
+"letters": 46221
+},
+"batch-94": {
+"doc": "TAR.82D8168D3049",
+"law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+"rank": 22,
+"part": 9,
+"parts": 10,
+"first": "79",
+"last": "90",
+"letters": 45291
+},
+"batch-95": {
+"doc": "TAR.82D8168D3049",
+"law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+"rank": 22,
+"part": 10,
+"parts": 10,
+"first": "91",
+"last": "97",
+"letters": 42682
+},
+"batch-96": {
+"doc": "TAR.303FC0152D04",
+"law": "Lietuvos Respublikos reklamos įstatymas",
+"rank": 23,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "24",
+"letters": 45312
+},
+"batch-97": {
+"doc": "TAR.303FC0152D04",
+"law": "Lietuvos Respublikos reklamos įstatymas",
+"rank": 23,
+"part": 2,
+"parts": 2,
+"first": "25",
+"last": "28",
+"letters": 13983
+},
+"batch-98": {
+"doc": "TAR.0BDFFD850A66",
+"law": "Lietuvos Respublikos viešojo administravimo įstatymas",
+"rank": 24,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "17",
+"letters": 46777
+},
+"batch-99": {
+"doc": "TAR.0BDFFD850A66",
+"law": "Lietuvos Respublikos viešojo administravimo įstatymas",
+"rank": 24,
+"part": 2,
+"parts": 2,
+"first": "18",
+"last": "40",
+"letters": 51100
+},
+"batch-100": {
+"doc": "TAR.3EB34933E485",
+"law": "Lietuvos Respublikos mokesčių administravimo įstatymas",
+"rank": 25,
+"part": 1,
+"parts": 7,
+"first": "1",
+"last": "32",
+"letters": 45907
+},
+"batch-101": {
+"doc": "TAR.3EB34933E485",
+"law": "Lietuvos Respublikos mokesčių administravimo įstatymas",
+"rank": 25,
+"part": 2,
+"parts": 7,
+"first": "33",
+"last": "44",
+"letters": 46584
+},
+"batch-102": {
+"doc": "TAR.3EB34933E485",
+"law": "Lietuvos Respublikos mokesčių administravimo įstatymas",
+"rank": 25,
+"part": 3,
+"parts": 7,
+"first": "45",
+"last": "67",
+"letters": 47980
+},
+"batch-103": {
+"doc": "TAR.3EB34933E485",
+"law": "Lietuvos Respublikos mokesčių administravimo įstatymas",
+"rank": 25,
+"part": 4,
+"parts": 7,
+"first": "68",
+"last": "103",
+"letters": 47990
+},
+"batch-104": {
+"doc": "TAR.3EB34933E485",
+"law": "Lietuvos Respublikos mokesčių administravimo įstatymas",
+"rank": 25,
+"part": 5,
+"parts": 7,
+"first": "104",
+"last": "131",
+"letters": 47401
+},
+"batch-105": {
+"doc": "TAR.3EB34933E485",
+"law": "Lietuvos Respublikos mokesčių administravimo įstatymas",
+"rank": 25,
+"part": 6,
+"parts": 7,
+"first": "132",
+"last": "163",
+"letters": 47482
+},
+"batch-106": {
+"doc": "TAR.3EB34933E485",
+"law": "Lietuvos Respublikos mokesčių administravimo įstatymas",
+"rank": 25,
+"part": 7,
+"parts": 7,
+"first": "164",
+"last": "170",
+"letters": 18881
+},
+"batch-107": {
+"doc": "TAR.B8B6AFC2BFF1",
+"law": "Lietuvos Respublikos konkurencijos įstatymas",
+"rank": 26,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "17",
+"letters": 44786
+},
+"batch-108": {
+"doc": "TAR.B8B6AFC2BFF1",
+"law": "Lietuvos Respublikos konkurencijos įstatymas",
+"rank": 26,
+"part": 2,
+"parts": 4,
+"first": "18",
+"last": "33",
+"letters": 47630
+},
+"batch-109": {
+"doc": "TAR.B8B6AFC2BFF1",
+"law": "Lietuvos Respublikos konkurencijos įstatymas",
+"rank": 26,
+"part": 3,
+"parts": 4,
+"first": "34",
+"last": "44",
+"letters": 45816
+},
+"batch-110": {
+"doc": "TAR.B8B6AFC2BFF1",
+"law": "Lietuvos Respublikos konkurencijos įstatymas",
+"rank": 26,
+"part": 4,
+"parts": 4,
+"first": "45",
+"last": "59",
+"letters": 44413
+},
+"batch-111": {
+"doc": "TAR.4DBDE27621A2",
+"law": "Lietuvos Respublikos korupcijos prevencijos įstatymas",
+"rank": 27,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "16",
+"letters": 41704
+},
+"batch-112": {
+"doc": "TAR.4DBDE27621A2",
+"law": "Lietuvos Respublikos korupcijos prevencijos įstatymas",
+"rank": 27,
+"part": 2,
+"parts": 2,
+"first": "17",
+"last": "27",
+"letters": 36383
+},
+"batch-113": {
+"doc": "TAR.26B563184529",
+"law": "Lietuvos Respublikos teritorijų planavimo įstatymas",
+"rank": 28,
+"part": 1,
+"parts": 5,
+"first": "1",
+"last": "14",
+"letters": 45227
+},
+"batch-114": {
+"doc": "TAR.26B563184529",
+"law": "Lietuvos Respublikos teritorijų planavimo įstatymas",
+"rank": 28,
+"part": 2,
+"parts": 5,
+"first": "15",
+"last": "24",
+"letters": 42456
+},
+"batch-115": {
+"doc": "TAR.26B563184529",
+"law": "Lietuvos Respublikos teritorijų planavimo įstatymas",
+"rank": 28,
+"part": 3,
+"parts": 5,
+"first": "25",
+"last": "29",
+"letters": 39980
+},
+"batch-116": {
+"doc": "TAR.26B563184529",
+"law": "Lietuvos Respublikos teritorijų planavimo įstatymas",
+"rank": 28,
+"part": 4,
+"parts": 5,
+"first": "30",
+"last": "43",
+"letters": 47931
+},
+"batch-117": {
+"doc": "TAR.26B563184529",
+"law": "Lietuvos Respublikos teritorijų planavimo įstatymas",
+"rank": 28,
+"part": 5,
+"parts": 5,
+"first": "44",
+"last": "50",
+"letters": 20651
+},
+"batch-118": {
+"doc": "TAR.EE245B47423C",
+"law": "Lietuvos Respublikos žmonių užkrečiamųjų ligų profilaktikos ir kontrolės įstatymas",
+"rank": 29,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "20",
+"letters": 47357
+},
+"batch-119": {
+"doc": "TAR.EE245B47423C",
+"law": "Lietuvos Respublikos žmonių užkrečiamųjų ligų profilaktikos ir kontrolės įstatymas",
+"rank": 29,
+"part": 2,
+"parts": 2,
+"first": "21",
+"last": "44",
+"letters": 36622
+},
+"batch-120": {
+"doc": "TAR.D22016A0EC70",
+"law": "Lietuvos Respublikos žuvininkystės įstatymas",
+"rank": 30,
+"part": 1,
+"parts": 5,
+"first": "1",
+"last": "13",
+"letters": 39222
+},
+"batch-121": {
+"doc": "TAR.D22016A0EC70",
+"law": "Lietuvos Respublikos žuvininkystės įstatymas",
+"rank": 30,
+"part": 2,
+"parts": 5,
+"first": "14",
+"last": "21",
+"letters": 31782
+},
+"batch-122": {
+"doc": "TAR.D22016A0EC70",
+"law": "Lietuvos Respublikos žuvininkystės įstatymas",
+"rank": 30,
+"part": 3,
+"parts": 5,
+"first": "22",
+"last": "22",
+"letters": 38013
+},
+"batch-123": {
+"doc": "TAR.D22016A0EC70",
+"law": "Lietuvos Respublikos žuvininkystės įstatymas",
+"rank": 30,
+"part": 4,
+"parts": 5,
+"first": "33",
+"last": "54",
+"letters": 47699
+},
+"batch-124": {
+"doc": "TAR.D22016A0EC70",
+"law": "Lietuvos Respublikos žuvininkystės įstatymas",
+"rank": 30,
+"part": 5,
+"parts": 5,
+"first": "55",
+"last": "79",
+"letters": 42338
+},
+"batch-125": {
+"doc": "TAR.8447F63760E9",
+"law": "Lietuvos Respublikos draudimo įstatymas",
+"rank": 31,
+"part": 1,
+"parts": 11,
+"first": "1",
+"last": "8",
+"letters": 46693
+},
+"batch-126": {
+"doc": "TAR.8447F63760E9",
+"law": "Lietuvos Respublikos draudimo įstatymas",
+"rank": 31,
+"part": 2,
+"parts": 11,
+"first": "9",
+"last": "24",
+"letters": 46533
+},
+"batch-127": {
+"doc": "TAR.8447F63760E9",
+"law": "Lietuvos Respublikos draudimo įstatymas",
+"rank": 31,
+"part": 3,
+"parts": 11,
+"first": "25",
+"last": "48",
+"letters": 47400
+},
+"batch-128": {
+"doc": "TAR.8447F63760E9",
+"law": "Lietuvos Respublikos draudimo įstatymas",
+"rank": 31,
+"part": 4,
+"parts": 11,
+"first": "49",
+"last": "68",
+"letters": 45067
+},
+"batch-129": {
+"doc": "TAR.8447F63760E9",
+"law": "Lietuvos Respublikos draudimo įstatymas",
+"rank": 31,
+"part": 5,
+"parts": 11,
+"first": "69",
+"last": "90^3",
+"letters": 46849
+},
+"batch-130": {
+"doc": "TAR.8447F63760E9",
+"law": "Lietuvos Respublikos draudimo įstatymas",
+"rank": 31,
+"part": 6,
+"parts": 11,
+"first": "90^4",
+"last": "132",
+"letters": 47915
+},
+"batch-131": {
+"doc": "TAR.8447F63760E9",
+"law": "Lietuvos Respublikos draudimo įstatymas",
+"rank": 31,
+"part": 7,
+"parts": 11,
+"first": "133",
+"last": "157",
+"letters": 47181
+},
+"batch-132": {
+"doc": "TAR.8447F63760E9",
+"law": "Lietuvos Respublikos draudimo įstatymas",
+"rank": 31,
+"part": 8,
+"parts": 11,
+"first": "158",
+"last": "181",
+"letters": 46372
+},
+"batch-133": {
+"doc": "TAR.8447F63760E9",
+"law": "Lietuvos Respublikos draudimo įstatymas",
+"rank": 31,
+"part": 9,
+"parts": 11,
+"first": "182",
+"last": "205",
+"letters": 47849
+},
+"batch-134": {
+"doc": "TAR.8447F63760E9",
+"law": "Lietuvos Respublikos draudimo įstatymas",
+"rank": 31,
+"part": 10,
+"parts": 11,
+"first": "206",
+"last": "222",
+"letters": 43128
+},
+"batch-135": {
+"doc": "TAR.8447F63760E9",
+"law": "Lietuvos Respublikos draudimo įstatymas",
+"rank": 31,
+"part": 11,
+"parts": 11,
+"first": "223",
+"last": "223",
+"letters": 10607
+},
+"batch-136": {
+"doc": "TAR.791BF9249C9C",
+"law": "Lietuvos Respublikos sporto įstatymas",
+"rank": 32,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "15",
+"letters": 47290
+},
+"batch-137": {
+"doc": "TAR.791BF9249C9C",
+"law": "Lietuvos Respublikos sporto įstatymas",
+"rank": 32,
+"part": 2,
+"parts": 3,
+"first": "16",
+"last": "25",
+"letters": 47838
+},
+"batch-138": {
+"doc": "TAR.791BF9249C9C",
+"law": "Lietuvos Respublikos sporto įstatymas",
+"rank": 32,
+"part": 3,
+"parts": 3,
+"first": "26",
+"last": "29",
+"letters": 24482
+},
+"batch-139": {
+"doc": "TAR.ED38F243563C",
+"law": "Lietuvos Respublikos valstybinių pensijų įstatymas",
+"rank": 33,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "21",
+"letters": 44763
+},
+"batch-140": {
+"doc": "TAR.ED38F243563C",
+"law": "Lietuvos Respublikos valstybinių pensijų įstatymas",
+"rank": 33,
+"part": 2,
+"parts": 2,
+"first": "22",
+"last": "27",
+"letters": 36938
+},
+"batch-141": {
+"doc": "TAR.1B4D7B687895",
+"law": "Lietuvos Respublikos Lietuvos banko įstatymas",
+"rank": 34,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "34",
+"letters": 47703
+},
+"batch-142": {
+"doc": "TAR.1B4D7B687895",
+"law": "Lietuvos Respublikos Lietuvos banko įstatymas",
+"rank": 34,
+"part": 2,
+"parts": 4,
+"first": "35",
+"last": "43^2",
+"letters": 40787
+},
+"batch-143": {
+"doc": "TAR.1B4D7B687895",
+"law": "Lietuvos Respublikos Lietuvos banko įstatymas",
+"rank": 34,
+"part": 3,
+"parts": 4,
+"first": "43^3",
+"last": "55",
+"letters": 47988
+},
+"batch-144": {
+"doc": "TAR.1B4D7B687895",
+"law": "Lietuvos Respublikos Lietuvos banko įstatymas",
+"rank": 34,
+"part": 4,
+"parts": 4,
+"first": "56",
+"last": "58",
+"letters": 26607
+},
+"batch-145": {
+"doc": "TAR.FF1083B528B7",
+"law": "Lietuvos Respublikos saugomų teritorijų įstatymas",
+"rank": 35,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "13",
+"letters": 44164
+},
+"batch-146": {
+"doc": "TAR.FF1083B528B7",
+"law": "Lietuvos Respublikos saugomų teritorijų įstatymas",
+"rank": 35,
+"part": 2,
+"parts": 4,
+"first": "14",
+"last": "26",
+"letters": 38143
+},
+"batch-147": {
+"doc": "TAR.FF1083B528B7",
+"law": "Lietuvos Respublikos saugomų teritorijų įstatymas",
+"rank": 35,
+"part": 3,
+"parts": 4,
+"first": "27",
+"last": "33",
+"letters": 40896
+},
+"batch-148": {
+"doc": "TAR.FF1083B528B7",
+"law": "Lietuvos Respublikos saugomų teritorijų įstatymas",
+"rank": 35,
+"part": 4,
+"parts": 4,
+"first": "34",
+"last": "35",
+"letters": 12514
+},
+"batch-149": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 1,
+"parts": 27,
+"first": "1",
+"last": "33",
+"letters": 47570
+},
+"batch-150": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 2,
+"parts": 27,
+"first": "34",
+"last": "59",
+"letters": 46539
+},
+"batch-151": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 3,
+"parts": 27,
+"first": "60",
+"last": "91",
+"letters": 47635
+},
+"batch-152": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 4,
+"parts": 27,
+"first": "92",
+"last": "136",
+"letters": 47787
+},
+"batch-153": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 5,
+"parts": 27,
+"first": "137",
+"last": "183",
+"letters": 47363
+},
+"batch-154": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 6,
+"parts": 27,
+"first": "184",
+"last": "213",
+"letters": 47103
+},
+"batch-155": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 7,
+"parts": 27,
+"first": "214",
+"last": "242",
+"letters": 47193
+},
+"batch-156": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 8,
+"parts": 27,
+"first": "243",
+"last": "250",
+"letters": 47615
+},
+"batch-157": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 9,
+"parts": 27,
+"first": "251",
+"last": "264",
+"letters": 43633
+},
+"batch-158": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 10,
+"parts": 27,
+"first": "265",
+"last": "284",
+"letters": 46256
+},
+"batch-159": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 11,
+"parts": 27,
+"first": "285",
+"last": "304^2",
+"letters": 46571
+},
+"batch-160": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 12,
+"parts": 27,
+"first": "305",
+"last": "324",
+"letters": 47621
+},
+"batch-161": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 13,
+"parts": 27,
+"first": "325",
+"last": "343",
+"letters": 44429
+},
+"batch-162": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 14,
+"parts": 27,
+"first": "343^1",
+"last": "367",
+"letters": 47477
+},
+"batch-163": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 15,
+"parts": 27,
+"first": "368",
+"last": "405",
+"letters": 45477
+},
+"batch-164": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 16,
+"parts": 27,
+"first": "406",
+"last": "427",
+"letters": 47731
+},
+"batch-165": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 17,
+"parts": 27,
+"first": "428",
+"last": "450",
+"letters": 46646
+},
+"batch-166": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 18,
+"parts": 27,
+"first": "451",
+"last": "476^1",
+"letters": 46761
+},
+"batch-167": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 19,
+"parts": 27,
+"first": "477",
+"last": "517^1",
+"letters": 47753
+},
+"batch-168": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 20,
+"parts": 27,
+"first": "517^2",
+"last": "569",
+"letters": 47342
+},
+"batch-169": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 21,
+"parts": 27,
+"first": "570",
+"last": "588",
+"letters": 30602
+},
+"batch-170": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 22,
+"parts": 27,
+"first": "589",
+"last": "598",
+"letters": 45598
+},
+"batch-171": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 23,
+"parts": 27,
+"first": "599",
+"last": "615",
+"letters": 44796
+},
+"batch-172": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 24,
+"parts": 27,
+"first": "616",
+"last": "643",
+"letters": 47909
+},
+"batch-173": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 25,
+"parts": 27,
+"first": "644",
+"last": "677",
+"letters": 47960
+},
+"batch-174": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 26,
+"parts": 27,
+"first": "678",
+"last": "692",
+"letters": 10630
+},
+"batch-175": {
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"rank": 36,
+"part": 27,
+"parts": 27,
+"first": "693",
+"last": "693",
+"letters": 40465
+},
+"batch-176": {
+"doc": "TAR.F31E79DEC55D",
+"law": "Lietuvos Respublikos statybos įstatymas",
+"rank": 37,
+"part": 1,
+"parts": 9,
+"first": "1",
+"last": "7",
+"letters": 46722
+},
+"batch-177": {
+"doc": "TAR.F31E79DEC55D",
+"law": "Lietuvos Respublikos statybos įstatymas",
+"rank": 37,
+"part": 2,
+"parts": 9,
+"first": "8",
+"last": "15",
+"letters": 44229
+},
+"batch-178": {
+"doc": "TAR.F31E79DEC55D",
+"law": "Lietuvos Respublikos statybos įstatymas",
+"rank": 37,
+"part": 3,
+"parts": 9,
+"first": "16",
+"last": "21",
+"letters": 42005
+},
+"batch-179": {
+"doc": "TAR.F31E79DEC55D",
+"law": "Lietuvos Respublikos statybos įstatymas",
+"rank": 37,
+"part": 4,
+"parts": 9,
+"first": "22",
+"last": "26",
+"letters": 38707
+},
+"batch-180": {
+"doc": "TAR.F31E79DEC55D",
+"law": "Lietuvos Respublikos statybos įstatymas",
+"rank": 37,
+"part": 5,
+"parts": 9,
+"first": "27",
+"last": "27",
+"letters": 41384
+},
+"batch-181": {
+"doc": "TAR.F31E79DEC55D",
+"law": "Lietuvos Respublikos statybos įstatymas",
+"rank": 37,
+"part": 6,
+"parts": 9,
+"first": "27^1",
+"last": "33",
+"letters": 47544
+},
+"batch-182": {
+"doc": "TAR.F31E79DEC55D",
+"law": "Lietuvos Respublikos statybos įstatymas",
+"rank": 37,
+"part": 7,
+"parts": 9,
+"first": "34",
+"last": "48",
+"letters": 44420
+},
+"batch-183": {
+"doc": "TAR.F31E79DEC55D",
+"law": "Lietuvos Respublikos statybos įstatymas",
+"rank": 37,
+"part": 8,
+"parts": 9,
+"first": "49",
+"last": "59",
+"letters": 46100
+},
+"batch-184": {
+"doc": "TAR.F31E79DEC55D",
+"law": "Lietuvos Respublikos statybos įstatymas",
+"rank": 37,
+"part": 9,
+"parts": 9,
+"first": "60",
+"last": "68",
+"letters": 24795
+},
+"batch-185": {
+"doc": "TAR.A7D82E8EDC6B",
+"law": "Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymas",
+"rank": 38,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "10",
+"letters": 30472
+},
+"batch-186": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 1,
+"parts": 35,
+"first": "1",
+"last": "1.27",
+"letters": 47782
+},
+"batch-187": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 2,
+"parts": 35,
+"first": "1.28",
+"last": "1.92",
+"letters": 47942
+},
+"batch-188": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 3,
+"parts": 35,
+"first": "1.93",
+"last": "2.11",
+"letters": 47963
+},
+"batch-189": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 4,
+"parts": 35,
+"first": "2.12",
+"last": "2.65",
+"letters": 46335
+},
+"batch-190": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 5,
+"parts": 35,
+"first": "2.66",
+"last": "2.107",
+"letters": 47887
+},
+"batch-191": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 6,
+"parts": 35,
+"first": "2.108",
+"last": "2.157",
+"letters": 46824
+},
+"batch-192": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 7,
+"parts": 35,
+"first": "2.158",
+"last": "3.43",
+"letters": 47964
+},
+"batch-193": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 8,
+"parts": 35,
+"first": "3.44",
+"last": "3.91",
+"letters": 47482
+},
+"batch-194": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 9,
+"parts": 35,
+"first": "3.92",
+"last": "3.164",
+"letters": 47967
+},
+"batch-195": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 10,
+"parts": 35,
+"first": "3.165",
+"last": "3.229",
+"letters": 47641
+},
+"batch-196": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 11,
+"parts": 35,
+"first": "3.230",
+"last": "4.8",
+"letters": 47507
+},
+"batch-197": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 12,
+"parts": 35,
+"first": "4.9",
+"last": "4.83",
+"letters": 45876
+},
+"batch-198": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 13,
+"parts": 35,
+"first": "4.84",
+"last": "4.145",
+"letters": 47985
+},
+"batch-199": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 14,
+"parts": 35,
+"first": "4.146",
+"last": "4.198",
+"letters": 47378
+},
+"batch-200": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 15,
+"parts": 35,
+"first": "4.199",
+"last": "5.5",
+"letters": 46879
+},
+"batch-201": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 16,
+"parts": 35,
+"first": "5.6",
+"last": "5.69",
+"letters": 47255
+},
+"batch-202": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 17,
+"parts": 35,
+"first": "5.70",
+"last": "6.61",
+"letters": 47822
+},
+"batch-203": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 18,
+"parts": 35,
+"first": "6.62",
+"last": "6.136",
+"letters": 47769
+},
+"batch-204": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 19,
+"parts": 35,
+"first": "6.137",
+"last": "6.221",
+"letters": 47895
+},
+"batch-205": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 20,
+"parts": 35,
+"first": "6.222",
+"last": "6.228^9",
+"letters": 40135
+},
+"batch-206": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 21,
+"parts": 35,
+"first": "6.228^10",
+"last": "6.234",
+"letters": 47828
+},
+"batch-207": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 22,
+"parts": 35,
+"first": "6.235",
+"last": "6.291",
+"letters": 45755
+},
+"batch-208": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 23,
+"parts": 35,
+"first": "6.292",
+"last": "6.335",
+"letters": 47780
+},
+"batch-209": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 24,
+"parts": 35,
+"first": "6.336",
+"last": "6.369",
+"letters": 45872
+},
+"batch-210": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 25,
+"parts": 35,
+"first": "6.370",
+"last": "6.426",
+"letters": 47100
+},
+"batch-211": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 26,
+"parts": 35,
+"first": "6.427",
+"last": "6.498",
+"letters": 47450
+},
+"batch-212": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 27,
+"parts": 35,
+"first": "6.499",
+"last": "6.583",
+"letters": 47890
+},
+"batch-213": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 28,
+"parts": 35,
+"first": "6.584",
+"last": "6.642",
+"letters": 47624
+},
+"batch-214": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 29,
+"parts": 35,
+"first": "6.643",
+"last": "6.706",
+"letters": 47967
+},
+"batch-215": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 30,
+"parts": 35,
+"first": "6.707",
+"last": "6.752",
+"letters": 45418
+},
+"batch-216": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 31,
+"parts": 35,
+"first": "6.752^1",
+"last": "6.806",
+"letters": 47849
+},
+"batch-217": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 32,
+"parts": 35,
+"first": "6.807",
+"last": "6.875",
+"letters": 47960
+},
+"batch-218": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 33,
+"parts": 35,
+"first": "6.876",
+"last": "6.948",
+"letters": 47836
+},
+"batch-219": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 34,
+"parts": 35,
+"first": "6.949",
+"last": "6.1017",
+"letters": 43581
+},
+"batch-220": {
+"doc": "TAR.8A39C83848CB",
+"law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+"rank": 39,
+"part": 35,
+"parts": 35,
+"first": "6.1018",
+"last": "6.1018",
+"letters": 11887
+},
+"batch-221": {
+"doc": "473b1f30bb3311e38766a859941f6073",
+"law": "Lietuvos Respublikos centralizuotai valdomo valstybės turto valdytojo įstatymas",
+"rank": 40,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "7",
+"letters": 16541
+},
+"batch-222": {
+"doc": "TAR.817CC58C1A54",
+"law": "Lietuvos Respublikos nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymas",
+"rank": 41,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "10",
+"letters": 18646
+},
+"batch-223": {
+"doc": "TAR.ED68997709F5",
+"law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+"rank": 42,
+"part": 1,
+"parts": 9,
+"first": "1",
+"last": "8",
+"letters": 46611
+},
+"batch-224": {
+"doc": "TAR.ED68997709F5",
+"law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+"rank": 42,
+"part": 2,
+"parts": 9,
+"first": "9",
+"last": "14^1",
+"letters": 41419
+},
+"batch-225": {
+"doc": "TAR.ED68997709F5",
+"law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+"rank": 42,
+"part": 3,
+"parts": 9,
+"first": "15",
+"last": "39",
+"letters": 44400
+},
+"batch-226": {
+"doc": "TAR.ED68997709F5",
+"law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+"rank": 42,
+"part": 4,
+"parts": 9,
+"first": "40",
+"last": "60",
+"letters": 47691
+},
+"batch-227": {
+"doc": "TAR.ED68997709F5",
+"law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+"rank": 42,
+"part": 5,
+"parts": 9,
+"first": "61",
+"last": "77",
+"letters": 45723
+},
+"batch-228": {
+"doc": "TAR.ED68997709F5",
+"law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+"rank": 42,
+"part": 6,
+"parts": 9,
+"first": "78",
+"last": "89",
+"letters": 45075
+},
+"batch-229": {
+"doc": "TAR.ED68997709F5",
+"law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+"rank": 42,
+"part": 7,
+"parts": 9,
+"first": "89^1",
+"last": "115^5",
+"letters": 47946
+},
+"batch-230": {
+"doc": "TAR.ED68997709F5",
+"law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+"rank": 42,
+"part": 8,
+"parts": 9,
+"first": "115^6",
+"last": "130",
+"letters": 42932
+},
+"batch-231": {
+"doc": "TAR.ED68997709F5",
+"law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+"rank": 42,
+"part": 9,
+"parts": 9,
+"first": "131",
+"last": "131",
+"letters": 22124
+},
+"batch-232": {
+"doc": "TAR.43F9A0BDB7EE",
+"law": "Lietuvos Respublikos kultūros centrų įstatymas",
+"rank": 43,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "12",
+"letters": 20146
+},
+"batch-233": {
+"doc": "TAR.BA283DF0FB41",
+"law": "Lietuvos Respublikos želdynų įstatymas",
+"rank": 44,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "12",
+"letters": 32391
+},
+"batch-234": {
+"doc": "TAR.BA283DF0FB41",
+"law": "Lietuvos Respublikos želdynų įstatymas",
+"rank": 44,
+"part": 2,
+"parts": 3,
+"first": "13",
+"last": "22",
+"letters": 45028
+},
+"batch-235": {
+"doc": "TAR.BA283DF0FB41",
+"law": "Lietuvos Respublikos želdynų įstatymas",
+"rank": 44,
+"part": 3,
+"parts": 3,
+"first": "23",
+"last": "30",
+"letters": 26335
+},
+"batch-236": {
+"doc": "TAR.96A68BFC9E82",
+"law": "Lietuvos Respublikos Vyriausybės įstatymas",
+"rank": 45,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "33",
+"letters": 47517
+},
+"batch-237": {
+"doc": "TAR.96A68BFC9E82",
+"law": "Lietuvos Respublikos Vyriausybės įstatymas",
+"rank": 45,
+"part": 2,
+"parts": 2,
+"first": "34",
+"last": "53",
+"letters": 32641
+},
+"batch-238": {
+"doc": "TAR.C0FF21832A85",
+"law": "Lietuvos Respublikos labdaros ir paramos įstatymas",
+"rank": 46,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "14",
+"letters": 37546
+},
+"batch-239": {
+"doc": "TAR.E2B2957B9182",
+"law": "Lietuvos Respublikos sveikatos sistemos įstatymas",
+"rank": 47,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "25",
+"letters": 47561
+},
+"batch-240": {
+"doc": "TAR.E2B2957B9182",
+"law": "Lietuvos Respublikos sveikatos sistemos įstatymas",
+"rank": 47,
+"part": 2,
+"parts": 4,
+"first": "26",
+"last": "59",
+"letters": 46182
+},
+"batch-241": {
+"doc": "TAR.E2B2957B9182",
+"law": "Lietuvos Respublikos sveikatos sistemos įstatymas",
+"rank": 47,
+"part": 3,
+"parts": 4,
+"first": "59^2",
+"last": "66",
+"letters": 44881
+},
+"batch-242": {
+"doc": "TAR.E2B2957B9182",
+"law": "Lietuvos Respublikos sveikatos sistemos įstatymas",
+"rank": 47,
+"part": 4,
+"parts": 4,
+"first": "67",
+"last": "95",
+"letters": 37756
+},
+"batch-243": {
+"doc": "TAR.3EEE59417F13",
+"law": "Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymas",
+"rank": 48,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "12",
+"letters": 47674
+},
+"batch-244": {
+"doc": "TAR.3EEE59417F13",
+"law": "Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymas",
+"rank": 48,
+"part": 2,
+"parts": 3,
+"first": "13",
+"last": "22",
+"letters": 43423
+},
+"batch-245": {
+"doc": "TAR.3EEE59417F13",
+"law": "Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymas",
+"rank": 48,
+"part": 3,
+"parts": 3,
+"first": "23",
+"last": "31",
+"letters": 31522
+},
+"batch-246": {
+"doc": "TAR.FF33B3BF23DD",
+"law": "Lietuvos Respublikos farmacijos įstatymas",
+"rank": 49,
+"part": 1,
+"parts": 10,
+"first": "1",
+"last": "4",
+"letters": 43884
+},
+"batch-247": {
+"doc": "TAR.FF33B3BF23DD",
+"law": "Lietuvos Respublikos farmacijos įstatymas",
+"rank": 49,
+"part": 2,
+"parts": 10,
+"first": "5",
+"last": "7",
+"letters": 26722
+},
+"batch-248": {
+"doc": "TAR.FF33B3BF23DD",
+"law": "Lietuvos Respublikos farmacijos įstatymas",
+"rank": 49,
+"part": 3,
+"parts": 10,
+"first": "8",
+"last": "10",
+"letters": 41955
+},
+"batch-249": {
+"doc": "TAR.FF33B3BF23DD",
+"law": "Lietuvos Respublikos farmacijos įstatymas",
+"rank": 49,
+"part": 4,
+"parts": 10,
+"first": "11",
+"last": "19",
+"letters": 44587
+},
+"batch-250": {
+"doc": "TAR.FF33B3BF23DD",
+"law": "Lietuvos Respublikos farmacijos įstatymas",
+"rank": 49,
+"part": 5,
+"parts": 10,
+"first": "20",
+"last": "26",
+"letters": 43712
+},
+"batch-251": {
+"doc": "TAR.FF33B3BF23DD",
+"law": "Lietuvos Respublikos farmacijos įstatymas",
+"rank": 49,
+"part": 6,
+"parts": 10,
+"first": "27",
+"last": "38",
+"letters": 46058
+},
+"batch-252": {
+"doc": "TAR.FF33B3BF23DD",
+"law": "Lietuvos Respublikos farmacijos įstatymas",
+"rank": 49,
+"part": 7,
+"parts": 10,
+"first": "39",
+"last": "51",
+"letters": 46681
+},
+"batch-253": {
+"doc": "TAR.FF33B3BF23DD",
+"law": "Lietuvos Respublikos farmacijos įstatymas",
+"rank": 49,
+"part": 8,
+"parts": 10,
+"first": "51^1",
+"last": "56^2",
+"letters": 35147
+},
+"batch-254": {
+"doc": "TAR.FF33B3BF23DD",
+"law": "Lietuvos Respublikos farmacijos įstatymas",
+"rank": 49,
+"part": 9,
+"parts": 10,
+"first": "57",
+"last": "62",
+"letters": 45346
+},
+"batch-255": {
+"doc": "TAR.FF33B3BF23DD",
+"law": "Lietuvos Respublikos farmacijos įstatymas",
+"rank": 49,
+"part": 10,
+"parts": 10,
+"first": "63",
+"last": "78",
+"letters": 35951
+},
+"batch-256": {
+"doc": "TAR.C81BD50A27C6",
+"law": "Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymas",
+"rank": 50,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "15",
+"letters": 40959
+},
+"batch-257": {
+"doc": "TAR.C81BD50A27C6",
+"law": "Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymas",
+"rank": 50,
+"part": 2,
+"parts": 3,
+"first": "15^1",
+"last": "38",
+"letters": 44631
+},
+"batch-258": {
+"doc": "TAR.C81BD50A27C6",
+"law": "Lietuvos Respublikos sveikatos priežiūros įstaigų įstatymas",
+"rank": 50,
+"part": 3,
+"parts": 3,
+"first": "39",
+"last": "61",
+"letters": 42304
+},
+"batch-259": {
+"doc": "TAR.915C6D6EB2A5",
+"law": "Lietuvos Respublikos socialinės paramos mokiniams įstatymas",
+"rank": 51,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "19",
+"letters": 37998
+},
+"batch-260": {
+"doc": "TAR.9E5C5C16B6E6",
+"law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+"rank": 52,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "16^1",
+"letters": 33937
+},
+"batch-261": {
+"doc": "TAR.9E5C5C16B6E6",
+"law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+"rank": 52,
+"part": 2,
+"parts": 4,
+"first": "17",
+"last": "21",
+"letters": 47965
+},
+"batch-262": {
+"doc": "TAR.9E5C5C16B6E6",
+"law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+"rank": 52,
+"part": 3,
+"parts": 4,
+"first": "22",
+"last": "41",
+"letters": 47463
+},
+"batch-263": {
+"doc": "TAR.9E5C5C16B6E6",
+"law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+"rank": 52,
+"part": 4,
+"parts": 4,
+"first": "42",
+"last": "42",
+"letters": 16093
+},
+"batch-264": {
+"doc": "e944ee00600111e4bad5c03f56793630",
+"law": "Lietuvos Respublikos paramos būstui įsigyti ar išsinuomoti įstatymas",
+"rank": 53,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "15",
+"letters": 43007
+},
+"batch-265": {
+"doc": "e944ee00600111e4bad5c03f56793630",
+"law": "Lietuvos Respublikos paramos būstui įsigyti ar išsinuomoti įstatymas",
+"rank": 53,
+"part": 2,
+"parts": 2,
+"first": "16",
+"last": "31",
+"letters": 50685
+},
+"batch-266": {
+"doc": "TAR.94F6B680E8B8",
+"law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+"rank": 54,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "9^2",
+"letters": 45834
+},
+"batch-267": {
+"doc": "TAR.94F6B680E8B8",
+"law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+"rank": 54,
+"part": 2,
+"parts": 4,
+"first": "10",
+"last": "25",
+"letters": 43685
+},
+"batch-268": {
+"doc": "TAR.94F6B680E8B8",
+"law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+"rank": 54,
+"part": 3,
+"parts": 4,
+"first": "26",
+"last": "44",
+"letters": 44720
+},
+"batch-269": {
+"doc": "TAR.94F6B680E8B8",
+"law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+"rank": 54,
+"part": 4,
+"parts": 4,
+"first": "45",
+"last": "45",
+"letters": 16926
+},
+"batch-270": {
+"doc": "TAR.C8205E261830",
+"law": "Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymas",
+"rank": 55,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "29",
+"letters": 40196
+},
+"batch-271": {
+"doc": "TAR.C8205E261830",
+"law": "Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymas",
+"rank": 55,
+"part": 2,
+"parts": 3,
+"first": "30",
+"last": "36^5",
+"letters": 47521
+},
+"batch-272": {
+"doc": "TAR.C8205E261830",
+"law": "Lietuvos Respublikos vaiko teisių apsaugos pagrindų įstatymas",
+"rank": 55,
+"part": 3,
+"parts": 3,
+"first": "36^6",
+"last": "53",
+"letters": 37971
+},
+"batch-273": {
+"doc": "420f4dd0927c11e9ae2e9d61b1f977b3",
+"law": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+"rank": 56,
+"part": 1,
+"parts": 7,
+"first": "1",
+"last": "12",
+"letters": 45710
+},
+"batch-274": {
+"doc": "420f4dd0927c11e9ae2e9d61b1f977b3",
+"law": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+"rank": 56,
+"part": 2,
+"parts": 7,
+"first": "13",
+"last": "42",
+"letters": 45956
+},
+"batch-275": {
+"doc": "420f4dd0927c11e9ae2e9d61b1f977b3",
+"law": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+"rank": 56,
+"part": 3,
+"parts": 7,
+"first": "43",
+"last": "68",
+"letters": 47266
+},
+"batch-276": {
+"doc": "420f4dd0927c11e9ae2e9d61b1f977b3",
+"law": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+"rank": 56,
+"part": 4,
+"parts": 7,
+"first": "69",
+"last": "85",
+"letters": 46272
+},
+"batch-277": {
+"doc": "420f4dd0927c11e9ae2e9d61b1f977b3",
+"law": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+"rank": 56,
+"part": 5,
+"parts": 7,
+"first": "86",
+"last": "105",
+"letters": 47150
+},
+"batch-278": {
+"doc": "420f4dd0927c11e9ae2e9d61b1f977b3",
+"law": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+"rank": 56,
+"part": 6,
+"parts": 7,
+"first": "106",
+"last": "140",
+"letters": 39008
+},
+"batch-279": {
+"doc": "420f4dd0927c11e9ae2e9d61b1f977b3",
+"law": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+"rank": 56,
+"part": 7,
+"parts": 7,
+"first": "141",
+"last": "143",
+"letters": 35024
+},
+"batch-280": {
+"doc": "TAR.2B866DFF7D43",
+"law": "Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas",
+"rank": 57,
+"part": 1,
+"parts": 9,
+"first": "1",
+"last": "39",
+"letters": 47083
+},
+"batch-281": {
+"doc": "TAR.2B866DFF7D43",
+"law": "Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas",
+"rank": 57,
+"part": 2,
+"parts": 9,
+"first": "39^1",
+"last": "71",
+"letters": 47230
+},
+"batch-282": {
+"doc": "TAR.2B866DFF7D43",
+"law": "Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas",
+"rank": 57,
+"part": 3,
+"parts": 9,
+"first": "72",
+"last": "102",
+"letters": 46816
+},
+"batch-283": {
+"doc": "TAR.2B866DFF7D43",
+"law": "Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas",
+"rank": 57,
+"part": 4,
+"parts": 9,
+"first": "103",
+"last": "168",
+"letters": 47473
+},
+"batch-284": {
+"doc": "TAR.2B866DFF7D43",
+"law": "Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas",
+"rank": 57,
+"part": 5,
+"parts": 9,
+"first": "169",
+"last": "212",
+"letters": 46246
+},
+"batch-285": {
+"doc": "TAR.2B866DFF7D43",
+"law": "Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas",
+"rank": 57,
+"part": 6,
+"parts": 9,
+"first": "213",
+"last": "252",
+"letters": 47233
+},
+"batch-286": {
+"doc": "TAR.2B866DFF7D43",
+"law": "Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas",
+"rank": 57,
+"part": 7,
+"parts": 9,
+"first": "252^1",
+"last": "281^1",
+"letters": 47326
+},
+"batch-287": {
+"doc": "TAR.2B866DFF7D43",
+"law": "Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas",
+"rank": 57,
+"part": 8,
+"parts": 9,
+"first": "282^1",
+"last": "329",
+"letters": 30412
+},
+"batch-288": {
+"doc": "TAR.2B866DFF7D43",
+"law": "Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas",
+"rank": 57,
+"part": 9,
+"parts": 9,
+"first": "330",
+"last": "330",
+"letters": 18912
+},
+"batch-289": {
+"doc": "TAR.CC10C5274343",
+"law": "Lietuvos Respublikos žemės įstatymas",
+"rank": 58,
+"part": 1,
+"parts": 8,
+"first": "1",
+"last": "8",
+"letters": 42547
+},
+"batch-290": {
+"doc": "TAR.CC10C5274343",
+"law": "Lietuvos Respublikos žemės įstatymas",
+"rank": 58,
+"part": 2,
+"parts": 8,
+"first": "9",
+"last": "9",
+"letters": 47351
+},
+"batch-291": {
+"doc": "TAR.CC10C5274343",
+"law": "Lietuvos Respublikos žemės įstatymas",
+"rank": 58,
+"part": 3,
+"parts": 8,
+"first": "9",
+"last": "14",
+"letters": 47994
+},
+"batch-292": {
+"doc": "TAR.CC10C5274343",
+"law": "Lietuvos Respublikos žemės įstatymas",
+"rank": 58,
+"part": 4,
+"parts": 8,
+"first": "15",
+"last": "29",
+"letters": 45672
+},
+"batch-293": {
+"doc": "TAR.CC10C5274343",
+"law": "Lietuvos Respublikos žemės įstatymas",
+"rank": 58,
+"part": 5,
+"parts": 8,
+"first": "30",
+"last": "36^2",
+"letters": 44182
+},
+"batch-294": {
+"doc": "TAR.CC10C5274343",
+"law": "Lietuvos Respublikos žemės įstatymas",
+"rank": 58,
+"part": 6,
+"parts": 8,
+"first": "37",
+"last": "45",
+"letters": 41825
+},
+"batch-295": {
+"doc": "TAR.CC10C5274343",
+"law": "Lietuvos Respublikos žemės įstatymas",
+"rank": 58,
+"part": 7,
+"parts": 8,
+"first": "46",
+"last": "48",
+"letters": 45138
+},
+"batch-296": {
+"doc": "TAR.CC10C5274343",
+"law": "Lietuvos Respublikos žemės įstatymas",
+"rank": 58,
+"part": 8,
+"parts": 8,
+"first": "49",
+"last": "66",
+"letters": 42959
+},
+"batch-297": {
+"doc": "TAR.F0E2E67B1F2F",
+"law": "Lietuvos Respublikos turizmo įstatymas",
+"rank": 59,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "18",
+"letters": 47274
+},
+"batch-298": {
+"doc": "TAR.F0E2E67B1F2F",
+"law": "Lietuvos Respublikos turizmo įstatymas",
+"rank": 59,
+"part": 2,
+"parts": 3,
+"first": "19",
+"last": "35",
+"letters": 47476
+},
+"batch-299": {
+"doc": "TAR.F0E2E67B1F2F",
+"law": "Lietuvos Respublikos turizmo įstatymas",
+"rank": 59,
+"part": 3,
+"parts": 3,
+"first": "36",
+"last": "43",
+"letters": 13035
+},
+"batch-300": {
+"doc": "TAR.0C5C33AA865C",
+"law": "Lietuvos Respublikos gamtinių dujų įstatymas",
+"rank": 60,
+"part": 1,
+"parts": 5,
+"first": "1",
+"last": "8",
+"letters": 35545
+},
+"batch-301": {
+"doc": "TAR.0C5C33AA865C",
+"law": "Lietuvos Respublikos gamtinių dujų įstatymas",
+"rank": 60,
+"part": 2,
+"parts": 5,
+"first": "9",
+"last": "20",
+"letters": 45532
+},
+"batch-302": {
+"doc": "TAR.0C5C33AA865C",
+"law": "Lietuvos Respublikos gamtinių dujų įstatymas",
+"rank": 60,
+"part": 3,
+"parts": 5,
+"first": "21",
+"last": "39",
+"letters": 47206
+},
+"batch-303": {
+"doc": "TAR.0C5C33AA865C",
+"law": "Lietuvos Respublikos gamtinių dujų įstatymas",
+"rank": 60,
+"part": 4,
+"parts": 5,
+"first": "39^1",
+"last": "56",
+"letters": 41570
+},
+"batch-304": {
+"doc": "TAR.0C5C33AA865C",
+"law": "Lietuvos Respublikos gamtinių dujų įstatymas",
+"rank": 60,
+"part": 5,
+"parts": 5,
+"first": "57",
+"last": "64",
+"letters": 18039
+},
+"batch-305": {
+"doc": "TAR.522B3E415B52",
+"law": "Lietuvos Respublikos teismų įstatymas",
+"rank": 61,
+"part": 1,
+"parts": 5,
+"first": "1",
+"last": "44^3",
+"letters": 47588
+},
+"batch-306": {
+"doc": "TAR.522B3E415B52",
+"law": "Lietuvos Respublikos teismų įstatymas",
+"rank": 61,
+"part": 2,
+"parts": 5,
+"first": "45",
+"last": "62",
+"letters": 42663
+},
+"batch-307": {
+"doc": "TAR.522B3E415B52",
+"law": "Lietuvos Respublikos teismų įstatymas",
+"rank": 61,
+"part": 3,
+"parts": 5,
+"first": "63",
+"last": "97",
+"letters": 45328
+},
+"batch-308": {
+"doc": "TAR.522B3E415B52",
+"law": "Lietuvos Respublikos teismų įstatymas",
+"rank": 61,
+"part": 4,
+"parts": 5,
+"first": "98",
+"last": "130^1",
+"letters": 42822
+},
+"batch-309": {
+"doc": "TAR.522B3E415B52",
+"law": "Lietuvos Respublikos teismų įstatymas",
+"rank": 61,
+"part": 5,
+"parts": 5,
+"first": "131",
+"last": "131",
+"letters": 20109
+},
+"batch-310": {
+"doc": "TAR.9D2F66B96EBC",
+"law": "Lietuvos Respublikos aviacijos įstatymas",
+"rank": 62,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "18",
+"letters": 44539
+},
+"batch-311": {
+"doc": "TAR.9D2F66B96EBC",
+"law": "Lietuvos Respublikos aviacijos įstatymas",
+"rank": 62,
+"part": 2,
+"parts": 4,
+"first": "18^1",
+"last": "40",
+"letters": 39893
+},
+"batch-312": {
+"doc": "TAR.9D2F66B96EBC",
+"law": "Lietuvos Respublikos aviacijos įstatymas",
+"rank": 62,
+"part": 3,
+"parts": 4,
+"first": "41",
+"last": "48",
+"letters": 37883
+},
+"batch-313": {
+"doc": "TAR.9D2F66B96EBC",
+"law": "Lietuvos Respublikos aviacijos įstatymas",
+"rank": 62,
+"part": 4,
+"parts": 4,
+"first": "49",
+"last": "54",
+"letters": 38581
+},
+"batch-314": {
+"doc": "TAR.29FB2C8807FE",
+"law": "Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymas",
+"rank": 63,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "19",
+"letters": 47434
+},
+"batch-315": {
+"doc": "TAR.29FB2C8807FE",
+"law": "Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymas",
+"rank": 63,
+"part": 2,
+"parts": 2,
+"first": "20",
+"last": "26",
+"letters": 20171
+},
+"batch-316": {
+"doc": "TAR.5368B592234C",
+"law": "Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymas",
+"rank": 64,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "28",
+"letters": 47244
+},
+"batch-317": {
+"doc": "TAR.5368B592234C",
+"law": "Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymas",
+"rank": 64,
+"part": 2,
+"parts": 2,
+"first": "29",
+"last": "35",
+"letters": 12242
+},
+"batch-318": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 1,
+"parts": 14,
+"first": "1",
+"last": "43",
+"letters": 44934
+},
+"batch-319": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 2,
+"parts": 14,
+"first": "44",
+"last": "69",
+"letters": 46329
+},
+"batch-320": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 3,
+"parts": 14,
+"first": "69^1",
+"last": "93",
+"letters": 47052
+},
+"batch-321": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 4,
+"parts": 14,
+"first": "94",
+"last": "131",
+"letters": 47195
+},
+"batch-322": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 5,
+"parts": 14,
+"first": "131^1",
+"last": "156",
+"letters": 46007
+},
+"batch-323": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 6,
+"parts": 14,
+"first": "157",
+"last": "185",
+"letters": 45600
+},
+"batch-324": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 7,
+"parts": 14,
+"first": "186",
+"last": "219",
+"letters": 46636
+},
+"batch-325": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 8,
+"parts": 14,
+"first": "220",
+"last": "261",
+"letters": 47808
+},
+"batch-326": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 9,
+"parts": 14,
+"first": "262",
+"last": "309",
+"letters": 47197
+},
+"batch-327": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 10,
+"parts": 14,
+"first": "310",
+"last": "350",
+"letters": 47890
+},
+"batch-328": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 11,
+"parts": 14,
+"first": "351",
+"last": "371",
+"letters": 47548
+},
+"batch-329": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 12,
+"parts": 14,
+"first": "372",
+"last": "405",
+"letters": 47565
+},
+"batch-330": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 13,
+"parts": 14,
+"first": "406",
+"last": "460",
+"letters": 45062
+},
+"batch-331": {
+"doc": "TAR.EC588C321777",
+"law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+"rank": 65,
+"part": 14,
+"parts": 14,
+"first": "461",
+"last": "461",
+"letters": 19917
+},
+"batch-332": {
+"doc": "TAR.FC7AB69BE291",
+"law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+"rank": 66,
+"part": 1,
+"parts": 9,
+"first": "1",
+"last": "12",
+"letters": 45709
+},
+"batch-333": {
+"doc": "TAR.FC7AB69BE291",
+"law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+"rank": 66,
+"part": 2,
+"parts": 9,
+"first": "13",
+"last": "15^1",
+"letters": 40006
+},
+"batch-334": {
+"doc": "TAR.FC7AB69BE291",
+"law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+"rank": 66,
+"part": 3,
+"parts": 9,
+"first": "16",
+"last": "20",
+"letters": 37600
+},
+"batch-335": {
+"doc": "TAR.FC7AB69BE291",
+"law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+"rank": 66,
+"part": 4,
+"parts": 9,
+"first": "20^1",
+"last": "21",
+"letters": 39200
+},
+"batch-336": {
+"doc": "TAR.FC7AB69BE291",
+"law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+"rank": 66,
+"part": 5,
+"parts": 9,
+"first": "22",
+"last": "22",
+"letters": 47611
+},
+"batch-337": {
+"doc": "TAR.FC7AB69BE291",
+"law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+"rank": 66,
+"part": 6,
+"parts": 9,
+"first": "22",
+"last": "37",
+"letters": 44867
+},
+"batch-338": {
+"doc": "TAR.FC7AB69BE291",
+"law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+"rank": 66,
+"part": 7,
+"parts": 9,
+"first": "38",
+"last": "48^1",
+"letters": 46829
+},
+"batch-339": {
+"doc": "TAR.FC7AB69BE291",
+"law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+"rank": 66,
+"part": 8,
+"parts": 9,
+"first": "48^2",
+"last": "57",
+"letters": 44985
+},
+"batch-340": {
+"doc": "TAR.FC7AB69BE291",
+"law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+"rank": 66,
+"part": 9,
+"parts": 9,
+"first": "58",
+"last": "67",
+"letters": 33373
+},
+"batch-341": {
+"doc": "422c8b5042b811e6a8ae9e1795984391",
+"law": "Lietuvos Respublikos užimtumo įstatymas",
+"rank": 67,
+"part": 1,
+"parts": 5,
+"first": "1",
+"last": "23",
+"letters": 47016
+},
+"batch-342": {
+"doc": "422c8b5042b811e6a8ae9e1795984391",
+"law": "Lietuvos Respublikos užimtumo įstatymas",
+"rank": 67,
+"part": 2,
+"parts": 5,
+"first": "24",
+"last": "36",
+"letters": 39792
+},
+"batch-343": {
+"doc": "422c8b5042b811e6a8ae9e1795984391",
+"law": "Lietuvos Respublikos užimtumo įstatymas",
+"rank": 67,
+"part": 3,
+"parts": 5,
+"first": "37",
+"last": "40",
+"letters": 34691
+},
+"batch-344": {
+"doc": "422c8b5042b811e6a8ae9e1795984391",
+"law": "Lietuvos Respublikos užimtumo įstatymas",
+"rank": 67,
+"part": 4,
+"parts": 5,
+"first": "41",
+"last": "48",
+"letters": 44205
+},
+"batch-345": {
+"doc": "422c8b5042b811e6a8ae9e1795984391",
+"law": "Lietuvos Respublikos užimtumo įstatymas",
+"rank": 67,
+"part": 5,
+"parts": 5,
+"first": "48^1",
+"last": "64",
+"letters": 41390
+},
+"batch-346": {
+"doc": "TAR.2294490FE9DD",
+"law": "Lietuvos Respublikos muitinės įstatymas",
+"rank": 68,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "24",
+"letters": 47088
+},
+"batch-347": {
+"doc": "TAR.2294490FE9DD",
+"law": "Lietuvos Respublikos muitinės įstatymas",
+"rank": 68,
+"part": 2,
+"parts": 2,
+"first": "25",
+"last": "61",
+"letters": 43455
+},
+"batch-348": {
+"doc": "TAR.F4CA26A706AF",
+"law": "Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymas",
+"rank": 69,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "12",
+"letters": 45557
+},
+"batch-349": {
+"doc": "TAR.F4CA26A706AF",
+"law": "Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymas",
+"rank": 69,
+"part": 2,
+"parts": 4,
+"first": "13",
+"last": "21",
+"letters": 47308
+},
+"batch-350": {
+"doc": "TAR.F4CA26A706AF",
+"law": "Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymas",
+"rank": 69,
+"part": 3,
+"parts": 4,
+"first": "21^1",
+"last": "37",
+"letters": 45370
+},
+"batch-351": {
+"doc": "TAR.F4CA26A706AF",
+"law": "Lietuvos Respublikos valstybės ir tarnybos paslapčių įstatymas",
+"rank": 69,
+"part": 4,
+"parts": 4,
+"first": "38",
+"last": "48",
+"letters": 34096
+},
+"batch-352": {
+"doc": "2986b360db3611e7910a89ac20768b0f",
+"law": "Lietuvos Respublikos pranešėjų apsaugos įstatymas",
+"rank": 70,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "17",
+"letters": 32423
+},
+"batch-353": {
+"doc": "TAR.0F9036415DBD",
+"law": "Lietuvos Respublikos valstybinio socialinio draudimo įstatymas",
+"rank": 71,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "10",
+"letters": 41287
+},
+"batch-354": {
+"doc": "TAR.0F9036415DBD",
+"law": "Lietuvos Respublikos valstybinio socialinio draudimo įstatymas",
+"rank": 71,
+"part": 2,
+"parts": 4,
+"first": "11",
+"last": "19",
+"letters": 47719
+},
+"batch-355": {
+"doc": "TAR.0F9036415DBD",
+"law": "Lietuvos Respublikos valstybinio socialinio draudimo įstatymas",
+"rank": 71,
+"part": 3,
+"parts": 4,
+"first": "19^1",
+"last": "39",
+"letters": 46546
+},
+"batch-356": {
+"doc": "TAR.0F9036415DBD",
+"law": "Lietuvos Respublikos valstybinio socialinio draudimo įstatymas",
+"rank": 71,
+"part": 4,
+"parts": 4,
+"first": "40",
+"last": "41",
+"letters": 37522
+},
+"batch-357": {
+"doc": "TAR.B3CC2C0B9BD2",
+"law": "Lietuvos Respublikos vandens įstatymas",
+"rank": 72,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "22",
+"letters": 47788
+},
+"batch-358": {
+"doc": "TAR.B3CC2C0B9BD2",
+"law": "Lietuvos Respublikos vandens įstatymas",
+"rank": 72,
+"part": 2,
+"parts": 2,
+"first": "23",
+"last": "29",
+"letters": 8437
+},
+"batch-359": {
+"doc": "TAR.B77E00EAEBEB",
+"law": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+"rank": 73,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "17",
+"letters": 43856
+},
+"batch-360": {
+"doc": "TAR.B77E00EAEBEB",
+"law": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+"rank": 73,
+"part": 2,
+"parts": 3,
+"first": "18",
+"last": "30",
+"letters": 35468
+},
+"batch-361": {
+"doc": "TAR.B77E00EAEBEB",
+"law": "Lietuvos Respublikos klimato kaitos valdymo įstatymas",
+"rank": 73,
+"part": 3,
+"parts": 3,
+"first": "31",
+"last": "31",
+"letters": 27728
+},
+"batch-362": {
+"doc": "b5c313d0986d11eb9fecb5ecd3bd711c",
+"law": "Lietuvos Respublikos alternatyviųjų degalų įstatymas",
+"rank": 74,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "17",
+"letters": 44211
+},
+"batch-363": {
+"doc": "b5c313d0986d11eb9fecb5ecd3bd711c",
+"law": "Lietuvos Respublikos alternatyviųjų degalų įstatymas",
+"rank": 74,
+"part": 2,
+"parts": 3,
+"first": "18",
+"last": "24",
+"letters": 39984
+},
+"batch-364": {
+"doc": "b5c313d0986d11eb9fecb5ecd3bd711c",
+"law": "Lietuvos Respublikos alternatyviųjų degalų įstatymas",
+"rank": 74,
+"part": 3,
+"parts": 3,
+"first": "25",
+"last": "35",
+"letters": 48037
+},
+"batch-365": {
+"doc": "5468a25089ef11e4a98a9f2247652cf4",
+"law": "Lietuvos Respublikos kibernetinio saugumo įstatymas",
+"rank": 75,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "12",
+"letters": 46184
+},
+"batch-366": {
+"doc": "5468a25089ef11e4a98a9f2247652cf4",
+"law": "Lietuvos Respublikos kibernetinio saugumo įstatymas",
+"rank": 75,
+"part": 2,
+"parts": 4,
+"first": "13",
+"last": "26",
+"letters": 43951
+},
+"batch-367": {
+"doc": "5468a25089ef11e4a98a9f2247652cf4",
+"law": "Lietuvos Respublikos kibernetinio saugumo įstatymas",
+"rank": 75,
+"part": 3,
+"parts": 4,
+"first": "27",
+"last": "35",
+"letters": 43138
+},
+"batch-368": {
+"doc": "5468a25089ef11e4a98a9f2247652cf4",
+"law": "Lietuvos Respublikos kibernetinio saugumo įstatymas",
+"rank": 75,
+"part": 4,
+"parts": 4,
+"first": "37",
+"last": "38",
+"letters": 22489
+},
+"batch-369": {
+"doc": "TAR.3E147F656BC4",
+"law": "Lietuvos Respublikos profesionaliojo scenos meno įstatymas",
+"rank": 76,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "18",
+"letters": 42651
+},
+"batch-370": {
+"doc": "TAR.5C23DECF6210",
+"law": "Lietuvos Respublikos valstybės skolos įstatymas",
+"rank": 77,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "11",
+"letters": 53367
+},
+"batch-371": {
+"doc": "TAR.6A3C7C36CD07",
+"law": "Lietuvos Respublikos fitosanitarijos įstatymas",
+"rank": 78,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "11",
+"letters": 42348
+},
+"batch-372": {
+"doc": "TAR.6A3C7C36CD07",
+"law": "Lietuvos Respublikos fitosanitarijos įstatymas",
+"rank": 78,
+"part": 2,
+"parts": 3,
+"first": "12",
+"last": "15",
+"letters": 43610
+},
+"batch-373": {
+"doc": "TAR.6A3C7C36CD07",
+"law": "Lietuvos Respublikos fitosanitarijos įstatymas",
+"rank": 78,
+"part": 3,
+"parts": 3,
+"first": "16",
+"last": "32",
+"letters": 52633
+},
+"batch-374": {
+"doc": "TAR.863886C4199F",
+"law": "Lietuvos Respublikos muziejų įstatymas",
+"rank": 79,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "19",
+"letters": 30362
+},
+"batch-375": {
+"doc": "TAR.97BDCD719E57",
+"law": "Lietuvos Respublikos veterinarijos įstatymas",
+"rank": 80,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "21",
+"letters": 47813
+},
+"batch-376": {
+"doc": "TAR.9CD153214DD1",
+"law": "Lietuvos Respublikos pašto įstatymas",
+"rank": 81,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "14",
+"letters": 44436
+},
+"batch-377": {
+"doc": "TAR.9CD153214DD1",
+"law": "Lietuvos Respublikos pašto įstatymas",
+"rank": 81,
+"part": 2,
+"parts": 2,
+"first": "15",
+"last": "28",
+"letters": 37699
+},
+"batch-378": {
+"doc": "TAR.B9E1D301256F",
+"law": "Lietuvos Respublikos akcizų įstatymas",
+"rank": 82,
+"part": 1,
+"parts": 5,
+"first": "1",
+"last": "8^1",
+"letters": 46674
+},
+"batch-379": {
+"doc": "TAR.B9E1D301256F",
+"law": "Lietuvos Respublikos akcizų įstatymas",
+"rank": 82,
+"part": 2,
+"parts": 5,
+"first": "9",
+"last": "14",
+"letters": 33670
+},
+"batch-380": {
+"doc": "TAR.B9E1D301256F",
+"law": "Lietuvos Respublikos akcizų įstatymas",
+"rank": 82,
+"part": 3,
+"parts": 5,
+"first": "15",
+"last": "22",
+"letters": 47146
+},
+"batch-381": {
+"doc": "TAR.B9E1D301256F",
+"law": "Lietuvos Respublikos akcizų įstatymas",
+"rank": 82,
+"part": 4,
+"parts": 5,
+"first": "23",
+"last": "63",
+"letters": 46885
+},
+"batch-382": {
+"doc": "TAR.B9E1D301256F",
+"law": "Lietuvos Respublikos akcizų įstatymas",
+"rank": 82,
+"part": 5,
+"parts": 5,
+"first": "64",
+"last": "80",
+"letters": 40998
+},
+"batch-383": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 1,
+"parts": 19,
+"first": "1",
+"last": "35",
+"letters": 46409
+},
+"batch-384": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 2,
+"parts": 19,
+"first": "36",
+"last": "73",
+"letters": 47048
+},
+"batch-385": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 3,
+"parts": 19,
+"first": "74",
+"last": "110",
+"letters": 46871
+},
+"batch-386": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 4,
+"parts": 19,
+"first": "111",
+"last": "146",
+"letters": 46120
+},
+"batch-387": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 5,
+"parts": 19,
+"first": "147",
+"last": "191",
+"letters": 43739
+},
+"batch-388": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 6,
+"parts": 19,
+"first": "192",
+"last": "245",
+"letters": 46092
+},
+"batch-389": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 7,
+"parts": 19,
+"first": "246",
+"last": "292",
+"letters": 47230
+},
+"batch-390": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 8,
+"parts": 19,
+"first": "293",
+"last": "351",
+"letters": 47552
+},
+"batch-391": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 9,
+"parts": 19,
+"first": "352",
+"last": "413",
+"letters": 47937
+},
+"batch-392": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 10,
+"parts": 19,
+"first": "414",
+"last": "441^2",
+"letters": 45120
+},
+"batch-393": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 11,
+"parts": 19,
+"first": "441^3",
+"last": "461",
+"letters": 47935
+},
+"batch-394": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 12,
+"parts": 19,
+"first": "462",
+"last": "498",
+"letters": 47682
+},
+"batch-395": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 13,
+"parts": 19,
+"first": "499",
+"last": "565",
+"letters": 47810
+},
+"batch-396": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 14,
+"parts": 19,
+"first": "566",
+"last": "624",
+"letters": 47707
+},
+"batch-397": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 15,
+"parts": 19,
+"first": "624^1",
+"last": "668",
+"letters": 47822
+},
+"batch-398": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 16,
+"parts": 19,
+"first": "669",
+"last": "716",
+"letters": 47883
+},
+"batch-399": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 17,
+"parts": 19,
+"first": "717",
+"last": "767",
+"letters": 47191
+},
+"batch-400": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 18,
+"parts": 19,
+"first": "768",
+"last": "816",
+"letters": 42910
+},
+"batch-401": {
+"doc": "TAR.2E7C18F61454",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"rank": 83,
+"part": 19,
+"parts": 19,
+"first": "817",
+"last": "817",
+"letters": 9659
+},
+"batch-402": {
+"doc": "TAR.41CD8BF53D8D",
+"law": "Lietuvos Respublikos rinkliavų įstatymas",
+"rank": 84,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "19",
+"letters": 34915
+},
+"batch-403": {
+"doc": "TAR.44FA08A7226F",
+"law": "Lietuvos Respublikos profesinio mokymo įstatymas",
+"rank": 85,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "17",
+"letters": 46107
+},
+"batch-404": {
+"doc": "TAR.44FA08A7226F",
+"law": "Lietuvos Respublikos profesinio mokymo įstatymas",
+"rank": 85,
+"part": 2,
+"parts": 2,
+"first": "18",
+"last": "41",
+"letters": 49909
+},
+"batch-405": {
+"doc": "TAR.8A16A03D98D4",
+"law": "Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymas",
+"rank": 86,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "15",
+"letters": 40575
+},
+"batch-406": {
+"doc": "TAR.8A16A03D98D4",
+"law": "Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymas",
+"rank": 86,
+"part": 2,
+"parts": 2,
+"first": "16",
+"last": "22",
+"letters": 32116
+},
+"batch-407": {
+"doc": "TAR.AB7AFE2F35B2",
+"law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+"rank": 87,
+"part": 1,
+"parts": 11,
+"first": "1",
+"last": "3",
+"letters": 47377
+},
+"batch-408": {
+"doc": "TAR.AB7AFE2F35B2",
+"law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+"rank": 87,
+"part": 2,
+"parts": 11,
+"first": "4",
+"last": "14^2",
+"letters": 42103
+},
+"batch-409": {
+"doc": "TAR.AB7AFE2F35B2",
+"law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+"rank": 87,
+"part": 3,
+"parts": 11,
+"first": "15",
+"last": "20",
+"letters": 42632
+},
+"batch-410": {
+"doc": "TAR.AB7AFE2F35B2",
+"law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+"rank": 87,
+"part": 4,
+"parts": 11,
+"first": "21",
+"last": "28",
+"letters": 30868
+},
+"batch-411": {
+"doc": "TAR.AB7AFE2F35B2",
+"law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+"rank": 87,
+"part": 5,
+"parts": 11,
+"first": "29",
+"last": "36",
+"letters": 45023
+},
+"batch-412": {
+"doc": "TAR.AB7AFE2F35B2",
+"law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+"rank": 87,
+"part": 6,
+"parts": 11,
+"first": "37",
+"last": "48",
+"letters": 45162
+},
+"batch-413": {
+"doc": "TAR.AB7AFE2F35B2",
+"law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+"rank": 87,
+"part": 7,
+"parts": 11,
+"first": "49",
+"last": "65",
+"letters": 46096
+},
+"batch-414": {
+"doc": "TAR.AB7AFE2F35B2",
+"law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+"rank": 87,
+"part": 8,
+"parts": 11,
+"first": "66",
+"last": "87",
+"letters": 40789
+},
+"batch-415": {
+"doc": "TAR.AB7AFE2F35B2",
+"law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+"rank": 87,
+"part": 9,
+"parts": 11,
+"first": "88",
+"last": "99",
+"letters": 47953
+},
+"batch-416": {
+"doc": "TAR.AB7AFE2F35B2",
+"law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+"rank": 87,
+"part": 10,
+"parts": 11,
+"first": "100",
+"last": "110",
+"letters": 43386
+},
+"batch-417": {
+"doc": "TAR.AB7AFE2F35B2",
+"law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+"rank": 87,
+"part": 11,
+"parts": 11,
+"first": "111",
+"last": "114",
+"letters": 27697
+},
+"batch-418": {
+"doc": "TAR.1F58348F79F7",
+"law": "Lietuvos Respublikos pensijų kaupimo įstatymas",
+"rank": 88,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "20",
+"letters": 45104
+},
+"batch-419": {
+"doc": "TAR.1F58348F79F7",
+"law": "Lietuvos Respublikos pensijų kaupimo įstatymas",
+"rank": 88,
+"part": 2,
+"parts": 4,
+"first": "21",
+"last": "32",
+"letters": 46324
+},
+"batch-420": {
+"doc": "TAR.1F58348F79F7",
+"law": "Lietuvos Respublikos pensijų kaupimo įstatymas",
+"rank": 88,
+"part": 3,
+"parts": 4,
+"first": "33",
+"last": "39^1",
+"letters": 45398
+},
+"batch-421": {
+"doc": "TAR.1F58348F79F7",
+"law": "Lietuvos Respublikos pensijų kaupimo įstatymas",
+"rank": 88,
+"part": 4,
+"parts": 4,
+"first": "40",
+"last": "40",
+"letters": 7622
+},
+"batch-422": {
+"doc": "TAR.8EEC6870083A",
+"law": "Lietuvos Respublikos Valstybinės kultūros paveldo komisijos įstatymas",
+"rank": 89,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "11",
+"letters": 14135
+},
+"batch-423": {
+"doc": "TAR.955166852BD7",
+"law": "Lietuvos Respublikos valstybės politikų elgesio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Valstybės politikų elgesio kodeksas",
+"rank": 90,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "10",
+"letters": 17485
+},
+"batch-424": {
+"doc": "TAR.95C79D036AA4",
+"law": "Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymas",
+"rank": 91,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "18",
+"letters": 44960
+},
+"batch-425": {
+"doc": "TAR.95C79D036AA4",
+"law": "Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymas",
+"rank": 91,
+"part": 2,
+"parts": 3,
+"first": "18^1",
+"last": "33",
+"letters": 47328
+},
+"batch-426": {
+"doc": "TAR.95C79D036AA4",
+"law": "Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymas",
+"rank": 91,
+"part": 3,
+"parts": 3,
+"first": "34",
+"last": "50",
+"letters": 38039
+},
+"batch-427": {
+"doc": "13ecbb50c1be11ea9815f635b9c0dcef",
+"law": "Lietuvos Respublikos strateginio valdymo įstatymas",
+"rank": 92,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "26",
+"letters": 46912
+},
+"batch-428": {
+"doc": "TAR.4F95269B43A0",
+"law": "Lietuvos Respublikos pajūrio juostos įstatymas",
+"rank": 93,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "11",
+"letters": 7226
+},
+"batch-429": {
+"doc": "TAR.90D8CF4E3E9F",
+"law": "Lietuvos Respublikos vaiko minimalios ir vidutinės priežiūros įstatymas",
+"rank": 94,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "20",
+"letters": 45221
+},
+"batch-430": {
+"doc": "TAR.90D8CF4E3E9F",
+"law": "Lietuvos Respublikos vaiko minimalios ir vidutinės priežiūros įstatymas",
+"rank": 94,
+"part": 2,
+"parts": 2,
+"first": "21",
+"last": "32",
+"letters": 36835
+},
+"batch-431": {
+"doc": "TAR.C677663D2202",
+"law": "Lietuvos Respublikos gyventojų pajamų mokesčio įstatymas",
+"rank": 95,
+"part": 1,
+"parts": 4,
+"first": "1",
+"last": "12^1",
+"letters": 47531
+},
+"batch-432": {
+"doc": "TAR.C677663D2202",
+"law": "Lietuvos Respublikos gyventojų pajamų mokesčio įstatymas",
+"rank": 95,
+"part": 2,
+"parts": 4,
+"first": "13",
+"last": "17",
+"letters": 41928
+},
+"batch-433": {
+"doc": "TAR.C677663D2202",
+"law": "Lietuvos Respublikos gyventojų pajamų mokesčio įstatymas",
+"rank": 95,
+"part": 3,
+"parts": 4,
+"first": "18",
+"last": "29",
+"letters": 46230
+},
+"batch-434": {
+"doc": "TAR.C677663D2202",
+"law": "Lietuvos Respublikos gyventojų pajamų mokesčio įstatymas",
+"rank": 95,
+"part": 4,
+"parts": 4,
+"first": "30",
+"last": "40",
+"letters": 43514
+},
+"batch-435": {
+"doc": "TAR.DD80CF948782",
+"law": "Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymas",
+"rank": 96,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "40",
+"letters": 47097
+},
+"batch-436": {
+"doc": "TAR.DD80CF948782",
+"law": "Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymas",
+"rank": 96,
+"part": 2,
+"parts": 2,
+"first": "41",
+"last": "47",
+"letters": 22948
+},
+"batch-437": {
+"doc": "TAR.E14E65020CCC",
+"law": "Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymas",
+"rank": 97,
+"part": 1,
+"parts": 2,
+"first": "1",
+"last": "12",
+"letters": 44276
+},
+"batch-438": {
+"doc": "TAR.E14E65020CCC",
+"law": "Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymas",
+"rank": 97,
+"part": 2,
+"parts": 2,
+"first": "13",
+"last": "19",
+"letters": 24268
+},
+"batch-439": {
+"doc": "TAR.E79004684F4D",
+"law": "Lietuvos Respublikos laisvųjų ekonominių zonų pagrindų įstatymas",
+"rank": 98,
+"part": 1,
+"parts": 1,
+"first": "1",
+"last": "30",
+"letters": 36549
+},
+"batch-440": {
+"doc": "TAR.3BAADED2C30B",
+"law": "Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymas",
+"rank": 99,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "11",
+"letters": 43305
+},
+"batch-441": {
+"doc": "TAR.3BAADED2C30B",
+"law": "Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymas",
+"rank": 99,
+"part": 2,
+"parts": 3,
+"first": "12",
+"last": "26",
+"letters": 47991
+},
+"batch-442": {
+"doc": "TAR.3BAADED2C30B",
+"law": "Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymas",
+"rank": 99,
+"part": 3,
+"parts": 3,
+"first": "27",
+"last": "48",
+"letters": 46555
+},
+"batch-443": {
+"doc": "TAR.8FBB384266D1",
+"law": "Lietuvos Respublikos saugios laivybos įstatymas",
+"rank": 100,
+"part": 1,
+"parts": 3,
+"first": "1",
+"last": "15",
+"letters": 41644
+},
+"batch-444": {
+"doc": "TAR.8FBB384266D1",
+"law": "Lietuvos Respublikos saugios laivybos įstatymas",
+"rank": 100,
+"part": 2,
+"parts": 3,
+"first": "16",
+"last": "36",
+"letters": 39730
+},
+"batch-445": {
+"doc": "TAR.8FBB384266D1",
+"law": "Lietuvos Respublikos saugios laivybos įstatymas",
+"rank": 100,
+"part": 3,
+"parts": 3,
+"first": "37",
+"last": "48",
+"letters": 31546
+}
+}

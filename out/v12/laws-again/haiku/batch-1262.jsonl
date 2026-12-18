@@ -1,0 +1,9 @@
+{"law": "L1", "art": "14 str. 1 d.", "kind": "text", "quote": "šifruotomis elegramomis", "against": "", "why": "Misprint: 'elegramomis' should be 'telegramomis' (telegrams).", "sure": "high"}
+{"law": "L2", "art": "2 str. 1 p. 2", "kind": "ref", "quote": "šio įstatymo 1 straipsnio 9 dalyje nurodytą VSK pareigybių", "against": "yra nurodyti Vyriausybės patvirtintame sąraše", "why": "Art. 1 part 9 concerns advocates and has no list; the Government's list of VSK posts is in art. 1 part 12.", "sure": "high"}
+{"law": "L3", "art": "2 str. 1 d.", "kind": "date", "quote": "iki 2004 m. gruodžio 31 d.", "against": "", "why": "Expired 2004 end date in a present-tense provision; transitional, so low.", "sure": "low"}
+{"law": "L3", "art": "6 str. 1 d.", "kind": "date", "quote": "iki 2004 m. rugsėjo 1 d.", "against": "", "why": "Expired 2004 deadline in a future-tense duty; transitional, so low.", "sure": "low"}
+{"law": "L3", "art": "7 str.", "kind": "other", "quote": "Įsigaliojus šiam Įstatymui", "against": "", "why": "Law refers to its entry into force, but the text has no entry-into-force article or date.", "sure": "low"}
+{"law": "L4", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L5", "art": "2 str. 1 d.", "kind": "text", "quote": "augina ir (ar) nuolatinai globoja (rūpina)", "against": "augina ir (ar) nuolat globoja (rūpina)", "why": "Wrong form 'nuolatinai' for 'nuolat'; art. 3 part 1 point 1 uses the correct form.", "sure": "high"}
+{"law": "L5", "art": "8 str. 2 d.", "kind": "date", "quote": "iki 2019 m. birželio 1 d. priima", "against": "", "why": "Expired 2019 deadline for implementing acts in a future-tense provision; transitional, so low.", "sure": "low"}
+{"law": "L6", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

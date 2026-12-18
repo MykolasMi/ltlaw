@@ -1,0 +1,5 @@
+{"law": "L1", "art": "12 str. 3 d.", "kind": "text", "quote": "kol pavirtinama nauja Komisijos personalinė sudėtis", "against": "kol patvirtinama nauja Tarybos personalinė sudėtis", "why": "Misspelled verb 'pavirtinama' (should be 'patvirtinama'); art. 13 part 3 spells the same phrase correctly.", "sure": "medium"}
+{"law": "L2", "art": "4 str. 4 d.", "kind": "text", "quote": "kol pavirtinama nauja Komisijos sudėtis", "against": "", "why": "Misspelled verb 'pavirtinama' (should be 'patvirtinama'); the sentence is otherwise the same as the one in the Komisija clause.", "sure": "medium"}
+{"law": "L2", "art": "8 str. 2 d.", "kind": "date", "quote": "iki 2023 m. balandžio 30 d. priima šio įstatymo įgyvendinamuosius teisės aktus", "against": "", "why": "Transitional deadline of April 2023 is long expired; it may be normal wording for a transitional clause but reads as still to come.", "sure": "low"}
+{"law": "L3", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L4", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

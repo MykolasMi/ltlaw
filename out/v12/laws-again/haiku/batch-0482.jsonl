@@ -1,0 +1,3 @@
+{"law": "L1", "art": "4 priedėlis", "kind": "text", "quote": "SPECIALIOSios TIKSLINĖS DOTACIJOS", "against": "", "why": "Mixed-case typo in the annex title; the word should be in capitals like the rest of the heading.", "sure": "medium"}
+{"law": "L1", "art": "4 priedėlis", "kind": "text", "quote": "1 9816", "against": "", "why": "Kėdainių rajono value is malformed with a stray space and an extra digit; cannot be read as a clear amount.", "sure": "medium"}
+{"law": "L1", "art": "5 priedėlis", "kind": "contradiction", "quote": "1 200", "against": "Palangos miesto 126 126", "why": "Printed želdiniams column total 1 200 does not match its rows, which add to 1 074; the pajamų mažėjimui column is off by 126 too.", "sure": "medium"}

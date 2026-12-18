@@ -1,0 +1,39 @@
+{
+ "test": {
+  "laws": 557,
+  "kind_original": 185,
+  "flat_page": 49,
+  "structure_ok": 528,
+  "no_articles": 28,
+  "articles": 15465,
+  "articles_repealed": 285,
+  "parts": 60303,
+  "points": 37893,
+  "repealed_sections": 12,
+  "bytes": 120668120,
+  "rusis_Įstatymas": 543,
+  "kind_suvestine": 372,
+  "rusis_Kodeksas": 2,
+  "rusis_Konstitucinis įstatymas": 3,
+  "rusis_Statutas": 8,
+  "rusis_Konstitucija": 1
+ },
+ "dev": {
+  "laws": 351,
+  "kind_original": 109,
+  "flat_page": 39,
+  "structure_ok": 331,
+  "no_articles": 19,
+  "articles": 10277,
+  "articles_repealed": 237,
+  "parts": 44037,
+  "points": 29589,
+  "repealed_sections": 17,
+  "bytes": 96804820,
+  "rusis_Įstatymas": 341,
+  "kind_suvestine": 242,
+  "rusis_Konstitucinis įstatymas": 5,
+  "rusis_Statutas": 4,
+  "rusis_Kodeksas": 1
+ }
+}

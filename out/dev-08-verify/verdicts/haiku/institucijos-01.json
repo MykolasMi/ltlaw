@@ -1,0 +1,21 @@
+[
+  {"id": "01487c728421", "fact": "yes", "defect": "no", "why": "Konstitucinio Teismo pirmininko pareigos tebeveikia; sakinys dėl jo paskyrimo balsavimo tvarkos."},
+  {"id": "0e3550d0379e", "fact": "no", "defect": "no", "why": "Citatoje nėra posėdžių sekretoriato; minimas tik Teisės ir teisėtvarkos komitetas."},
+  {"id": "2cb2d0841470", "fact": "yes", "defect": "no", "why": "Tarnyba tebeveikia; tekstas jai priskiria dabartinę produktų registravimo funkciją."},
+  {"id": "388cab808be7", "fact": "yes", "defect": "no", "why": "Statistikos departamentas tebeveikia; tekstas jam priskiria dabartinę informacijos tvarką."},
+  {"id": "5477fc9be940", "fact": "yes", "defect": "yes", "why": "Vertybinių popierių komisija panaikinta (bendra žinia); tekstas jai priskiria veikiančius reikalavimus."},
+  {"id": "68d6cbf89114", "fact": "yes", "defect": "no", "why": "Generalinė prokuratūra tebeveikia; 2003 m. terminas pasibaigęs, institucija nepanaikinta."},
+  {"id": "7160a8332a9c", "fact": "yes", "defect": "unclear", "why": "Nežinau, ar Privalomojo sveikatos draudimo taryba dar veikia; tekstas jai priskiria įgaliojimus."},
+  {"id": "7599c469455c", "fact": "yes", "defect": "no", "why": "Valstybės kontrolierius tebeveikia; sakinys priskiria dabartinę atskirosios nuomonės procedūrą."},
+  {"id": "797d1d9d7308", "fact": "yes", "defect": "unclear", "why": "Nežinau, ar Apeliacinė komisija dabar veikia; tekstas jai priskiria sudarymo tvarką."},
+  {"id": "855f6f8c8345", "fact": "yes", "defect": "no", "why": "Žurnalistų etikos inspektoriaus tarnyba tebeveikia; sakinys priskiria jai dabartinę funkciją."},
+  {"id": "89512dddffc4", "fact": "yes", "defect": "unclear", "why": "Sakinyje nematyti, kam priskirtos funkcijos; komisijos dabartinė padėtis nežinoma."},
+  {"id": "8fb8db3b1c83", "fact": "yes", "defect": "no", "why": "Kariuomenės vadas tebeveikia; tekstas jam priskiria dabartinį nustatymo įgaliojimą."},
+  {"id": "9667f8f2e3c9", "fact": "yes", "defect": "no", "why": "Sakinys – reorganizavimo sąlygų priedas, ne veikianti teisė; teismas reorganizuotas."},
+  {"id": "9ce35190bf87", "fact": "yes", "defect": "unclear", "why": "Ūkio ministerijos pavadinimas keitėsi; nežinau, ar ji dabar veikia tuo pavadinimu."},
+  {"id": "a4390c552527", "fact": "yes", "defect": "no", "why": "Nuostata apie likvidatorių yra likvidavimo nuostata, ne veikianti pareiga; komisija panaikinta."},
+  {"id": "abb3ff74a825", "fact": "yes", "defect": "unclear", "why": "Nežinau, ar Valstybinė veterinarijos tarnyba dar veikia tuo pavadinimu; sakinys nurodo kompetenciją."},
+  {"id": "b8b22f9fe59a", "fact": "yes", "defect": "no", "why": "Ministerija tebeveikia (pervadinta); sakinys – lėšų paskirstymas dabartinei ministerijai."},
+  {"id": "f2716df0bfaf", "fact": "yes", "defect": "no", "why": "Istorinė nuoroda į 1984 m. Prezidiumo įsaką; institucija neveikia, pareiga nepriskiriama."},
+  {"id": "f2dee45ee167", "fact": "unclear", "defect": "unclear", "why": "Citata nupjauta, institucijos pavadinimo nematyti; sakinio įvertinti negalima."}
+]

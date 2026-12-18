@@ -1,0 +1,37 @@
+[
+ {
+  "doc": "8020cab2a58911ef90b5ee8931e5ce5e",
+  "edition": "zhPPleeOzx",
+  "format": "MSO2010_DOCX",
+  "paragraphs": 608,
+  "odt_sha256": "0bbb7356ec9423a096ce121f751bdec890bb2ea36a23e3e5f1676fee1e454b64",
+  "against_odt": {
+   "paragraphs_a": 608,
+   "paragraphs_b": 608,
+   "paragraphs_same": 608,
+   "chars_a": 37009,
+   "chars_b": 37009,
+   "whole_text_same": true,
+   "first_differences": [],
+   "differences": 0
+  },
+  "adopted_text": {
+   "paragraphs": 465,
+   "found_word_for_word_in_the_edition": 444,
+   "chars": 33109,
+   "chars_found": 30071
+  }
+ },
+ {
+  "doc": "TAR.AA897E69B47C",
+  "edition": "TAIS_48091",
+  "format": "MSO2003_DOC",
+  "paragraphs": 26,
+  "adopted_text": {
+   "paragraphs": 15,
+   "found_word_for_word_in_the_edition": 12,
+   "chars": 1586,
+   "chars_found": 1538
+  }
+ }
+]

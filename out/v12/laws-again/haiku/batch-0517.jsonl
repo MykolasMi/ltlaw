@@ -1,0 +1,4 @@
+{"law": "L1", "art": "67 str. 2 d.", "kind": "text", "quote": "Nutartis, reikalingas pasiruošti nagrinėti administracinę bylą teisme", "against": "", "why": "Gender disagreement: nutartis is feminine, so the adjective should be reikalinga.", "sure": "medium"}
+{"law": "L1", "art": "123 str. (straipsnių sąrašas)", "kind": "numbering", "quote": "122^3, 124", "against": "", "why": "Article 123 is missing from the article list between 122^3 and 124, with no note that it was repealed.", "sure": "medium"}
+{"law": "L1", "art": "126^8 str. (straipsnių sąrašas)", "kind": "numbering", "quote": "126^7, 126^9", "against": "", "why": "Sub-article 126^8 is missing from the article list, with no note that it was repealed.", "sure": "low"}
+{"law": "L1", "art": "126^12 str. (straipsnių sąrašas)", "kind": "numbering", "quote": "126^11, 126^13", "against": "", "why": "Sub-article 126^12 is missing from the article list, with no note that it was repealed.", "sure": "low"}

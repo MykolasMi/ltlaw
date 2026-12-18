@@ -1,0 +1,8 @@
+{"law": "L1", "art": "pakeitimo Nr. 36, 1 d.", "kind": "ref", "quote": "išskyrus šio straipsnio 3 ir 4 dalis", "against": "", "why": "Refers to parts 3 and 4 of the article, but only three paragraphs are printed, so a part 4 does not appear to exist.", "sure": "low"}
+{"law": "L2", "art": "3 priedas 2.3; 4 priedas 1.2.3", "kind": "contradiction", "quote": "Administravimo sąnaudos 274", "against": "Administravimo išlaidos −268", "why": "Guarantee fund administrative cost is 274 in the budget annex but 268 in the cash-flow annex; a gap, possibly not explained.", "sure": "low"}
+{"law": "L2", "art": "5 priedas 2.2; 6 priedas 1.2.2", "kind": "contradiction", "quote": "Administravimo sąnaudos 266", "against": "Administravimo išlaidos −260", "why": "Long-term benefits fund administrative cost is 266 in the budget annex but 260 in the cash-flow annex; same unexplained gap.", "sure": "low"}
+{"law": "L3", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L4", "art": "priedėlis, eilutė 8", "kind": "text", "quote": "SP AB „Šilutės šilumos tinklai’", "against": "", "why": "Opening quotation mark is „ but closing mark is ’; the company name is misquoted in the table.", "sure": "medium"}
+{"law": "L5", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L6", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L7", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

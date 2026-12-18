@@ -1,0 +1,11 @@
+{
+ "part": "test2",
+ "seimas": false,
+ "frozen": {
+  "label": "v3.1",
+  "all": "6f8522ccbd33f5b2e8edf5bbc9d51cada894feef0f9f009099fbba4d12074299"
+ },
+ "copy": "register-2026-12-15",
+ "started": "2026-12-16T14:02:58",
+ "python": "3.11.9"
+}

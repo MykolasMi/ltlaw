@@ -1,0 +1,2 @@
+{"id": "46654bfb233e", "fact": "yes", "defect": "yes", "quote": "44 622", "why": "Column sums fail: the pajamų mažėjimui column adds to 45 237, not 44 622; the želdiniams column adds to 585, not 1 200. Grand total 45 822 is right.", "more": "", "other": ""}
+{"id": "f71640b49e56", "fact": "no", "defect": "no", "quote": "7494", "why": "Claim is wrong: the Rietavo row and the table mix unspaced 4-digit figures (3058, 559, 194). This is spacing style, not a legal error.", "more": "", "other": ""}

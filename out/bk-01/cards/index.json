@@ -1,0 +1,17 @@
+{
+ "batches": {
+  "nuorodos-01": [
+   "15987de52dd6"
+  ],
+  "forma-01": [
+   "bd8e078e0257"
+  ],
+  "recheck-01": [
+   "bd8e078e0257"
+  ]
+ },
+ "stats": {
+  "cards": 2,
+  "sentence_located_by_second_reader": 1
+ }
+}

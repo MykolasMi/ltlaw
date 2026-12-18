@@ -1,0 +1,37 @@
+{
+ "7c26d93423cd": {
+  "state": "old wording",
+  "day": "2023-01-01",
+  "head": "5 dalies redakcija nuo 2023-01-01:",
+  "now": "5. Neteko galios 2023-01-01. Straipsnio dalies pakeitimai: Nr. XIV-1237, 2022-06-28, paskelbta TAR 2022-07-15, i. k. 2022-15604",
+  "cls": "C1",
+  "group": "radinys",
+  "ai": {
+   "haiku": "yes",
+   "sonnet": "yes"
+  },
+  "law": " įstatymas dėl Europos Sąjungos valstybių narių sprendimų baudžiamosio",
+  "at": {
+   "seg": 0,
+   "art": "9",
+   "part": "5",
+   "point": null
+  }
+ },
+ "d4f62766df05": {
+  "state": "old wording",
+  "day": "2023-04-01",
+  "head": "2 dalies 2 punkto redakcija nuo 2023-04-01:",
+  "now": "2) įsigyjamos viešosios paslaugos, administruojamos vadovaujantis Lietuvos Respublikos vietos savivaldos įstatymo 55 straipsnio 2 dalimi arba Straipsnio punkto pakeitimai: Nr. XIV-1669, 2022-12-13, paskelbta TAR 2022-12-29, i. k. 2022-27253",
+  "cls": "S2",
+  "group": "perziureti",
+  "ai": null,
+  "law": " viešųjų pirkimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "10",
+   "part": "2",
+   "point": "2"
+  }
+ }
+}

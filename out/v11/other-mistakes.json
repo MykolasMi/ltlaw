@@ -1,0 +1,1177 @@
+[
+{
+"id": "2fd6894b4f2d",
+"doc": "TAR.08F2F39FF20B",
+"law": "Lietuvos Respublikos laukinės gyvūnijos įstatymas",
+"at": {
+"seg": 0,
+"art": "18",
+"part": "2",
+"point": null
+},
+"other": "Ministry name written inconsistently in the same list: 'Žuvininkystės tarnybos prie Lietuvos Respublikos žemės ūkio ministerijos' versus 'prie Žemės ūkio ministerijos' elsewhere (nit)."
+},
+{
+"id": "15e713d4ea60",
+"doc": "TAR.FF1083B528B7",
+"law": "Lietuvos Respublikos saugomų teritorijų įstatymas",
+"at": {
+"seg": 0,
+"art": "10",
+"part": "10",
+"point": null
+},
+"other": "Art. 10 para 1 exception clause ('privačios žemės savininkui ir Valstybinei ... tarnybai sudarius apsaugos sutartį') is ungrammatical; its scope is unclear as drafted."
+},
+{
+"id": "43a697073dd2",
+"doc": "TAR.EBB4FD337ADE",
+"law": "Lietuvos Respublikos finansinio tvarumo įstatymas",
+"at": {
+"seg": 0,
+"art": "2",
+"part": "9^2",
+"point": null
+},
+"other": "Stray caret in the heading '14^2.^ Patronuojamoji įmonė' (drafting typo). Today's 14 str 2 d (750k) covers only a narrower group of brokers than the old 2 d, so the definition in 2 str 9^2 may now reach fewer brokers."
+},
+{
+"id": "7c75351e61f1",
+"doc": "TAR.58146A37675A",
+"law": "Lietuvos Respublikos etninės kultūros valstybinės globos pagrindų įstatymas",
+"at": {
+"seg": 0,
+"art": "9",
+"part": "1",
+"point": null
+},
+"other": "The same old ministry name recurs in para 2 and para 3 of this article. Traffic law art. 17 para 1 in this batch uses 'Švietimo, mokslo ir sporto ministerijos', showing the current name differs."
+},
+{
+"id": "6473d48f563c",
+"doc": "TAR.C419B3C283EF",
+"law": "Dėl Lietuvos Respublikos Aukščiausiosios Tarybos deputatų ir jos sudarytos Vyriausybės narių socialinių garantijų",
+"at": {
+"seg": 0,
+"art": "4",
+"part": "1",
+"point": null
+},
+"other": "Title of the repealed 1992 law in para 1 ('ir Vyriausybės narių') differs from this law's header ('ir jos sudarytos Vyriausybės narių'). Probably two different acts; not verified."
+},
+{
+"id": "9833cde8e9d5",
+"doc": "TAR.5DC1759E42CB",
+"law": "Lietuvos Respublikos saugaus eismo automobilių keliais įstatymas",
+"at": null,
+"other": "Stray space in '7 )' in the list of para 4 (spacing typo)."
+},
+{
+"id": "78dd79a87577",
+"doc": "TAR.D66F6A760DE7",
+"law": "Lietuvos Respublikos Klaipėdos valstybinio jūrų uosto įstatymas",
+"at": {
+"seg": 0,
+"art": "13",
+"part": "2",
+"point": "3"
+},
+"other": "Lowercase 'susisiekimo ministro' in para 12 versus capitalized 'Susisiekimo ministerija' elsewhere: minor capitalization inconsistency."
+},
+{
+"id": "x3af535356e0",
+"doc": "TAR.15C705E93776",
+"law": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+"at": {
+"seg": 0,
+"art": "2",
+"part": null,
+"point": null
+},
+"other": "Art. 2 para 40 defines 'Lietuvos kariuomenės veteranas' but its last sentence says 'Lietuvos karo veterano vardas' (term mismatch). Para 4 'Netenka galios' versus paras 1-2 'Neteko galios' is inconsistent."
+},
+{
+"id": "c0b281831ab8",
+"doc": "TAR.389CB90C666D",
+"law": "Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymas",
+"at": {
+"seg": 0,
+"art": "42",
+"part": "7",
+"point": null
+},
+"other": "Art. 42 para 2 says 'A kategorijos priedėliai' while paras 1 and 4 say 'A kategorijos ginklų priedėliai': inconsistent wording."
+},
+{
+"id": "a3f9859a2294",
+"doc": "TAR.F31E79DEC55D",
+"law": "Lietuvos Respublikos statybos įstatymas",
+"at": {
+"seg": 0,
+"art": "27",
+"part": "1",
+"point": "6^1"
+},
+"other": "27 str. 1 d. 7 p. appears in two versions dated 2027-01-01 and 2027-01-02 (one-day difference, likely typo). A stray heading 'Papunkčio naikinimas:' is left in the text of 27 str. 1 d. 5 p."
+},
+{
+"id": "80fd8bf3fe2e",
+"doc": "TAR.DEEB2C5600E3",
+"law": "Lietuvos Respublikos Konstitucinio Teismo įstatymas",
+"at": {
+"seg": 0,
+"art": "14",
+"part": "1",
+"point": null
+},
+"other": "Paragraph 1 reads 'Nutrūkus Konstitucinio Teismo teisėjo – šio teismo pirmininko įgaliojimams' with an awkward dash-apposition; minor drafting issue."
+},
+{
+"id": "x03e84b3ca5e",
+"doc": "TAR.18EEE2BC90F6",
+"law": "Lietuvos Respublikos dimisijos karių laipsnių suteikimo ginkluoto pasipriešinimo (rezistencijos) dalyviams-kariams savanoriams ir prieškario Lietuvos kariuomenės kariams įstatymas",
+"at": {
+"seg": 0,
+"art": "2",
+"part": null,
+"point": null
+},
+"other": "A heading 'Straipsnio pakeitimas:' is left with no text after it."
+},
+{
+"id": "41c222d22b08",
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"at": {
+"seg": 1,
+"art": "68^1",
+"part": "1",
+"point": null
+},
+"other": "Paragraph 1 is a sentence fragment with no verb; paragraph 2 continues with 'užtraukia', so one sentence is split. Paragraph 1 also repeats the article title word for word."
+},
+{
+"id": "c6871529f17c",
+"doc": "TAR.DEEB2C5600E3",
+"law": "Lietuvos Respublikos Konstitucinio Teismo įstatymas",
+"at": {
+"seg": 0,
+"art": "48",
+"part": "3",
+"point": null
+},
+"other": "Paragraph 5 is a stale editorial note: 'TAR pastaba. 48 straipsnio 3 dalis tampa 4 dalimi.' Paragraph 4 already exists, so the note is inconsistent with the text."
+},
+{
+"id": "0c36b6e66af1",
+"doc": "TAR.E2780B68DE62",
+"law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+"at": null,
+"other": "In the first paragraph item 9 is written '9.' instead of '9)', and 'šio Įstatymo' in item 9 has a stray capital; drafting slips only."
+},
+{
+"id": "x2a8ddba9c15",
+"doc": "c61b4eb0f1bf11ee9f5b8ffa077f9188",
+"law": "LIETUVOS RESPUBLIKOS STATYBOS ĮSTATYMO NR. I-1240 1, 2, 3, 4, 5, 6, 11^1, 12, 14, 15, 17, 18, 22, 24, 26, 27, 27^1, 28, 34, 37, 39, 47, 49, 51, 52^1, 53, 55, 56, 57, 59 STRAIPSNIŲ, ŠEŠTOJO SKIRSNIO PAVADINIMO, 1 PRIEDO PAKEITIMO IR ĮSTATYMO",
+"at": {
+"seg": 0,
+"art": "12",
+"part": null,
+"point": null
+},
+"other": "Para 4 sets entry into force of art. 26(2),(3) on 2024 m. sausio 2 d., before the 2024-03-28 adoption date shown; check whether this retroactivity is intended and the adoption date is right."
+},
+{
+"id": "xe834a14a574",
+"doc": "472b4a90e4c111e7acd7ea182930b17f",
+"law": "LIETUVOS RESPUBLIKOS VALSTYBINIŲ SOCIALINIO DRAUDIMO PENSIJŲ ĮSTATYMO NR. I-549 PAKEITIMO ĮSTATYMO NR. XII-2512 1 IR 3 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "24",
+"part": null,
+"point": null
+},
+"other": "Para 2 (new) refers to AV2 and to 'šio straipsnio 1 ir 3 dalis'; AV2 is not defined in the text shown."
+},
+{
+"id": "15d36357c4b2",
+"doc": "TAR.E2780B68DE62",
+"law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+"at": null,
+"other": "Para 9 (confiscation) refers to the 'antrojoje ir šeštojoje' and 'devintojoje' paragraphs; with repealed paras 5 and 10 the numbering cannot be confirmed here."
+},
+{
+"id": "xbf81c6aa74d",
+"doc": "477d2970ecdd11e4927fda1d051299fb",
+"law": "Lietuvos bankas 2015-04-23 nutarimas Nr. 03-63: Dėl Draudimo ir perdraudimo įmonių nuosavų lėšų skaičiavimo nuostatų patvirtinimo",
+"at": {
+"seg": 0,
+"art": "",
+"part": null,
+"point": null
+},
+"other": "The shown text starts mid-sentence (išleisti iki ...;), so the subject of the clause is missing."
+},
+{
+"id": "e049f0640a6c",
+"doc": "TAR.068516AF734B",
+"law": "Lietuvos Respublikos ligos ir motinystės socialinio draudimo įstatymas",
+"at": {
+"seg": 0,
+"art": "16",
+"part": "1",
+"point": "2"
+},
+"other": "Consolidation artifact: a Constitutional Court ruling line (Nr. KT23-N13/2018, 2018-12-19) sits inside the text of paragraph 3."
+},
+{
+"id": "331141347925",
+"doc": "TAR.C677663D2202",
+"law": "Lietuvos Respublikos gyventojų pajamų mokesčio įstatymas",
+"at": {
+"art": "23",
+"part": "4",
+"point": null
+},
+"other": "Doubled word mokestį mokestį in paragraph 4; the same slip recurs in paragraphs 5 and 6."
+},
+{
+"id": "000a61d941f2",
+"doc": "TAR.C677663D2202",
+"law": "Lietuvos Respublikos gyventojų pajamų mokesčio įstatymas",
+"at": {
+"art": "23",
+"part": "5",
+"point": null
+},
+"other": "Doubled word mokestį mokestį in paragraph 5, same as paragraphs 4 and 6."
+},
+{
+"id": "dfd1ec46c428",
+"doc": "TAR.C677663D2202",
+"law": "Lietuvos Respublikos gyventojų pajamų mokesčio įstatymas",
+"at": {
+"art": "23",
+"part": "6",
+"point": null
+},
+"other": "Doubled word mokestį mokestį in paragraph 6, same as paragraphs 4 and 5."
+},
+{
+"id": "84c6a417b29a",
+"doc": "TAR.1F58348F79F7",
+"law": "Lietuvos Respublikos pensijų kaupimo įstatymas",
+"at": {
+"seg": 0,
+"art": "5",
+"part": "1",
+"point": "6"
+},
+"other": "Consolidation artifact: a Constitutional Court ruling line (Nr. KT21-N3/2024, 2024-03-07) sits inside the text of article 5 paragraph 1."
+},
+{
+"id": "x8b37e998c1c",
+"doc": "TAR.075D49C59279",
+"law": "Lietuvos Respublikos žemės reformos įstatymas",
+"at": {
+"seg": 0,
+"art": "7",
+"part": null,
+"point": null
+},
+"other": "Consolidation artifact: a Constitutional Court ruling line (2006-05-12 Nutarimas) sits inside the text of article 7 paragraph 2."
+},
+{
+"id": "x740b9902057",
+"doc": "TAR.991FE146EBE7",
+"law": "Lietuvos Respublikos vaikų išlaikymo išmokų įstatymas",
+"at": {
+"seg": 0,
+"art": "2",
+"part": null,
+"point": null
+},
+"other": "In the same paragraph 'iki sukankant 18 metų' looks like a typo for 'sukakant'."
+},
+{
+"id": "xf46eb018ebf",
+"doc": "TAR.A7F77DF94F5D",
+"law": "Lietuvos Respublikos socialinio draudimo pensijų įstatymas",
+"at": {
+"seg": 0,
+"art": "62",
+"part": null,
+"point": null
+},
+"other": "7 priedas, end of II skyrius: unmatched closing quotation mark after 'iki 1961 m. gegužės 1 d. ir vėliau' (drafting slip, not a reference error)."
+},
+{
+"id": "1e8af8305725",
+"doc": "TAR.94F6B680E8B8",
+"law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+"at": {
+"seg": 0,
+"art": "9^1",
+"part": "3",
+"point": null
+},
+"other": "Part 1 has a stray comma: 'apmokėjimo, (toliau – sutartys)'."
+},
+{
+"id": "4103684834ae",
+"doc": "TAR.47BB952431DA",
+"law": "Lietuvos Respublikos Konstitucija",
+"at": {
+"seg": 0,
+"art": "134",
+"part": "2",
+"point": null
+},
+"other": "Headings (XIII SKIRSNIS, UŽSIENIO POLITIKA IR VALSTYBĖS GYNIMAS) appear inside article 134 text; probably an extraction artifact."
+},
+{
+"id": "xaf4d9c82e09",
+"doc": "02a92030868811e481c9c95e73113964",
+"law": "Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto 2015 metų rodiklių patvirtinimo įstatymas",
+"at": {
+"seg": 0,
+"art": "8",
+"part": null,
+"point": null
+},
+"other": "Annex 2 numbering: items 2.1.1.3, 2.1.1.4 and 2.1.1.5 sit under 1.2.1 and should read 1.2.1.3, 1.2.1.4 and 1.2.1.5."
+},
+{
+"id": "x2f64f0eb859",
+"doc": "TAR.A216CB73876A",
+"law": "Lietuvos Respublikos gyventojų pensinio aprūpinimo gerinimo įstatymas",
+"at": {
+"seg": 0,
+"art": "16",
+"part": null,
+"point": null
+},
+"other": "Paragraph 10 reads '16 1 straipsnis.', a stray heading that may mean 16^1; possibly an extraction artifact."
+},
+{
+"id": "890125b9203c",
+"doc": "5468a25089ef11e4a98a9f2247652cf4",
+"law": "Lietuvos Respublikos kibernetinio saugumo įstatymas",
+"at": {
+"seg": 0,
+"art": "25",
+"part": "2",
+"point": "7"
+},
+"other": "Art 25 para 4 has 'atkleidimo' (typo for 'atskleidimo') in 'nacionalinės spragų atkleidimo tvarkos apraše'."
+},
+{
+"id": "a660d7a82f1f",
+"doc": "TAR.AB0DC76B69A0",
+"law": "Lietuvos Respublikos teisėjų atlyginimų įstatymas",
+"at": {
+"seg": 0,
+"art": "4",
+"part": "7",
+"point": null
+},
+"other": "Para 7 sentence is hard to parse: 'pavaduoja' takes two different subjects. Also 'Pakeitimai' item 16 names 'teisėjų darbo apmokėjimo' where items 13-15 name 'teisėjų atlyginimų' for the same Nr. X-1771."
+},
+{
+"id": "x8a9e09065d9",
+"doc": "0981e0301fe011e586708c6593c243ce",
+"law": "LIETUVOS RESPUBLIKOS PAREIGŪNŲ IR KARIŲ VALSTYBINIŲ PENSIJŲ ĮSTATYMO NR. I-693 3, 6, 7, 9, 16 STRAIPSNIŲ PAKEITIMO IR ĮSTATYMO PAPILDYMO 15^2 STRAIPSNIU ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "6",
+"part": null,
+"point": null
+},
+"other": "Possible numbering clash: old points 4-6 become 6-8 while old points 7 and 8 are kept, so 3 dalis points may collide; original 3 dalis text is not shown."
+},
+{
+"id": "x490fd7aa54c",
+"doc": "TAR.3EE4253A3B9D",
+"law": "Dėl Marijampolės valstybinės pieno konservų įmonės nominalaus kapitalo padidinimo",
+"at": {
+"seg": 0,
+"art": "",
+"part": null,
+"point": null
+},
+"other": "Typo: the first word adidinti should be padidinti (to increase). The text also ends at 6,7 mln. with no closing unit, so it may be truncated."
+},
+{
+"id": "x1a44282f0b2",
+"doc": "422c8b5042b811e6a8ae9e1795984391",
+"law": "LIETUVOS RESPUBLIKOS UŽIMTUMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "44",
+"part": null,
+"point": null
+},
+"other": "Possible stray caret in 56, 56^1,^ 57 (44 straipsnis 8 dalis 8 punktas), a drafting typo."
+},
+{
+"id": "x860d725b285",
+"doc": "a603d960038311e9a5eaf2cd290f1944",
+"law": "Byla Nr. 19/2017 LIETUVOS RESPUBLIKOS KONSTITUCINIS TEISMAS Lietuvos Respublikos vardu",
+"at": {
+"seg": 0,
+"art": "",
+"part": null,
+"point": null
+},
+"other": "The shown citing text is a fragment that ends mid-sentence after '2017 m.'."
+},
+{
+"id": "xdb7387b0d82",
+"doc": "2021adb01e5b11ef8b14c5bcce136045",
+"law": "LIETUVOS RESPUBLIKOS UŽIMTUMO ĮSTATYMO NR. XII-2470 2, 4, 5^1, 16, 17, 20, 24, 25, 30^1, 30^2, 31, 32, 35, 38, 39^3, 40, 41, 42, 43, 44, 45, 47, 48, 48^1, 50 STRAIPSNIŲ, IV SKYRIAUS PAKEITIMO IR ĮSTATYMO PAPILDYMO 12^2 STRAIPSNIU ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "22",
+"part": null,
+"point": null
+},
+"other": "In the quoted 44 str. 8 d. 8 p. text there is a stray caret: '56^1,^ 57'."
+},
+{
+"id": "xf4e734f9913",
+"doc": "TAR.F0F267E7DDED",
+"law": "Lietuvos Respublikos iš valstybės ir savivaldybių biudžetų išlaikomų įstaigų ir akcinės bendrovės \"Lietuvos energija\" skolų pripažinimo valstybės vidaus skola ir šios skolos padengimo įstatymas",
+"at": {
+"seg": 0,
+"art": "2",
+"part": null,
+"point": null
+},
+"other": "Part 2 refers to 'pagal priedėlį' (an annex) that is not in the text shown; not checked."
+},
+{
+"id": "fb6cbc049257",
+"doc": "TAR.065AB8483E1E",
+"law": "Lietuvos Respublikos visuomenės informavimo įstatymas",
+"at": {
+"seg": 0,
+"art": "49",
+"part": "11",
+"point": null
+},
+"other": "Paragraph 10 calls the Service a budgetary institution, paragraph 11 a public legal entity; not clearly contradictory, but worth a check."
+},
+{
+"id": "xbb59c175f95",
+"doc": "e68da860903411e4bb408baba2bdddf3",
+"law": "LIETUVOS RESPUBLIKOS PROFESIONALIESIEMS INVESTUOTOJAMS SKIRTŲ KOLEKTYVINIO INVESTAVIMO SUBJEKTŲ VALDYMO ĮMONIŲ ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "59",
+"part": null,
+"point": null
+},
+"other": "Article 59(1) cites Regulation 2016/679 in a law dated 2014-12-18; fine only if amended later, not an error by itself."
+},
+{
+"id": "x7d44e7733aa",
+"doc": "96842d9088f511e8af589337bf1eb893",
+"law": "LIETUVOS RESPUBLIKOS VIDAUS TARNYBOS STATUTO PAKEITIMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "2",
+"part": null,
+"point": null
+},
+"other": "Para 19 says 'kol jiems sukaks 55 metai'; after 'sukaks' the genitive should be '55 metų'."
+},
+{
+"id": "xfc5c87c16f4",
+"doc": "TAR.11F4B795287C",
+"law": "Dėl Lietuvos Respublikos 1996 metų valstybės biudžeto ir atskaitymų į savivaldybių biudžetus normatyvų bei dotacijų patvirtinimo",
+"at": {
+"seg": 0,
+"art": "8",
+"part": null,
+"point": null
+},
+"other": "The footer gives the act as Nr.1-1271 dated 96.04.02 (2 April 1996), not the 1995-12-07 adoption date the tool reports."
+},
+{
+"id": "xa461fe0021d",
+"doc": "e87541a04ab511f0b070ee7f1ceefc75",
+"law": "LIETUVOS RESPUBLIKOS VAIKO TEISIŲ APSAUGOS PAGRINDŲ ĮSTATYMO NR. I-1234 30 IR 36^4 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "1",
+"part": null,
+"point": null
+},
+"other": "Stray caret in '260^1 straipsnio^ 3' in the citing article, probably a typo or extraction artifact."
+},
+{
+"id": "x745db634711",
+"doc": "2021adb01e5b11ef8b14c5bcce136045",
+"law": "LIETUVOS RESPUBLIKOS UŽIMTUMO ĮSTATYMO NR. XII-2470 2, 4, 5^1, 16, 17, 20, 24, 25, 30^1, 30^2, 31, 32, 35, 38, 39^3, 40, 41, 42, 43, 44, 45, 47, 48, 48^1, 50 STRAIPSNIŲ, IV SKYRIAUS PAKEITIMO IR ĮSTATYMO PAPILDYMO 12^2 STRAIPSNIU ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "22",
+"part": null,
+"point": null
+},
+"other": "Stray caret in '56^1,^ 57' in the citing article, probably a typo or extraction artifact."
+},
+{
+"id": "xadb5590c518",
+"doc": "3799d4f0a54c11eea5a28c81c82193a8",
+"law": "LIETUVOS RESPUBLIKOS KRAŠTO APSAUGOS SISTEMOS ORGANIZAVIMO IR KARO TARNYBOS ĮSTATYMO NR. VIII-723 PAKEITIMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "1",
+"part": null,
+"point": null
+},
+"other": "Naming inconsistency: the article defines 'Lietuvos kariuomenės veteranas' but ends with 'Lietuvos karo veterano vardas'."
+},
+{
+"id": "x9bb33926ff2",
+"doc": "5f1b4680e3de11eb9f09e7df20500045",
+"law": "LIETUVOS RESPUBLIKOS ELEKTROS ENERGETIKOS ĮSTATYMO NR. VIII-1881 2, 9, 34, 43, 44, 45, 46, 46^1, 47, 49, 51, 52 IR 60 STRAIPSNIŲ PAKEITIMO IR ĮSTATYMO PAPILDYMO 46^2 IR 52^1 STRAIPSNIAIS ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "4",
+"part": null,
+"point": null
+},
+"other": "Point 1 sets a 1 Jan 2021 start, before the 30 June 2021 adoption date; the transition wording may need checking."
+},
+{
+"id": "x41a27066760",
+"doc": "df2d3a30d33611eba2bad9a0748ee64d",
+"law": "LIETUVOS RESPUBLIKOS LAISVĖS GYNĖJO TEISINIO STATUSO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "2",
+"part": null,
+"point": null
+},
+"other": "The period ends 21 Aug 1991 here but 23 Aug 1991 in the officers' pension act (art. 16). Different acts, so not necessarily an error."
+},
+{
+"id": "7e10026afe6a",
+"doc": "TAR.D0CD0966D67F",
+"law": "Lietuvos Respublikos vietos savivaldos įstatymas",
+"at": null,
+"other": "Art. 27 para 2: item 30 is duplicated, and para 4 refers to '30 punktuose' without saying which one. Repeal wording mixes 'Neteko galios' (items 2, 3) and 'netenka galios' (item 30)."
+},
+{
+"id": "548fd0b7609c",
+"doc": "TAR.EBB4FD337ADE",
+"law": "Lietuvos Respublikos finansinio tvarumo įstatymas",
+"at": {
+"seg": 0,
+"art": "26^2",
+"part": "4",
+"point": null
+},
+"other": "Article 26^2 part 1 has a typo: 'partronuojamosios' should be 'patronuojamosios'."
+},
+{
+"id": "xbe6d01b35d7",
+"doc": "TAR.991FE146EBE7",
+"law": "Lietuvos Respublikos vaikų išlaikymo išmokų įstatymas",
+"at": {
+"seg": 0,
+"art": "1",
+"part": null,
+"point": null
+},
+"other": "Part 2 likely has a typo: 'iki sukankant 18 metų' (probably 'sukakiant')."
+},
+{
+"id": "xc0a42adfbb0",
+"doc": "e29cf6b0a54811eea5a28c81c82193a8",
+"law": "LIETUVOS RESPUBLIKOS SOCIALINIO DRAUDIMO PENSIJŲ ĮSTATYMO NR. I-549 1, 2, 5, 6, 10, 13, 20, 23, 35, 36, 38, 39, 40, 41, 58, 59 STRAIPSNIŲ, III SKYRIAUS IR ĮSTATYMO 3, 6 PRIEDŲ PAKEITIMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "7",
+"part": null,
+"point": null
+},
+"other": "Probable typo in the same paragraph: „netekusiais 60 procentų ir daugiau dalyvumo“ should read darbingumo, as the parenthetical next to it says."
+},
+{
+"id": "1a90f786ed5d",
+"doc": "TAR.58146A37675A",
+"law": "Lietuvos Respublikos etninės kultūros valstybinės globos pagrindų įstatymas",
+"at": {
+"seg": 0,
+"art": "6",
+"part": "2",
+"point": null
+},
+"other": "The joint ministry name is drafted in the plural (ministerijos) with a singular action; a grammar and naming point only."
+},
+{
+"id": "9f6455cdeb51",
+"doc": "TAR.94F6B680E8B8",
+"law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+"at": {
+"seg": 0,
+"art": "13^1",
+"part": "3",
+"point": null
+},
+"other": "Stray amendment note 'Įstatymas papildytas straipsniu:' follows part 3; probably a consolidation leftover, not article text."
+},
+{
+"id": "c243bcddba71",
+"doc": "TAR.082C8C244DCC",
+"law": "Lietuvos Respublikos 2001 metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymas",
+"at": {
+"seg": 0,
+"art": "14",
+"part": "1",
+"point": null
+},
+"other": "Stray amendment note 'Įstatymas papildytas straipsniu:' follows para 3 as in other shown acts; likely a consolidation leftover."
+},
+{
+"id": "xdeb4e2e6980",
+"doc": "TAR.704E4C70F6C8",
+"law": "Lietuvos Respublikos įstatymo \"Dėl SSRS valstybės saugumo komiteto (NKVD, NKGB, MGB, KGB) vertinimo ir šios organizacijos kadrinių darbuotojų dabartinės veiklos\" įgyvendinimo įstatymas",
+"at": {
+"seg": 0,
+"art": "1",
+"part": null,
+"point": null
+},
+"other": "Transitional words 'Kol įsigalios Administracinių bylų teisenos įstatymas' look obsolete; that act's status is not shown in the text."
+},
+{
+"id": "9e2a6255e459",
+"doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+"law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+"at": {
+"seg": 1,
+"art": "342^5",
+"part": "1",
+"point": null
+},
+"other": "Possible outdated institution name in part 1 if the plant service was renamed; the citing law itself is titled administracinių nusižengimų kodeksas."
+},
+{
+"id": "8966d0ccab32",
+"doc": "TAR.BD83D2A7535D",
+"law": "Dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos priėmimą",
+"at": null,
+"other": "Old code title 'Lietuvos Respublikos administracinių teisės pažeidimų kodekso' in ¶18; the current title used elsewhere in this batch is administracinių nusižengimų kodeksas."
+},
+{
+"id": "x3e86498fa01",
+"doc": "03fb14204bba11edbc04912defe897d1",
+"law": "LIETUVOS RESPUBLIKOS ELEKTROS ENERGETIKOS ĮSTATYMO NR. VIII-1881 42, 43, 60 IR 69 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "2",
+"part": null,
+"point": null
+},
+"other": "Part 1 item 1 sets supply from 2021-01-01, before the 2022-10-10 adoption date; looks like retrospective wording, not a broken reference."
+},
+{
+"id": "9f4fb319a09b",
+"doc": "TAR.E2780B68DE62",
+"law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+"at": {
+"seg": 0,
+"art": "37",
+"part": "2",
+"point": "8"
+},
+"other": "Art 37 part 1: item 9 is written '9.' instead of '9)', and item 8 reads '109^ straipsnio' with the superscript number missing."
+},
+{
+"id": "xbe3c436c345",
+"doc": "0bdee160697c11eca9ac839120d251c4",
+"law": "LIETUVOS RESPUBLIKOS SOCIALINIŲ PASLAUGŲ ĮSTATYMO NR. X-493 1, 2, 3, 4, 6, 8, 11, 14, 15, 16, 17, 18, 19, 20, 26, 29, 34, 38 STRAIPSNIŲ PAKEITIMO, ĮSTATYMO PAPILDYMO 6^1, 19^3, 20^1, 20^2 sTRAIPSNIAIS IR 36, 37 STRAIPSNIŲ PRIPAŽINIMO NETEKU",
+"at": {
+"seg": 0,
+"art": "23",
+"part": null,
+"point": null
+},
+"other": "New text fixes funding from 1 Nov 2020, before the 21 Dec 2021 adoption; probably intended as retrospective, not a broken reference."
+},
+{
+"id": "x4563c2b7ee2",
+"doc": "72ee17e0687811e7827cd63159af616c",
+"law": "Lietuvos bankas 2017-07-13 nutarimas Nr. 03-115: Dėl Kredito unijų kapitalo pakankamumo skaičiavimo taisyklių ir kredito unijų priežiūrai skirtų ataskaitų formų patvirti",
+"at": {
+"seg": 0,
+"art": "",
+"part": null,
+"point": null
+},
+"other": "The batch gives only one sentence of the resolution, with no heading or point number, so its place in the text cannot be checked."
+},
+{
+"id": "xe3df27b927f",
+"doc": "c61b4eb0f1bf11ee9f5b8ffa077f9188",
+"law": "LIETUVOS RESPUBLIKOS STATYBOS ĮSTATYMO NR. I-1240 1, 2, 3, 4, 5, 6, 11^1, 12, 14, 15, 17, 18, 22, 24, 26, 27, 27^1, 28, 34, 37, 39, 47, 49, 51, 52^1, 53, 55, 56, 57, 59 STRAIPSNIŲ, ŠEŠTOJO SKIRSNIO PAVADINIMO, 1 PRIEDO PAKEITIMO IR ĮSTATYMO",
+"at": {
+"seg": 0,
+"art": "4",
+"part": null,
+"point": null
+},
+"other": "Quotation nesting in the amendment is irregular (the closing mark is repeated as '.“.“'), a typographic point only."
+},
+{
+"id": "ef768eddc364",
+"doc": "d7542830499b11efbdaea558de59136c",
+"law": "Lietuvos Respublikos kriptoturto rinkų įstatymas",
+"at": {
+"art": "9",
+"part": "2",
+"point": null
+},
+"other": "Same paragraph uses 'bendrovė' (company) without defining it, while the article elsewhere speaks of emitentas and kriptoturto paslaugų teikėjas."
+},
+{
+"id": "xbeb891ab3e0",
+"doc": "18767cc0801f11e8ae2bfd1913d66d57",
+"law": "LIETUVOS RESPUBLIKOS SOCIALINIO DRAUDIMO PENSIJŲ ĮSTATYMO NR. I-549 11, 12, 45, 46, 47, 48, 53 IR 62 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "5",
+"part": null,
+"point": null
+},
+"other": "Part 3 uses S4 and S5, which are defined only in art. 47 part 2 (not shown); the shown amendment does not define them."
+},
+{
+"id": "3bfbe8b1330c",
+"doc": "TAR.0C2D1F38F3A7",
+"law": "Lietuvos Respublikos akcinių bendrovių įstatymas",
+"at": {
+"seg": 0,
+"art": "12",
+"part": "2",
+"point": "6"
+},
+"other": "Item 6 has no closing semicolon or full stop, unlike items 1-5."
+},
+{
+"id": "f3afb49a1a23",
+"doc": "TAR.8C8FDD792191",
+"law": "Lietuvos Respublikos žmonių užkrečiamųjų ligų profilaktikos ir kontrolės įstatymo įgyvendinimo įstatymas",
+"at": {
+"seg": 0,
+"art": "2",
+"part": "1",
+"point": "13"
+},
+"other": "Item 13 falls under the 'iki 1997 m. liepos 1 d.' heading, so it is a spent duty; item 5 has no space after the number ('5)privalomojo')."
+},
+{
+"id": "x9b46108ab83",
+"doc": "TAR.671AE17BDB50",
+"law": "LIETUVOS RESPUBLIKOS ŽEMĖS ŪKIO ĮMONIŲ TURTO PRIVATIZAVIMO Į S T A T Y M A S",
+"at": {
+"seg": 0,
+"art": "6",
+"part": null,
+"point": null
+},
+"other": "The first sentence of art. 6 part 1 reads 'Privatizuojamas įmonės turtas įsigyjimas', probably meaning 'įsigyjamas'."
+},
+{
+"id": "25eb0dc41b74",
+"doc": "TAR.D790096B17EE",
+"law": "Lietuvos Respublikos vartotojų teisių apsaugos  įstatymas",
+"at": null,
+"other": "Art. 22 part 3 has items 1-5 and then a second item 4 (spręsti tarptautinius vartojimo ginčus;), repeating the first item 4; drop it or renumber as 6."
+},
+{
+"id": "x13c904fe8d3",
+"doc": "TAR.8447F63760E9",
+"law": "LIETUVOS RESPUBLIKOS DRAUDIMO Į S T A T Y M A S",
+"at": {
+"seg": 0,
+"art": "226",
+"part": null,
+"point": null
+},
+"other": "The provision text stops mid-sentence after nuo 2000 m., so the copy looks truncated."
+},
+{
+"id": "x919d1194faf",
+"doc": "2021adb01e5b11ef8b14c5bcce136045",
+"law": "LIETUVOS RESPUBLIKOS UŽIMTUMO ĮSTATYMO NR. XII-2470 2, 4, 5^1, 16, 17, 20, 24, 25, 30^1, 30^2, 31, 32, 35, 38, 39^3, 40, 41, 42, 43, 44, 45, 47, 48, 48^1, 50 STRAIPSNIŲ, IV SKYRIAUS PAKEITIMO IR ĮSTATYMO PAPILDYMO 12^2 STRAIPSNIU ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "19",
+"part": null,
+"point": null
+},
+"other": "Stray caret in \"56^1,^\" in the 41 str. 10 d. 10 p. text (article 19, item 6), likely a typo."
+},
+{
+"id": "1b093fd212fd",
+"doc": "TAR.E2780B68DE62",
+"law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+"at": null,
+"other": "Point 10 reads neteko galios with no date, while point 29 gives a date; point 28 is missing in the shown text."
+},
+{
+"id": "xb83a06a5a74",
+"doc": "f1954e7095d811ea9515f752ff221ec9",
+"law": "LIETUVOS RESPUBLIKOS UŽIMTUMO ĮSTATYMO NR. XII-2470 5^1, 20, 25, 35, 37, 38, 41, 42, 43, 44, 47, 55 STRAIPSNIŲ PAKEITIMO IR ĮSTATYMO PAPILDYMO 48^1 STRAIPSNIU ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "10",
+"part": null,
+"point": null
+},
+"other": "Point 5 says Pakeisti 44^ straipsnio 8 dalį; the article number is incomplete (probably 44^1), and the title lists no 44^1 amendment."
+},
+{
+"id": "x78fd681b820",
+"doc": "TAR.074B2F6259F9",
+"law": "Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymas",
+"at": {
+"seg": 0,
+"art": "37",
+"part": null,
+"point": null
+},
+"other": "Stray heading ŠEŠTASIS SKIRSNIS and AKUŠERIAI sits inside article 37 text; likely a parsing artifact."
+},
+{
+"id": "x4bacc995d9a",
+"doc": "7c10862000e211ed8fa7d02a65c371ad",
+"law": "LIETUVOS RESPUBLIKOS KRAŠTO APSAUGOS SISTEMOS ORGANIZAVIMO IR KARO TARNYBOS ĮSTATYMO NR. VIII-723 PAKEITIMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "22",
+"part": null,
+"point": null
+},
+"other": "The replacement of 63 straipsnio 11 dalis is numbered 12, not 11, which is a numbering mismatch unless intended."
+},
+{
+"id": "8290c45f2f94",
+"doc": "TAR.082C8C244DCC",
+"law": "Lietuvos Respublikos 2001 metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymas",
+"at": {
+"seg": 0,
+"art": "15",
+"part": "1",
+"point": null
+},
+"other": "Article 15 ends with 'Įstatymas papildytas straipsniu:' and no added article text follows in this extract; may be an extraction gap."
+},
+{
+"id": "xff2c2f878f9",
+"doc": "TAR.18EEE2BC90F6",
+"law": "Lietuvos Respublikos dimisijos karių laipsnių suteikimo ginkluoto pasipriešinimo (rezistencijos) dalyviams-kariams savanoriams ir prieškario Lietuvos kariuomenės kariams įstatymas",
+"at": {
+"seg": 0,
+"art": "3",
+"part": null,
+"point": null
+},
+"other": "The title as shown reads 'dimisijos karių laipsnių', where 'dimisijos' looks wrong, and differs from the register name; check the official title."
+},
+{
+"id": "e846cdbc3b22",
+"doc": "TAR.2E4D502CC822",
+"law": "Lietuvos Respublikos Seimo statutas",
+"at": {
+"seg": 0,
+"art": "73",
+"part": "2",
+"point": null
+},
+"other": "A section heading '11a skirsnis. Sesijos darbų programa ir posėdžių darbotvarkė' sits inside the text of art. 73; likely a misplaced heading or layout artifact."
+},
+{
+"id": "206b9dd54058",
+"doc": "TAR.3EB53577EFCA",
+"law": "Lietuvos Respublikos prokuratūros įstatymas",
+"at": {
+"seg": 0,
+"art": "23",
+"part": "1",
+"point": null
+},
+"other": "A section heading 'Penktasis skirsnis. Priėmimas į tarnybą prokuratūroje' sits inside the text of art. 23; likely a misplaced heading or layout artifact."
+},
+{
+"id": "x7cdebdb5bcf",
+"doc": "48cdebf291f311efa605b9842742bf37",
+"law": "Lietuvos Respublikos vienkartinių kompensacijų asmenims, kurių sveikatai padaryta žala likviduojant Černobylio atominės elektrinės avarijos padarinius, ir jų šeimos nariams, taip pat asmenims, Antrojo pasaulinio karo ir okupacijų metais išvežtiems priverstiniams darbams, buvusiems getuose, įkalinimo įstaigose ir kitose laisvės atėmimo vietose, įstatymas",
+"at": {
+"seg": 0,
+"art": "3",
+"part": null,
+"point": null
+},
+"other": "In the same sentence 'netektas dalyvumas' in the main clause looks like a typo for 'netektas darbingumas', as used in the parenthesis."
+},
+{
+"id": "4e506e1d1cfa",
+"doc": "TAR.82D8168D3049",
+"law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+"at": {
+"seg": 0,
+"art": "16",
+"part": "20",
+"point": null
+},
+"other": "In 17 str. 12 d. the text reads \"24straipsniuose\" with a missing space before the word."
+},
+{
+"id": "x1db1e0fb006",
+"doc": "f2551160588511ee81b8b446907f594f",
+"law": "LIETUVOS RESPUBLIKOS VYRIAUSIOSIOS TARNYBINĖS ETIKOS KOMISIJOS ĮSTATYMO NR. X-1666 5, 6, 12, 13, 15, 16, 18, 20, 23, 24^1 IR 25 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "12",
+"part": null,
+"point": null
+},
+"other": "In the quoted 15 str. 2 d. text, \"iki 18 metų\" after the disability clause looks misplaced and contradicts \"vyresniems kaip 18 metų\" in the same item."
+},
+{
+"id": "xdf915c65d0a",
+"doc": "TAR.074B2F6259F9",
+"law": "Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymas",
+"at": {
+"seg": 0,
+"art": "65",
+"part": null,
+"point": null
+},
+"other": "The Greek word in the table 2 row mixes Latin letters into the Greek text (Γvαθoχειρoυργικής, probably Γναθοχειρουργικής); typo, nit."
+},
+{
+"id": "x5ea1ba234d2",
+"doc": "TAR.074B2F6259F9",
+"law": "Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymas",
+"at": {
+"seg": 0,
+"art": "65",
+"part": null,
+"point": null
+},
+"other": "Prűfungszeugnisse should read Prüfungszeugnisse (ű for ü); the Architekt (HfbK) line lacks a closing parenthesis; nit."
+},
+{
+"id": "x665ed180eab",
+"doc": "fddb40c089d911e397b5c02d3197f382",
+"law": "Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto 2014 metų rodiklių patvirtinimo ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "7",
+"part": null,
+"point": null
+},
+"other": "Annex 2 numbering: items 2.1.1.3, 2.1.1.4 and 2.1.1.5 sit under 1.2.1 and should read 1.2.1.3 to 1.2.1.5."
+},
+{
+"id": "fb0f5dbf5d81",
+"doc": "TAR.779892D853B4",
+"law": "Lietuvos Respublikos finansų įstaigų įstatymas",
+"at": null,
+"other": "Point 2 of part 1 is typed as '2 )' with a stray space before the bracket."
+},
+{
+"id": "012f6a23624f",
+"doc": "TAR.47BB952431DA",
+"law": "Lietuvos Respublikos Konstitucija",
+"at": {
+"seg": 0,
+"art": "118",
+"part": "5",
+"point": null
+},
+"other": "Section headings X SKIRSNIS and VIETOS SAVIVALDA IR VALDYMAS appear inside the text of article 118; likely an extraction artifact."
+},
+{
+"id": "x729de3607d8",
+"doc": "TAR.B8A886BF69F7",
+"law": "Lietuvos Respublikos amnestijos už kai kurių operacijų užsienio valiuta norminių aktų pažeidimą įstatymas",
+"at": {
+"seg": 0,
+"art": "1",
+"part": null,
+"point": null
+},
+"other": "Part 6 point 2 and part 7 name kvotos as an institution; probably a misprint, not verifiable from this text."
+},
+{
+"id": "8d15f940d50a",
+"doc": "TAR.0C2D1F38F3A7",
+"law": "Lietuvos Respublikos akcinių bendrovių įstatymas",
+"at": {
+"seg": 0,
+"art": "32",
+"part": "4",
+"point": null
+},
+"other": "Art. 32(2) says nominal value must be stated in litais, a currency replaced by the euro; outdated wording."
+},
+{
+"id": "x7b58c9f23cf",
+"doc": "e944ee00600111e4bad5c03f56793630",
+"law": "Lietuvos Respublikos paramos būstui įsigyti ar išsinuomoti įstatymas",
+"at": {
+"seg": 0,
+"art": "31",
+"part": null,
+"point": null
+},
+"other": "Parts 3 and 5 read 'sunkia lėtinės ligos', possibly a drafting slip for 'sunkia lėtine liga'."
+},
+{
+"id": "9135bf642af6",
+"doc": "TAR.23145B5CDF8E",
+"law": "Lietuvos Respublikos saugiųjų dokumentų ir saugiųjų dokumentų blankų gamybos įstatymas",
+"at": {
+"seg": 0,
+"art": "9",
+"part": "3",
+"point": null
+},
+"other": "Part 6 ends without a full stop. No other broken reference seen."
+},
+{
+"id": "xbbcc1a10da2",
+"doc": "198c55f04eb411ec862fdcbc8b3e3e05",
+"law": "LIETUVOS RESPUBLIKOS VIENIŠO ASMENS IŠMOKOS ĮSTATYMO NR. XIV-352 2, 3, 5 IR 8 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "4",
+"part": null,
+"point": null
+},
+"other": "Closing quote and full stop are doubled at the end of the 8 str. 3 text (.“.“). Drafting noise only."
+},
+{
+"id": "544a29a23239",
+"doc": "78f45360cf9d11e3a8ded1a0f5aff0a9",
+"law": "Lietuvos Respublikos euro įvedimo Lietuvos Respublikoje įstatymas",
+"at": {
+"seg": 0,
+"art": "29",
+"part": "4",
+"point": null
+},
+"other": "Article 29 para 4 names Lietuvos Respublikos konkurencijos taryba, para 7 only Konkurencijos taryba: inconsistent naming."
+},
+{
+"id": "xe99b61c9f2b",
+"doc": "b9924f72afcf11f092fda1fd0c194cc5",
+"law": "LIETUVOS RESPUBLIKOS PAPILDOMO SAVANORIŠKO PENSIJŲ KAUPIMO ĮSTATYMO NR. VIII-1212 2, 6, 7, 13, 20, 21, 31, 32, 35, 40, 45, 46, 47, 50, 52, 58, 58^2 IR 58^3 STRAIPSNIŲ PAKEITIMO IR ĮSTATYMO PAPILDYMO 5^1, 7^1 IR 49^1 STRAIPSNIAIS ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "11",
+"part": null,
+"point": null
+},
+"other": "Same sentence mixes dalyvumo lygis and darbingumo lygis in the bracket; a drafting inconsistency is possible."
+},
+{
+"id": "bc4fc83f305f",
+"doc": "TAR.5B99A78DA6C7",
+"law": "Lietuvos Respublikos maisto įstatymas",
+"at": {
+"seg": 0,
+"art": "9",
+"part": "4",
+"point": null
+},
+"other": "Para 5 item 11 says it lost force 2019-12-14, so the text was consolidated later, yet the para 4 ministry name was not updated."
+},
+{
+"id": "xf4e1c01a53c",
+"doc": "TAR.789C6EE505FD",
+"law": "Lietuvos Respublikos Vyriausiosios tarnybinės etikos komisijos įstatymas",
+"at": {
+"seg": 0,
+"art": "15",
+"part": null,
+"point": null
+},
+"other": "In the same bracket, the phrase iki 18 metų follows the disability clause and its scope is unclear; a possible drafting slip."
+},
+{
+"id": "xabfbc1bab3a",
+"doc": "e400c0e0a55211eea5a28c81c82193a8",
+"law": "LIETUVOS RESPUBLIKOS SAVIVALDYBIŲ INFRASTRUKTŪROS PLĖTROS ĮSTATYMO NR. XIII-2895 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 15 IR 16 STRAIPSNIŲ PAKEITIMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "14",
+"part": null,
+"point": null
+},
+"other": "Para 6 refers to Šio straipsnio 5^ dalyje; the superscript index looks truncated (5^1 intended?)."
+},
+{
+"id": "xdbf4ed97423",
+"doc": "38c0aa10e56a11f08918e1adc7c5b1ec",
+"law": "LIETUVOS RESPUBLIKOS APLINKOS APSAUGOS ĮSTATYMO NR. I-2223 1, 37, 40^1, 47, 51, 87, 95^2, 109^1, 110, 122^4 STRAIPSNIŲ IR PRIEDO PAKEITIMO, ĮSTATYMO PAPILDYMO 110^2, 110^3, 110^4, 118^2, 125^1 STRAIPSNIAIS IR 110^2 STRAIPSNIO PRIPAŽINIMO NE",
+"at": {
+"seg": 0,
+"art": "22",
+"part": null,
+"point": null
+},
+"other": "Article 22 para 8 applies Article 17 from 2026-06-30, but para 3 says Article 17 enters into force 2026-08-01."
+},
+{
+"id": "6d133e51e402",
+"doc": "TAR.123B53F30F70",
+"law": "Lietuvos Respublikos Seimo statutas",
+"at": null,
+"other": "Stray text \"part_cdcb6a5a496f43ad9c64a42934ee2254\" sits at the end of paragraph 5 (extraction artefact in the law text). The amending line \"Statutas papildytas straipsniu:\" is left dangling without the article."
+},
+{
+"id": "e1ac0c5f61f7",
+"doc": "9805e872448111f180c9c618618421ed",
+"law": "Lietuvos Respublikos Lietuvos kariuomenės Kapčiamiesčio karinio poligono ir Kapčiamiesčio karinio mokymo teritorijos įstatymas",
+"at": {
+"seg": 0,
+"art": "15",
+"part": "3",
+"point": null
+},
+"other": "Drafting slips in annex headings: 'patenkantYS' (annex 3) and 'PATENKANTi' (annex 2); annex 5 heading omits 'KARINIO' before 'POLIGONO'."
+},
+{
+"id": "x6271b599ba4",
+"doc": "TAR.E97E2B6BD63A",
+"law": "Lietuvos banko valdyba 1997-03-27 nutarimas Nr. 69: Dėl akcinės bendrovės Lietuvos akcinio inovacinio banko sąskaitų ir šio banko klientų sąskaitų tvarkymo",
+"at": {
+"seg": 0,
+"art": "",
+"part": null,
+"point": null
+},
+"other": "The shown text is a fragment starting with '80' with no article heading or subject; its structure cannot be checked from it."
+},
+{
+"id": "x32579e95142",
+"doc": "736b48002b2f11eb932eb1ed7f923910",
+"law": "LIETUVOS RESPUBLIKOS GELEŽINKELIŲ TRANSPORTO EISMO SAUGOS ĮSTATYMO NR. IX-1905 PAKEITIMO ĮSTATYMAS",
+"at": {
+"seg": 0,
+"art": "2",
+"part": null,
+"point": null
+},
+"other": "Article 2 part 5 gives 2021 m. birželio 16 d. for entry into force, while parts 2-4 and 6-8 give 2022 m. birželio 16 d.; likely a drafting typo."
+}
+]

@@ -1,0 +1,1933 @@
+[
+ {
+  "id": "de71c7c84f2a",
+  "doc": "TAR.9F4371AB03A3",
+  "law": "Lietuvos Respublikos advokatūros įstatymas",
+  "art": "33 str. 1 d.",
+  "level": 3,
+  "checked": true,
+  "type": "TX",
+  "what": "33 straipsnio 1 dalyje mokėjimo terminas nurodytas tik žodžiais „iki metų“, skaičiaus nėra. Atrodo, kad trūksta skaičiaus.",
+  "why": "Paveldėtojai negali žinoti, per kiek metų turi būti sumokėta kompensacija, todėl gali kilti ginčų.",
+  "quote": "mokėjimą išdėstyti iki metų",
+  "places": []
+ },
+ {
+  "id": "3ed8bf3b25e2",
+  "doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+  "art": "451 str. 1 d.",
+  "level": 3,
+  "checked": true,
+  "type": "TX",
+  "what": "451 straipsnio 1 dalyje nurodytas viršijimas mažesnis kaip viena valanda, o 2 dalyje – daugiau kaip viena valanda. Tiksliai viena valanda nepatenka nei į vieną dalį.",
+  "why": "Vairuotojui, kuris viršija trukmę tiksliai valanda, gali būti neaišku, ar taikoma bauda ir kokia.",
+  "quote": "Nustatytos kasdienės arba pailgintos kasdienės vairavimo trukmės viršijimas mažiau kaip viena valanda",
+  "places": [
+   "451/2"
+  ]
+ },
+ {
+  "id": "117082860042",
+  "doc": "TAR.AB7AFE2F35B2",
+  "law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+  "art": "15 str. 3 d.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "15 straipsnio 3 dalies antroje dalyje 1 lygio kapitalas lyginamas su 1 lygio kapitalu. Atrodo, kad turėjo būti nurodyta papildomų nuosavų lėšų bazė.",
+  "why": "Įmonei gali būti neaišku, nuo kokio kapitalo skaičiuoti reikalavimą, todėl gali nepavykti įrodyti atitikties.",
+  "quote": "bendras 1 lygio kapitalas turi sudaryti bent tris ketvirtadalius 1 lygio kapitalo",
+  "places": [
+   "15/2"
+  ]
+ },
+ {
+  "id": "2461f4d7b6f3",
+  "doc": "TAR.CC10C5274343",
+  "law": "Lietuvos Respublikos žemės įstatymas",
+  "art": "10 str. 3 d. 6 p.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "10 straipsnio 3 dalies 6 punkte kalbama apie pastato bendrą plotą, o 1–5 punktuose ir palyginime – apie statinio bendrą plotą.",
+  "why": "Valstybinės žemės nuomininkas gali apskaičiuoti atlyginimą nuo netinkamo ploto ir sumokėti neteisingą sumą.",
+  "quote": "pastato bendras plotas didėja daugiau kaip 40 procentų",
+  "places": [
+   "10/3/1",
+   "10/3/5"
+  ]
+ },
+ {
+  "id": "0a08eeba1d5c",
+  "doc": "TAR.41CD8BF53D8D",
+  "law": "Lietuvos Respublikos rinkliavų įstatymas",
+  "art": "10 str. 2 d.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "10 straipsnio 2 dalyje valstybės rinkliavos grąžinimo prašymas siunčiamas vietos mokesčio administratoriui, nors valstybės rinkliavas administruoja mokesčių administratorius.",
+  "why": "Prašymą pateikęs asmuo gali jį pateikti neteisingai institucijai ir praleisti terminą.",
+  "quote": "prašymas dėl jos grąžinimo vietos mokesčio administratoriui pateiktas",
+  "places": [
+   "14/1"
+  ]
+ },
+ {
+  "id": "28590febca44",
+  "doc": "68f2cad098b711e9ae2e9d61b1f977b3",
+  "law": "Lietuvos Respublikos juridinių asmenų nemokumo įstatymas",
+  "art": "130 str. 1 d. 6 p. c) ir b) papunkčiai",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "130 straipsnio 1 dalies 6 punkto b ir c papunkčiai abu apima 10 metų. Tiksliai 10 metų patirčiai nurodytos dvi skirtingos valandų normos: 35 ir 30.",
+  "why": "Nemokumo administratorius, turintis lygiai 10 metų patirties, gali nežinoti, kiek valandų per metus turi kelti kvalifikaciją.",
+  "quote": "turintis teisę administruoti nemokumo procesus nuo 10 iki 15 metų",
+  "places": [
+   "130/1/6"
+  ]
+ },
+ {
+  "id": "8c625efafbcf",
+  "doc": "TAR.0258F89BCE57",
+  "law": "Lietuvos Respublikos smurtiniais nusikaltimais padarytos žalos kompensavimo įstatymas",
+  "art": "8 str. 2 d. 3 p.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "8 straipsnio 2 dalies 3 punkte nurodytas maksimalus dydis siejamas su 11 straipsniu, bet 11 straipsnyje yra tik pusės dydžio sumos, bendro maksimalaus dydžio nėra.",
+  "why": "Nukentėjusysis negali suprasti, kaip skaičiuojama bendra riba, todėl prašymas dėl avanso gali būti atmestas.",
+  "quote": "šio įstatymo 11 straipsnyje nustatyto maksimalaus kompensuojamos žalos dydžio",
+  "places": [
+   "4/2/3",
+   "11/2"
+  ]
+ },
+ {
+  "id": "66cc81062c07",
+  "doc": "TAR.2DD07D41B8F1",
+  "law": "Lietuvos Respublikos fiskalinės valdysenos įstatymas",
+  "art": "6 str. 1 d.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "2 straipsnio 7 dalyje vidutinis laikotarpis apibrėžtas kaip 3 metai, o 6 straipsnio 1 dalyje fiskalinis struktūrinis planas rengiamas einamiesiems ir 4 po jų einantiems metams.",
+  "why": "Vyriausybei ir Nepriklausomai fiskalinei institucijai gali būti neaiškus planavimo horizontas, todėl gali kilti nesutarimų dėl plano apimties.",
+  "quote": "Vidutinės trukmės laikotarpio Lietuvos fiskalinis struktūrinis planas",
+  "places": [
+   "2/7"
+  ]
+ },
+ {
+  "id": "1c644952317b",
+  "doc": "ea8fee50ac9311e6b844f0f29024f5ac",
+  "law": "Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymas",
+  "art": "31 str. 1 d. 1 p.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "31 straipsnio 1 dalies 1 punkto pabaigoje sąlyga mini tik nusižengimus, o to punkto sąraše yra ir sunkūs bei labai sunkūs nusikaltimai, ir nusikaltimai.",
+  "why": "Asmuo, nuteistas už sunkų nusikaltimą, gali nežinoti, ar jam taikomas trejų metų draudimas vadovauti kredito davėjui.",
+  "quote": "šiame punkte nurodytų baudžiamųjų nusižengimų",
+  "places": []
+ },
+ {
+  "id": "0b9e588d4c1b",
+  "doc": "TAR.44235B485568",
+  "law": "Lietuvos Respublikos energetikos įstatymas",
+  "art": "19^1 str. 3 d. 3 p.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "19^1 straipsnio 3 dalies 3 punkte sakoma, kad Taryba patvirtina kainas, o toliau – kad energetikos įmonė skelbia savo „patvirtintas“ kainas. Patvirtinimas priskiriamas dviem institucijoms.",
+  "why": "Vartotojai ir dujų tiekėjas gali nežinoti, kas iš tikrųjų tvirtina skelbiamą kainą.",
+  "quote": "Energetikos įmonės patvirtintas kainas skelbia",
+  "places": [
+   "19^1/3/2"
+  ]
+ },
+ {
+  "id": "84ec5fa30111",
+  "doc": "dcff3500df1711f08918e1adc7c5b1ec",
+  "law": "Lietuvos Respublikos 2026–2028 metų biudžeto patvirtinimo įstatymas",
+  "art": "13 straipsnis 3 dalies 3 punktas",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "13 straipsnio 3 dalies 3 punkto sakinys nebaigtas: nėra veiksmažodžio žodžiui „naudoti“, o dalyvis „įmokėtas“ nesutampa su daiktavardžiu. Nėra aišku, kas gali leisti naudoti lėšas.",
+  "why": "Biudžeto pareigūnai gali nežinoti, ar gali naudoti nepanaudotas ES lėšas viršydami Seimo patvirtintas sumas.",
+  "quote": "bet nepanaudotas šiam tikslui skirtas Europos Sąjungos finansinės paramos lėšas naudoti viršijant Seimo patvirtintas bendras asignavimų sumas",
+  "places": [
+   "13/3/2"
+  ]
+ },
+ {
+  "id": "292cf5d8b0e0",
+  "doc": "TAR.8A39C83848CB",
+  "law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+  "art": "2.11 str. 2 d.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "2.11 straipsnio 2 dalyje tas pats asmuo tose pačiose srityse vadinamas ir neveiksniu, ir ribotai veiksniu. Toje dalyje vietoj rūpintojo minimas globėjas.",
+  "why": "Asmuo ir jo rūpintojas gali nežinoti, ar sandoriams reikia rūpintojo sutikimo, todėl sandorio galiojimas tampa neaiškus.",
+  "quote": "Neveiksnus tam tikroje srityje fizinis asmuo tose srityse, kuriose jis pripažintas ribotai veiksniu",
+  "places": [
+   "2.11/1"
+  ]
+ },
+ {
+  "id": "12240af3c451",
+  "doc": "TAR.ED68997709F5",
+  "law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+  "art": "107 str. 3 d.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "107 straipsnio 3 dalis tą patį asmenį vadina ir aukciono vedėju, ir aukciono organizatoriumi. Todėl nėra aišku, kieno maržos skirtumas skaičiuojamas.",
+  "why": "PVM mokėtojas, parduodantis prekę aukcione, gali nežinoti, kokį atskaitymą taikyti, todėl gali keistis apmokestinamoji vertė.",
+  "quote": "ir aukciono vedėjo prekės pardavėjui sumokėtos ar sumokėtinos sumos skirtumas",
+  "places": []
+ },
+ {
+  "id": "984f62dc2037",
+  "doc": "TAR.438A78A26F38",
+  "law": "Lietuvos Respublikos Prezidento įstatymas",
+  "art": "13 str. 1 d. ir 2 d.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "13 straipsnio 1 dalyje Prezidento kanceliarija vadinama valstybės įstaiga, o 2 dalyje – viešuoju juridiniu asmeniu. Tai prieštarauja viena kitai.",
+  "why": "Nuo to priklauso, ar kanceliarija gali turėti banko sąskaitą, sudaryti sutartis ir būti teisiama, todėl jos statusas lieka neaiškus.",
+  "quote": "Respublikos Prezidento kanceliarija yra valstybės įstaiga",
+  "places": [
+   "13/2"
+  ]
+ },
+ {
+  "id": "1ba3b8a5a480",
+  "doc": "TAR.8D38517814F1",
+  "law": "Lietuvos Respublikos atliekų tvarkymo įstatymas",
+  "art": "34^17 str. 1 d.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "34^17 straipsnio 1 dalyje leidimą individualiai vykdyti didesnės gamintojo atsakomybės pareigas gali gauti bet kuris baterijų gamintojas, o 34^16 straipsnio 6 dalyje – tik automobilių, pramoninių ir elektrinių transporto priemonių baterijų gamintojai.",
+  "why": "Baterijų gamintojai gali klaidingai manyti, kad leidimą gali gauti visi, nors įstatymas tai riboja.",
+  "quote": "baterijų gamintojas, norėdamas gauti leidimą individualiai vykdyti didesnės gamintojo atsakomybės pareigas",
+  "places": [
+   "34^16/6"
+  ]
+ },
+ {
+  "id": "06849ccca203",
+  "doc": "8020cab2a58911ef90b5ee8931e5ce5e",
+  "law": "Lietuvos Respublikos Lietuvos kariuomenės Tauragės karinio poligono ir Lietuvos kariuomenės Šilalės karinio poligono įstatymas",
+  "art": "6 str.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "6 straipsnio sakinys sugadintas: keitimasis informacija negali suteikti teisės, bet sakinyje nenurodyta, koks sprendimas tą teisę suteikia.",
+  "why": "Statytojai ir institucijos gali nežinoti, kas turi teisę atlikti statybos darbus poligonų teritorijose.",
+  "quote": "keičiasi reikalinga informacija, suteikiančia Projektus įgyvendinančiai institucijai",
+  "places": []
+ },
+ {
+  "id": "e87a6f760f00",
+  "doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+  "art": "492 str. 8 d.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "Pakartotinio pažeidimo punktas nurodo 5 dalį, o 492 straipsnio 8 dalis turėtų būti susijusi su 7 dalimi, kur numatyta savininko pareiga.",
+  "why": "Savininkas, kuris pakartotinai pažeidžia savo pareigą, gali likti nebaudžiamas arba būti nubaustas pagal netinkamą dalį.",
+  "quote": "Šio straipsnio 5 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai",
+  "places": [
+   "492/7"
+  ]
+ },
+ {
+  "id": "6603de39099d",
+  "doc": "TAR.3EB34933E485",
+  "law": "Lietuvos Respublikos mokesčių administravimo įstatymas",
+  "art": "90 str. 2 d.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "90 straipsnio 2 dalyje tas pats juridinis asmuo vadinamas „neribotos turtinės atsakomybės“, o 3 dalyje – „neribotos civilinės atsakomybės“. Sąvoka vartojama dviem būdais.",
+  "why": "Likviduojamo juridinio asmens dalyviai ir mokesčių administratorius gali nesutarti, ar jų turtas gali būti išieškomas pagal mokestinę nepriemoką.",
+  "quote": "likviduojamo neribotos turtinės atsakomybės juridinio asmens turto",
+  "places": [
+   "90/3",
+   "76/2"
+  ]
+ },
+ {
+  "id": "6fb92b231312",
+  "doc": "f6d686707e7011e6b969d7ae07280e89",
+  "law": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+  "art": "37 straipsnio 4 dalis",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "37 straipsnio 4 dalyje žodis „iki“ netinka; reikia žodžio „kol“, nes laikotarpis turi trukti tol, kol tęsiamos darbdavio lėšomis apmokamos studijos.",
+  "why": "Darbuotojas, studijuojantis darbdavio lėšomis, gali klaidingai suprasti, kada baigiasi mokymo išlaidų grąžinimo laikotarpis.",
+  "quote": "laikotarpiu, iki tęsia darbdavio lėšomis apmokėtas studijas",
+  "places": []
+ },
+ {
+  "id": "1d4cc2068ae4",
+  "doc": "TAR.F8090E375DA0",
+  "law": "Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymas",
+  "art": "26 str. 13 d. 1 ir 4 p.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "26 straipsnio 13 dalies 1 punkte pažeidimus už 15, 15^1 ir 16 straipsnius skiria Narkotikų, tabako ir alkoholio kontrolės departamentas, o 4 punkte tuos pačius straipsnius – savivaldybių administracijos. Kompetencija nepaskirstyta.",
+  "why": "Mažmeninis prekybininkas gali būti nubaustas už tuos pačius pažeidimus dviejų institucijų, todėl bauda gali būti ginčijama dėl kompetencijos.",
+  "quote": "15, 15^1 ir 16 straipsnių",
+  "places": [
+   "26/13/4"
+  ]
+ },
+ {
+  "id": "821106b8018c",
+  "doc": "TAR.F0E2E67B1F2F",
+  "law": "Lietuvos Respublikos turizmo įstatymas",
+  "art": "21 str. 3 d. 4 p.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "21 straipsnio 3 dalies 4 punkte nurodoma įplaukų suma kaip alternatyva, bet 24 straipsnio 6 ir 7 dalyse nustatytos tik fiksuotos minimalios sumos. Įplaukų skaičiavimo pagrindo 24 straipsnyje nėra.",
+  "why": "Turizmo paslaugų rinkinio pardavėjas gali nežinoti, ar gali užtikrinti įsipareigojimus pagal įplaukas, ir gali netekti licencijos, jei pasirinks neteisingą sumą.",
+  "quote": "arba turizmo paslaugų rinkinio pardavėjo įplaukų sumą",
+  "places": [
+   "24/6",
+   "24/7"
+  ]
+ },
+ {
+  "id": "679f1ac7308d",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "art": "4 str. 1 d. 1 p.",
+  "level": 1,
+  "checked": false,
+  "type": "PR",
+  "what": "4 straipsnio 1 dalies 1 punkte vyresniems kaip 65 metų ir nepilnamečiams vyrams taikomas trečdalio sumažinimas, o 2 punkte vyrams, nuteistiems iki 5 metų, – ketvirtadalio. Tie patys vyrai gali pagal abu punktus gauti skirtingą sumažinimą.",
+  "why": "Nuteistiems vyrams gali būti nevienodai sumažinama neatliktos bausmės dalis, todėl teismams ir kalėjimo įstaigoms gali būti neaišku, kuris sumažinimas taikomas.",
+  "quote": "nepilnamečiams, vyresniems kaip 65 metų vyrams",
+  "places": [
+   "4/1/2"
+  ]
+ },
+ {
+  "id": "912b37dd9611",
+  "doc": "TAR.065AB8483E1E",
+  "law": "Lietuvos Respublikos visuomenės informavimo įstatymas",
+  "art": "44 str. 3 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "44 straipsnio 3 dalyje sakoma, kad per priemonę privaloma paskelbti atsakymą, nors visa dalis kalba apie paneigimo paskelbimą. Žodis atsakymą čia atrodo neteisingas, nes atsakymas pagal 4 dalį yra atsisakymo paskelbti paneigimą raštas.",
+  "why": "Leidinys ar nukentėjęs asmuo gali suprasti, kad privaloma paskelbti tik atsakymą, o ne paneigimą, ir teisė į paneigimą gali susilpnėti.",
+  "quote": "Per visuomenės informavimo priemonę privaloma paskelbti atsakymą",
+  "places": [
+   "44/2",
+   "44/4"
+  ]
+ },
+ {
+  "id": "316f56d074c2",
+  "doc": "TAR.793560F67ADF",
+  "law": "Lietuvos Respublikos mokesčio už valstybinius gamtos išteklius įstatymas",
+  "art": "3 priedas (kategorijos I ir II)",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "3 priedo I ir II kategorijose yra medynai, kuriuose lapuočių yra lygiai 50 procentų: I kategorija apima medynus su iki 50 procentų spygliuočių, o II kategorija – nuo 25 iki 50 procentų lapuočių. Tokiam medynui gali tikti abi kategorijos, kurių tarifai skiriasi (1,04 ir 0,70 Eur/ha).",
+  "why": "Medžioklės plotų savininkai gali nevienodai apskaičiuoti mokestį, nes nežino, kurią kategoriją ir tarifą taikyti.",
+  "quote": "Lapuočių ir mišrūs lapuočių su spygliuočiais medynai (spygliuočių – iki 50 procentų",
+  "places": [
+   "3 priedas/II kategorija"
+  ]
+ },
+ {
+  "id": "5d08a41e58ac",
+  "doc": "TAR.9E28E8E2F3F3",
+  "law": "Lietuvos Respublikos turto arešto aktų registro įstatymas",
+  "art": "11 str. 1 d. 3 p.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "11 straipsnio 1 dalies 3 punkte pakartotas veiksnys „pateiktas dokumentas“, o sakinys neturi aiškaus veiksmažodžio. Dėl to alternatyvos neatrodo kaip viena sąlyga.",
+  "why": "Turto savininkai ir registro darbuotojai gali nevienodai suprasti, kokius dokumentus reikia atsisakyti įregistruoti ar išregistruoti.",
+  "quote": "pateiktas dokumentas, keičiantis turto arešto aktą, kuris Turto arešto aktų registre nebuvo įregistruotas arba yra išregistruotas",
+  "places": []
+ },
+ {
+  "id": "f7e3c525d6dd",
+  "doc": "TAR.5DEE319118E8",
+  "law": "Lietuvos Respublikos įstatymas dėl koncesijos suteikimo ir Lietuvos Respublikos esminių turtinių įsipareigojimų prisiėmimo Visagino branduolinės (atominės) elektrinės projekte",
+  "art": "46.1",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "46.1 punkte valstybė atsisako imuniteto visoms arbitražo procedūroms „ir be arbitražo procedūrų, kitų teismo procedūrų“. Toks sąrašas prieštarauja pats sau, nes arbitražo procedūros paminėtos du kartus.",
+  "why": "Šalys ir teismai gali nevienodai suprasti, kokiose procedūrose valstybė atsisako imuniteto, o tai veikia jos turto ir sprendimų vykdymą.",
+  "quote": "ir be arbitražo procedūrų, kitų teismo procedūrų",
+  "places": [
+   "46.2"
+  ]
+ },
+ {
+  "id": "cc7bfb733a17",
+  "doc": "TAR.BFB136428878",
+  "law": "Lietuvos Respublikos pasipriešinimo 1940-1990 metų okupacijoms dalyvių teisinio statuso įstatymas",
+  "art": "6 str. 2 d. 3 p.",
+  "level": 2,
+  "checked": false,
+  "type": "E2",
+  "what": "6 straipsnio 2 dalies 3 punkte kategorija „padalinių vadovai“ paminėta du kartus. Pirmasis paminėjimas turi neuždarytą skliaustą, o antrasis, „padalinių vadovai ir instruktoriai“, apima platesnį ratą asmenų.",
+  "why": "Buvęs pasipriešinimo dalyvis, ėjęs padalinio vadovo pareigas, gali nežinoti, ar jam taikoma išimtis, o nuo to priklauso jo statuso pripažinimas.",
+  "quote": "padalinių vadovai (iki skyrių instruktorių",
+  "places": []
+ },
+ {
+  "id": "7b778b58d67d",
+  "doc": "TAR.29FB2C8807FE",
+  "law": "Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymas",
+  "art": "10 str. 14 d.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "10 straipsnio 14 dalyje valdybos funkcijos, išskyrus 12 dalies 2 punkte nustatytą, perduodamos įmonės vadovui. Todėl jeigu valdyba nesudaroma, 12 dalies 2 punkto išvados dėl strategijos ir pelno paskirstymo niekam nepriskirtos.",
+  "why": "Jeigu valdyba nesudaroma, šios išvados gali visai neatsirasti, nes kiekvienas gali manyti, kad jas teikia kitas.",
+  "quote": "Kitas valdybos kompetencijai priskirtas funkcijas, išskyrus šio straipsnio 12 dalies 2 punkte nustatytą funkciją",
+  "places": [
+   "10/12/2"
+  ]
+ },
+ {
+  "id": "dd21d276b805",
+  "doc": "TAR.4961DA7FA79F",
+  "law": "Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės privalomojo draudimo įstatymas",
+  "art": "14 str. 2 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "14 straipsnio 2 dalyje po žodžio „pageidauja“ trūksta „kad“ sakinio dalies, o veiksmažodis „turi spręsti“ netinka pageidavimui. Sakinys dėl to netaisyklingas ir neaiškus.",
+  "why": "Nukentėjęs asmuo, gyvenantis Lietuvoje ir patyręs eismo įvykį užsienyje, gali nesuprasti, ar gali pasirinkti Lietuvos atstovą žalai nagrinėti.",
+  "quote": "pageidauja, kitos Europos Sąjungos valstybės narės atstovas pretenzijoms dėl padarytos žalos nagrinėti Lietuvos Respublikoje taip pat turi spręsti",
+  "places": [
+   "14/3"
+  ]
+ },
+ {
+  "id": "93b71212f565",
+  "doc": "422c8b5042b811e6a8ae9e1795984391",
+  "law": "Lietuvos Respublikos užimtumo įstatymas",
+  "art": "44 str. 9 d. 1 p.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "44 straipsnio 9 dalies 1 punkte darbo vieta turi būti išlaikoma 36 mėnesius nuo Užimtumo tarnybos siųstų asmenų įdarbinimo. 44 straipsnio 10 dalyje tie patys 36 mėnesiai skaičiuojami nuo darbo vietos įsteigimo ar pritaikymo dienos.",
+  "why": "Darbdavys, gavęs įdarbinimo subsidiją, gali skirtingai suskaičiuoti išlaikymo laikotarpį ir netyčia pažeisti pareigą grąžinti subsidiją.",
+  "quote": "ir įsteigtą ar pritaikytą darbo vietą išlaikyti ne mažiau kaip 36 mėnesius nuo Užimtumo tarnybos siųstų asmenų įdarbinimo",
+  "places": [
+   "44/10"
+  ]
+ },
+ {
+  "id": "f5301f589008",
+  "doc": "TAR.5C23DECF6210",
+  "law": "Lietuvos Respublikos valstybės skolos įstatymas",
+  "art": "4 str. 4 d. 9 p.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "4 straipsnio 4 dalies 9 punkte vartojamas terminas „prekinio kredito draudėjas“, kurio įstatymas neapibrėžia. 2 straipsnio 1 dalyje apibrėžtas „eksporto kredito draudėjas“, o 4 straipsnio 4 dalies 5 punkte tas pats vaidmuo įvardytas būtent šiuo terminu.",
+  "why": "Draudimo įmonės ir prekinio kredito draudėjai gali nežinoti, ar valstybės garantija dengia ir vidaus pardavimus.",
+  "quote": "draudimo įmonės prekinio kredito draudėjui",
+  "places": [
+   "2/1",
+   "4/4/5"
+  ]
+ },
+ {
+  "id": "affbee36a911",
+  "doc": "TAR.A9C13A86ED0A",
+  "law": "Lietuvos Respublikos tarptautinių operacijų, pratybų ir kitų karinio bendradarbiavimo renginių įstatymas",
+  "art": "1 straipsnis 2 dalis",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "1 straipsnio 2 dalyje išimtis nurodyta „kituose tarptautinio bendradarbiavimo renginiuose“, nors 1 dalyje tas pats terminas yra „tarptautiniuose karinio bendradarbiavimo renginiuose“. Praleistas žodis „karinio“ keičia išimties apimtį.",
+  "why": "Gali kilti abejonių, ar įstatymas taikomas tarptautiniams renginiams apskritai, ar tik karinio bendradarbiavimo renginiams.",
+  "quote": "kituose tarptautinio bendradarbiavimo renginiuose",
+  "places": [
+   "1/1"
+  ]
+ },
+ {
+  "id": "13fcebaab34c",
+  "doc": "TAR.0AE0464E0EDE",
+  "law": "Lietuvos Respublikos geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymas",
+  "art": "33 str. 8 d. 6 p.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "33 straipsnio 8 dalies 6 punkte regioniniam viešajam vandens tiekėjui papildoma investicijų grąža nustatoma be jokių sąlygų. 33 straipsnio 7 dalies 5 punkte ta pati grąža skiriama tik tada, jeigu lėšos viršija vidurkį.",
+  "why": "Regioninis vandens tiekėjas ir reguliuotojas gali nevienodai suprasti, ar ši grąža privaloma, o nuo to priklauso kainos ir grąžos dydis.",
+  "quote": "regioniniam viešajam vandens tiekėjui Valstybinės energetikos reguliavimo tarybos nustatoma papildoma investicijų grąža",
+  "places": [
+   "33/7/5"
+  ]
+ },
+ {
+  "id": "e5f5ba1f5410",
+  "doc": "TAR.5DEE319118E8",
+  "law": "Lietuvos Respublikos įstatymas dėl koncesijos suteikimo ir Lietuvos Respublikos esminių turtinių įsipareigojimų prisiėmimo Visagino branduolinės (atominės) elektrinės projekte",
+  "art": "Definitions: Competitor and Concession",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "Apibrėžtyje apie koncesiją yra du skirtingi apibrėžimai: pagal akcininkų sutartį ir pagal E recitalą. Apibrėžimo neturi terminas apie konkurentą, o eilutė su E recitalu atrodo nukelta ne į savo vietą.",
+  "why": "Šalys ir teismas gali nevienodai suprasti, kas laikoma koncesija, ir terminas apie konkurentą gali neturėti prasmės.",
+  "quote": "has the meaning given to it in Recital E",
+  "places": [
+   "apibrėžtys/Concession"
+  ]
+ },
+ {
+  "id": "3c19f23289a2",
+  "doc": "TAR.B6B636C7384A",
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "art": "56^3 str. 5 d.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "56^3 straipsnio 5 dalyje draudžiama priežiūros institucijai nagrinėti 56^2 straipsnio 3 dalyje nurodytus dokumentus ir duomenis. Tačiau 56^3 straipsnio 1 dalyje ir 56^2 straipsnio 3 dalyje būtent tokių dokumentų nagrinėjimas reikalaujamas, todėl nuostatos prieštarauja viena kitai.",
+  "why": "Ketinantis įsigyti asmuo ar bankas gali nežinoti, ar priežiūros institucija gali vertinti jo dokumentus, todėl sprendimas gali būti ginčijamas.",
+  "quote": "negali nagrinėti šio Įstatymo 56^2 straipsnio 3 dalyje nurodytų dokumentų ir (ar) duomenų",
+  "places": [
+   "56^3/1",
+   "56^2/3"
+  ]
+ },
+ {
+  "id": "f33f10b8a797",
+  "doc": "TAR.594F129CE9AD",
+  "law": "Lietuvos Respublikos ikiteisminio administracinių ginčų nagrinėjimo tvarkos įstatymas",
+  "art": "11 str. 1 d. 2 p.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "11 straipsnio 1 dalies 2 punkte nuoroda eina į 3 dalį, kurioje nustatytas terminas tik komisijos reikalaujamai medžiagai pateikti. Atsakovo rašytinio atsiliepimo terminas ten nenurodytas.",
+  "why": "Atsakovas gali nežinoti, per kiek laiko turi pateikti rašytinį atsiliepimą į skundą.",
+  "quote": "šio straipsnio 3 dalyje nurodytą terminą pateikti atsiliepimą į skundą (prašymą",
+  "places": [
+   "11/3"
+  ]
+ },
+ {
+  "id": "04a6ec2864c5",
+  "doc": "9116a35030a011e78397ae072f58c508",
+  "law": "Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymas",
+  "art": "4 priedas, 1 ir 10 eil. Nr.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "4 priedo 1 eilutėje kodas 75200000-8 priskirtas pirmajai kategorijai, o 10 eilutės kodų intervalas 75200000-8–75231000-4 prasideda tuo pačiu kodu. Taigi vienas kodas atrodo patenkantis į dvi kategorijas.",
+  "why": "Perkantysis subjektas, perkantis paslaugas pagal šį kodą, gali nežinoti, ar taikomos 1 ar 10 eilutės taisyklės, o tai keičia pirkimo tvarką.",
+  "quote": "75200000-8; 75231200-6; 75231240-8; 79611000-0; 79622000-0",
+  "places": [
+   "4 priedas/10"
+  ]
+ },
+ {
+  "id": "7da441d7571a",
+  "doc": "TAR.55FFE350795A",
+  "law": "Lietuvos Respublikos nesąžiningos komercinės veiklos vartotojams draudimo įstatymas",
+  "art": "13 str. 3 d.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "13 straipsnio 3 dalyje laikinojo pobūdžio priemonė vadinama Tarnybos sprendimu, o 17 straipsnio 1 ir 3 dalyse tas pats aktas vadinamas nutarimu. Dėl to nėra aišku, kuriam aktui taikoma bauda ir kuris aktas skundžiamas.",
+  "why": "Prekybos subjektas, nevykdęs priemonės, gali ginčyti baudą teigdamas, kad ji susieta su kitu aktu.",
+  "quote": "Tarnybos sprendimo dėl šiame įstatyme numatytos laikinojo pobūdžio priemonės nevykdymą",
+  "places": [
+   "17/1",
+   "17/3"
+  ]
+ },
+ {
+  "id": "fa82eeab4a74",
+  "doc": "TAR.8D38517814F1",
+  "law": "Lietuvos Respublikos atliekų tvarkymo įstatymas",
+  "art": "30^9 straipsnis 15 dalis",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "30^9 straipsnio 15 dalyje tas pats Tarybos sprendimas dėl baudos vadinamas nutarimu, o 10, 13 ir 14 dalyse – sprendimu. Dėl to vienerių metų terminą nustato aktas, kuris kitose dalyse vadinamas kitaip.",
+  "why": "Atliekų tvarkymo įmonė gali nežinoti, kuris aktas nustato vienerių metų terminą baudai perduoti antstoliui.",
+  "quote": "nuo Tarybos nutarimo, kuriuo ūkio subjektui ar viešojo administravimo subjektui skirta bauda, priėmimo dienos",
+  "places": [
+   "30^9/13",
+   "30^9/14"
+  ]
+ },
+ {
+  "id": "0d893c67aafc",
+  "doc": "TAR.0C5C33AA865C",
+  "law": "Lietuvos Respublikos gamtinių dujų įstatymas",
+  "art": "20 str. 5 d. 2 p.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "20 straipsnio 5 dalies įvade išvardytos perdavimo, skirstymo, laikymo ir SGD licencijos, o biržos operatoriaus licencija nenurodyta. Tačiau 5 dalies 2 punkte nustatyti reikalavimai būtent biržos operatoriaus licencijai.",
+  "why": "Asmenys, siekiantys biržos operatoriaus licencijos, gali nežinoti, ar šie reikalavimai jiems taikomi.",
+  "quote": "Perdavimo, skirstymo, laikymo ir SGD pakartotinio dujinimo licencijos išduodamos",
+  "places": [
+   "20/1/5"
+  ]
+ },
+ {
+  "id": "6d8dc976e907",
+  "doc": "TAR.AB0DC76B69A0",
+  "law": "Lietuvos Respublikos teisėjų atlyginimų įstatymas",
+  "art": "4 str. 7 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "4 straipsnio 7 dalies sakinys po žodžio „arba“ neturi aiškaus veiksnio ir veiksmažodžio. Neaišku, kas ir ką pavaduoja, ypač kai pirmininko vietoje nėra Konstitucinio Teismo pirmininko paskirto teisėjo.",
+  "why": "Teisėjai ir teismai gali nesuprasti, kam priklauso laikinai einamo pirmininko pareigų alga.",
+  "quote": "vyriausias pagal amžių Konstitucinio Teismo teisėjas arba Aukščiausiojo Teismo",
+  "places": []
+ },
+ {
+  "id": "47c874bcdfcb",
+  "doc": "TAR.3EEE59417F13",
+  "law": "Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymas",
+  "art": "15 str. 2 d. 3 p.",
+  "level": 2,
+  "checked": false,
+  "type": "SK",
+  "what": "15 straipsnio 2 dalies 3 punkte kaimuose žemės ploto normatyvas nurodytas 6 hektarais, o miestuose ir miesteliuose – arais (6 ir 25 arai). 6 hektarai yra 600 arų, tai 24 kartus daugiau nei miesteliuose 25 arai.",
+  "why": "Kaimo gyventojai galėtų gauti per didelį arba per mažą žemės ploto normatyvą socialinei paramai, jeigu vienetas parašytas klaidingai.",
+  "quote": "miestuose – 6 arai, miesteliuose – 25 arai, kaimuose – 6 hektarai",
+  "places": [
+   "15/2/1"
+  ]
+ },
+ {
+  "id": "1235f568a1cb",
+  "doc": "TAR.CC10C5274343",
+  "law": "Lietuvos Respublikos žemės įstatymas",
+  "art": "46 str. 10 d.",
+  "level": 2,
+  "checked": true,
+  "type": "ND",
+  "what": "46 straipsnio 10 dalis leidžia savininkui prašyti kartu paimti ir likusį mažą sklypą iki „46 straipsnio 5 dalyje nurodyto“ pasiūlymų pateikimo termino pabaigos. 5 dalyje tokio termino nėra, o pasiūlymų pateikimas neminimas ir jokioje kitoje šio straipsnio dalyje.",
+  "why": "Žemės savininkas negali sužinoti, iki kada turi pateikti prašymą, ir gali likti su sklypu, kurio nebeįmanoma naudoti.",
+  "quote": "iki šio įstatymo 46 straipsnio 5 dalyje nurodyto pasiūlymų dėl žemės paėmimo visuomenės poreikiams projekto pateikimo termino pabaigos",
+  "places": [
+   "46/5"
+  ]
+ },
+ {
+  "id": "c2517f20e989",
+  "doc": "TAR.65AD818F5F9C",
+  "law": "Lietuvos Respublikos kelių transporto kodeksas",
+  "art": "8^1 str. 12 d.",
+  "level": 2,
+  "checked": true,
+  "type": "TX",
+  "what": "8^1 straipsnio 12 dalyje panaikinus licencijos sustabdymo galiojimą sakoma, kad sustabdomas ir licencijos kopijos galiojimas. Tame pačiame sakinyje pasakyta, kad kopijos sustabdymas panaikinamas, todėl žodis sustabdomas atrodo netinkamas.",
+  "why": "Vežėjai ir transporto vadybininkai gali suprasti taisyklę atvirkščiai ir manyti, kad panaikinus licencijos sustabdymą kopijos lieka sustabdytos.",
+  "quote": "Panaikinus licencijos sustabdymo galiojimą, sustabdomas ir licencijos kopijos galiojimas",
+  "places": [
+   "8^1/10"
+  ]
+ },
+ {
+  "id": "42e77aecb27c",
+  "doc": "TAR.BA283DF0FB41",
+  "law": "Lietuvos Respublikos želdynų įstatymas",
+  "art": "2 str. 23 ir 28 d.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "2 straipsnio 23 dalyje želdyno pertvarkymas apibrėžiamas kaip šalinimas ne mažiau kaip 20 procentų, o 28 dalyje tvarkymas kaip šalinimas iki 20 procentų. Tiksliai 20 procentų patenka į abu apibrėžimus.",
+  "why": "Želdynų savininkai ir savivaldybės gali nesuprasti, ar 20 procentų šalinimas yra tvarkymas, ar pertvarkymas, o nuo to priklauso leidimo tvarka.",
+  "quote": "iškertama ar kitaip pašalinama iš augimo vietos arba papildoma naujais iki 20 procentų želdyno želdinių",
+  "places": [
+   "2/23"
+  ]
+ },
+ {
+  "id": "fe16439b74f7",
+  "doc": "422c8b5042b811e6a8ae9e1795984391",
+  "law": "Lietuvos Respublikos užimtumo įstatymas",
+  "art": "5^1 str. 4 d. 1 p.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "5^1 straipsnio 4 dalies 1 punkte mokėjimo nutraukimas siejamas su 2 dalies terminu. Tačiau 2 dalyje mokėjimo termino nėra, nustatyta tik mėnesinė išmoka.",
+  "why": "Savarankiškai dirbantys asmenys gali nesuprasti, kada baigiasi išmokos mokėjimas, nes pabaigos taisyklė nukreipta į nesantį terminą.",
+  "quote": "išmokos savarankiškai dirbančiam asmeniui mokėjimo terminui, nurodytam šio straipsnio 2 dalyje",
+  "places": [
+   "5^1/2"
+  ]
+ },
+ {
+  "id": "6cf81dcd0236",
+  "doc": "TAR.4043B97881A2",
+  "law": "Lietuvos Respublikos psichikos sveikatos priežiūros įstatymas",
+  "art": "11 str. 5 d. ir 6 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "11 straipsnio 5 dalyje kalbama apie nepilnamečius, jaunesnius kaip 10 metų, o 6 dalyje apie vyresnius kaip 10 metų. Tiksliai 10 metų amžiaus vaikai nepatenka į nė vieną iš šių dalių.",
+  "why": "Tėvai ar globėjai, turintys dešimties metų vaiką psichiatrijos įstaigoje, gali nežinoti, ar turi teisę būti kartu su juo.",
+  "quote": "Jeigu nepilnametis pacientas yra jaunesnis kaip 10 metų",
+  "places": [
+   "11/6"
+  ]
+ },
+ {
+  "id": "0853011349c2",
+  "doc": "TAR.46EF9E1D52E9",
+  "law": "Lietuvos Respublikos diplomatinės tarnybos įstatymas",
+  "art": "85 str. 3 d.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "85 straipsnio 3 dalyje kompensacija taikoma 18 straipsnio 1 dalies 6 punkte nurodytiems nepilnamečiams vaikams. Tas punktas taikomas išlaikytiniams bet kokio amžiaus, todėl toks apibūdinimas neatitinka nuorodos.",
+  "why": "Pilnamečiams diplomato išlaikytiniams gali būti atsisakyta kompensuoti išlaidas, nes tekstas, atrodo, riboja kompensaciją nepilnamečiais vaikais.",
+  "quote": "šio įstatymo 18 straipsnio 1 dalies 6 punkte nurodyti nepilnamečiai vaikai",
+  "places": [
+   "18/1/6"
+  ]
+ },
+ {
+  "id": "3552bfa5063c",
+  "doc": "TAR.94DB985EB965",
+  "law": "Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymas",
+  "art": "20 straipsnio 5 dalis",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "20 straipsnio 5 dalyje sprendimo patvirtinimo dokumentas turi būti pateiktas registrui ne vėliau kaip pirmą paskelbimo dieną. Tačiau pagal 4 dalį paskelbimas turi vykti prieš sprendimo priėmimą, todėl terminas gali nebūti įvykdytas.",
+  "why": "Kooperatyvai, rengiantys pertvarkymą, gali nespėti pateikti dokumento registrui, nes terminas baigiasi prieš sprendimą, kurį dokumentas turi patvirtinti.",
+  "quote": "Sprendimo dėl kooperatinės bendrovės pertvarkymo priėmimą patvirtinantis dokumentas turi būti pateiktas juridinių asmenų registrui ne vėliau kaip pirmą viešo paskelbimo dieną",
+  "places": [
+   "20/4"
+  ]
+ },
+ {
+  "id": "6972bbb2b601",
+  "doc": "TAR.8A39C83848CB",
+  "law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+  "art": "6.784 str. 2 d.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "6.784 straipsnio 2 dalyje sakoma, kad komisionierius subkomisionieriui įgyja komitento teises ir pareigas. Veiksmažodis įgyja čia netinka, nes prasmė turėtų būti, kad komisionierius subkomisionieriui suteikia komitento teises ir pareigas.",
+  "why": "Subkomisionierius ir komitentas gali nesuprasti, kam tiksliai priklauso komitento teisės ir pareigos.",
+  "quote": "komisionierius subkomisionieriui įgyja komitento teises ir pareigas",
+  "places": [
+   "6.784/1",
+   "6.784/3"
+  ]
+ },
+ {
+  "id": "c1d0b942e870",
+  "doc": "10fb2930715211e484b9c12b550436a3",
+  "law": "Lietuvos Respublikos įstatymas dėl Europos Sąjungos valstybių narių sprendimų baudžiamosiose bylose tarpusavio pripažinimo ir vykdymo",
+  "art": "40 str. 7 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "40 straipsnio 7 dalyje skundas nagrinėjamas pagal Lietuvos Respublikos baudžiamojo proceso kodekso X dalį. Raidė X vietoj dalies numerio atrodo kaip neužpildyta vieta.",
+  "why": "Asmuo, skundžiantis teisėjo nutartį, gali nežinoti, kuri baudžiamojo proceso kodekso dalis jam taikoma.",
+  "quote": "Lietuvos Respublikos baudžiamojo proceso kodekso X dalyje",
+  "places": []
+ },
+ {
+  "id": "cf4911ee912e",
+  "doc": "TAR.27B041C4CCDE",
+  "law": "Lietuvos Respublikos mediacijos įstatymas",
+  "art": "25 str. 5 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "25 straipsnio 5 dalyje pirmininkas atrodo kaip asmuo, kuris pats perduoda ginčą mediacijai, nors tai daro komisija ar teismas. Sakinys painus, nėra aišku, kas kam veikia ir kieno prašymu, todėl gali trūkti žodžių.",
+  "why": "Šalys gali nesuprasti, kas inicijuoja perdavimą mediacijai, ir dėl to prašymas gali užsitęsti ar strigti.",
+  "quote": "Kai Lietuvos administracinių ginčų komisijos pirmininkas administracinių ginčų komisijos nario, paskirto pranešėju byloje, prašymu",
+  "places": [
+   "25/1",
+   "25/2"
+  ]
+ },
+ {
+  "id": "f3fbcb7ae483",
+  "doc": "57771670663d11e7b85cfdc787069b42",
+  "law": "Lietuvos Respublikos patentinių patikėtinių įstatymas",
+  "art": "21 str. 4 d. 6 p.; 26 str. 6 d.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "21 straipsnio 4 dalies 6 punkte Institutui priskiriamas sprendimų dėl drausminių nuobaudų priėmimas. 26 straipsnio 6 dalyje nuobaudas gali skirti Patentinių patikėtinių profesinės etikos komisija, todėl kompetentingos institucijos nesutampa.",
+  "why": "Patentinis patikėtinis, kuriam skiriama nuobauda, gali nesuprasti, kuri institucija ją skiria, todėl sprendimas gali būti ginčijamas.",
+  "quote": "priima sprendimus dėl drausminių nuobaudų skyrimo patentiniams patikėtiniams",
+  "places": [
+   "26/6"
+  ]
+ },
+ {
+  "id": "c5e3ae99a6ed",
+  "doc": "TAR.DE0B1FF26D01",
+  "law": "Lietuvos Respublikos kredito unijų įstatymas",
+  "art": "85 str. 2 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "85 straipsnio 2 dalies sakinyje žodis paskirtas kartojasi, o nėra aišku, kas kam skiriamas. Atrodo, kad trūksta žodžių, kurie sujungtų sakinį.",
+  "why": "Kredito unija ar priežiūros institucija gali nesuprasti, kas paskiriamas laikinuoju administratoriumi, o nuo to priklauso, kas organizuos turto perleidimą.",
+  "quote": "gali būti paskirtas pertvarkymo institucijos centrinei kredito unijai, kurios narės yra kredito unijos, paskirtas specialusis valdytojas",
+  "places": [
+   "85/1"
+  ]
+ },
+ {
+  "id": "1e17d9c6e481",
+  "doc": "TAR.074B2F6259F9",
+  "law": "Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymas",
+  "art": "3 str. 15 p.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "3 straipsnio 15 punkte profesinė patirtis apibrėžta tik kaip darbas valstybėje narėje. Tačiau 6^1 straipsnio 4 dalies 2 punkte, 5 dalies 3 punkte ir 12 dalies 3 punkte ta pati sąvoka taikoma ir trečiojoje valstybėje įgytai patirčiai.",
+  "why": "Asmenys, įgiję patirtį trečiojoje valstybėje, gali būti laikomi neturinčiais patirties, todėl jų kvalifikacija gali būti nepripažinta.",
+  "quote": "visą darbo laiką arba jam prilygstantį ne visą darbo laiką valstybėje narėje",
+  "places": [
+   "6^1/4/2",
+   "6^1/5/3",
+   "6^1/12/3"
+  ]
+ },
+ {
+  "id": "e3b739e3384d",
+  "doc": "TAR.A4D0A2869EAA",
+  "law": "Lietuvos Respublikos civilinių pirotechnikos priemonių apyvartos kontrolės įstatymas",
+  "art": "14 str. 8 d. 2 p.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "14 straipsnio 8 dalies 2 punkte iš darbuotojų apribojimo neįtraukiami tik finansinę apskaitą tvarkantys darbuotojai. 11 straipsnio 1 dalyje tokia išimtis suformuluota kaip buhalterinę apskaitą tvarkantys darbuotojai, todėl sąvokos nesutampa.",
+  "why": "Leidimo turėtojas ar pareigūnas gali skirtingai taikyti išimtį leidimo atsisakymui ar sustabdymui, nes tekste vartojamos skirtingos sąvokos.",
+  "quote": "prie tokių darbuotojų nepriskiriami finansinę apskaitą tvarkantys darbuotojai",
+  "places": [
+   "14/7/5",
+   "11/1"
+  ]
+ },
+ {
+  "id": "3861395a83b4",
+  "doc": "TAR.2E7C18F61454",
+  "law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+  "art": "137 str. 1 d. ir 3 d.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "137 straipsnio 1 dalyje ieškinio priėmimo sprendimas vadinamas rezoliucija, o 3 ir 5 dalyse tas pats sprendimas vadinamas nutartimi. Dėl to neaišku, koks dokumentas priimamas ir ar jį galima skųsti atskiruoju skundu.",
+  "why": "Ieškovas ar atsakovas gali ginčyti, ar sprendimas dėl ieškinio priėmimo skundžiamas, o tai veikia teisę skųstis.",
+  "quote": "Ieškinio priėmimo klausimą teismas išsprendžia priimdamas rezoliuciją",
+  "places": [
+   "137/3",
+   "137/5"
+  ]
+ },
+ {
+  "id": "0bc80082ee93",
+  "doc": "TAR.40DFB5151B33",
+  "law": "Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatymas",
+  "art": "16 str. 4 d. 1 p.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "16 straipsnio 4 dalies 1 punkte tas pats sąrašas vadinamas nusikaltimais, o to paties punkto pabaigoje baudžiamaisiais nusižengimais. Dėl to neaišku, ar trejų metų draudimas taikomas sunkiems nusikaltimams, ar tik nusižengimams.",
+  "why": "Elektroninių pinigų įstaigos vadovas gali nežinoti, ar trejų metų draudimas jam taikomas, todėl gali nesuprasti, ar gali eiti pareigas.",
+  "quote": "jeigu jo teistumas už šiame punkte nurodytus nusikaltimus",
+  "places": []
+ },
+ {
+  "id": "f20eb0c23f72",
+  "doc": "TAR.EBB4FD337ADE",
+  "law": "Lietuvos Respublikos finansinio tvarumo įstatymas",
+  "art": "62 str. 5 d. 3 p.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "62 straipsnio 5 dalies 3 punkte poveikio priemonės taikomos gavus pranešimą dėl neprieštaravimo. Tačiau 5 dalis taikoma tik tada, kai priežiūros institucija prieštarauja, todėl tekstas, atrodo, turėtų kalbėti apie prieštaravimą.",
+  "why": "Įsigyjantysis asmuo gali būti veikiamas poveikio priemonėmis, nors tekste jos numatytos tik po prieštaravimo, ir tai veikia jo turtą bei balsavimo teises.",
+  "quote": "gavusi pertvarkymo institucijos pranešimą dėl neprieštaravimo",
+  "places": [
+   "62/3/4",
+   "62/4"
+  ]
+ },
+ {
+  "id": "9764b0689f50",
+  "doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+  "art": "451 str. 5 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "451 straipsnio 5 dalyje baudžiama už savaitės vairavimo trukmės viršijimą mažiau kaip keturiomis valandomis, o 6 dalyje daugiau kaip keturiomis valandomis. Tiksliai keturių valandų viršijimas nepatenka į nė vieną dalį.",
+  "why": "Vairuotojai ir darbdaviai gali nesuprasti, kokia bauda taikoma, o kontrolės pareigūnas gali negalėti jos skirti.",
+  "quote": "Nustatytos vairavimo trukmės per vieną savaitę viršijimas mažiau kaip keturiomis valandomis",
+  "places": [
+   "451/6"
+  ]
+ },
+ {
+  "id": "0657f4ee09e9",
+  "doc": "TAR.CF3E2829B861",
+  "law": "Lietuvos Respublikos narkotinių ir psichotropinių medžiagų kontrolės įstatymas",
+  "art": "10^1 straipsnis 14 dalies 1 punktas",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "10^1 straipsnio 14 dalies 1 punkte pareiškėju vadinamas licencijos turėtojas, o 3 dalyje tas pats žodis reiškia licencijos paraiškos pateikėją. Vienas žodis turi dvi skirtingas reikšmes.",
+  "why": "Licencijos turėtojas, pašalinęs trūkumus, gali nesuprasti, ar jam panaikinamas sustabdymas, nes žodis pareiškėjas tekste gali būti suprastas siaurai.",
+  "quote": "kad pareiškėjas pašalino nurodytus pažeidimus ar trūkumus",
+  "places": [
+   "10^1/3"
+  ]
+ },
+ {
+  "id": "49a6b12157cd",
+  "doc": "TAR.8447F63760E9",
+  "law": "Lietuvos Respublikos draudimo įstatymas",
+  "art": "158^1 str. 2 d. 1 p.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "158^1 straipsnio 2 dalies 1 punkte kalbama apie nusikaltimus ir nusižengimus, bet trejų metų terminas nurodytas tik nusižengimams. Dėl to neaišku, koks terminas taikomas nusikaltimams.",
+  "why": "Draudimo agentas, turintis teistumą už nusikaltimą, gali nežinoti, ar trejų metų draudimas jam taikomas, todėl gali nesuprasti, ar gali toliau dirbti.",
+  "quote": "kuriuo fizinis asmuo yra pripažintas kaltu dėl šiame punkte nurodytų baudžiamųjų nusižengimų padarymo",
+  "places": []
+ },
+ {
+  "id": "a63b0278c43b",
+  "doc": "TAR.AF4E384215F8",
+  "law": "Lietuvos Respublikos vadovybės apsaugos įstatymas",
+  "art": "18 str. 7 d.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "18 straipsnio 7 dalyje nurodyta, kad pareigūnas atleidžiamas pagal 60 straipsnio 17 punktą, kuris kalba apie 18 straipsnio 6 dalyje nurodyto paskyrimo laikotarpio pabaigą. Atleidimas dėl atsisakymo eiti kitas pareigas yra 60 straipsnio 19 punkte, todėl nuoroda gali būti neteisinga.",
+  "why": "Pareigūnai, atsisakantys kitų pareigų pasibaigus kadencijai, gali būti atleisti pagal nesusijusį pagrindą, o tai veikia jų darbą.",
+  "quote": "vadovaujantis šio įstatymo 60 straipsnio 17 punktu",
+  "places": [
+   "18/6",
+   "60/17",
+   "60/19"
+  ]
+ },
+ {
+  "id": "e9ce07d13e93",
+  "doc": "TAR.810A3C4DB722",
+  "law": "Lietuvos Respublikos narkotinių ir psichotropinių medžiagų pirmtakų (prekursorių) kontrolės įstatymas",
+  "art": "16 str. 5 d.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "16 straipsnio 5 dalyje pirmos kategorijos likučius reikia parduoti iki licencijos arba specialiosios licencijos galiojimo pabaigos datos. Tačiau 5 straipsnio 4 dalyje licencija išduodama neterminuotam laikui, todėl tokios galiojimo pabaigos datos nėra.",
+  "why": "Subjektas, turintis pirmos kategorijos pirmtakų likučių, gali nežinoti, iki kada juos parduoti ar sunaikinti, ir dėl to gali kilti ginčų.",
+  "quote": "iki licencijos arba specialiosios licencijos galiojimo pabaigos datos",
+  "places": [
+   "5/4"
+  ]
+ },
+ {
+  "id": "f2650063ecf4",
+  "doc": "TAR.2E7C18F61454",
+  "law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+  "art": "109 str. 1 d.",
+  "level": 1,
+  "checked": true,
+  "type": "NG",
+  "what": "Straipsnis vadinasi „Arešto panaikinimas, jo trukmės sumažinimas, nuobaudos pakeitimas“, bet jo 1 dalis beveik žodis žodin kartoja 108 straipsnio 1 dalį apie arešto skyrimą. Kaip prašyti panaikinti areštą, straipsnyje nebeparašyta, nors 2 ir 3 dalys kalba apie tokį prašymą.",
+  "why": "Asmuo, kuriam paskirtas areštas, įstatyme neranda taisyklės, kaip prašyti jį panaikinti ar sutrumpinti.",
+  "quote": "Areštą teismas skiria šiame Kodekse numatytais atvejais ir tais atvejais numatytos trukmės",
+  "places": [
+   "108/1",
+   "109/2",
+   "109/3"
+  ]
+ },
+ {
+  "id": "72ed24b24b87",
+  "doc": "TAR.ED68997709F5",
+  "law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+  "art": "88^1 str. 1 d.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "88^1 straipsnio 1 dalis nurodo 122 straipsnio 3 dalies nuostatas, bet 122 straipsnis yra panaikintas nuo 2008-01-01 ir jo 3 dalies nėra.",
+  "why": "PVM mokėtojai, teikiantys ataskaitas apie prekes į kitas valstybes nares, gali nesuprasti, kokius įsigijimus ataskaitoje reikia nurodyti.",
+  "quote": "šio Įstatymo 122 straipsnio 3 dalies nuostatas",
+  "places": [
+   "122"
+  ]
+ },
+ {
+  "id": "4cc1d3b3a4e2",
+  "doc": "TAR.D22016A0EC70",
+  "law": "Lietuvos Respublikos žuvininkystės įstatymas",
+  "art": "25^ str. 8 d.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "25^ straipsnio 8 dalyje perleidimas lygiai prieš 3 metus patenka į dvi prieštaraujančias taisykles: viena sako, kad teisė iš naujo nesuteikiama, kita – kad duomenys skaičiuojami iš naujo.",
+  "why": "Ūkio subjektas, perleidęs teisę tiksliai prieš 3 metus, gali nežinoti, ar jam teisė bus suteikta iš naujo, ar jo duomenys bus perskaičiuoti.",
+  "quote": "likus daugiau kaip arba lygiai 3 kalendoriniams metams",
+  "places": [
+   "25^/9"
+  ]
+ },
+ {
+  "id": "ea9ee736b878",
+  "doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+  "art": "198 str. 2 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "198 straipsnio 2 dalyje sujungti du skirtingi pažeidimai: pranešimo apie įtartinas operacijas ir informacijos apsaugos priemonių pažeidimas. Sakinys sugadintas, nes tas pats žodžių junginys kartojamas du kartus.",
+  "why": "Įmonės ir jų vadovai gali nesuprasti, ar bauda taikoma už pranešimo nepateikimą, ar už informacijos apsaugą, ar už abu.",
+  "quote": "pateiktos Finansinių nusikaltimų tyrimo tarnybai prie Vidaus reikalų ministerijos informacijos apsaugos priemonių įgyvendinimo tvarkos pažeidimas",
+  "places": [
+   "198/1"
+  ]
+ },
+ {
+  "id": "2edc761a8ae0",
+  "doc": "420f4dd0927c11e9ae2e9d61b1f977b3",
+  "law": "Lietuvos Respublikos specialiųjų žemės naudojimo sąlygų įstatymas",
+  "art": "24 str. 3 d. 2 p.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "24 straipsnio 3 dalies 2 punkte nurodytos 110 kV ir aukštesnės įtampos požeminių kabelių linijos, o 1 punkte iki 110 kV – tai reiškia, kad 110 kV kabeliai patenka į abu punktus ir turi skirtingas zonas (1 ir 2 metrai). Tekstas atrodo perteklinis ir neaiškus.",
+  "why": "Žemės savininkas ar statytojas, dirbantis virš 110 kV kabelių, gali nežinoti, ar apsaugos zona yra 1 ar 2 metrų pločio.",
+  "quote": "110 kV ir aukštesnės kaip 110 kV įtampos požeminių kabelių linijoms",
+  "places": [
+   "24/3/1"
+  ]
+ },
+ {
+  "id": "0feb5e56a327",
+  "doc": "TAR.94F6B680E8B8",
+  "law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+  "art": "2 str. 2 d.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "2 straipsnio 2 dalyje išimtis nukreipta į 44 straipsnį, bet jame kalbama tik apie papildomojo (savanoriškojo) sveikatos draudimo sutartis ir asmenų, atleistų nuo įmokų, neįvardija.",
+  "why": "Asmuo, norintis sužinoti, ar jis atleistas nuo privalomojo sveikatos draudimo įmokų, gali būti nukreiptas į straipsnį, kuriame tokios nuorodos nėra.",
+  "quote": "išskyrus šio Įstatymo 44 straipsnyje nurodytus asmenis",
+  "places": [
+   "44"
+  ]
+ },
+ {
+  "id": "d61ebbb24188",
+  "doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+  "art": "96 str. 4 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "96 straipsnio 4 dalies sąrašas, paremtas sąlygomis „nebuvo įgyvendintos“, staiga turi frazę „arba nustatomas darbdavio fizinio asmens“, kuri neturi aiškaus veiksnio. Atrodo, kad tai likutis po pataisos.",
+  "why": "Darbdaviai, kuriems gresia bauda už smurto ir priekabiavimo prevenciją, gali nežinoti, koks elgesys yra baudžiamas.",
+  "quote": "arba nustatomas darbdavio fizinio asmens",
+  "places": []
+ },
+ {
+  "id": "a2cf76b2f13d",
+  "doc": "TAR.5DEE319118E8",
+  "law": "Lietuvos Respublikos įstatymas dėl koncesijos suteikimo ir Lietuvos Respublikos esminių turtinių įsipareigojimų prisiėmimo Visagino branduolinės (atominės) elektrinės projekte",
+  "art": "6 priedėlis, 30 pastraipa",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "6 priedėlio 30 pastraipoje nediskontuotų saugaus saugojimo išlaidų finansavimas siejamas su „žaibiškų sąnaudų“ pagrindu, o žodis „žaibiškų“ tokiam apibrėžimui netinka. Atrodo, kad turėtas omenyje kitas terminas.",
+  "why": "PB ir Fondo prižiūrėtojas gali nežinoti, kokiu pagrindu turi būti mokami nediskontuoti įnašai.",
+  "quote": "piniginiais įnašais žaibiškų sąnaudų pagrindu",
+  "places": []
+ },
+ {
+  "id": "0b6ddad375d1",
+  "doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+  "art": "387 str.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "387 straipsnio pavadinimas kalba apie elgesį orlaivyje, bet dispozicijoje minimas „laivo vadas“, o tai laivų terminas. Atrodo, kad turėtas omenyje orlaivio vadas.",
+  "why": "Orlaive esantys asmenys gali būti baudžiami už nevykdymą „laivo vado“ nurodymų, kurie orlaive gali būti netaikomi, todėl teismas gali nuspręsti, kad nusižengimas netaikomas.",
+  "quote": "Laivo vado teisėtų nurodymų nevykdymas orlaivyje",
+  "places": []
+ },
+ {
+  "id": "c280a72260bc",
+  "doc": "9da27fa0e03e11ed9978886e85107ab2",
+  "law": "Lietuvos Respublikos ribojamųjų priemonių dėl karinės agresijos prieš Ukrainą nustatymo įstatymas",
+  "art": "3^1 str. 8 d. 5 p.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "3^1 straipsnio 8 dalies 5 punkte sakinys sugadintas: veiksmažodis „atlikti“ iš karto sujungtas su sąlyga „ir jeigu lėšos ... bus naudojami“. Nelieka aišku, ar ši sąlyga privaloma.",
+  "why": "Asmenys, turintys įšaldytas lėšas, gali nežinoti, ar mokėjimas pagal iki įtraukimo į sąrašą sudarytą sutartį yra leistinas.",
+  "quote": "atlikti ir jeigu lėšos arba ekonominiai ištekliai bus naudojami",
+  "places": []
+ },
+ {
+  "id": "8714140fe191",
+  "doc": "TAR.E0EA485657C8",
+  "law": "Lietuvos Respublikos Lietuvos šaulių sąjungos įstatymas",
+  "art": "50 str. 10 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "50 straipsnio 10 dalies pirmame sakinyje mokymų centro viršininkas išskirtas iš kitų pareigų, bet vėlesniame sakinyje, kuriame išvardytos kitos pareigos, tos išimties nėra. Atrodo, kad trūksta žodžių.",
+  "why": "Šaulių sąjungos vadovai gali nežinoti, ar mokymų centro viršininko pareigos finansuojamos iš valstybės biudžeto.",
+  "quote": "Kitų, ne LŠS vado pavaduotojo, rinktinės vado ar rinktinės vado pavaduotojo, nuolatinės šaulio tarnybos pareigų",
+  "places": [
+   "50/2",
+   "50/9"
+  ]
+ },
+ {
+  "id": "5ff11ff6d73f",
+  "doc": "TAR.1881C195D0E2",
+  "law": "Lietuvos Respublikos žvalgybos įstatymas",
+  "art": "64^1 str. 14 d.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "64^1 straipsnio 14 dalyje persikėlimo išlaidos apmokamos, jeigu persikeliama per 65 straipsnio 8 dalyje nustatytą terminą. Tačiau 65 straipsnio 8 dalyje terminas nenustatytas, o numatomos tik iki 5 darbo dienų persikėlimo atostogos.",
+  "why": "Žvalgybos pareigūnas, persikeliantis iš užsienio, gali nežinoti, iki kada turi persikelti, kad gautų išlaidų kompensaciją, ir ją prarasti.",
+  "quote": "per šio įstatymo 65 straipsnio 8 dalyje nustatytą terminą",
+  "places": [
+   "65/8"
+  ]
+ },
+ {
+  "id": "f65b8d5bc11a",
+  "doc": "TAR.5DEE319118E8",
+  "law": "Lietuvos Respublikos įstatymas dėl koncesijos suteikimo ir Lietuvos Respublikos esminių turtinių įsipareigojimų prisiėmimo Visagino branduolinės (atominės) elektrinės projekte",
+  "art": "1 priedėlis (Sąvokos): „Konkurentas“",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "Priedėlio sąvokų sąraše terminas „Konkurentas“ neturi apibrėžimo, nors jis naudojamas 7 straipsnio 3 dalies 1 punkte, 8 straipsnio 1 dalies 2 punkte ir patikėtinio apibrėžime. Atrodo, kad apibrėžimas iškrito.",
+  "why": "Šalys gali nevienodai suprasti, ar bendrovė laikoma „Konkurentu“, o nuo to priklauso akcijų perleidimo apribojimai.",
+  "quote": "kurio Akcijų tiesiogiai arba netiesiogiai turi Konkurentas",
+  "places": [
+   "7/3/1",
+   "8/1/2"
+  ]
+ },
+ {
+  "id": "e3ae475bc02b",
+  "doc": "TAR.8D38517814F1",
+  "law": "Lietuvos Respublikos atliekų tvarkymo įstatymas",
+  "art": "34^35 str. 4 d.",
+  "level": 2,
+  "checked": false,
+  "type": "ND",
+  "what": "34^35 straipsnio 4 dalyje paslaugos, susijusios su savivaldybių veikla, siejamos su 1 dalies 2 ir 3 punktais, nors 3 punktas yra visuomenės švietimas, o ne savivaldybių paslauga. Tekstas nukopijuotas iš 34^32 straipsnio, kur 3 punktas yra surinkimas.",
+  "why": "Gamintojai ir importuotojai gali nežinoti, ar švietimo išlaidas reikia padengti kaip savivaldybių paslaugas, ir kiek jų mokėti.",
+  "quote": "šio straipsnio 1 dalies 2 ir 3 punktuose nurodytų paslaugų, susijusių su savivaldybių vykdoma veikla",
+  "places": [
+   "34^32/4"
+  ]
+ },
+ {
+  "id": "3326903f9b47",
+  "doc": "TAR.C54AFFAA7622",
+  "law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+  "art": "57 straipsnio 3 dalies 1 punktas",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "57 straipsnio 3 dalies 1 punkte kalbama apie „pasiūlytos mažiausios kainos“, nors visas straipsnis ir jo 1 dalis yra apie neįprastai mažą kainą. Atrodo, kad turėtas omenyje kitas terminas.",
+  "why": "Dalyvis, pasiūlęs mažiausią, bet ne neįprastai mažą kainą, gali būti atmestas pagal pažodinį šio punkto skaitymą.",
+  "quote": "tinkamų pasiūlytos mažiausios kainos ar sąnaudų pagrįstumo įrodymų",
+  "places": [
+   "57/1"
+  ]
+ },
+ {
+  "id": "8c75d1fbd3c1",
+  "doc": "TAR.82D8168D3049",
+  "law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+  "art": "83 str. 7 d.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "83 straipsnio 7 dalyje laikinosios priemonės leidžiamos 3 mėnesiams, kuriuos galima pratęsti, bet tame pačiame sakinyje visas laikas ribojamas 3 mėnesiais. Dėl to pratęsimo nuostata lieka beveik tuščia.",
+  "why": "Telekomunikacijų ūkio subjektas, kuriam taikomos laikinosios priemonės, gali nežinoti, kiek jos gali trukti.",
+  "quote": "tačiau ne ilgiau kaip 3 mėnesiams",
+  "places": []
+ },
+ {
+  "id": "9430422d15be",
+  "doc": "TAR.A5ACBDA529A9",
+  "law": "Lietuvos Respublikos pelno mokesčio įstatymas",
+  "art": "46^1 str. 1 d. 2 p.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "46^1 straipsnio 1 dalies 2 punkte nenaudotam turtui taikoma sąlyga, kad jis pagamintas ne anksčiau kaip prieš 2 metus, bet amžius skaičiuojamas nuo naudojimo pradžios. Nenaudotas turtas tokios pradžios neturi.",
+  "why": "Įmonės, norinčios sumažinti pelno mokestį už nenaudotą turtą, gali nežinoti, nuo kada skaičiuojami dveji metai, todėl gali netekti lengvatos.",
+  "quote": "skaičiuojant nuo ilgalaikio turto naudojimo pradžios",
+  "places": [
+   "46^1/5"
+  ]
+ },
+ {
+  "id": "8a1475762d5a",
+  "doc": "TAR.C70309CDEB7B",
+  "law": "Lietuvos Respublikos karo padėties įstatymas",
+  "art": "7 str. 4 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "7 straipsnio 4 dalies sakinyje įterpta frazė nutraukia sakinio dalių ryšį, todėl nelieka aišku, ką organizuoja Vyriausybė ar savivaldybės administracijos direktorius. Atrodo, kad trūksta žodžių arba kablelio.",
+  "why": "Vyriausybė ir savivaldybės gali nežinoti, kokių institucijų veiklą jos įgaliotos organizuoti karo padėties metu.",
+  "quote": "jų veiklos atkūrimą, esant poreikiui karo padėties metu užtikrinti negalinčių atlikti funkcijų",
+  "places": [
+   "7/2"
+  ]
+ },
+ {
+  "id": "fb298d39680c",
+  "doc": "TAR.D22016A0EC70",
+  "law": "Lietuvos Respublikos žuvininkystės įstatymas",
+  "art": "30^ str. 3 d.",
+  "level": 2,
+  "checked": false,
+  "type": "TX",
+  "what": "30^ straipsnio 3 dalyje taisyklės apima perleidimą daugiau kaip 3 metus ir mažiau kaip 3 metus prieš galiojimo pabaigą, bet tiksliai 3 metus nepaminėtos. Atrodo, kad trūksta žodžių „arba lygiai“, kaip 25^ straipsnio 8 dalyje.",
+  "why": "Žvejybos ūkio subjektas, perleidęs dalį teisės tiksliai prieš 3 metus, gali nežinoti, pagal kuriuos metus jam bus suteikta teisė iš naujo.",
+  "quote": "ūkio subjektas perleido mažiau kaip prieš 3 kalendorinius metus",
+  "places": [
+   "25^/8"
+  ]
+ },
+ {
+  "id": "a48a63e1d41e",
+  "doc": "TAR.AB7AFE2F35B2",
+  "law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+  "art": "24 str. 11 d.",
+  "level": 2,
+  "checked": false,
+  "type": "SV",
+  "what": "24 straipsnio 11 dalies įžangoje prašoma leidimo administruoti daugiašalę prekybos sistemą, nors visas straipsnis kalba apie organizuotos prekybos sistemą. Atrodo, kad sistemos pavadinimas netinkamas.",
+  "why": "Įmonės, prašančios licencijos organizuotos prekybos sistemai, gali būti nukreiptos ieškoti kitokios licencijos, o tai pakeistų jų licencijos apimtį.",
+  "quote": "kad būtų suteikta teisė administruoti daugiašalę prekybos sistemą",
+  "places": [
+   "24/11/2",
+   "24/13"
+  ]
+ },
+ {
+  "id": "3b50efd9665c",
+  "doc": "9116a35030a011e78397ae072f58c508",
+  "law": "Lietuvos Respublikos pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymas",
+  "art": "4 priedas, 1 ir 2 eil. Nr.",
+  "level": 2,
+  "checked": false,
+  "type": "PR",
+  "what": "4 priedo 1 eilutėje kodų intervalas nuo 85000000-9 iki 85323000-9 apima kodus 85321000-5 ir 85322000-2, kurie nurodyti ir 2 eilutėje. Tos pačios paslaugos įtrauktos į dvi skirtingas kategorijas.",
+  "why": "Perkančiųjų subjektų nežinia, pagal kurią kategoriją pirkti šias paslaugas, o nuo to priklauso taikomos pirkimo taisyklės ir rezervuotų pirkimų galimybės.",
+  "quote": "85321000-5 ir 85322000-2; 75000000-6 [Administracinės, gynybos ir socialinės apsaugos paslaugos]",
+  "places": [
+   "4 priedas/1"
+  ]
+ },
+ {
+  "id": "480ac58326ba",
+  "n": 1,
+  "doc": "TAR.E14E65020CCC",
+  "law": "Lietuvos Respublikos apsaugos nuo smurto artimoje aplinkoje įstatymas",
+  "art": "16 str. 10 d.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Visame įstatyme (90 kartų) vartojamas terminas „smurto artimoje aplinkoje pavojų patiriantis asmuo“, o šioje vietoje vienintelį kartą parašyta „riziką patiriančio asmens“, nors to paties sakinio pabaigoje vėl „pavojų patiriančio“.",
+  "why": "Pagalbos centrams ir policijai gali kilti klausimas, ar kalbama apie tą pačią asmenų grupę.",
+  "quote": "smurto artimoje aplinkoje riziką patiriančio asmens duomenys",
+  "places": [
+   "16/10"
+  ]
+ },
+ {
+  "id": "25ae4af79e7e",
+  "n": 1,
+  "doc": "TAR.FF00B0EA2F0E",
+  "law": "Lietuvos Respublikos asociacijų įstatymas",
+  "art": "12 str. 4 d. ir 5 d.",
+  "level": 3,
+  "checked": true,
+  "type": "PR",
+  "what": "4 dalis sako, kad steigiamos asociacijos įstatus per 3 dienas pasirašo steigimo sutartyje nurodytas ar steigiamojo susirinkimo įgaliotas asmuo, o 5 dalis (pakeista 2023 m.) – kad juos pasirašo išrinktas vienasmenis valdymo organas (vadovas). 2023 m. keičiant 5 dalį 4 dalis nebuvo suderinta.",
+  "why": "Asociacijų steigėjai ir registro tvarkytojas negali iš įstatymo aiškiai suprasti, kieno parašas reikalingas, todėl registracija gali būti atidėta ar ginčijama.",
+  "quote": "Steigiamos asociacijos įstatus turi pasirašyti steigimo sutartyje nurodytas ar steigiamojo susirinkimo įgaliotas asmuo",
+  "places": [
+   "12/4",
+   "12/5"
+  ]
+ },
+ {
+  "id": "6b4f72787686",
+  "n": 1,
+  "doc": "TAR.689A5959367D",
+  "law": "Lietuvos Respublikos 2000 metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymas",
+  "art": "1 priedėlis, II. Apskritys, Telšių apskrities viršininko administracija",
+  "level": 4,
+  "checked": true,
+  "type": "SK",
+  "what": "Telšių apskrities viršininko administracijos programų sumos yra 22054 tūkst. Lt, bet eilutėje „Iš viso“ parašyta 21995 – trūksta Administracinių ginčų komisijos 59 tūkst. Lt (taip pat 59 išlaidų ir 45 darbo užmokesčio stulpeliuose). Kitų apskričių (pvz., Tauragės) sumos šią eilutę apima.",
+  "why": "Senas 2000 m. biudžetas; klaida rodo, kad patvirtintos sumos nesutampa su jų dalimis.",
+  "quote": "Iš viso | 21995 | 19633 | 9080 | 2362",
+  "places": [
+   "1 priedėlis, II. Apskritys, Telšių apskrities viršininko administracija"
+  ]
+ },
+ {
+  "id": "68f36285f9ae",
+  "n": 1,
+  "doc": "TAR.9893688FA176",
+  "law": "Lietuvos Respublikos geriamojo vandens įstatymas",
+  "art": "3 str. 3 d.",
+  "level": 4,
+  "checked": true,
+  "type": "E2",
+  "what": "2 dalyje sąvoka „rodiklių ribinės vertės“ apibrėžta kaip mikrobiologinių, cheminių ir papildomų rodiklių ribinės vertės, bet 3 ir 6 dalyse (ir 93 eilutės straipsnyje) vis tiek rašoma „rodiklių ribinių verčių ir (arba) papildomų rodiklių ribinių verčių“ – papildomi rodikliai pakartojami.",
+  "why": "Tiekėjams tai tik painiava: atrodo, lyg „papildomi rodikliai“ būtų kažkas atskira nuo apibrėžtos sąvokos.",
+  "quote": "neatitinka rodiklių ribinių verčių ir (arba) papildomų rodiklių ribinių verčių",
+  "places": [
+   "3/2",
+   "3/6"
+  ]
+ },
+ {
+  "id": "6daa195cb752",
+  "n": 1,
+  "doc": "TAR.143EC1A56B4B",
+  "law": "Dėl Lietuvos Respublikos 1992 m. valstybės biudžeto ir atskaitymų į savivaldybių biudžetus normatyvų bei dotacijų",
+  "art": "2 priedėlis (Miestų)",
+  "level": 4,
+  "checked": true,
+  "type": "SK",
+  "what": "3 straipsnis ir 2 priedėlio eilutė „Iš viso“ nustato 3562300 tūkst. rublių dotacijų, bet priede išvardytos 50 miestų ir rajonų sumos sudaro tik 3432306 – trūksta 129994 tūkst. rublių. Sąraše nėra, pvz., Alytaus ir Panevėžio miestų.",
+  "why": "Senas 1992 m. aktas; skelbiamas tekstas neparodo, kam paskirta beveik 130 mln. rublių dotacijų.",
+  "quote": "Nustatyti dotacijų sumą savivaldybių biudžetams – 3562300 tūkst. rublių (2 priedėlis).",
+  "places": [
+   "3",
+   "2 priedėlis"
+  ]
+ },
+ {
+  "id": "6daa195cb752",
+  "n": 2,
+  "doc": "TAR.143EC1A56B4B",
+  "law": "Dėl Lietuvos Respublikos 1992 m. valstybės biudžeto ir atskaitymų į savivaldybių biudžetus normatyvų bei dotacijų",
+  "art": "2 priedėlis (Miestų)",
+  "level": 4,
+  "checked": true,
+  "type": "SK",
+  "what": "3 priedėlio eilutės susideda į 667193 tūkst. rublių, o „Iš viso“ – 666093. Skirtumą (1100) sudaro Kultūros paveldo inspekcija: 3 priedėlyje 13307, o 1 priedėlyje ta pati inspekcija 12207.",
+  "why": "Senas aktas; vienoje vietoje skaičius netikslus.",
+  "quote": "Kultūros paveldo inspekcija 13307",
+  "places": [
+   "3 priedėlis",
+   "1 priedėlis"
+  ]
+ },
+ {
+  "id": "2870d3dde66b",
+  "n": 1,
+  "doc": "TAR.3CD1008B88A9",
+  "law": "Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymas",
+  "art": "2 str. 3 p. ir 10 p.",
+  "level": 4,
+  "checked": true,
+  "type": "E2",
+  "what": "2 str. 3 punkte, apibrėžiant civilinę mobilizacijos instituciją, viduryje įvedamas sutrumpinimas „toliau – Institucija, dalyvaujanti formuojant mobilizacijos politiką“, o 10 punkte ta pati sąvoka dar kartą apibrėžiama savarankiškai kitais žodžiais. Abu punktai pakeisti tuo pačiu 2024 m. įstatymu.",
+  "why": "Skaitytojui neaišku, kuria apibrėžtimi remtis; sutrumpinimas įterptas į kitos sąvokos apibrėžimą daro jį sunkiai suprantamą.",
+  "quote": "(toliau – Institucija, dalyvaujanti formuojant mobilizacijos politiką)",
+  "places": [
+   "2/3",
+   "2/10"
+  ]
+ },
+ {
+  "id": "6eef13629ed6",
+  "n": 1,
+  "doc": "TAR.123B53F30F70",
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "art": "225 straipsnis 4 dalis",
+  "level": 4,
+  "checked": true,
+  "type": "ND",
+  "what": "225 str. 2 dalis yra apie Valstybės pažangos strategijos ataskaitą, ne apie ataskaitų rinkinį, tačiau 4, 5 ir 6 dalys rašo „šio straipsnio 1, 2 ir 3 dalyse nurodytų ataskaitų rinkinių ir ... Valstybės pažangos strategijos ataskaitos“ – ataskaitų rinkiniai yra tik 1 ir 3 dalyse.",
+  "why": "Seimo procedūrai neaišku, ar strategijos ataskaita svarstoma kaip rinkinys, ar atskirai; nuoroda į 2 dalį klaidinga.",
+  "quote": "šio straipsnio 1, 2 ir 3 dalyse nurodytų ataskaitų rinkinių",
+  "places": [
+   "225/2",
+   "225/5",
+   "225/6"
+  ]
+ },
+ {
+  "id": "19cf6959611a",
+  "n": 1,
+  "doc": "TAR.B35BAADC3F4E",
+  "law": "\"Lietuvos Respublikos prekybos",
+  "art": "12 str.",
+  "level": 4,
+  "checked": true,
+  "type": "ND",
+  "what": "12 straipsnis sako, kad „5 straipsnio ... 11 punktas dėl Rūmų arbitražo steigimo“ įsigalioja priėmus įstatymus, bet po 1999 ir 2016 m. pakeitimų arbitražas yra 13 punktas, o 11 punktas dabar yra apie force majeure pažymas.",
+  "why": "Pažodžiui skaitant, sustabdytu atrodo ne arbitražo, o force majeure pažymų išdavimo punktas; nuoroda niekada nebuvo atnaujinta.",
+  "quote": "11 punktas dėl Rūmų arbitražo steigimo",
+  "places": [
+   "5/13",
+   "5/11"
+  ]
+ },
+ {
+  "id": "ea76069ad309",
+  "n": 2,
+  "doc": "a92aa040c2bd11e79122ea2db7aeb5f0",
+  "law": "Lietuvos Respublikos šeimos stiprinimo įstatymas",
+  "art": "16 str. 3 d.",
+  "level": 4,
+  "checked": true,
+  "type": "TX",
+  "what": "16 str. 4 dalyje parašyta „Vyriausybė iki 2018 m. rugpjūčio 31 d. patvirtinta ... programą ir nustato ...“ – sakinio tarinys turi būti „patvirtina“ (kaip ir „nustato“), o „patvirtinta“ yra moteriškos giminės dalyvis, todėl sakinys gramatiškai sugadintas.",
+  "why": "Tik rašybos klaida; prasmė atspėjama, bet oficialiame tekste ji akivaizdi.",
+  "quote": "Vyriausybė iki 2018 m. rugpjūčio 31 d. patvirtinta šio įstatymo 6 straipsnio 1 dalyje numatytą",
+  "places": [
+   "16/4"
+  ]
+ },
+ {
+  "id": "059b74943ea8",
+  "n": 1,
+  "doc": "TAR.F31E79DEC55D",
+  "law": "Lietuvos Respublikos statybos įstatymas",
+  "art": "2 straipsnis 7^1 dalis",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "2 str. 7^1 dalies pavadinime ir visame įstatyme (29 kartus) dokumentas vadinamas „deklaracija apie statybos užbaigimą“, o tos pačios apibrėžties tekste – „statinio užbaigimo deklaracija“; toks pavadinimas įstatyme pavartotas tik čia.",
+  "why": "Statytojams ir ekspertams gali kilti klausimas, ar kalbama apie tą patį dokumentą.",
+  "quote": "statinio užbaigimo deklaracijai",
+  "places": [
+   "2/7^1"
+  ]
+ },
+ {
+  "id": "fa7e77add2ae",
+  "n": 1,
+  "doc": "TAR.1FC6DF4EFB25",
+  "law": "Lietuvos Respublikos Panevėžio laisvosios ekonominės zonos įstatymas",
+  "art": "13 str.",
+  "level": 3,
+  "checked": true,
+  "type": "E1",
+  "what": "Įstatymas priimtas 2012 m. kovo 13 d., bet jame parašyta, kad jis įsigalioja 2012 m. sausio 1 d., t. y. du su puse mėnesio anksčiau. Dėl to neįmanomas ir 12 straipsnio pavedimas Vyriausybei priimti įgyvendinamuosius aktus „iki šio įstatymo įsigaliojimo“.",
+  "why": "Neaišku, nuo kada iš tikrųjų veikia Panevėžio laisvoji ekonominė zona ir jos taisyklės investuotojams.",
+  "quote": "Šis įstatymas, išskyrus 12 straipsnį, įsigalioja 2012 m. sausio 1 d.",
+  "places": [
+   "12",
+   "antraštė (2012 m. kovo 13 d. Nr. XI-1924)"
+  ]
+ },
+ {
+  "id": "72eea4d12436",
+  "n": 1,
+  "doc": "TAR.C595FF45F869",
+  "law": "Lietuvos Respublikos mokslo ir studijų įstatymas",
+  "art": "33 str. 4 d.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Nuostata pavedimą duoda „švietimo ir mokslo ministrui“, nors ministerija pervadinta ir kitose to paties įstatymo vietose rašoma „švietimo, mokslo ir sporto ministras“. Senasis pavadinimas liko ir dar keliose šio įstatymo vietose.",
+  "why": "Skaitytojui neaišku, ar kalbama apie tą pačią instituciją; praktinis poveikis mažas.",
+  "quote": "tvirtina švietimo ir mokslo ministras",
+  "places": [
+   "2/3"
+  ]
+ },
+ {
+  "id": "745c6004db59",
+  "n": 1,
+  "doc": "TAR.BA283DF0FB41",
+  "law": "Lietuvos Respublikos želdynų įstatymas",
+  "art": "13 str. 11 d.",
+  "level": 3,
+  "checked": true,
+  "type": "TX",
+  "what": "Asmuo, norintis kirsti medžius šalia požeminių tinklų ar ant pastatų, pateikia pranešimą, tačiau savivaldybės 5 darbo dienų patikros terminas skaičiuojamas „nuo prašymo gavimo dienos“. Šioje procedūroje jokio prašymo nėra, todėl termino pradžia formaliai neapibrėžta.",
+  "why": "Žemės savininkams ir savivaldybėms neaišku, nuo kada skaičiuoti terminą atsakyti, ar medžiams reikia leidimo.",
+  "quote": "per 5 darbo dienas nuo prašymo gavimo dienos patikrina",
+  "places": [
+   "13/11"
+  ]
+ },
+ {
+  "id": "1dcb1406192c",
+  "n": 1,
+  "doc": "TAR.90D8CF4E3E9F",
+  "law": "Lietuvos Respublikos vaiko minimalios ir vidutinės priežiūros įstatymas",
+  "art": "12 str. 2 d. 3 p.",
+  "level": 3,
+  "checked": true,
+  "type": "SV",
+  "what": "Įstatymas pirmiausia sako, kad „atvejo vadybininkas“ yra minimalios priežiūros priemonių koordinavimo specialistas, o po kelių eilučių tą patį sutrumpinimą priskiria koordinuotai teikiamų paslaugų atvejo vadybininkui. Vėlesnėse nuostatose (pvz., kas gali prašyti pratęsti vidutinės priežiūros priemonę, kas privalo dalyvauti posėdyje) nebeaišku, kuris iš jų turimas omenyje.",
+  "why": "Vaikams ir jų tėvams bei savivaldybėms neaišku, kuris specialistas turi teisę kreiptis dėl vaiko priežiūros priemonių ir turi dalyvauti jų svarstyme.",
+  "quote": "specialistas, vykdęs koordinuotai teikiamų paslaugų teikimo atvejo vadybininko funkcijas (toliau – atvejo vadybininkas)",
+  "places": [
+   "12/2/2",
+   "12/2/5",
+   "12/6"
+  ]
+ },
+ {
+  "id": "1a7b44164bf2",
+  "n": 1,
+  "doc": "TAR.3EEE59417F13",
+  "law": "Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymas",
+  "art": "18 str. 1 d. 2 p.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Nuo 2024 m. įstatymas vartoja terminą „netekto dalyvumo kompensacija“ (17 straipsnyje senasis pavadinimas paliktas tik skliaustuose kaip galiojęs iki 2023 m. pabaigos), tačiau pajamų skaičiavimo taisyklėje vis dar rašoma „vienkartinė netekto darbingumo kompensacija“.",
+  "why": "Pašalpos prašytojams ir savivaldybėms gali būti neaišku, ar naujoji kompensacija laikoma vienkartine išmoka; kadangi sąrašas baigiasi „ir kitos vienkartinės pajamos“, poveikis mažas.",
+  "quote": "vienkartinė netekto darbingumo kompensacija",
+  "places": [
+   "17/1/16"
+  ]
+ },
+ {
+  "id": "658c53008e99",
+  "n": 1,
+  "doc": "TAR.8A39C83848CB",
+  "law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+  "art": "3.38 str. 5 d.",
+  "level": 2,
+  "checked": true,
+  "type": "ND",
+  "what": "Kodeksas sako, kad sutuoktinis, kuriam prieš santuoką nebuvo pranešta apie ligą, gali prašyti pripažinti santuoką negaliojančia „3.21 straipsnio 3 dalyje numatytu pagrindu“. Tačiau 3.21 straipsnis neteko galios nuo 2017 m. sausio 1 d., todėl nuoroda veda į tuščią vietą, o pats pagrindas niekur nebeaprašytas.",
+  "why": "Sutuoktiniams ir teismams neaišku, ar tokia teisė pripažinti santuoką negaliojančia dar egzistuoja ir kokiomis sąlygomis.",
+  "quote": "šio kodekso 3.21 straipsnio 3 dalyje numatytu pagrindu",
+  "places": [
+   "3.21"
+  ]
+ },
+ {
+  "id": "9d34ce8dfe8c",
+  "n": 1,
+  "doc": "TAR.DDA1BD559D9B",
+  "law": "Lietuvos Respublikos papildomo savanoriško pensijų kaupimo įstatymas",
+  "art": "10 str. 3 d.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Visas straipsnis ir įstatymas kalba apie „valdymo įmonę“, bet sakinyje apie skelbimą interneto svetainėje staiga atsiranda „pensijų kaupimo bendrovė“ – šiame įstatyme toks terminas niekur kitur nevartojamas ir neapibrėžtas (jis paimtas iš kito, privalomojo pensijų kaupimo įstatymo).",
+  "why": "Pensijų fondų dalyviams formaliai neaišku, kas privalo paskelbti apie teisių perdavimą kitai įmonei; iš konteksto suprantama, kad valdymo įmonė.",
+  "quote": "pensijų kaupimo bendrovė privalo skelbti ir savo interneto svetainėje",
+  "places": [
+   "10/1",
+   "10/3"
+  ]
+ },
+ {
+  "id": "a7aec96209e4",
+  "n": 1,
+  "doc": "TAR.0BDFFD850A66",
+  "law": "Lietuvos Respublikos viešojo administravimo įstatymas",
+  "art": "34 str. 2 d. 5 p.",
+  "level": 3,
+  "checked": true,
+  "type": "ND",
+  "what": "Nuoroda siunčia į 33 straipsnio 2 dalies 1 ir 2 punktus, bet 2 dalis kalba apie kontrolinius pirkimus ir punktų neturi; patikrinimų taisyklės yra 33 straipsnio 3 dalies 1 ir 2 punktuose.",
+  "why": "Verslui neaišku, kurias patikrinimų taisykles priežiūros institucija privalo skelbti savo svetainėje.",
+  "quote": "šio įstatymo 33 straipsnio 2 dalies 1 ir 2 punktuose nurodytas taisykles",
+  "places": [
+   "33/2",
+   "33/3/1",
+   "33/3/2"
+  ]
+ },
+ {
+  "id": "f30483950814",
+  "n": 1,
+  "doc": "TAR.5DEE319118E8",
+  "law": "Lietuvos Respublikos įstatymas dėl koncesijos suteikimo ir Lietuvos Respublikos esminių turtinių įsipareigojimų prisiėmimo Visagino branduolinės (atominės) elektrinės projekte",
+  "art": "1 priedėlis (Sąvokos), „Informuojanti šalis“ / „Gavėjas“ (13.2 p.)",
+  "level": 4,
+  "checked": true,
+  "type": "ND",
+  "what": "Sąvoka „Gavėjas“ nurodo 13.2 punktą pavadinimu „Konfidencialumas“, nors 13.2 punktas vadinasi „Konfidenciali informacija“, o „Konfidencialumas“ – viso 13 punkto pavadinimas; ta pati klaida yra ir angliškame tekste.",
+  "why": "Poveikis nedidelis: punkto numeris teisingas, klaidingas tik pavadinimas skliaustuose.",
+  "quote": "kaip apibrėžta 13.2 punkte (Konfidencialumas);",
+  "places": [
+   "1 priedėlis „Informuojanti šalis“",
+   "13.2"
+  ]
+ },
+ {
+  "id": "d07f72a72eb7",
+  "n": 1,
+  "doc": "TAR.82D8168D3049",
+  "law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+  "art": "90 str. 1 d.",
+  "level": 3,
+  "checked": true,
+  "type": "SV",
+  "what": "1 dalyje Ryšių reguliavimo tarnyba skiria „baudą“, o 2–4 dalyse ir straipsnio pavadinime ta pati priemonė vadinama „ekonomine pinigine sankcija“; 2 dalies pakartotinio pažeidimo taisyklė skaičiuojama nuo „ekonominės piniginės sankcijos“ paskyrimo.",
+  "why": "Bendrovės gali ginčyti, ar po 1 dalies „baudos“ taikoma griežtesnė sankcija už pakartotinį pažeidimą ir kokia tvarka ji skiriama.",
+  "quote": "dydžio baudą",
+  "places": [
+   "90/2",
+   "90/3",
+   "90/4"
+  ]
+ },
+ {
+  "id": "68aa650d9c22",
+  "n": 1,
+  "doc": "TAR.E838D0C06065",
+  "law": "Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymas",
+  "art": "32 str. 5 d.",
+  "level": 3,
+  "checked": true,
+  "type": "TX",
+  "what": "Vokų atplėšimo dviem posėdžiais taisyklė taikoma, kai techninės charakteristikos „nėra kiekybiškai įvertinamos“, o vertinimo straipsnyje ta pati dviejų etapų tvarka sieta su tuo, kad jos „nėra kokybiškai vertinamos“ – priešinga sąlyga.",
+  "why": "Gynybos pirkimų dalyviai ir pirkėjai negali aiškiai žinoti, kada techninė dalis turi būti įvertinta prieš atplėšiant kainas.",
+  "quote": "pasiūlymo techninės charakteristikos nėra kokybiškai vertinamos",
+  "places": [
+   "32/5",
+   "28/7"
+  ]
+ },
+ {
+  "id": "06f2a5b84cfa",
+  "n": 1,
+  "doc": "e68da860903411e4bb408baba2bdddf3",
+  "law": "Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymas",
+  "art": "37 str. 6 d.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Kontrolės įgijimo straipsnyje išimtis taikoma „nekilnojamojo turto bendrovėms“, o kapitalo dalies įgijimo straipsnyje – „specialiosios paskirties subjektams“, nors abi perkelia tą pačią direktyvos 2011/61/ES 26 straipsnio išimtį.",
+  "why": "Fondų valdytojams gali kilti abejonių, ar abi pranešimo pareigos išimtys apima tuos pačius subjektus.",
+  "quote": "specialiosios paskirties subjektai, kurių paskirtis – pirkti, valdyti ar administruoti nekilnojamąjį turtą",
+  "places": [
+   "35/7"
+  ]
+ },
+ {
+  "id": "ddfc1f42e095",
+  "n": 1,
+  "doc": "TAR.522B3E415B52",
+  "law": "Lietuvos Respublikos teismų įstatymas",
+  "art": "105 str. 1 d.",
+  "level": 4,
+  "checked": true,
+  "type": "TX",
+  "what": "Teismo pirmininko pareigas turi eiti skyriaus pirmininkas, turintis „didesnį“ stažą, nors skyrių pirmininkų gali būti daugiau nei du; visos kitos straipsnio dalys sako „didžiausią“.",
+  "why": "Kai skyrių pirmininkai yra trys ar daugiau, pažodžiui neaišku, kuris jų laikinai vadovauja apygardos, Apeliaciniam ar Aukščiausiajam Teismui.",
+  "quote": "šias pareigas eina didesnį teisėjo darbo stažą",
+  "places": [
+   "105/2",
+   "105/7"
+  ]
+ },
+ {
+  "id": "0ecd2c89f326",
+  "n": 1,
+  "doc": "TAR.0C5C33AA865C",
+  "law": "Lietuvos Respublikos gamtinių dujų įstatymas",
+  "art": "57 str. 6 d. 3 p.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Įstatymas apibrėžia ir vartoja „skirstymo sistemos operatorių“, bet nuostatoje apie dujų tiekimo nutraukimą parašyta „skirstomųjų sistemų operatoriaus“.",
+  "why": "Poveikis nedidelis: aišku, kad turimas omenyje skirstymo sistemos operatorius, kurį vartotojas privalo įleisti.",
+  "quote": "ar skirstomųjų sistemų operatoriaus",
+  "places": [
+   "2 str. sąvokos",
+   "7/2/11"
+  ]
+ },
+ {
+  "id": "3da7ea58f273",
+  "n": 1,
+  "doc": "TAR.85C510BA700A",
+  "law": "Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymas",
+  "art": "47 str.",
+  "level": 4,
+  "checked": true,
+  "type": "TX",
+  "what": "Pavadinimas „Atsakomybė šio už įstatymo pažeidimą“ turėtų būti „Atsakomybė už šio įstatymo pažeidimą“.",
+  "why": "Poveikis tik teksto kokybei, prasmė aiški.",
+  "quote": "Atsakomybė šio už įstatymo pažeidimą",
+  "places": []
+ },
+ {
+  "id": "c376fbcbc560",
+  "n": 1,
+  "doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+  "art": "150 str. 3 d.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Administracinių nusižengimų kodekso straipsnio apie komercinės ar ūkinės veiklos tvarkos pažeidimą 3 dalyje rašoma „administracinis pažeidimas“, nors kitose dalyse ir visame kodekse vartojamas terminas „administracinis nusižengimas“. Senas terminas liko neištaisytas.",
+  "why": "Baudų taikymui įtakos beveik nėra, bet kodekso terminas vartojamas nenuosekliai.",
+  "quote": "Šio straipsnio 1 dalyje numatytas administracinis pažeidimas",
+  "places": [
+   "ANK 150/2",
+   "ANK 150/4"
+  ]
+ },
+ {
+  "id": "45d768384341",
+  "n": 1,
+  "doc": "TAR.1DEDD43B92AE",
+  "law": "Lietuvos Respublikos išmokų vaikams įstatymas",
+  "art": "6 str. 2 d. 1 p.",
+  "level": 2,
+  "checked": true,
+  "type": "PR",
+  "what": "Išmokų vaikams įstatyme bendroji išmoka vaikui ir papildoma išmoka vaikui su negalia mokama ir akademinių atostogų vaikui prižiūrėti metu, o papildomos išmokos nepasiturinčioms ir daugiavaikėms šeimoms punktuose šie žodžiai praleisti. Tuo pačiu įstatymas kitur (skyrimo tvarkos straipsnyje) papildomą išmoką daugiavaikėms šeimoms sieja su ta pačia sąlyga, įskaitant atostogas vaikui prižiūrėti.",
+  "why": "Paliečia nepasiturinčių ir daugiavaikių šeimų jaunuolius (iki 23 m.), kurie mokydamiesi išėjo akademinių atostogų vaikui prižiūrėti: pagal raidę papildomos išmokos jiems galima nemokėti.",
+  "quote": "akademinių atostogų, suteiktų dėl ligos arba nėštumo ir gimdymo, laikotarpiu",
+  "places": [
+   "6/1",
+   "6/2/2",
+   "6/2/3",
+   "18/3",
+   "18/6"
+  ]
+ },
+ {
+  "id": "79417f844804",
+  "n": 1,
+  "doc": "TAR.2E7C18F61454",
+  "law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+  "art": "620 str. 3 d.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Civilinio proceso kodekso nuostatoje apie skolininko paiešką vykdymo procese rašoma, kad išieškotojas turi įrodyti ėmęsis priemonių „atsakovo“ gyvenamajai vietai nustatyti. Vykdymo procese šalys yra skolininkas ir išieškotojas, o tas pats sakinys prieš tai kalba apie skolininką – žodis nukopijuotas iš straipsnio apie atsakovo paiešką teisme.",
+  "why": "Antstoliams ir išieškotojams prasmė aiški, bet terminas klaidingas ir gali kelti ginčų, kieno paieškos pastangas reikia įrodyti.",
+  "quote": "ėmėsi visų priemonių atsakovo gyvenamajai vietai nustatyti",
+  "places": [
+   "CPK 620/3",
+   "CPK 132"
+  ]
+ },
+ {
+  "id": "77117f6e6474",
+  "n": 1,
+  "doc": "TAR.074B2F6259F9",
+  "law": "Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymas",
+  "art": "59 str. 2 d. 5 p.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Profesinių kvalifikacijų pripažinimo įstatymas straipsniuose ir jų pavadinimuose vartoja „bendrieji pasirengimo pagrindai“, o koordinatoriaus funkcijose rašoma „bendrųjų profesinio pasirengimo pagrindų ir bendrųjų profesinio pasirengimo testų“.",
+  "why": "Poveikio žmonėms beveik nėra, tai terminų nenuoseklumas.",
+  "quote": "bendrųjų profesinio pasirengimo pagrindų ir bendrųjų profesinio pasirengimo testų",
+  "places": [
+   "48",
+   "49",
+   "59/2/5"
+  ]
+ },
+ {
+  "id": "9021491886d5",
+  "n": 1,
+  "doc": "TAR.6286F15970B3",
+  "law": "Lietuvos Respublikos branduolinės energijos įstatymas",
+  "art": "2 str. 24 p.",
+  "level": 3,
+  "checked": true,
+  "type": "SV",
+  "what": "Sąvokų straipsnyje fizinis asmuo apibrėžtas tik kaip ES ar EEE valstybės pilietis arba asmuo, besinaudojantis ES judėjimo laisve. Tačiau straipsnis apie darbo apribojimus branduolinėje elektrinėje tikrina „fizinius asmenis“, tarp jų – užsienio valstybių piliečius ir asmenis be pilietybės, kurie pagal apibrėžimą fiziniai asmenys nėra.",
+  "why": "Pažodžiui skaitant, darbuotojų patikrinimo ir draudimo dirbti branduoliniame objekte taisyklės ne ES piliečiams netaikomos – tai saugumo spraga, nors įstatymas aiškiai ketino juos tikrinti.",
+  "quote": "Fizinis asmuo – Europos Sąjungos valstybės narės ar Europos ekonominės erdvės valstybės pilietis",
+  "places": [
+   "2/24",
+   "50/3/12",
+   "50/7",
+   "50/8"
+  ]
+ },
+ {
+  "id": "d25b7b0020ad",
+  "n": 1,
+  "doc": "TAR.551F0CDE5B64",
+  "law": "Lietuvos Respublikos autorių teisių ir gretutinių teisių įstatymas",
+  "art": "55 str. 1 d.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Autorių teisių įstatymo straipsnyje apie atlikėjų ir fonogramų gamintojų teisę į atlyginimą už transliavimą rašoma „autorinio atlyginimo dydis“, nors autorinis atlyginimas yra autoriams mokamas atlyginimas, o šios dalies kitas sakinys ir 4 dalis aiškiai skiria atlikėjų „atlyginimą“ nuo autorių „autorinio atlyginimo“.",
+  "why": "Kolektyvinio administravimo sutartyse gali kilti painiavos, kurio atlyginimo dydis nustatomas, bet prasmė iš konteksto atspėjama.",
+  "quote": "Autorinio atlyginimo dydis ir jo mokėjimo sąlygos nustatomos fonogramų naudotojų ir kolektyvinio administravimo organizacijų sutartyje",
+  "places": [
+   "55/1",
+   "55/4"
+  ]
+ },
+ {
+  "id": "7042f28a9ab8",
+  "n": 1,
+  "doc": "TAR.9E5C5C16B6E6",
+  "law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+  "art": "2 str. 5 d.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Alkoholio kontrolės įstatymo sąvokų straipsnyje vienoje dalyje „etilo alkoholiu“ sutrumpintai vadinamas nedenatūruotas ir denatūruotas etilo alkoholis (produktas), o kitoje dalyje „etilo alkoholis“ dar kartą apibrėžiamas kaip cheminė medžiaga ir sutrumpinamas į „alkoholis“.",
+  "why": "Didelio poveikio nėra, bet vienas terminas turi du skirtingus apibrėžimus, todėl neaišku, kurį taikyti.",
+  "quote": "toliau – etilo alkoholis",
+  "places": [
+   "2/5",
+   "2/11"
+  ]
+ },
+ {
+  "id": "65a19a50b100",
+  "n": 1,
+  "doc": "TAR.E2C4AFA7F58C",
+  "law": "Dėl Lietuvos Respublikos 1994 metų valstybės biudžeto ir atskaitymų į savivaldybių biudžetus normatyvų bei dotacijų",
+  "art": "1 priedėlis",
+  "level": 4,
+  "checked": true,
+  "type": "SK",
+  "what": "1994 m. valstybės biudžeto priedėlyje Muitinės departamento eilutėje bendra suma 35817, bet einamosios išlaidos 22549 ir kapitalo išlaidos 3268 kartu sudaro tik 25817; be to, darbo užmokestis (149681) kelis kartus viršija visas einamąsias išlaidas, nors kitose eilutėse jis visada mažesnis.",
+  "why": "Biudžetas seniai įvykdytas, todėl poveikio žmonėms nėra, tačiau oficialiame tekste skaičiai neteisingi.",
+  "quote": "Muitinės departamentas 35817 22549 149681 3268",
+  "places": [
+   "1 priedėlis (kitos eilutės",
+   "pvz. „Lietuvos diplomatinės atstovybės užsienio šalyse 45304 35869 12730 9435“)"
+  ]
+ },
+ {
+  "id": "b7ece1ac579e",
+  "n": 1,
+  "doc": "TAR.9CBB77180BFE",
+  "law": "Lietuvos Respublikos priešgaisrinės saugos įstatymas",
+  "art": "19 str.",
+  "level": 4,
+  "checked": true,
+  "type": "TX",
+  "what": "Priešgaisrinės saugos įstatymo straipsnyje apie gaisrų apskaitą rašoma, kad departamentas „tarnybos veiklos analizei“ renka duomenis, tačiau nei šiame sakinyje, nei įstatyme nėra sutrumpinimo „tarnyba“; tikėtina, kad keičiant įstatymą liko išbrauktas pavadinimas (pvz., priešgaisrinės gelbėjimo tarnybos).",
+  "why": "Poveikio žmonėms beveik nėra, bet sakinys neaiškus.",
+  "quote": "tarnybos veiklos analizei renka ir apibendrina statistinius duomenis",
+  "places": [
+   "19"
+  ]
+ },
+ {
+  "id": "d4ec209dc267",
+  "n": 1,
+  "doc": "TAR.FA13E28615F6",
+  "law": "Lietuvos Respublikos teisės gauti informaciją ir duomenų pakartotinio naudojimo įstatymas",
+  "art": "7 str. 3 d. 1 p.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Teisės gauti informaciją ir duomenų pakartotinio naudojimo įstatyme visur kalbama apie „institucijas ir valstybės valdomus subjektus“, tik vienoje vietoje – apie „institucijas ir viešojo valdymo subjektus“; tokio termino įstatyme nėra.",
+  "why": "Neaišku, kam skirti techniniai dokumentai, bet prasmė atspėjama; poveikis mažas.",
+  "quote": "institucijoms ir viešojo valdymo subjektams",
+  "places": [
+   "7/3/1",
+   "7/3/2",
+   "7/5"
+  ]
+ },
+ {
+  "id": "d99b8419e89c",
+  "n": 2,
+  "doc": "TAR.C54AFFAA7622",
+  "law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+  "art": "95 str. 5 d.",
+  "level": 3,
+  "checked": true,
+  "type": "ND",
+  "what": "Viešųjų pirkimų įstatymas nustato, per kiek dienų Tarnyba priima sprendimą dėl sutikimo, nurodyto straipsnio 2 dalies 6 punkte, ir kad tylėjimas reiškia sutikimą. Tačiau 6 punkte kalbama apie įpareigojimą nutraukti pirkimą ar keisti sprendimus, o sutikimas pirkti neskelbiamų derybų būdu yra 7 punkte – nuoroda pasislinkusi.",
+  "why": "Perkančiosioms organizacijoms, prašančioms leidimo pirkti be skelbimo, pažodžiui netaikomi 10 darbo dienų ir „tylus sutikimas“ terminai, todėl gali kilti ginčų dėl jų teisių.",
+  "quote": "sprendimą dėl šio straipsnio 2 dalies 6 punkte nurodyto sutikimo",
+  "places": [
+   "95/2/6",
+   "95/2/7",
+   "95/3"
+  ]
+ },
+ {
+  "id": "8f8e941cab13",
+  "n": 1,
+  "doc": "TAR.5B55C0654B4A",
+  "law": "Lietuvos Respublikos pašarų įstatymas",
+  "art": "11 str. 5 d.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Pašarų įstatymo straipsnyje apie komercines paslaptis visose dalyse saugomos „pašarų ūkio subjektų“ paslaptys, o 5 dalyje staiga rašoma „veterinarinės kontrolės subjektų“ – terminas, matyt, nukopijuotas iš veterinarijos teisės aktų.",
+  "why": "Pažodžiui 5 dalies rizikos vertinimo kriterijai taikomi ne tiems subjektams, kurių paslaptis saugo kitos dalys; poveikis nedidelis.",
+  "quote": "veterinarinės kontrolės subjektų ar kitų asmenų komercine paslaptimi",
+  "places": [
+   "11/2",
+   "11/3",
+   "11/4",
+   "11/5"
+  ]
+ },
+ {
+  "id": "8e10172d96ee",
+  "n": 1,
+  "doc": "TAR.1F58348F79F7",
+  "law": "Lietuvos Respublikos pensijų kaupimo įstatymas",
+  "art": "10 str. 10 d.",
+  "level": 4,
+  "checked": true,
+  "type": "SV",
+  "what": "Pensijų kaupimo įstatymo sąvokų straipsnyje apibrėžta „pensijos sąskaita“, o straipsniuose apie perėjimą į kitą fondą rašoma „pensijų sąskaitoje“.",
+  "why": "Prasmė aiški, poveikio žmonėms nėra – tik nenuoseklus apibrėžto termino vartojimas.",
+  "quote": "jo pensijų sąskaitoje įrašyto pensijų turto dydį",
+  "places": [
+   "3/7",
+   "10/10",
+   "11/5"
+  ]
+ }
+]

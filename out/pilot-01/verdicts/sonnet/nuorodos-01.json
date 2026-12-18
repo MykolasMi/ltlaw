@@ -1,0 +1,7 @@
+[
+{"id":"2568df3df696","fact":"yes","defect":"yes","why":"Lietuvos banko įstatymo 43^7 str. 1 d. dabar be punktų; nuoroda į 4 punktą klaidinga."},
+{"id":"624480a04e47","fact":"yes","defect":"yes","why":"Lietuvos banko įstatymo 43^7 str. 1 d. dabar be punktų; nuoroda į 3 punktą klaidinga."},
+{"id":"6aba93e86c7e","fact":"no","defect":"no","why":"Sakinys cituoja Civilinį kodeksą, o įrankis patikrino Civilinio kodekso patvirtinimo įstatymą; neteisingas taikinys."},
+{"id":"b123629b5e4d","fact":"yes","defect":"yes","why":"Lietuvos banko įstatymo 43^7 str. 1 d. dabar be punktų; nuoroda į 2 punktą klaidinga."},
+{"id":"e1798eeabb4f","fact":"yes","defect":"yes","why":"9 str. 1 d. 6 p. neteko galios nuo 2026-01-01, o intervalas 2–6 jį vis dar apima."}
+]

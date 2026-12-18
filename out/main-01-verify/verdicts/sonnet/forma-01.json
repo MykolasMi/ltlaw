@@ -1,0 +1,10 @@
+[
+{"id":"0c6d5871af18","fact":"yes","defect":"yes","why":"Two full parts both numbered 5 with text in article 48."},
+{"id":"3af29300db92","fact":"no","defect":"no","why":"One copy is only 'Neteko galios' note; not two valid units."},
+{"id":"3c504264ae4a","fact":"no","defect":"no","why":"Part 10 copy is repealed ('Neteko galios'); only one valid unit shown."},
+{"id":"74644175550e","fact":"no","defect":"no","why":"One part 4 is repealed 2004-04-30, later re-added; not two valid units."},
+{"id":"a0e2907ede7e","fact":"unclear","defect":"unclear","why":"Three art. 256 shown; two near-identical, may be old/new versions; validity undecidable from starts."},
+{"id":"edc53d46a288","fact":"no","defect":"no","why":"Two versions of article 3: old text and 'redakcija nuo 2011-10-01' replacement."},
+{"id":"fc2f1f175965","fact":"yes","defect":"yes","why":"Two separate parts numbered '2.' with full text in article 7."},
+{"id":"fdc2fb69c5c1","fact":"no","defect":"no","why":"Two point 2) are old and amended versions; third '2.' is a part, not same level."}
+]

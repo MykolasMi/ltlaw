@@ -1,0 +1,4658 @@
+{
+ "split": "dev",
+ "tally": {
+  "laws": 351,
+  "laws_citing_law_irregular": 3,
+  "laws_citing_law_spent": 45,
+  "laws_flat_page": 39,
+  "laws_multi_segment": 7,
+  "laws_no_articles": 19,
+  "laws_structure_not_ok": 20,
+  "outcome_abbrev": 171,
+  "outcome_anaphor": 13,
+  "outcome_bare": 862,
+  "outcome_checked": 17523,
+  "outcome_const": 77,
+  "outcome_foreign": 1279,
+  "outcome_self_no_article": 101,
+  "outcome_self_noun_mismatch": 15,
+  "outcome_skipped_amend_title": 164,
+  "outcome_skipped_letter": 105,
+  "outcome_this_art_odd": 5,
+  "outcome_this_part_odd": 1,
+  "outcome_title_ambiguous": 70,
+  "outcome_title_law_not_in_force": 9,
+  "outcome_title_no_article": 5,
+  "outcome_title_older_than_target": 236,
+  "outcome_title_target_unavailable": 516,
+  "outcome_title_unresolved": 110,
+  "refs": 21262,
+  "residue_tokens": 240,
+  "units_article": 10277,
+  "units_implicit_part": 5650,
+  "units_part": 44028,
+  "units_point": 29589,
+  "units_repealed": 940,
+  "units_sub": 771
+ },
+ "refs_by_designator": {
+  "this_art": 8137,
+  "self": 7276,
+  "title": 1910,
+  "foreign": 1322,
+  "bare": 747,
+  "self+inherited": 644,
+  "this_part": 424,
+  "title+inherited": 263,
+  "abbrev": 146,
+  "bare+inherited": 139,
+  "this_art+inherited": 80,
+  "const": 69,
+  "foreign+inherited": 58,
+  "abbrev+inherited": 25,
+  "anaphor": 13,
+  "const+inherited": 8,
+  "this_part+inherited": 1
+ },
+ "findings_by_class_tier": {
+  "A1/candidate": 11,
+  "A1/strong": 5,
+  "A2/candidate": 61,
+  "A2/strong": 15,
+  "B/candidate": 9,
+  "C1/candidate": 5,
+  "C2/candidate": 6,
+  "C2/strong": 9,
+  "D/candidate": 271,
+  "E1/strong": 1,
+  "E2/candidate": 13,
+  "G1/candidate": 13,
+  "G2/info": 27
+ },
+ "weak_reasons": {
+  "needs_lawyer": 236,
+  "citing_law_spent": 227,
+  "ctx_final": 66,
+  "predecessor_window": 35,
+  "missing_mixed": 25,
+  "ctx_entry": 24,
+  "inherited_designator": 20,
+  "citing_structure": 20,
+  "missing_none": 14,
+  "ctx_repeal": 10,
+  "range_endpoint": 10,
+  "law_level": 9,
+  "word_ordinal": 6,
+  "citing_law_irregular": 5,
+  "ctx_dated": 4,
+  "target_structure": 1
+ },
+ "laws_with_findings": 76,
+ "per_law": [
+  {
+   "doc": "02a92030868811e481c9c95e73113964",
+   "articles": 8,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "0643344049e811eb8d9fe110e148c770",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "06a954f02ad611eabe008ea93139d588",
+   "articles": 7,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "08711820e4c111e7acd7ea182930b17f",
+   "articles": 10,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "08cb15c0f25111e88568e724760eeafa",
+   "articles": 17,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "09a371f081df11ed8df094f359a60216",
+   "articles": 8,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-06-21",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "10fb2930715211e484b9c12b550436a3",
+   "articles": 106,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-12-01",
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 12,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "1812f810fe4c11eea28cd23166221a3c",
+   "articles": 10,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "23162af00f6f11e5920c94700bb1958e",
+   "articles": 2,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "2598bed089da11e397b5c02d3197f382",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "25dc33103c5a11e6bcc5c96b48152012",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "2f37f200632811eca9ac839120d251c4",
+   "articles": 9,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2022-06-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "3e040c0028ac11eabe008ea93139d588",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "418f26f0082b11edb4cae1b158f98ea5",
+   "articles": 201,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-09-02",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 7,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "422c8b5042b811e6a8ae9e1795984391",
+   "articles": 77,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 8,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "44245d808c1111ed8df094f359a60216",
+   "articles": 22,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "44ae53f057e811f0a3d380837a821750",
+   "articles": 8,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "4a1c0850ef2f11e4927fda1d051299fb",
+   "articles": 29,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-09-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "5c6523d049e611eb8d9fe110e148c770",
+   "articles": 8,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2021-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "5cc25980c2a311ea9815f635b9c0dcef",
+   "articles": 5,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "5e35273077ae11edbc04912defe897d1",
+   "articles": 5,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 11,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "5fc0c06002b311e9a5eaf2cd290f1944",
+   "articles": 7,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "608d8cd022f611eabe008ea93139d588",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "61b5aa40794511e8ae2bfd1913d66d57",
+   "articles": 9,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "66f348502fc411efbdaea558de59136c",
+   "articles": 14,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "6843bb70ed9711f1a00ce3714d8fe201",
+   "articles": 2,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "6892bd10ba1811eab9d9cd0c85e0b745",
+   "articles": 23,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "70176de0042811edb32c9f9d8ba206f8",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "754cc070828c11ed8df094f359a60216",
+   "articles": 19,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "76a4a7b03aa211efbdaea558de59136c",
+   "articles": 2,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "79fa29e0cda311e6a2cac7383cbb90a3",
+   "articles": 21,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "7f8006f052c211e884cbc4327e55f3ca",
+   "articles": 11,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "809bbb90cda011e6a2cac7383cbb90a3",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "817253802e4111efbdaea558de59136c",
+   "articles": 17,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "88ad61b052c111e884cbc4327e55f3ca",
+   "articles": 29,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-10-18",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "8cd73d306fc511edbc04912defe897d1",
+   "articles": 9,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "9136fe603eb211e6a8ae9e1795984391",
+   "articles": 5,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 132,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "922b1d4000f511ed8fa7d02a65c371ad",
+   "articles": 38,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-09-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "946da260a67b11e69ad4c8713b612d0f",
+   "articles": 27,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-10-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "94bef5d04bb411e9b9e1d4aa8e4da0de",
+   "articles": 8,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "9805e872448111f180c9c618618421ed",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.00FD7CCA5785",
+   "articles": 5,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2021-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.0308952F6448",
+   "articles": 3,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.033D686E8F1B",
+   "articles": 10,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-17",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.03410B6A865C",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.0475A2E41479",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-03-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.04F64676CE77",
+   "articles": 17,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2018-03-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.06438E0A26EC",
+   "articles": 12,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 69,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.06C50B65B6B2",
+   "articles": 10,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.0744084BFEF5",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2015-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.074B2F6259F9",
+   "articles": 68,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-18",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.078401A44DFD",
+   "articles": 18,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2018-01-01",
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.082C8C244DCC",
+   "articles": 14,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 1,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.0B3F98694564",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2014-10-18",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.0DDC79AFEA02",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.103565D95E60",
+   "articles": 67,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-02",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 11,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.10BD9188E48C",
+   "articles": 27,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2021-05-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 2
+   }
+  },
+  {
+   "doc": "TAR.10FF9032A2BF",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.11A8B08A7405",
+   "articles": 37,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-05-14",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.11BAD851321B",
+   "articles": 14,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-05-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.123B53F30F70",
+   "articles": 337,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-06",
+   "findings": 3,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.12977CB93B03",
+   "articles": 14,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-05-22",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 6,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.146DBAFF21D1",
+   "articles": 6,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.147E995BC3F0",
+   "articles": 17,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 28,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.14A7CDF6966E",
+   "articles": 11,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 8,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.15C705E93776",
+   "articles": 85,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-01",
+   "findings": 6,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0,
+    "absorbed_units": 1
+   }
+  },
+  {
+   "doc": "TAR.1746D2A4EFB9",
+   "articles": 29,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1881C195D0E2",
+   "articles": 74,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-08",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 8,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.199156E4E004",
+   "articles": 33,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-11",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 7,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.19B8440D5448",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1A98CE535B1C",
+   "articles": 17,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1B4D7B687895",
+   "articles": 83,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-12-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 1,
+    "orphan_numbered": 30,
+    "nested_article": 0,
+    "absorbed_units": 1
+   }
+  },
+  {
+   "doc": "TAR.1B855EB71FC2",
+   "articles": 6,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1BB68551E1E9",
+   "articles": 13,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1CE7F1A68FC4",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1D06A1CBB5AE",
+   "articles": 9,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1DB3BD4F81A5",
+   "articles": 6,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1E52802BE548",
+   "articles": 30,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1EABAD7265D5",
+   "articles": 67,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 4,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1F58348F79F7",
+   "articles": 55,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1FD5C3A4D10A",
+   "articles": 22,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 5,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.206BB70BCE0C",
+   "articles": 5,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 3
+   }
+  },
+  {
+   "doc": "TAR.2091FFDA9D20",
+   "articles": 2,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.233B5B277AC7",
+   "articles": 6,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 3,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.234B15954C2F",
+   "articles": 29,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-09-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.23C5BC14E2B6",
+   "articles": 19,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2021-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.2805055C2636",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.286DC4AF9827",
+   "articles": 29,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.28F4561D519F",
+   "articles": 29,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-11-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 51,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.299D835159BE",
+   "articles": 51,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-06-22",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.29E8165FC46D",
+   "articles": 6,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.29FB2C8807FE",
+   "articles": 27,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 3,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.2ACCE6E4B786",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.2B866DFF7D43",
+   "articles": 409,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-03",
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 41,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.2B9710936283",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.2E4D502CC822",
+   "articles": 59,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.2E8452AA51C0",
+   "articles": 24,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-11-23",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.2EBFB0A1898C",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.2F1D65EFB0C9",
+   "articles": 14,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.303FC0152D04",
+   "articles": 29,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-30",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 8,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.304B3C494964",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.309A34330EAD",
+   "articles": 23,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.314C413DE28C",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-17",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.33DE665E5E0E",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.38E82AA2664C",
+   "articles": 13,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.3CD1008B88A9",
+   "articles": 28,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.3D03D4459A6A",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.3DF892F52616",
+   "articles": 42,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-10",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 11,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.3EB34933E485",
+   "articles": 187,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 5,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.3EE4253A3B9D",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.3EEE59417F13",
+   "articles": 28,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.3F4F3D955AA9",
+   "articles": 1,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4043B97881A2",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.40DFB5151B33",
+   "articles": 48,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.42C4C6E282FA",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4325B0C38B2F",
+   "articles": 34,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-11-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4334D941D3DC",
+   "articles": 26,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 7,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.44FA08A7226F",
+   "articles": 44,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-09-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.458267ED82D6",
+   "articles": 1,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.47CDD06DC042",
+   "articles": 8,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.48F5E13B5BC7",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4AAFE97005F2",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4C2B9F5E31B7",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-04-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4C6BD6562C91",
+   "articles": 12,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-02-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4CF08CA2BA45",
+   "articles": 34,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-10-25",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4F46A3FFFA89",
+   "articles": 34,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 4,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4F9515A6EB3D",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2011-12-22",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4FAEA57D16AB",
+   "articles": 8,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2020-11-14",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4FC026AC03AE",
+   "articles": 90,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.5368B592234C",
+   "articles": 40,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-30",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.53E94A8EB0D2",
+   "articles": 4,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.550E926ACCE5",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.551F0CDE5B64",
+   "articles": 151,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 15,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.55D93E8A9C77",
+   "articles": 18,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.55FFE350795A",
+   "articles": 25,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-09-27",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.56935A08DD06",
+   "articles": 35,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2022-02-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 12,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.579F0B8C810D",
+   "articles": 15,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.58398896D322",
+   "articles": 33,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-05-14",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.5BA7CEA07B90",
+   "articles": 26,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.5CA1A6B352F1",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.5D6D055CC00C",
+   "articles": 29,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-09-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.5F9F5C944DB1",
+   "articles": 14,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-08-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.60A152CCC204",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.61CBE54ADE2D",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.6286F15970B3",
+   "articles": 54,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-02",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.640D50DB8877",
+   "articles": 9,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.65514894CBFC",
+   "articles": 11,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 4,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.669E163BE34C",
+   "articles": 6,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.67B5099C5848",
+   "articles": 191,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-30",
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.689A5959367D",
+   "articles": 15,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.6A56D29DBEE8",
+   "articles": 12,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2020-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.6DD809CE5741",
+   "articles": 9,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.6E0E56179DD1",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.6EA8AC8A483B",
+   "articles": 110,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 9,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.70F4FFCAE536",
+   "articles": 28,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.717DD0E6FE37",
+   "articles": 22,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-01-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.72C31F8DD98E",
+   "articles": 24,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-08-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.73F76F9D2EF1",
+   "articles": 17,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2018-01-19",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.769B541DD7F7",
+   "articles": 12,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.777EF02C1A9E",
+   "articles": 3,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.779892D853B4",
+   "articles": 55,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-02",
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.789C6EE505FD",
+   "articles": 33,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-04",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.7A932101FADA",
+   "articles": 8,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-05-02",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.7B9B89F840E2",
+   "articles": 18,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-30",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.7DE59B8C46B2",
+   "articles": 10,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-02",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.7E60B29052C0",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-05-22",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.7E8386C5AA76",
+   "articles": 30,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-01-15",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.80CA64E588A1",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.80FF19BBDB55",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.810A3C4DB722",
+   "articles": 17,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2021-11-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 4,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.82C05AB8FEFC",
+   "articles": 0,
+   "flat_page": true,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.83DF3DDA0AAA",
+   "articles": 13,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 78,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.845C6618A647",
+   "articles": 34,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.8512499D98A4",
+   "articles": 5,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.85653B338C83",
+   "articles": 7,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 3,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.88059DE4EB75",
+   "articles": 49,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2003-07-09",
+   "findings": 7,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.8824C8C6E870",
+   "articles": 5,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.8C26CA13AC03",
+   "articles": 10,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.8C3F4CB9D6B7",
+   "articles": 2,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.8C419218A5C0",
+   "articles": 8,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.8CD6BB6A607C",
+   "articles": 49,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.8D38517814F1",
+   "articles": 107,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-10-01",
+   "findings": 3,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 15,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.8DDDD8D87491",
+   "articles": 21,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-11-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.8E89798D5C4E",
+   "articles": 12,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.90BEAC15E295",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.90D8CF4E3E9F",
+   "articles": 32,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-04-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.92E111F705DD",
+   "articles": 11,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.9390A9F9A815",
+   "articles": 24,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-11-23",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.94F5702CA0F1",
+   "articles": 53,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-03-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.94F6B680E8B8",
+   "articles": 56,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-09-01",
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 4,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.955166852BD7",
+   "articles": 13,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-03",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.95C4D287AAA9",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2021-12-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 5,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.96AFFFA6D4D8",
+   "articles": 5,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.97BDCD719E57",
+   "articles": 22,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 6,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.981F27E01089",
+   "articles": 26,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-05-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.9831F75FDF82",
+   "articles": 3,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.9A3AD08EA5D0",
+   "articles": 93,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-09-01",
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.9A844F180551",
+   "articles": 25,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-05-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.9CBB77180BFE",
+   "articles": 28,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2019-01-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.9D1ADB9E1518",
+   "articles": 28,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-09-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 11,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.9D2F66B96EBC",
+   "articles": 61,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 34,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.9E28E8E2F3F3",
+   "articles": 16,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2016-07-15",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A039F278F253",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2018-11-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A09C2B9A60F3",
+   "articles": 13,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2022-11-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 4,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A14C258694ED",
+   "articles": 7,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2021-04-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A1FD809510BB",
+   "articles": 35,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A216CB73876A",
+   "articles": 34,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "1994-05-25",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A480B49F79A6",
+   "articles": 9,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A7991130B5FA",
+   "articles": 25,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "1997-12-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A7D82E8EDC6B",
+   "articles": 12,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A845E65C32A2",
+   "articles": 24,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-30",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A8832EE3FC00",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A92E17FDCD13",
+   "articles": 26,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A94C9B003D30",
+   "articles": 16,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A99DFB1D7CB3",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A9C13A86ED0A",
+   "articles": 17,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-01-05",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.A9F7B0246626",
+   "articles": 3,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.AA670BE7B80D",
+   "articles": 37,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.AAF9D4211B1A",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.AB0E44DE47D8",
+   "articles": 24,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.AB5C4F8C996B",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-04-01",
+   "findings": 4,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 4,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.AB7AFE2F35B2",
+   "articles": 129,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-16",
+   "findings": 3,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 26,
+    "nested_article": 1
+   }
+  },
+  {
+   "doc": "TAR.ABAEE4D58609",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.ABF3AEE57087",
+   "articles": 25,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.AC4C8D02A270",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.AC926B504C8D",
+   "articles": 6,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.AD44354DA25E",
+   "articles": 30,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-30",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.AD70BCE8F0A6",
+   "articles": 29,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2020-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.AF46C1E391F1",
+   "articles": 1,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.B2F1F575D794",
+   "articles": 10,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.B35BAADC3F4E",
+   "articles": 12,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2019-10-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.B4DBBD7C388A",
+   "articles": 21,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-05-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.B4DC70F7969B",
+   "articles": 9,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.B4FA4C56B8D5",
+   "articles": 39,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.B4FAA1DD73CF",
+   "articles": 14,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-05-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.B68E6BF6330B",
+   "articles": 11,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.B6B636C7384A",
+   "articles": 111,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-16",
+   "findings": 15,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 11,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.B8A886BF69F7",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 4,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.B8F45E398856",
+   "articles": 13,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-03-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.B9E1D301256F",
+   "articles": 83,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-16",
+   "findings": 14,
+   "anomalies": {
+    "dropped_sups": 2,
+    "orphan_numbered": 27,
+    "nested_article": 3
+   }
+  },
+  {
+   "doc": "TAR.BA07A09968AA",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.BA5C54DC9315",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.BA97C90CAF2D",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.BD83D2A7535D",
+   "articles": 16,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 25,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.BF41D2C35D24",
+   "articles": 27,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-12-10",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 19,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.BF754985A4A0",
+   "articles": 14,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 23,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C230B467F9A5",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C40856998BB9",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C419B3C283EF",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C51D9C259EFE",
+   "articles": 39,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C54AFFAA7622",
+   "articles": 110,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 47,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C6074E202D98",
+   "articles": 10,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-05-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C677663D2202",
+   "articles": 44,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-11",
+   "findings": 4,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C74E834E3E58",
+   "articles": 8,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C77865F0675F",
+   "articles": 2,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C7E57DF3CEC5",
+   "articles": 26,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-11-02",
+   "findings": 4,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 13,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C81BD50A27C6",
+   "articles": 68,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C828E20E430B",
+   "articles": 16,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-12-05",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C9CA1E22776B",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 13,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.CBFDAF0B0432",
+   "articles": 17,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.CC10C5274343",
+   "articles": 72,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-08-01",
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.CC733C46428C",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.CCF424BDFFC5",
+   "articles": 2,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.CF0245D5DC4D",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.D16A5CA14164",
+   "articles": 6,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.D202F4CA94D2",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.D22016A0EC70",
+   "articles": 79,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-30",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 12,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.D2695B2FA23D",
+   "articles": 5,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.D2D24C160EB1",
+   "articles": 27,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 3,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.D3A150677C7F",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.D5496D69DF98",
+   "articles": 27,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.D570962773F8",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-04",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.D5959B048C2C",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.D641C5B5ADFD",
+   "articles": 15,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.D790096B17EE",
+   "articles": 76,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-31",
+   "findings": 7,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 14,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DB3CBA1AB2A5",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DB594B1F9BB2",
+   "articles": 2,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DC31692BA9D2",
+   "articles": 13,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-11",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DD49A6FFBCA3",
+   "articles": 16,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DD80CF948782",
+   "articles": 48,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DDA1BD559D9B",
+   "articles": 68,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-05-02",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 5,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DE0B1FF26D01",
+   "articles": 87,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DE127819AE22",
+   "articles": 10,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2014-10-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DE63AAC4EF06",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": "1992-11-02",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 4,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DEB96B5AC64D",
+   "articles": 2,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DEBA0718FB0F",
+   "articles": 83,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 5,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DEC59F8D3DB5",
+   "articles": 2,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E0EA485657C8",
+   "articles": 59,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E10919A79385",
+   "articles": 6,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E14E65020CCC",
+   "articles": 19,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-12-31",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E22116F1B0E0",
+   "articles": 97,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-01",
+   "findings": 6,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 24,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E2780B68DE62",
+   "articles": 191,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-01",
+   "findings": 31,
+   "anomalies": {
+    "dropped_sups": 1,
+    "orphan_numbered": 28,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E2B2957B9182",
+   "articles": 103,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-05-28",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E2C4AFA7F58C",
+   "articles": 6,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E4973941A6CE",
+   "articles": 3,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E59A4E24506E",
+   "articles": 14,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-04-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E5C9671DCD73",
+   "articles": 61,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E687EC571F8D",
+   "articles": 6,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E79BF44A5498",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E8D4F01C9643",
+   "articles": 17,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.E9CE9C91C255",
+   "articles": 42,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.EAEF9C14948F",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.EBB4FD337ADE",
+   "articles": 157,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 3,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 5,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.EC01522BCE65",
+   "articles": 33,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-08-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.EC588C321777",
+   "articles": 502,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-09-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 23,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.ED28779BEADF",
+   "articles": 175,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-16",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 12,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.ED28C0951F38",
+   "articles": 0,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": "1996-05-22",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 8,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.ED68997709F5",
+   "articles": 184,
+   "flat_page": false,
+   "structure_ok": false,
+   "version_from": "2026-07-01",
+   "findings": 7,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 15,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.EDC729F58160",
+   "articles": 40,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-08-31",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.EE245B47423C",
+   "articles": 46,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.EEC1131D6539",
+   "articles": 7,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.EF7A143D3228",
+   "articles": 2,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.F19AC41B9F15",
+   "articles": 7,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-04-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.F50E0A06964E",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.F57794B7899F",
+   "articles": 124,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-01",
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 22,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.F6CC50D6D3F1",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.F8E5F36A9345",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2019-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 22,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.FAB13F21783F",
+   "articles": 14,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-09-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.FBB1B23555EE",
+   "articles": 27,
+   "flat_page": true,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 4,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.FC7AB69BE291",
+   "articles": 84,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-01",
+   "findings": 4,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 8,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.FC9A829736D3",
+   "articles": 6,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.FF00B0EA2F0E",
+   "articles": 21,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.FF1083B528B7",
+   "articles": 35,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.FFF9AE9162EE",
+   "articles": 13,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-10-01",
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 1,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "a92aa040c2bd11e79122ea2db7aeb5f0",
+   "articles": 16,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-12-31",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "abdb66e01e5911ef8b14c5bcce136045",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-09-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "b0cb00b0337c11efbdaea558de59136c",
+   "articles": 31,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-30",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "b1eee4909be911ea9515f752ff221ec9",
+   "articles": 16,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-15",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "b367a420db0711eb9f09e7df20500045",
+   "articles": 25,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-12-02",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "b4e84472d69411f08918e1adc7c5b1ec",
+   "articles": 4,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "b5c313d0986d11eb9fecb5ecd3bd711c",
+   "articles": 43,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-10-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 5,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "bb38ee90263911e5bf92d6af3f6a2e8b",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-01-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 1,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "bc074470632711eca9ac839120d251c4",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "bd3736c03aa211efbdaea558de59136c",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-30",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "c73ee9407d6211eea5a28c81c82193a8",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 6,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "c7425020094511efbcbfb318996800a8",
+   "articles": 24,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "d1e6be90747611e3b675ad30753d4b1b",
+   "articles": 12,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-08-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "d69a3e50e59511e7acd7ea182930b17f",
+   "articles": 22,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2018-11-10",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "d7542830499b11efbdaea558de59136c",
+   "articles": 22,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-02",
+   "findings": 4,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "e2429c72e1c111f1ab45d33e859b1b3f",
+   "articles": 33,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "e38b5170bbb211e688d0ed775a2e782a",
+   "articles": 3,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "e58cadd035b811edb4cae1b158f98ea5",
+   "articles": 39,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-04-01",
+   "findings": 5,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "e5fcf8805b2911eb9dc7b575f08e8bea",
+   "articles": 1,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-10-25",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "ea8fee50ac9311e6b844f0f29024f5ac",
+   "articles": 62,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-19",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "ecf91ec0a00811e58fd1fc0b9bba68a7",
+   "articles": 27,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-05-22",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "ed3eaf90087c11efbcbfb318996800a8",
+   "articles": 14,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "f012cc024dd211f0b070ee7f1ceefc75",
+   "articles": 11,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "f667faa0a7ef11e5be7fbe3f919a1ebe",
+   "articles": 20,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "f6d686707e7011e6b969d7ae07280e89",
+   "articles": 263,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 19,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "f768c8a2c13d11ef88c08519262548c4",
+   "articles": 18,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "fff1e2d0721711edbc04912defe897d1",
+   "articles": 21,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2023-11-30",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  }
+ ]
+}

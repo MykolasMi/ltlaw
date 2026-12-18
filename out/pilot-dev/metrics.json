@@ -1,0 +1,278 @@
+{
+ "split": "pilot:fin-dev",
+ "tally": {
+  "laws": 17,
+  "laws_flat_page": 0,
+  "laws_multi_segment": 0,
+  "laws_no_articles": 0,
+  "laws_structure_not_ok": 0,
+  "outcome_bare": 125,
+  "outcome_checked": 3744,
+  "outcome_foreign": 367,
+  "outcome_skipped_amend_title": 29,
+  "outcome_skipped_letter": 70,
+  "outcome_this_art_odd": 1,
+  "outcome_title_ambiguous": 34,
+  "outcome_title_no_article": 2,
+  "outcome_title_older_than_target": 11,
+  "outcome_title_unresolved": 5,
+  "refs": 4388,
+  "residue_tokens": 70,
+  "units_article": 1252,
+  "units_implicit_part": 190,
+  "units_part": 6330,
+  "units_point": 4557,
+  "units_repealed": 171,
+  "units_sub": 75
+ },
+ "refs_by_designator": {
+  "this_art": 1633,
+  "self": 1577,
+  "foreign": 422,
+  "title": 341,
+  "self+inherited": 140,
+  "bare": 104,
+  "this_part": 103,
+  "bare+inherited": 26,
+  "title+inherited": 17,
+  "this_art+inherited": 13,
+  "foreign+inherited": 12
+ },
+ "findings_by_class_tier": {
+  "A1/strong": 2,
+  "A2/strong": 6,
+  "C2/strong": 4,
+  "D/candidate": 11,
+  "E2/info": 4,
+  "G1/candidate": 2,
+  "G2/info": 3
+ },
+ "weak_reasons": {
+  "needs_lawyer": 11
+ },
+ "laws_with_findings": 9,
+ "per_law": [
+  {
+   "doc": "25dc33103c5a11e6bcc5c96b48152012",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.103565D95E60",
+   "articles": 67,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-02",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 11,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1B4D7B687895",
+   "articles": 83,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-12-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 1,
+    "orphan_numbered": 30,
+    "nested_article": 0,
+    "absorbed_units": 1
+   }
+  },
+  {
+   "doc": "TAR.1EABAD7265D5",
+   "articles": 67,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 4,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.1F58348F79F7",
+   "articles": 55,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-01-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.3DF892F52616",
+   "articles": 42,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-10",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 11,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.40DFB5151B33",
+   "articles": 48,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.6DD809CE5741",
+   "articles": 9,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": null,
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 0,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.779892D853B4",
+   "articles": 55,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-02",
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.AB7AFE2F35B2",
+   "articles": 129,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-16",
+   "findings": 3,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 26,
+    "nested_article": 1
+   }
+  },
+  {
+   "doc": "TAR.B6B636C7384A",
+   "articles": 111,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-16",
+   "findings": 15,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 11,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DDA1BD559D9B",
+   "articles": 68,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-05-02",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 5,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.DE0B1FF26D01",
+   "articles": 87,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.EBB4FD337ADE",
+   "articles": 157,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 3,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 5,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.ED28779BEADF",
+   "articles": 175,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-16",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 12,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "d7542830499b11efbdaea558de59136c",
+   "articles": 22,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-02",
+   "findings": 4,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "ea8fee50ac9311e6b844f0f29024f5ac",
+   "articles": 62,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-19",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  }
+ ]
+}

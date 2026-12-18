@@ -1,0 +1,2 @@
+{"law": "L1", "art": "1 priedas", "kind": "contradiction", "quote": "Pajamos iš baudų, konfiskuoto turto ir kitų netesybų", "against": "Kitos pajamos", "why": "Items under 'Kitos pajamos' (53 537 + 10 492 = 64 029) do not sum to its printed 56 054; the 56 054 is what makes the 'Pajamos už prekes' subtotal work.", "sure": "medium"}
+{"law": "L1", "art": "4 priedas", "kind": "text", "quote": "Tūkst.Eur", "against": "Tūkst. Eur", "why": "Missing space in the unit label; every other annex header prints 'Tūkst. Eur'.", "sure": "low"}

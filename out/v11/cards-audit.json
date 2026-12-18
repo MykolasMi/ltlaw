@@ -1,0 +1,9875 @@
+[
+ {
+  "id": "056d22354c2d",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos vartotojų teisių apsaugos  įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "2efd2ae641df",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "4e7d5591966f",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos geležinkelių transporto kodekso patvirtinimo, įsigaliojimo ir taikymo",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "76271ecc2614",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "7d05fa828b58",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "98d2a47951e7",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos mokesčio už aplinkos teršimą įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "ad70c532e69a",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos odontologijos praktikos ir burnos priežiūros praktikos įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "affa62476be1",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos atliekų tvarkymo įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "bd8e078e0257",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiama",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "d4ca6aad6e9f",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "e0bb3d49c682",
+  "run": "out/dev-08-verify",
+  "cls": "E1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos vidaus reikalų, Specialiųjų tyrimų tarnybos, valstybės saugumo, krašt",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "fa6d8496fab0",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "fb2229ebe432",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos atliekų tvarkymo įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "fbe22b554c78",
+  "run": "out/dev-08-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos mažųjų bendrijų įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "01487c728421",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "hits": 1,
+  "art": "115",
+  "shown_art": "115",
+  "state": "right article, same"
+ },
+ {
+  "id": "0e3550d0379e",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "hits": 2,
+  "art": "171^3",
+  "shown_art": "170",
+  "state": "other article, different"
+ },
+ {
+  "id": "2cb2d0841470",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos augalų apsaugos įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "388cab808be7",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos miškų įstatymas",
+  "hits": 1,
+  "art": "9",
+  "shown_art": "9",
+  "state": "right article, same"
+ },
+ {
+  "id": "5477fc9be940",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymas",
+  "hits": 1,
+  "art": "17",
+  "shown_art": "17",
+  "state": "right article, same"
+ },
+ {
+  "id": "68d6cbf89114",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos baudžiamojo kodekso, patvirtinto 2000 m. rugsėjo 26 d. įstatymu Nr. V",
+  "hits": 1,
+  "art": "48",
+  "shown_art": "48",
+  "state": "right article, same"
+ },
+ {
+  "id": "7160a8332a9c",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+  "hits": 1,
+  "art": "28",
+  "shown_art": "28",
+  "state": "right article, same"
+ },
+ {
+  "id": "7599c469455c",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "hits": 1,
+  "art": "205",
+  "shown_art": "205",
+  "state": "right article, same"
+ },
+ {
+  "id": "797d1d9d7308",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymas",
+  "hits": 1,
+  "art": "64",
+  "shown_art": "64",
+  "state": "right article, same"
+ },
+ {
+  "id": "855f6f8c8345",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl Europos Sąjungos Dirbtinio intelekto akto įgyvendinimo",
+  "hits": 1,
+  "art": "11",
+  "shown_art": "11",
+  "state": "right article, same"
+ },
+ {
+  "id": "89512dddffc4",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymas",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "8fb8db3b1c83",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos karo prievolės ir alternatyviosios krašto apsaugos tarnybos įstatymas",
+  "hits": 1,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, same"
+ },
+ {
+  "id": "9667f8f2e3c9",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos teismų reorganizavimo įstatymas",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "9ce35190bf87",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos 2017 metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodi",
+  "hits": 1,
+  "art": "14",
+  "shown_art": "14",
+  "state": "right article, same"
+ },
+ {
+  "id": "a4390c552527",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansų rinkos priežiūros sistemos pertvarkos įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "abb3ff74a825",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos sveikatos sistemos įstatymas",
+  "hits": 1,
+  "art": "83",
+  "shown_art": "83",
+  "state": "right article, same"
+ },
+ {
+  "id": "b8b22f9fe59a",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos 2018 metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodi",
+  "hits": 1,
+  "art": "15",
+  "shown_art": "15",
+  "state": "right article, same"
+ },
+ {
+  "id": "f2716df0bfaf",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos oro apsaugos įstatymas",
+  "hits": 1,
+  "art": "24",
+  "shown_art": "24",
+  "state": "right article, same"
+ },
+ {
+  "id": "f2dee45ee167",
+  "run": "out/dev-08-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "hits": 0,
+  "art": "136",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "0d5ac66bc0fe",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "97",
+  "shown_art": "97",
+  "state": "right article, same"
+ },
+ {
+  "id": "1d52437b0ad5",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos baudžiamojo kodekso, patvirtinto 2000 m. rugsėjo 26 d. įstatymu Nr. V",
+  "hits": 2,
+  "art": "24",
+  "shown_art": "24",
+  "state": "right article, different"
+ },
+ {
+  "id": "1fc33d054e5a",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos rinkimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo konstituci",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "2becbe05aec3",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansų įstaigų įstatymas",
+  "hits": 1,
+  "art": "31",
+  "shown_art": "31",
+  "state": "right article, same"
+ },
+ {
+  "id": "36953fa6227d",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "371490b8d8d9",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+  "hits": 1,
+  "art": "79",
+  "shown_art": "79",
+  "state": "right article, same"
+ },
+ {
+  "id": "3aa2ac4c8744",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Dėl amnestijos",
+  "hits": 2,
+  "art": "6",
+  "shown_art": "1",
+  "state": "other article, same"
+ },
+ {
+  "id": "45c01f3e9d7f",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos privalomojo turto ir verslo vertinimo įstatymas",
+  "hits": 1,
+  "art": "12",
+  "shown_art": "12",
+  "state": "right article, same"
+ },
+ {
+  "id": "46414947698f",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos gyventojų pajamų mokesčio įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "4acd6cbc3bd5",
+  "run": "out/dev-08-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos Lietuvos valstybinio komercinio banko restruktūrizavimo įstatymas",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "5082d5bb652b",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+  "hits": 1,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, same"
+ },
+ {
+  "id": "554cc865df97",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių ir uždarųjų akcinių bendrovių obligacijų savininkų ",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "5bc9ae8dd695",
+  "run": "out/dev-08-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos pelno mokesčio lengvatų žemės ūkio įmonėms įstatymas",
+  "hits": 1,
+  "art": "1",
+  "shown_art": "1",
+  "state": "right article, same"
+ },
+ {
+  "id": "5eba65bb04f6",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 2,
+  "art": "56^4",
+  "shown_art": "56^2",
+  "state": "other article, different"
+ },
+ {
+  "id": "632367ff980c",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl darbuotojų dalyvavimo priimant sprendimus Europos bendr",
+  "hits": 1,
+  "art": "8",
+  "shown_art": "8",
+  "state": "right article, same"
+ },
+ {
+  "id": "64dfcb9b5def",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Dėl amnestijos",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "6aad1d3281e3",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos labdaros ir paramos fondų įstatymas",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "6d232efccf81",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos kelių įstatymas",
+  "hits": 1,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, same"
+ },
+ {
+  "id": "6f6d4a0c6272",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Dėl amnestijos",
+  "hits": 2,
+  "art": "6",
+  "shown_art": "1",
+  "state": "other article, same"
+ },
+ {
+  "id": "6fba5ee31bd7",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos teritorijoje galiojančių įstatymų, priimtų iki 1990 m. kovo 11 d., ga",
+  "hits": 1,
+  "art": "1",
+  "shown_art": "1",
+  "state": "right article, same"
+ },
+ {
+  "id": "76b0f4d0a043",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Dėl amnestijos",
+  "hits": 2,
+  "art": "1",
+  "shown_art": "1",
+  "state": "right article, same"
+ },
+ {
+  "id": "7951de3af136",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "56^2",
+  "shown_art": "56^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "7a98d526d8b7",
+  "run": "out/dev-08-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Dėl Lietuvos Respublikos Aukščiausiosios Tarybos deputatų ir jos sudarytos Vyriausybės nar",
+  "hits": 1,
+  "art": "1",
+  "shown_art": "1",
+  "state": "right article, same"
+ },
+ {
+  "id": "7c27a3d7619f",
+  "run": "out/dev-08-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos specialios paskirties akcinės bendrovės \"Lietuvos energija\" reorganiz",
+  "hits": 3,
+  "art": "3",
+  "shown_art": "2",
+  "state": "other article, different"
+ },
+ {
+  "id": "7ca4c307e57f",
+  "run": "out/dev-08-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos specialios paskirties akcinės bendrovės \"Lietuvos energija\" reorganiz",
+  "hits": 3,
+  "art": "3",
+  "shown_art": "2",
+  "state": "other article, different"
+ },
+ {
+  "id": "7db81633af84",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos priėmimą",
+  "hits": 0,
+  "art": "4",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "819dcaff546b",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos vienkartinio gyventojų turto deklaravimo įstatymas",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "81ff3aec662f",
+  "run": "out/dev-08-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymas",
+  "hits": 1,
+  "art": "65",
+  "shown_art": "65",
+  "state": "right article, same"
+ },
+ {
+  "id": "8471a3c04943",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "hits": 1,
+  "art": "8",
+  "shown_art": "8",
+  "state": "right article, same"
+ },
+ {
+  "id": "88d2b68e6715",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos su nekilnojamuoju turtu susijusio kredito įstatymas",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "8b537a964431",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos turto ir verslo vertintojų rūmų įstatymas",
+  "hits": 1,
+  "art": "22",
+  "shown_art": "22",
+  "state": "right article, same"
+ },
+ {
+  "id": "925e87570da1",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos priėmimą",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "92c225a68f31",
+  "run": "out/dev-08-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos Lietuvos valstybinio komercinio banko restruktūrizavimo įstatymas",
+  "hits": 1,
+  "art": "7",
+  "shown_art": "7",
+  "state": "right article, same"
+ },
+ {
+  "id": "93120024659f",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos labdaros ir paramos fondų įstatymas",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "9ee93117310e",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos nekilnojamojo turto kadastro įstatymas",
+  "hits": 1,
+  "art": "22",
+  "shown_art": "22",
+  "state": "right article, same"
+ },
+ {
+  "id": "a5417c411943",
+  "run": "out/dev-08-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+  "hits": 1,
+  "art": "79",
+  "shown_art": "79",
+  "state": "right article, same"
+ },
+ {
+  "id": "a72eff75ec17",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos viešųjų įstaigų įstatymas",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "b6aa97803758",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos investicijų įstatymas",
+  "hits": 1,
+  "art": "15^7",
+  "shown_art": "15^7",
+  "state": "right article, same"
+ },
+ {
+  "id": "be3e243005eb",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Dėl amnestijos",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "c1b79226282d",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos vartotojų teisių apsaugos  įstatymas",
+  "hits": 1,
+  "art": "39^3",
+  "shown_art": "39^3",
+  "state": "right article, same"
+ },
+ {
+  "id": "c6ca42299aa1",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "56^7",
+  "shown_art": "56^7",
+  "state": "right article, same"
+ },
+ {
+  "id": "c6ef9eaedcb5",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos asociacijų įstatymas",
+  "hits": 1,
+  "art": "17",
+  "shown_art": "17",
+  "state": "right article, same"
+ },
+ {
+  "id": "ce731af9fbc9",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos žemės ūkio paskirties žemės įsigijimo įstatymas",
+  "hits": 1,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, same"
+ },
+ {
+  "id": "d678480704f9",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "96",
+  "shown_art": "96",
+  "state": "right article, same"
+ },
+ {
+  "id": "d7f3cdc9c704",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Dėl amnestijos",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "df7d4ebc6bc1",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos baudžiamojo kodekso, patvirtinto 2000 m. rugsėjo 26 d. įstatymu Nr. V",
+  "hits": 1,
+  "art": "12",
+  "shown_art": "12",
+  "state": "right article, same"
+ },
+ {
+  "id": "e6c5ce8d71fc",
+  "run": "out/dev-08-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+  "hits": 1,
+  "art": "79",
+  "shown_art": "79",
+  "state": "right article, same"
+ },
+ {
+  "id": "f439bd4d476f",
+  "run": "out/dev-08-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinės bendrovės \"Alytaus tekstilė\" akcijų įsigijimo įstatymas",
+  "hits": 1,
+  "art": "1",
+  "shown_art": "1",
+  "state": "right article, same"
+ },
+ {
+  "id": "fdc33cf3957d",
+  "run": "out/dev-08-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "03b3f92984d6",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos principinės kariuomenės struktūros 2009 metais, planuojamos principin",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "0611b0f74fd6",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos pluoštinių kanapių įstatymas",
+  "hits": 1,
+  "art": "12",
+  "shown_art": "12",
+  "state": "right article, same"
+ },
+ {
+  "id": "09e7cf974790",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos kraujo donorystės įstatymas",
+  "hits": 1,
+  "art": "18",
+  "shown_art": "18",
+  "state": "right article, same"
+ },
+ {
+  "id": "10138dd12b4a",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "hits": 1,
+  "art": "75",
+  "shown_art": "75",
+  "state": "right article, same"
+ },
+ {
+  "id": "1252eb31a712",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+  "hits": 1,
+  "art": "89",
+  "shown_art": "89",
+  "state": "right article, same"
+ },
+ {
+  "id": "128c99e8299f",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos žemės įstatymas",
+  "hits": 1,
+  "art": "64",
+  "shown_art": "64",
+  "state": "right article, same"
+ },
+ {
+  "id": "14c3f3bb1d86",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos žemės įstatymas",
+  "hits": 2,
+  "art": "40",
+  "shown_art": "40",
+  "state": "right article, same"
+ },
+ {
+  "id": "15987de52dd6",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiama",
+  "hits": 1,
+  "art": "81",
+  "shown_art": "81",
+  "state": "right article, same"
+ },
+ {
+  "id": "215ace0c3406",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "hits": 1,
+  "art": "172",
+  "shown_art": "172",
+  "state": "right article, same"
+ },
+ {
+  "id": "2f10a0555190",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos žemės įstatymas",
+  "hits": 1,
+  "art": "9",
+  "shown_art": "9",
+  "state": "right article, same"
+ },
+ {
+  "id": "2f1955ec9040",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "hits": 1,
+  "art": "37",
+  "shown_art": "37",
+  "state": "right article, same"
+ },
+ {
+  "id": "32c675cf9919",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinių nusikaltimų tyrimo tarnybos įstatymas",
+  "hits": 1,
+  "art": "23",
+  "shown_art": "23",
+  "state": "right article, same"
+ },
+ {
+  "id": "3f17612839b7",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos branduolinės (atominės) elektrinės įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "41e65bf569c0",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos teisėjų valstybinių pensijų įstatymas",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "42245b344600",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "hits": 1,
+  "art": "37",
+  "shown_art": "37",
+  "state": "right article, same"
+ },
+ {
+  "id": "43cf643eea04",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "hits": 1,
+  "art": "15",
+  "shown_art": "15",
+  "state": "right article, same"
+ },
+ {
+  "id": "463602c1a742",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+  "hits": 1,
+  "art": "102",
+  "shown_art": "102",
+  "state": "right article, same"
+ },
+ {
+  "id": "46bd9a4eaa07",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymas",
+  "hits": 1,
+  "art": "10",
+  "shown_art": "10",
+  "state": "right article, same"
+ },
+ {
+  "id": "47bc0f685e7f",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos kredito unijų įstatymas",
+  "hits": 1,
+  "art": "78",
+  "shown_art": "78",
+  "state": "right article, same"
+ },
+ {
+  "id": "49238f2d2f09",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymas",
+  "hits": 1,
+  "art": "15^1",
+  "shown_art": "15^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "4b381b5f141e",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "hits": 1,
+  "art": "259",
+  "shown_art": "259",
+  "state": "right article, same"
+ },
+ {
+  "id": "4df28d939195",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos branduolinės (atominės) elektrinės įstatymas",
+  "hits": 1,
+  "art": "10",
+  "shown_art": "10",
+  "state": "right article, same"
+ },
+ {
+  "id": "4eb7aa39d44a",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos branduolinės (atominės) elektrinės įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "51b17c24c33f",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "hits": 1,
+  "art": "8",
+  "shown_art": "8",
+  "state": "right article, same"
+ },
+ {
+  "id": "52ce4be14929",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos branduolinės (atominės) elektrinės įstatymas",
+  "hits": 1,
+  "art": "10",
+  "shown_art": "10",
+  "state": "right article, same"
+ },
+ {
+  "id": "5301cd4f3745",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "55c1a9e4a21a",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "hits": 1,
+  "art": "67",
+  "shown_art": "67",
+  "state": "right article, same"
+ },
+ {
+  "id": "606be64dfba6",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "hits": 1,
+  "art": "15",
+  "shown_art": "15",
+  "state": "right article, same"
+ },
+ {
+  "id": "6d97feac1436",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "hits": 1,
+  "art": "67",
+  "shown_art": "67",
+  "state": "right article, same"
+ },
+ {
+  "id": "6e898a1b33a4",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos investicijų įstatymas",
+  "hits": 1,
+  "art": "15^1",
+  "shown_art": "15^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "79534f287bf5",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymas",
+  "hits": 1,
+  "art": "10",
+  "shown_art": "10",
+  "state": "right article, same"
+ },
+ {
+  "id": "7a859b368521",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "hits": 1,
+  "art": "7",
+  "shown_art": "7",
+  "state": "right article, same"
+ },
+ {
+  "id": "7c26d93423cd",
+  "run": "out/dev-08-verify",
+  "cls": "C1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl Europos Sąjungos valstybių narių sprendimų baudžiamosio",
+  "hits": 1,
+  "art": "9",
+  "shown_art": "9",
+  "state": "right article, same"
+ },
+ {
+  "id": "81f333ed57df",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+  "hits": 1,
+  "art": "126",
+  "shown_art": "126",
+  "state": "right article, same"
+ },
+ {
+  "id": "84187dfed327",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "hits": 1,
+  "art": "263",
+  "shown_art": "263",
+  "state": "right article, same"
+ },
+ {
+  "id": "84e8f297d983",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos teisėjų valstybinių pensijų įstatymas",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "85313cff65b1",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos strateginių prekių kontrolės įstatymas",
+  "hits": 1,
+  "art": "10",
+  "shown_art": "10",
+  "state": "right article, same"
+ },
+ {
+  "id": "89096f732a3b",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "hits": 1,
+  "art": "37",
+  "shown_art": "37",
+  "state": "right article, same"
+ },
+ {
+  "id": "8b204d881953",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansų rinkos priežiūros sistemos pertvarkos įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "9683c3fb203d",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "75^2",
+  "shown_art": "75^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "97b401afebb2",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "70",
+  "shown_art": "70",
+  "state": "right article, same"
+ },
+ {
+  "id": "9aa00c12bf6e",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos investicijų įstatymas",
+  "hits": 1,
+  "art": "15^1",
+  "shown_art": "15^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "9b2d96751d4e",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo įgyve",
+  "hits": 2,
+  "art": "7",
+  "shown_art": "7",
+  "state": "right article, different"
+ },
+ {
+  "id": "9bba1d4a2865",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "hits": 1,
+  "art": "15",
+  "shown_art": "15",
+  "state": "right article, same"
+ },
+ {
+  "id": "9bff26891eb4",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos branduolinės (atominės) elektrinės įstatymas",
+  "hits": 1,
+  "art": "16",
+  "shown_art": "16",
+  "state": "right article, same"
+ },
+ {
+  "id": "9e19e0d1dc4c",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl Europos Sąjungos valstybių narių sprendimų baudžiamosio",
+  "hits": 1,
+  "art": "60",
+  "shown_art": "60",
+  "state": "right article, same"
+ },
+ {
+  "id": "a07f22c3c231",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos žemės ūkio paskirties žemės įsigijimo įstatymas",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "a16f51b0df6f",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos administracinių bylų teisenos įstatymas",
+  "hits": 1,
+  "art": "45",
+  "shown_art": "45",
+  "state": "right article, same"
+ },
+ {
+  "id": "a2ca8fe2670e",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos investicijų įstatymas",
+  "hits": 1,
+  "art": "15^1",
+  "shown_art": "15^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "a646dcf08189",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto 2009 metų rodiklių pat",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "a6e2eac3e64b",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+  "hits": 1,
+  "art": "88^1",
+  "shown_art": "88^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "a7031f0ad3bb",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "hits": 1,
+  "art": "37",
+  "shown_art": "37",
+  "state": "right article, same"
+ },
+ {
+  "id": "ac89a88c68df",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansų rinkos priežiūros sistemos pertvarkos įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "b000eb109119",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+  "hits": 1,
+  "art": "29",
+  "shown_art": "29",
+  "state": "right article, same"
+ },
+ {
+  "id": "b39a59b8a00a",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinio tvarumo įstatymas",
+  "hits": 1,
+  "art": "99",
+  "shown_art": "99",
+  "state": "right article, same"
+ },
+ {
+  "id": "b8daa91c9b23",
+  "run": "out/dev-08-verify",
+  "cls": "C1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo įgyve",
+  "hits": 1,
+  "art": "9",
+  "shown_art": "9",
+  "state": "right article, same"
+ },
+ {
+  "id": "bb860e40b959",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "hits": 1,
+  "art": "37",
+  "shown_art": "37",
+  "state": "right article, same"
+ },
+ {
+  "id": "c239b123b72b",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos politinių organizacijų įstatymas",
+  "hits": 1,
+  "art": "38",
+  "shown_art": "38",
+  "state": "right article, same"
+ },
+ {
+  "id": "c50a5997a25d",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "hits": 0,
+  "art": "76",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "c55b9cb65b38",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl transeuropinio transporto tinklo įgyvendinimo paspartin",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "c6446e9d8b71",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "hits": 1,
+  "art": "32",
+  "shown_art": "32",
+  "state": "right article, same"
+ },
+ {
+  "id": "c7278f65594b",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos pakuočių ir pakuočių atliekų tvarkymo įstatymas",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "cbd59a614645",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+  "hits": 1,
+  "art": "126",
+  "shown_art": "126",
+  "state": "right article, same"
+ },
+ {
+  "id": "cf8a7d73a1fa",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos politinių organizacijų įstatymas",
+  "hits": 1,
+  "art": "38",
+  "shown_art": "38",
+  "state": "right article, same"
+ },
+ {
+  "id": "d0a1d20a397e",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "hits": 1,
+  "art": "37",
+  "shown_art": "37",
+  "state": "right article, same"
+ },
+ {
+  "id": "d1aa74579048",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinio tvarumo įstatymas",
+  "hits": 1,
+  "art": "99",
+  "shown_art": "99",
+  "state": "right article, same"
+ },
+ {
+  "id": "d42a094ba21c",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "hits": 1,
+  "art": "67",
+  "shown_art": "67",
+  "state": "right article, same"
+ },
+ {
+  "id": "e039ce41fb02",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos reklamos įstatymas",
+  "hits": 1,
+  "art": "27",
+  "shown_art": "27",
+  "state": "right article, same"
+ },
+ {
+  "id": "e3d30059dfc0",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos probacijos įstatymas",
+  "hits": 1,
+  "art": "22",
+  "shown_art": "22",
+  "state": "right article, same"
+ },
+ {
+  "id": "e5804fff4b3b",
+  "run": "out/dev-08-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos kraujo donorystės įstatymas",
+  "hits": 1,
+  "art": "18",
+  "shown_art": "18",
+  "state": "right article, same"
+ },
+ {
+  "id": "e6e0e619fb91",
+  "run": "out/dev-08-verify",
+  "cls": "C1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos gyventojų pajamų mokesčio įstatymas",
+  "hits": 1,
+  "art": "17",
+  "shown_art": "17",
+  "state": "right article, same"
+ },
+ {
+  "id": "e789c9542c9c",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos pensijų kaupimo įstatymas",
+  "hits": 1,
+  "art": "21",
+  "shown_art": "21",
+  "state": "right article, same"
+ },
+ {
+  "id": "e8bc4d9a8c6c",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos branduolinės (atominės) elektrinės įstatymas",
+  "hits": 1,
+  "art": "10",
+  "shown_art": "10",
+  "state": "right article, same"
+ },
+ {
+  "id": "ebebc6cb733f",
+  "run": "out/dev-08-verify",
+  "cls": "C1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo įgyve",
+  "hits": 1,
+  "art": "9",
+  "shown_art": "9",
+  "state": "right article, same"
+ },
+ {
+  "id": "ef4de027b80d",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "24",
+  "shown_art": "24",
+  "state": "right article, same"
+ },
+ {
+  "id": "f2a1eea253a3",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "hits": 1,
+  "art": "37",
+  "shown_art": "37",
+  "state": "right article, same"
+ },
+ {
+  "id": "f34e6abc20c4",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos baudžiamojo proceso ir  kriminalinės žvalgybos dalyvių, teisingumo ir",
+  "hits": 1,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, same"
+ },
+ {
+  "id": "f43443328305",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymas",
+  "hits": 1,
+  "art": "10",
+  "shown_art": "10",
+  "state": "right article, same"
+ },
+ {
+  "id": "f57c53a9b1f4",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos branduolinės (atominės) elektrinės įstatymas",
+  "hits": 1,
+  "art": "10",
+  "shown_art": "10",
+  "state": "right article, same"
+ },
+ {
+  "id": "f6ba65a99044",
+  "run": "out/dev-08-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos pridėtinės vertės mokesčio įstatymas",
+  "hits": 1,
+  "art": "126",
+  "shown_art": "126",
+  "state": "right article, same"
+ },
+ {
+  "id": "fa1902097356",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos Lietuvos banko įstatymas",
+  "hits": 1,
+  "art": "8",
+  "shown_art": "8",
+  "state": "right article, same"
+ },
+ {
+  "id": "fc35e2b525d7",
+  "run": "out/dev-08-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos branduolinės (atominės) elektrinės įstatymas",
+  "hits": 1,
+  "art": "16",
+  "shown_art": "16",
+  "state": "right article, same"
+ },
+ {
+  "id": "fc946086c849",
+  "run": "out/dev-08-verify",
+  "cls": "C1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymo įgyve",
+  "hits": 1,
+  "art": "9",
+  "shown_art": "9",
+  "state": "right article, same"
+ },
+ {
+  "id": "11493776a470",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2012-03-28 nutarimas Nr. 03-74: Dėl Prižiūrimų finansų rinkos dalyv",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "24cd5da208f3",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2001-07-19 nutarimas Nr. 127: Dėl Leidimų užsienio bankams steigti ",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "2764792f3e3e",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2015-04-23 nutarimas Nr. 03-65: Dėl Visiško ar dalinio vidaus modelio reik",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "2920c8e48ed8",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-11-13 nutarimas Nr. 03-283: Dėl mokėjimo sistemos LITAS-RLS veiklos p",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "3168235c4728",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 1999-09-02 nutarimas Nr. 134: Dėl akcinės bendrovės LITIMPEKS banko",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "47ddc5fbf847",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-11-27 nutarimas Nr. 03-291: Dėl litų banknotų ir litų bei centų monet",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "49365507c761",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-07-31 nutarimas Nr. 03-133: Dėl Draudimo brokerių įmonių klientų lėšų",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "53733968f70f",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2012-08-17 nutarimas Nr. 03-185: Dėl Lietuvos banko prižiūrimo fina",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "56587971ec9d",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2012-03-28 nutarimas Nr. 03-73: Dėl Prižiūrimų finansų rinkos dalyv",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "5a1d7afc9799",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2004-05-06 nutarimas Nr. 64: Dėl Lietuvos banko tarnautojų dalyvavi",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "6631789a3830",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-05-20 nutarimas Nr. 03-85: Dėl Indeksą sekančių kolektyvinio investav",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "81b479b7c3bb",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2018-04-18 nutarimas Nr. 03-66: Dėl Tipiškiausių su mokėjimo sąskaita susi",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "85b6c2085a6f",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2004-05-06 nutarimas Nr. 64: Dėl Lietuvos banko tarnautojų dalyvavi",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "9908b3cd2d7e",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos bankas 2018-01-16 nutarimas Nr. 03-4: Dėl Centrinių vertybinių popierių depozitor",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "9c664c88ae77",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 1997-03-06 nutarimas Nr. 47: Dėl 1996 m. bankų finansinių ataskaitų",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "a0828d2a16d0",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2015-04-23 nutarimas Nr. 03-68: Dėl Draudimo įmonių turto, dengiančio tech",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "a69a956bcdb9",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-07-31 nutarimas Nr. 03-133: Dėl Draudimo brokerių įmonių klientų lėšų",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "acdb035595dc",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-12-23 nutarimas Nr. 03-347: Dėl prižiūrimų finansų rinkos dalyvių įmo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "b42b7e715bfd",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos bankas 2013-12-20 nutarimas Nr. 03-229: Dėl Prižiūrimų finansų rinkos dalyvių įmo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "b677dec40c4f",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2018-04-18 nutarimas Nr. 03-66: Dėl Tipiškiausių su mokėjimo sąskaita susi",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "b77a81858733",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2018-03-13 nutarimas Nr. 03-39: Dėl Tikėtinų kredito nuostolių apskaičiavi",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "c3b9ff334d33",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2018-04-18 nutarimas Nr. 03-65: Dėl Paskolų rizikos duomenų bazės tvarkymo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "c9a614b108e9",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2017-06-30 nutarimas Nr. 03-106: Dėl Kredito unijų veiklos riziką ribojanč",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "d0ef91d6d583",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2013-07-11 nutarimas Nr. 03-114: Dėl Naikinamo valstybinio socialin",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "db317b1b7ed3",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2013-07-11 nutarimas Nr. 03-114: Dėl Naikinamo valstybinio socialin",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "dbfae37817e0",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-10-21 nutarimas Nr. 03-196: Dėl Asmenų, prašančių įrašyti juos į vali",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "e05ad89602b5",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2015-04-23 nutarimas Nr. 03-63: Dėl Draudimo ir perdraudimo įmonių nuosavų",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "f0fab998d155",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2012-12-21 nutarimas Nr. 03-287: Dėl Prižiūrimų finansų rinkos daly",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "f122406ee8a0",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 1999-09-02 nutarimas Nr. 134: Dėl akcinės bendrovės LITIMPEKS banko",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "fa9a880d3c31",
+  "run": "out/dev-08-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2015-04-23 nutarimas Nr. 03-66: Dėl Gyvybės draudimo ir ne gyvybės draudim",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "0bb8c37d2715",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "75^2",
+  "shown_art": "75^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "28928cb001c3",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos žemės įstatymas",
+  "hits": 1,
+  "art": "7",
+  "shown_art": "7",
+  "state": "right article, same"
+ },
+ {
+  "id": "3c0a9a4c69e9",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinio tvarumo įstatymas",
+  "hits": 1,
+  "art": "46",
+  "shown_art": "46",
+  "state": "right article, same"
+ },
+ {
+  "id": "3cee1c7cd2c3",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "75^2",
+  "shown_art": "75^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "3f42d16fc2ec",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "658509887e8f",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos pluoštinių kanapių įstatymas",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "7732deb262a5",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos sveikatos sistemos įstatymas",
+  "hits": 1,
+  "art": "59^1",
+  "shown_art": "59",
+  "state": "other article, same"
+ },
+ {
+  "id": "8e75cd6b5691",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "hits": 1,
+  "art": "38",
+  "shown_art": "38",
+  "state": "right article, same"
+ },
+ {
+  "id": "9032528b4588",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "no",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos ūkio subjektų, perkančių–parduodančių žalią pieną ir prekiaujančių pi",
+  "hits": 1,
+  "art": "11",
+  "shown_art": "11",
+  "state": "right article, same"
+ },
+ {
+  "id": "9098f7099998",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "36^1",
+  "shown_art": "36^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "9784b5cb2e34",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+  "hits": 1,
+  "art": "67",
+  "shown_art": "67",
+  "state": "right article, same"
+ },
+ {
+  "id": "9a8491059bdf",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos sveikatos sistemos įstatymas",
+  "hits": 2,
+  "art": "59^1",
+  "shown_art": "59",
+  "state": "other article, same"
+ },
+ {
+  "id": "9ee5cfdeca89",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "hits": 1,
+  "art": "43",
+  "shown_art": "43",
+  "state": "right article, same"
+ },
+ {
+  "id": "9f1e99cc3aca",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "75^2",
+  "shown_art": "75^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "aa24cdd89c01",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "75^2",
+  "shown_art": "75^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "bd25b47dd4e5",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+  "hits": 1,
+  "art": "95",
+  "shown_art": "95",
+  "state": "right article, different"
+ },
+ {
+  "id": "d241459d2bab",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "75^2",
+  "shown_art": "75^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "eb129b0099d1",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos branduolinės energijos įstatymas",
+  "hits": 1,
+  "art": "36",
+  "shown_art": "36",
+  "state": "right article, same"
+ },
+ {
+  "id": "fa7d8be63a41",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+  "hits": 1,
+  "art": "95",
+  "shown_art": "95",
+  "state": "right article, same"
+ },
+ {
+  "id": "fb678c4a43f5",
+  "run": "out/dev-08-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatymas",
+  "hits": 1,
+  "art": "20",
+  "shown_art": "20",
+  "state": "right article, same"
+ },
+ {
+  "id": "0f151b64cc03",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos medžioklės įstatymas",
+  "hits": 1,
+  "art": "8",
+  "shown_art": "8",
+  "state": "right article, same"
+ },
+ {
+  "id": "1360c052a0f4",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinio tvarumo įstatymas",
+  "hits": 1,
+  "art": "26^2",
+  "shown_art": "26^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "2b1c7ed15a41",
+  "run": "out/dev-08-verify",
+  "cls": "S6a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos branduolinės energijos įstatymas",
+  "hits": 1,
+  "art": "48",
+  "shown_art": "48",
+  "state": "right article, same"
+ },
+ {
+  "id": "33481bdabf53",
+  "run": "out/dev-08-verify",
+  "cls": "S6a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinio tvarumo įstatymas",
+  "hits": 1,
+  "art": "126",
+  "shown_art": "126",
+  "state": "right article, same"
+ },
+ {
+  "id": "3a378fcf8d34",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių įstatymas",
+  "hits": 1,
+  "art": "47^1",
+  "shown_art": "47^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "437daf5a3840",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "hits": 1,
+  "art": "74^1",
+  "shown_art": "74^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "442c053a4573",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+  "hits": 1,
+  "art": "28",
+  "shown_art": "28",
+  "state": "right article, same"
+ },
+ {
+  "id": "4922883244b3",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "hits": 1,
+  "art": "21^1",
+  "shown_art": "21^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "52bd1a922c0e",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "hits": 1,
+  "art": "22",
+  "shown_art": "22",
+  "state": "right article, same"
+ },
+ {
+  "id": "68f16dbb5586",
+  "run": "out/dev-08-verify",
+  "cls": "S6a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatymas",
+  "hits": 1,
+  "art": "25",
+  "shown_art": "25",
+  "state": "right article, same"
+ },
+ {
+  "id": "6e697f45ee1b",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "hits": 1,
+  "art": "15",
+  "shown_art": "15",
+  "state": "right article, same"
+ },
+ {
+  "id": "743b9dcfbea4",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinio tvarumo įstatymas",
+  "hits": 1,
+  "art": "29",
+  "shown_art": "29",
+  "state": "right article, same"
+ },
+ {
+  "id": "83fc07ad148b",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinim",
+  "hits": 1,
+  "art": "123",
+  "shown_art": "123",
+  "state": "right article, same"
+ },
+ {
+  "id": "850273dcf721",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių įstatymas",
+  "hits": 1,
+  "art": "47^1",
+  "shown_art": "47^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "9562a64e330b",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos teisėjų valstybinių pensijų įstatymas",
+  "hits": 1,
+  "art": "7",
+  "shown_art": "7",
+  "state": "right article, same"
+ },
+ {
+  "id": "9b484c8ce948",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinim",
+  "hits": 1,
+  "art": "123",
+  "shown_art": "123",
+  "state": "right article, same"
+ },
+ {
+  "id": "ba8aa7408c1c",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatymas",
+  "hits": 1,
+  "art": "14",
+  "shown_art": "14",
+  "state": "right article, same"
+ },
+ {
+  "id": "bb1a5df3c466",
+  "run": "out/dev-08-verify",
+  "cls": "S6a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinio tvarumo įstatymas",
+  "hits": 1,
+  "art": "25^4",
+  "shown_art": "25^4",
+  "state": "right article, same"
+ },
+ {
+  "id": "bfb147102cf1",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių įstatymas",
+  "hits": 1,
+  "art": "34",
+  "shown_art": "34",
+  "state": "right article, same"
+ },
+ {
+  "id": "c0695b6a2283",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos medžioklės įstatymas",
+  "hits": 2,
+  "art": "10",
+  "shown_art": "10",
+  "state": "right article, same"
+ },
+ {
+  "id": "c183b1ba8206",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl Europos Sąjungos valstybių narių sprendimų baudžiamosio",
+  "hits": 1,
+  "art": "24^1",
+  "shown_art": "24^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "dc1a496da4a3",
+  "run": "out/dev-08-verify",
+  "cls": "S6a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinio tvarumo įstatymas",
+  "hits": 1,
+  "art": "59",
+  "shown_art": "59",
+  "state": "right article, same"
+ },
+ {
+  "id": "e16068724e27",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos alternatyviųjų degalų įstatymas",
+  "hits": 1,
+  "art": "18",
+  "shown_art": "18",
+  "state": "right article, same"
+ },
+ {
+  "id": "f0757513e282",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos užimtumo įstatymas",
+  "hits": 1,
+  "art": "38",
+  "shown_art": "38",
+  "state": "right article, same"
+ },
+ {
+  "id": "fa575c01bcc5",
+  "run": "out/dev-08-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėtų veiksmų, atlyg",
+  "hits": 1,
+  "art": "2^1",
+  "shown_art": "2^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "0cd3103d76a6",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos informuotiesiems investuotojams skirtų kolektyvinio investavimo subje",
+  "hits": 0,
+  "art": "52",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "10d9abc8bc56",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos vidaus vandenų transporto kodeksas",
+  "hits": 1,
+  "art": "31",
+  "shown_art": "31",
+  "state": "right article, same"
+ },
+ {
+  "id": "191a8c7f6f03",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos viešųjų pirkimų įstatymas",
+  "hits": 1,
+  "art": "55",
+  "shown_art": "55",
+  "state": "right article, same"
+ },
+ {
+  "id": "1d2035ee800c",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymas",
+  "hits": 1,
+  "art": "31",
+  "shown_art": "31",
+  "state": "right article, same"
+ },
+ {
+  "id": "1f8573dbd9f5",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinių priemonių rinkų įstatymas",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "2261e74eeed2",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos profesinio mokymo įstatymas",
+  "hits": 1,
+  "art": "13",
+  "shown_art": "13",
+  "state": "right article, same"
+ },
+ {
+  "id": "330d0b3cee71",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "3c6864219b8b",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių įstatymas",
+  "hits": 3,
+  "art": "21",
+  "shown_art": "21",
+  "state": "right article, same"
+ },
+ {
+  "id": "542fb7d1039a",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos kolektyvinio investavimo subjektų įstatymas",
+  "hits": 2,
+  "art": "30",
+  "shown_art": "17",
+  "state": "other article, same"
+ },
+ {
+  "id": "54651ecb4a5f",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos atliekų tvarkymo įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "565393310d5c",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinim",
+  "hits": 1,
+  "art": "342",
+  "shown_art": "342",
+  "state": "right article, same"
+ },
+ {
+  "id": "a9bb48ed94a7",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos alternatyviųjų degalų įstatymas",
+  "hits": 1,
+  "art": "16",
+  "shown_art": "16",
+  "state": "right article, same"
+ },
+ {
+  "id": "aa94cd5398d5",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos geležinkelių transporto kodekso patvirtinimo, įsigaliojimo ir taikymo",
+  "hits": 0,
+  "art": "3",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "c630cfe80b7f",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos Seimo kontrolierių įstatymas",
+  "hits": 0,
+  "art": "29",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "d196e2c3a700",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos biomedicininių tyrimų etikos įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "d656acef4e03",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "hits": 0,
+  "art": "9",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "dc90e0ff2d9e",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos pensijų kaupimo įstatymas",
+  "hits": 0,
+  "art": "22",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "df8e011de31e",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcizų įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "e2bbf1ef61b3",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos administracinių bylų teisenos įstatymas",
+  "hits": 1,
+  "art": "27",
+  "shown_art": "27",
+  "state": "right article, same"
+ },
+ {
+  "id": "fed5fe4b3b0c",
+  "run": "out/dev-08-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos profesinių pensijų kaupimo įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "04534fbfb1c3",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos piniginės socialinės paramos nepasiturintiems gyventojams įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "1ce607d0ce62",
+  "run": "out/dev-08-verify",
+  "cls": "S4b",
+  "ai": {
+   "haiku": [
+    "no",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "hits": 1,
+  "art": "72^1",
+  "shown_art": "72^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "29665e0e7961",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos alternatyviųjų degalų įstatymas",
+  "hits": 1,
+  "art": "15",
+  "shown_art": "15",
+  "state": "right article, same"
+ },
+ {
+  "id": "30d265953cc7",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos kompensacijų nepriklausomybės gynėjams, nukentėjusiems nuo 1991 m. sa",
+  "hits": 1,
+  "art": "1",
+  "shown_art": "1",
+  "state": "right article, same"
+ },
+ {
+  "id": "33d75d4cfd8d",
+  "run": "out/dev-08-verify",
+  "cls": "S4b",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos minimalaus subjektų grupių apmokestinimo lygio užtikrinimo įstatymas",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "585aee051210",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos savivaldybių administracinės priežiūros įstatymas",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "59582c2a3700",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos bankų įstatymas",
+  "hits": 1,
+  "art": "85^1",
+  "shown_art": "85^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "5fd1021b259a",
+  "run": "out/dev-08-verify",
+  "cls": "S4b",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos minimalaus subjektų grupių apmokestinimo lygio užtikrinimo įstatymas",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "7931f4777454",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymas",
+  "hits": 1,
+  "art": "59",
+  "shown_art": "59",
+  "state": "right article, same"
+ },
+ {
+  "id": "85b335b0602a",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos švietimo įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "879c2f6a3dd5",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos privalomojo turto ir verslo vertinimo įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "9688d7a618f0",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos gyventojų pajamų mokesčio įstatymas",
+  "hits": 1,
+  "art": "19",
+  "shown_art": "19",
+  "state": "right article, same"
+ },
+ {
+  "id": "96aa684e9421",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos mokesčių administravimo įstatymas",
+  "hits": 1,
+  "art": "42^2",
+  "shown_art": "42^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "a570e1d96c89",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių įstatymas",
+  "hits": 1,
+  "art": "55",
+  "shown_art": "55",
+  "state": "right article, same"
+ },
+ {
+  "id": "a70ccf8b022a",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "hits": 1,
+  "art": "20",
+  "shown_art": "20",
+  "state": "right article, same"
+ },
+ {
+  "id": "ad07cfa5293f",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos atsiskaitymo už žemės ūkio produkciją įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "b280b35653c3",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos reglamentuojamų profesinių kvalifikacijų pripažinimo įstatymas",
+  "hits": 1,
+  "art": "59^1",
+  "shown_art": "59^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "b61d8ccc4622",
+  "run": "out/dev-08-verify",
+  "cls": "S4b",
+  "ai": {
+   "haiku": [
+    "no",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "hits": 1,
+  "art": "71",
+  "shown_art": "71",
+  "state": "right article, same"
+ },
+ {
+  "id": "bc989864c636",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos pensijų kaupimo įstatymas",
+  "hits": 1,
+  "art": "23",
+  "shown_art": "23",
+  "state": "right article, same"
+ },
+ {
+  "id": "d12452846abe",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos profesinio mokymo įstatymas",
+  "hits": 1,
+  "art": "17",
+  "shown_art": "17",
+  "state": "right article, same"
+ },
+ {
+  "id": "f2c462ce0a80",
+  "run": "out/dev-08-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos kredito unijų įstatymas",
+  "hits": 1,
+  "art": "75",
+  "shown_art": "75",
+  "state": "right article, same"
+ },
+ {
+  "id": "0c6d5871af18",
+  "run": "out/main-01-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodek",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "3af29300db92",
+  "run": "out/main-01-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "3c504264ae4a",
+  "run": "out/main-01-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos sodininkų bendrijų įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "74644175550e",
+  "run": "out/main-01-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos dizaino įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "a0e2907ede7e",
+  "run": "out/main-01-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgy",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "edc53d46a288",
+  "run": "out/main-01-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Dėl Lietuvos Respublikos valstybinės kalbos įstatymo įgyvendinimo",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "fc2f1f175965",
+  "run": "out/main-01-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos ūkinių bendrijų įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "fdc2fb69c5c1",
+  "run": "out/main-01-verify",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "7a93a9672fcb",
+  "run": "out/main-01-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos karo padėties įstatymas",
+  "hits": 1,
+  "art": "9",
+  "shown_art": "9",
+  "state": "right article, same"
+ },
+ {
+  "id": "87b162b088f3",
+  "run": "out/main-01-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos 2019 metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodi",
+  "hits": 1,
+  "art": "13",
+  "shown_art": "13",
+  "state": "right article, same"
+ },
+ {
+  "id": "93303a238ab1",
+  "run": "out/main-01-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos prokuratūros įstatymas",
+  "hits": 1,
+  "art": "36",
+  "shown_art": "36",
+  "state": "right article, same"
+ },
+ {
+  "id": "b4c9b3e0b9b2",
+  "run": "out/main-01-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos žemės ūkio įmonių turto privatizavimo įstatymas",
+  "hits": 0,
+  "art": "7",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "bac85a0b6923",
+  "run": "out/main-01-verify",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos notariato įstatymas",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "0e36abe5f931",
+  "run": "out/main-01-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos juridinių asmenų nemokumo įstatymas",
+  "hits": 1,
+  "art": "162",
+  "shown_art": "162",
+  "state": "right article, same"
+ },
+ {
+  "id": "0fc3cbac840b",
+  "run": "out/main-01-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos sveikatos priežiūros biudžetinių įstaigų reorganizavimo į valstybės i",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "0fde57086387",
+  "run": "out/main-01-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos juridinių asmenų nemokumo įstatymas",
+  "hits": 1,
+  "art": "162",
+  "shown_art": "162",
+  "state": "right article, same"
+ },
+ {
+  "id": "141d53962efe",
+  "run": "out/main-01-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgy",
+  "hits": 2,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, different"
+ },
+ {
+  "id": "26cd37a7816b",
+  "run": "out/main-01-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgy",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "2a907bbf0191",
+  "run": "out/main-01-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgy",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "2eac3b92da07",
+  "run": "out/main-01-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos pelno mokesčio įstatymas",
+  "hits": 1,
+  "art": "58",
+  "shown_art": "58",
+  "state": "right article, same"
+ },
+ {
+  "id": "2fc32011fb4b",
+  "run": "out/main-01-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos dizaino įstatymas",
+  "hits": 1,
+  "art": "52",
+  "shown_art": "52",
+  "state": "right article, same"
+ },
+ {
+  "id": "524851ab0803",
+  "run": "out/main-01-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos visuomenės informavimo įstatymas",
+  "hits": 1,
+  "art": "39",
+  "shown_art": "39",
+  "state": "right article, same"
+ },
+ {
+  "id": "58728f5d4770",
+  "run": "out/main-01-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos socialinių išmokų perskaičiavimo ir mokėjimo laikinasis įstatymas",
+  "hits": 1,
+  "art": "1",
+  "shown_art": "1",
+  "state": "right article, same"
+ },
+ {
+  "id": "65d0d20f3180",
+  "run": "out/main-01-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos valstybės įmonės Ignalinos atominės elektrinės darbuotojų papildomų u",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "66291df29ccf",
+  "run": "out/main-01-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos gyventojų ir būstų 2001 metų visuotinio surašymo įstatymas",
+  "hits": 1,
+  "art": "9",
+  "shown_art": "9",
+  "state": "right article, same"
+ },
+ {
+  "id": "66a1feffeda5",
+  "run": "out/main-01-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgy",
+  "hits": 2,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, same"
+ },
+ {
+  "id": "74dce4a9ff60",
+  "run": "out/main-01-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos farmacijos įstatymas",
+  "hits": 1,
+  "art": "78",
+  "shown_art": "78",
+  "state": "right article, same"
+ },
+ {
+  "id": "880fd024d903",
+  "run": "out/main-01-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių įstatymas",
+  "hits": 1,
+  "art": "12",
+  "shown_art": "12",
+  "state": "right article, same"
+ },
+ {
+  "id": "a0ad9c5b7cf5",
+  "run": "out/main-01-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymo \"Dėl SSRS valstybės saugumo komiteto (NKVD, NKGB, MGB, KGB) ",
+  "hits": 1,
+  "art": "1",
+  "shown_art": "1",
+  "state": "right article, same"
+ },
+ {
+  "id": "a8a7470ffa93",
+  "run": "out/main-01-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgy",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "a8f4e3a96803",
+  "run": "out/main-01-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių \"Lietuvos energija\", Lietuvos elektrinė ir akcinių ",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "aa8e7684f9ee",
+  "run": "out/main-01-verify",
+  "cls": "D",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Dėl Lietuvos Respublikos valstybinio arbitražo priimtų sprendimų apskundimo ir persvarstym",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "ad28d5ef453c",
+  "run": "out/main-01-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įs",
+  "hits": 1,
+  "art": "16",
+  "shown_art": "16",
+  "state": "right article, same"
+ },
+ {
+  "id": "c0b6735076e6",
+  "run": "out/main-01-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Dėl gyvenamųjų namų statybos kooperatyvų",
+  "hits": 1,
+  "art": "1",
+  "shown_art": "1",
+  "state": "right article, same"
+ },
+ {
+  "id": "ca0f7de25c9f",
+  "run": "out/main-01-verify",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių įstatymas",
+  "hits": 1,
+  "art": "50",
+  "shown_art": "50",
+  "state": "right article, same"
+ },
+ {
+  "id": "f9f4d7f6f0a2",
+  "run": "out/main-01-verify",
+  "cls": "B",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgy",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "0187a15a180c",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos bibliotekų įstatymas",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "05116c332c46",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos sveikatos draudimo įstatymo įgyvendinimo įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "080f9f57457f",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+  "hits": 2,
+  "art": "18",
+  "shown_art": "18",
+  "state": "right article, same"
+ },
+ {
+  "id": "19d85dd49435",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos statybos įstatymas",
+  "hits": 1,
+  "art": "27^2",
+  "shown_art": "27^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "209d2e9b492d",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties",
+  "hits": 1,
+  "art": "140^8",
+  "shown_art": "140^8",
+  "state": "right article, same"
+ },
+ {
+  "id": "225dd43ea687",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos principinės kariuomenės struktūros 2008 metais, planuojamos principin",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "2400d83f26d5",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos garantijų darbuotojams jų darbdaviui tapus nemokiam ir ilgalaikio dar",
+  "hits": 1,
+  "art": "22",
+  "shown_art": "22",
+  "state": "right article, same"
+ },
+ {
+  "id": "260bd3b436f2",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+  "hits": 1,
+  "art": "10",
+  "shown_art": "10",
+  "state": "right article, same"
+ },
+ {
+  "id": "374fdd457f6f",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "3a4635c3cc9b",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgy",
+  "hits": 1,
+  "art": "608",
+  "shown_art": "608",
+  "state": "right article, same"
+ },
+ {
+  "id": "407889b7f1b0",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos papildomo socialinio draudimo pensijų ir valstybinių pensijų indeksav",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "4f1d1a24cb1b",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos farmacijos įstatymas",
+  "hits": 1,
+  "art": "76",
+  "shown_art": "76",
+  "state": "right article, same"
+ },
+ {
+  "id": "5780dfc2f1a2",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatyma",
+  "hits": 1,
+  "art": "2.58",
+  "shown_art": "2.58",
+  "state": "right article, same"
+ },
+ {
+  "id": "63c87f445c7f",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos papildomo socialinio draudimo pensijų ir valstybinių pensijų indeksav",
+  "hits": 1,
+  "art": "1",
+  "shown_art": "1",
+  "state": "right article, same"
+ },
+ {
+  "id": "695d08d3b171",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos papildomo socialinio draudimo pensijų ir valstybinių pensijų indeksav",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "6b6057e9d83c",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos statybos įstatymas",
+  "hits": 1,
+  "art": "27^2",
+  "shown_art": "27^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "74f8ec0b2514",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos socialinių išmokų perskaičiavimo ir mokėjimo laikinasis įstatymas",
+  "hits": 1,
+  "art": "11",
+  "shown_art": "11",
+  "state": "right article, same"
+ },
+ {
+  "id": "81a6e30430fe",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos socialinės paramos mokiniams įstatymas",
+  "hits": 1,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, same"
+ },
+ {
+  "id": "87aad7c93ecb",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties",
+  "hits": 2,
+  "art": "140^8",
+  "shown_art": "140^8",
+  "state": "right article, same"
+ },
+ {
+  "id": "87f3344f1a9b",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos socialinių išmokų perskaičiavimo ir mokėjimo laikinasis įstatymas",
+  "hits": 1,
+  "art": "11",
+  "shown_art": "11",
+  "state": "right article, same"
+ },
+ {
+  "id": "92374b9b0f8f",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos ikiteisminio administracinių ginčų nagrinėjimo tvarkos įstatymas",
+  "hits": 1,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, same"
+ },
+ {
+  "id": "959445663d62",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įs",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "962e0a85f24e",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymas",
+  "hits": 1,
+  "art": "19",
+  "shown_art": "19",
+  "state": "right article, same"
+ },
+ {
+  "id": "9f58611e760a",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgy",
+  "hits": 31,
+  "art": "256",
+  "shown_art": "50",
+  "state": "other article, same"
+ },
+ {
+  "id": "a2016705c649",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+  "hits": 2,
+  "art": "7^4",
+  "shown_art": "7^4",
+  "state": "right article, different"
+ },
+ {
+  "id": "a6140494fb85",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių \"Būtingės nafta\", \"Mažeikių nafta\" ir \"Naftotiekis\"",
+  "hits": 7,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "a6abb33be058",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos kelių transporto kodeksas",
+  "hits": 1,
+  "art": "8^1",
+  "shown_art": "8^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "a90d1c281bd9",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "unclear",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos farmacijos įstatymas",
+  "hits": 1,
+  "art": "76",
+  "shown_art": "76",
+  "state": "right article, same"
+ },
+ {
+  "id": "abe0cf63863d",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl Europos Sąjungos duomenų akto įgyvendinimo",
+  "hits": 2,
+  "art": "27",
+  "shown_art": "24",
+  "state": "other article, same"
+ },
+ {
+  "id": "b78608d8dd15",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatyma",
+  "hits": 1,
+  "art": "3.38",
+  "shown_art": "3.38",
+  "state": "right article, same"
+ },
+ {
+  "id": "ba2538054dca",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatyma",
+  "hits": 1,
+  "art": "2.55",
+  "shown_art": "2.55",
+  "state": "right article, same"
+ },
+ {
+  "id": "bf6b54709773",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos gyventojų registro įstatymas",
+  "hits": 1,
+  "art": "7",
+  "shown_art": "7",
+  "state": "right article, same"
+ },
+ {
+  "id": "bfb0a940ca5e",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos principinės kariuomenės struktūros 2008 metais, planuojamos principin",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "c1361063f0f7",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties",
+  "hits": 2,
+  "art": "140^8",
+  "shown_art": "5",
+  "state": "other article, different"
+ },
+ {
+  "id": "c319f11a4065",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos papildomo socialinio draudimo pensijų ir valstybinių pensijų indeksav",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "c730a192b955",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymas",
+  "hits": 1,
+  "art": "18^1",
+  "shown_art": "18^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "c7f1afaf8e1b",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+  "hits": 1,
+  "art": "11",
+  "shown_art": "11",
+  "state": "right article, same"
+ },
+ {
+  "id": "c94f2589b773",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos Vilniaus universiteto statuto patvirtinimo įstatymas",
+  "hits": 1,
+  "art": "44",
+  "shown_art": "44",
+  "state": "right article, same"
+ },
+ {
+  "id": "cf1182206a73",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+  "hits": 1,
+  "art": "7^4",
+  "shown_art": "7^4",
+  "state": "right article, same"
+ },
+ {
+  "id": "cff7620ea479",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+  "hits": 1,
+  "art": "34",
+  "shown_art": "34",
+  "state": "right article, same"
+ },
+ {
+  "id": "d78a7f6c96b5",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "ddce016f8a18",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos kelių transporto kodeksas",
+  "hits": 1,
+  "art": "8^1",
+  "shown_art": "8^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "dde4fe59868a",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+  "hits": 1,
+  "art": "29^2",
+  "shown_art": "29^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "e2f70e2e2f4c",
+  "run": "out/main-01-verify",
+  "cls": "C1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos socialinio draudimo pensijų įstatymas",
+  "hits": 1,
+  "art": "12",
+  "shown_art": "12",
+  "state": "right article, same"
+ },
+ {
+  "id": "e38e4923e7fb",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos kelių transporto kodeksas",
+  "hits": 1,
+  "art": "8^1",
+  "shown_art": "8^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "e4c77259e726",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Dėl Lietuvos Respublikos teismų įstatymo ir Lietuvos Respublikos įstatymo \"Dėl Lietuvos Au",
+  "hits": 0,
+  "art": "16",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "e5377b8be3c6",
+  "run": "out/main-01-verify",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo ",
+  "hits": 1,
+  "art": "631",
+  "shown_art": "631",
+  "state": "right article, same"
+ },
+ {
+  "id": "e97f62311c0e",
+  "run": "out/main-01-verify",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos architektų rūmų įstatymas",
+  "hits": 1,
+  "art": "11",
+  "shown_art": "11",
+  "state": "right article, same"
+ },
+ {
+  "id": "ef6fc7f544f1",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+  "hits": 2,
+  "art": "7^4",
+  "shown_art": "7^4",
+  "state": "right article, different"
+ },
+ {
+  "id": "f111a7524e3e",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos muitinės įstatymas",
+  "hits": 2,
+  "art": "20",
+  "shown_art": "20",
+  "state": "right article, different"
+ },
+ {
+  "id": "f7c387844899",
+  "run": "out/main-01-verify",
+  "cls": "A2",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+  "hits": 1,
+  "art": "6",
+  "shown_art": "6",
+  "state": "right article, same"
+ },
+ {
+  "id": "0977ef573016",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 1998-07-09 nutarimas Nr. 127: Dėl nenutrūkstamo kredito įstaigų inf",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "0d9937733a69",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2009-03-26 nutarimas Nr. 35: Dėl finansinių ataskaitų formų patvirt",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "14233cc9820b",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 1999-08-12 nutarimas Nr. 120: Dėl akcinės bendrovės Litimpeks banko",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "14b37d3140be",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2016-02-11 nutarimas Nr. 03-26: Dėl Valdymo įmonių rizikos valdymo reikala",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "3430c7b96bf3",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2008-12-16 nutarimas Nr. 195: Dėl Lietuvos banko išduodamų leidimų ",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "349bd2303de2",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2012-10-23 nutarimas Nr. 03-226: Dėl Statinio statybos techninio pr",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "6ade29d84524",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2004-04-15 nutarimas Nr. 44: Dėl Kompensacijos, numatytos Lietuvos ",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "6f260232f126",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-02-06 nutarimas Nr. 03-22: Dėl transporto priemonių valdytojų civilin",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "71a5512f6116",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2015-03-26 nutarimas Nr. 03-35: Dėl Finansų maklerio įmonių ir valdymo įmo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "7a2da08a1111",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2003-05-08 nutarimas Nr. 46: Dėl pinigų finansinių institucijų bala",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "7c9f6b539ca3",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2017-01-24 nutarimas Nr. 03-14: Dėl Reikalavimų audito komitetams aprašo p",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "ab65f513248e",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2015-03-26 nutarimas Nr. 03-35: Dėl Finansų maklerio įmonių ir valdymo įmo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "b4a25068d1b3",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2009-12-30 nutarimas Nr. 247: Dėl Elektroninių pinigų įstaigų ir mo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "beb719268849",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2009-12-30 nutarimas Nr. 247: Dėl Elektroninių pinigų įstaigų ir mo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "c5e6e8b1770e",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2016-10-13 nutarimas Nr. 03-145: Dėl Prašymo neleisti sudaryti vartojimo k",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "c745d3cd4dee",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-10-17 nutarimas Nr. 03-190: Dėl finansinės atskaitomybės",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "c9c56bffc220",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2017-07-13 nutarimas Nr. 03-115: Dėl Kredito unijų kapitalo pakankamumo sk",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "cc1c5af37728",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2004-05-06 nutarimas Nr. 65: Dėl Poveikio priemonių už statistinės ",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "d48859e92f86",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2016-10-13 nutarimas Nr. 03-146: Dėl Asmenų, dėl kurių yra pateikti prašym",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "e31224620574",
+  "run": "out/main-01-verify",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2012-10-23 nutarimas Nr. 03-225: Dėl Statinio projektuotojo civilin",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "08533da0cb30",
+  "run": "out/main-01-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos koncesijų įstatymas",
+  "hits": 1,
+  "art": "22",
+  "shown_art": "22",
+  "state": "right article, same"
+ },
+ {
+  "id": "2ea3f97c7605",
+  "run": "out/main-01-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties",
+  "hits": 1,
+  "art": "140^25",
+  "shown_art": "140^25",
+  "state": "right article, same"
+ },
+ {
+  "id": "69284fa814e8",
+  "run": "out/main-01-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatymas",
+  "hits": 1,
+  "art": "31",
+  "shown_art": "31",
+  "state": "right article, same"
+ },
+ {
+  "id": "6cb790747a9d",
+  "run": "out/main-01-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatymas",
+  "hits": 1,
+  "art": "12",
+  "shown_art": "12",
+  "state": "right article, same"
+ },
+ {
+  "id": "842df99189fc",
+  "run": "out/main-01-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos visuomenės informavimo įstatymas",
+  "hits": 1,
+  "art": "41",
+  "shown_art": "41",
+  "state": "right article, same"
+ },
+ {
+  "id": "a751ea687536",
+  "run": "out/main-01-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgy",
+  "hits": 5,
+  "art": "420",
+  "shown_art": "65",
+  "state": "other article, different"
+ },
+ {
+  "id": "b301eae8cc2f",
+  "run": "out/main-01-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos  tiesioginio valdymo savivaldybės teritorijoje įstatymas",
+  "hits": 1,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, same"
+ },
+ {
+  "id": "c78dffcb6a24",
+  "run": "out/main-01-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo ",
+  "hits": 1,
+  "art": "631",
+  "shown_art": "631",
+  "state": "right article, same"
+ },
+ {
+  "id": "cf984a71580d",
+  "run": "out/main-01-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įstatymas",
+  "hits": 1,
+  "art": "9",
+  "shown_art": "9",
+  "state": "right article, same"
+ },
+ {
+  "id": "d366b45454ff",
+  "run": "out/main-01-verify",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos įmonių ir įmonių grupių atskaitomybės įstatymas",
+  "hits": 1,
+  "art": "31",
+  "shown_art": "31",
+  "state": "right article, same"
+ },
+ {
+  "id": "1de10f6c73b6",
+  "run": "out/main-01-verify",
+  "cls": "S6a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties",
+  "hits": 1,
+  "art": "43",
+  "shown_art": "43",
+  "state": "right article, same"
+ },
+ {
+  "id": "24a1b92d9037",
+  "run": "out/main-01-verify",
+  "cls": "S6a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+  "hits": 1,
+  "art": "34",
+  "shown_art": "34",
+  "state": "right article, same"
+ },
+ {
+  "id": "2dddbe9c20cb",
+  "run": "out/main-01-verify",
+  "cls": "S6a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties",
+  "hits": 1,
+  "art": "118",
+  "shown_art": "118",
+  "state": "right article, same"
+ },
+ {
+  "id": "415c5362163c",
+  "run": "out/main-01-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos dizaino įstatymas",
+  "hits": 1,
+  "art": "30",
+  "shown_art": "30",
+  "state": "right article, same"
+ },
+ {
+  "id": "48e7ed9f40e6",
+  "run": "out/main-01-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos asmens sveikatos priežiūros praktikos įstatymas",
+  "hits": 1,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, same"
+ },
+ {
+  "id": "59a80e073508",
+  "run": "out/main-01-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos sprogmenų apyvartos kontrolės įstatymas",
+  "hits": 1,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, same"
+ },
+ {
+  "id": "6cdb989a76c5",
+  "run": "out/main-01-verify",
+  "cls": "S6a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos ginklų ir šaudmenų kontrolės įstatymas",
+  "hits": 1,
+  "art": "18",
+  "shown_art": "18",
+  "state": "right article, same"
+ },
+ {
+  "id": "81253c2e516c",
+  "run": "out/main-01-verify",
+  "cls": "S6a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos akcinių bendrovių \"Būtingės nafta\", \"Mažeikių nafta\" ir \"Naftotiekis\"",
+  "hits": 7,
+  "art": "4",
+  "shown_art": "3",
+  "state": "other article, different"
+ },
+ {
+  "id": "94fce32f643e",
+  "run": "out/main-01-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos šalpos pensijų įstatymas",
+  "hits": 1,
+  "art": "20",
+  "shown_art": "20",
+  "state": "right article, same"
+ },
+ {
+  "id": "d80b93060b0a",
+  "run": "out/main-01-verify",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos elektroninių ryšių įstatymas",
+  "hits": 1,
+  "art": "16",
+  "shown_art": "16",
+  "state": "right article, same"
+ },
+ {
+  "id": "003cebe4893a",
+  "run": "out/main-01-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos policijos įstatymas",
+  "hits": 0,
+  "art": "10",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "1da843345e24",
+  "run": "out/main-01-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos šalpos pensijų įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "32f9b35da934",
+  "run": "out/main-01-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos branduolinės saugos įstatymas",
+  "hits": 0,
+  "art": "22",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "a1f00219ea0d",
+  "run": "out/main-01-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos socialinių paslaugų įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "cd67437d0cf2",
+  "run": "out/main-01-verify",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos tarptautinių sankcijų įstatymas",
+  "hits": 4,
+  "art": "11",
+  "shown_art": "4",
+  "state": "other article, same"
+ },
+ {
+  "id": "03a7beebe13c",
+  "run": "out/main-01-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties",
+  "hits": 1,
+  "art": "62^1",
+  "shown_art": "62^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "3ca3ccbd77c3",
+  "run": "out/main-01-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos valstybės paramos ginkluoto pasipriešinimo (rezistencijos) dalyviams ",
+  "hits": 1,
+  "art": "3",
+  "shown_art": "3",
+  "state": "right article, same"
+ },
+ {
+  "id": "67e693b24801",
+  "run": "out/main-01-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatyma",
+  "hits": 1,
+  "art": "4.84",
+  "shown_art": "4.84",
+  "state": "right article, same"
+ },
+ {
+  "id": "780841d500fc",
+  "run": "out/main-01-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos teismų įstatymas",
+  "hits": 1,
+  "art": "55^2",
+  "shown_art": "55^2",
+  "state": "right article, same"
+ },
+ {
+  "id": "86b8d3173804",
+  "run": "out/main-01-verify",
+  "cls": "S4b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl darbuotojų dalyvavimo priimant sprendimus Europos koope",
+  "hits": 1,
+  "art": "20",
+  "shown_art": "20",
+  "state": "right article, same"
+ },
+ {
+  "id": "b2ede3d3ed18",
+  "run": "out/main-01-verify",
+  "cls": "S4b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos socialinių išmokų perskaičiavimo ir mokėjimo laikinasis įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "d6e88a0af57a",
+  "run": "out/main-01-verify",
+  "cls": "S4b",
+  "ai": {
+   "haiku": [
+    "no",
+    "no"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos architektūros įstatymas",
+  "hits": 1,
+  "art": "13",
+  "shown_art": "13",
+  "state": "right article, same"
+ },
+ {
+  "id": "e7ce92f81f65",
+  "run": "out/main-01-verify",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos įstatymas dėl užsieniečių teisinės padėties",
+  "hits": 1,
+  "art": "6^1",
+  "shown_art": "6^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "6e5b4a5b8a8b",
+  "run": "out/pilot-01",
+  "cls": "G1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos mokėjimų įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "aece03d3535d",
+  "run": "out/pilot-01",
+  "cls": "S5",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "9e90f33f195b",
+  "run": "out/pilot-01",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos draudimo įstatymas",
+  "hits": 1,
+  "art": "161",
+  "shown_art": "161",
+  "state": "right article, same"
+ },
+ {
+  "id": "f56377ea6ac8",
+  "run": "out/pilot-01",
+  "cls": "B2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos mokėjimo įstaigų įstatymas",
+  "hits": 1,
+  "art": "41",
+  "shown_art": "41",
+  "state": "right article, same"
+ },
+ {
+  "id": "2568df3df696",
+  "run": "out/pilot-01",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos draudimo įstatymas",
+  "hits": 1,
+  "art": "31^1",
+  "shown_art": "31^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "624480a04e47",
+  "run": "out/pilot-01",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos draudimo įstatymas",
+  "hits": 1,
+  "art": "31^1",
+  "shown_art": "31^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "6aba93e86c7e",
+  "run": "out/pilot-01",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos atsiskaitymų baigtinumo mokėjimo ir vertybinių popierių atsiskaitymo ",
+  "hits": 1,
+  "art": "7",
+  "shown_art": "7",
+  "state": "right article, same"
+ },
+ {
+  "id": "b123629b5e4d",
+  "run": "out/pilot-01",
+  "cls": "C2",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos draudimo įstatymas",
+  "hits": 1,
+  "art": "31^1",
+  "shown_art": "31^1",
+  "state": "right article, same"
+ },
+ {
+  "id": "e1798eeabb4f",
+  "run": "out/pilot-01",
+  "cls": "A1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymas",
+  "hits": 1,
+  "art": "19",
+  "shown_art": "19",
+  "state": "right article, same"
+ },
+ {
+  "id": "03439b1cb790",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2013-04-09 nutarimas Nr. 03-76: Dėl maksimalios techninės palūkanų ",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "06af495d8d96",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 1999-08-12 nutarimas Nr. 120: Dėl akcinės bendrovės Litimpeks banko",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "0977ef573016",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 1998-07-09 nutarimas Nr. 127: Dėl nenutrūkstamo kredito įstaigų inf",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "0d9937733a69",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2009-03-26 nutarimas Nr. 35: Dėl finansinių ataskaitų formų patvirt",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "0fba1e62466a",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2015-03-26 nutarimas Nr. 03-35: Dėl Finansų maklerio įmonių ir valdymo įmo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "14233cc9820b",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 1999-08-12 nutarimas Nr. 120: Dėl akcinės bendrovės Litimpeks banko",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "14b37d3140be",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2016-02-11 nutarimas Nr. 03-26: Dėl Valdymo įmonių rizikos valdymo reikala",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "3430c7b96bf3",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2008-12-16 nutarimas Nr. 195: Dėl Lietuvos banko išduodamų leidimų ",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "349bd2303de2",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2012-10-23 nutarimas Nr. 03-226: Dėl Statinio statybos techninio pr",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "4698b126f296",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2018-03-29 nutarimas Nr. 03-53: Dėl Kredito unijų investavimo į ne nuosavy",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "4ec85bbf20df",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2012-12-13 nutarimas Nr. 03-254: Dėl informacijos apie Lietuvos ban",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "512edb5bcc3c",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2008-12-16 nutarimas Nr. 195: Dėl Lietuvos banko išduodamų leidimų ",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "53c127649b0d",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2010-12-02 nutarimas Nr. 03-160: Dėl Kredito unijų finansinės apska",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "590472b77efc",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2016-10-13 nutarimas Nr. 03-146: Dėl Asmenų, dėl kurių yra pateikti prašym",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "71a5512f6116",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2015-03-26 nutarimas Nr. 03-35: Dėl Finansų maklerio įmonių ir valdymo įmo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "7a2da08a1111",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2003-05-08 nutarimas Nr. 46: Dėl pinigų finansinių institucijų bala",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "7c9f6b539ca3",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2017-01-24 nutarimas Nr. 03-14: Dėl Reikalavimų audito komitetams aprašo p",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "883c1ebf51df",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2009-12-30 nutarimas Nr. 245: Dėl Pranešimų apie ketinimą leisti, p",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "93afde943731",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2009-12-30 nutarimas Nr. 247: Dėl Elektroninių pinigų įstaigų ir mo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "996dc450170d",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-10-30 nutarimas Nr. 03-204: Dėl Mokėjimo ir vertybinių popierių atsis",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "ab65f513248e",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2015-03-26 nutarimas Nr. 03-35: Dėl Finansų maklerio įmonių ir valdymo įmo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "b4a25068d1b3",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2009-12-30 nutarimas Nr. 247: Dėl Elektroninių pinigų įstaigų ir mo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "beb719268849",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "unclear",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2009-12-30 nutarimas Nr. 247: Dėl Elektroninių pinigų įstaigų ir mo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "c2a9755cd271",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2016-08-17 nutarimas Nr. 03-121: Dėl Lietuvos banko organizuojamo ir (ar) ",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "c5e6e8b1770e",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2016-10-13 nutarimas Nr. 03-145: Dėl Prašymo neleisti sudaryti vartojimo k",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "c745d3cd4dee",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-10-17 nutarimas Nr. 03-190: Dėl finansinės atskaitomybės",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "c977542e1e41",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2015-12-22 nutarimas Nr. 03-197: Dėl Draudimo įmonių savo rizikos ir mokum",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "ce9fbdbabe56",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-02-06 nutarimas Nr. 03-25: Dėl Kredito unijų vidaus kontrolės ir rizi",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "cf35d13e29a9",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2009-03-26 nutarimas Nr. 38: Dėl Kredito unijų paskolų vertinimo ta",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "d48859e92f86",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2016-10-13 nutarimas Nr. 03-146: Dėl Asmenų, dėl kurių yra pateikti prašym",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "d5169587342c",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2009-12-24 nutarimas Nr. 241: Dėl statistinės informacijos ir duome",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "e042e9d2bb5d",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2009-03-26 nutarimas Nr. 35: Dėl finansinių ataskaitų formų patvirt",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "e86ce3b53ca3",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos banko valdyba 2009-12-30 nutarimas Nr. 247: Dėl Elektroninių pinigų įstaigų ir mo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "eadb9cd77d1e",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2014-02-13 nutarimas Nr. 03-28: Dėl pinigų finansų įstaigų palūkanų normų ",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "ee76a72be894",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2015-03-26 nutarimas Nr. 03-35: Dėl Finansų maklerio įmonių ir valdymo įmo",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "fa3dbb95968c",
+  "run": "out/pilot-01",
+  "cls": "S1",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "yes"
+   ]
+  },
+  "law": "Lietuvos bankas 2015-04-23 nutarimas Nr. 03-67: Dėl Draudimo ar perdraudimo įmonės verslo ",
+  "hits": 1,
+  "art": "preambulė",
+  "shown_art": null,
+  "state": "same"
+ },
+ {
+  "id": "06b40b15123c",
+  "run": "out/pilot-01",
+  "cls": "S2",
+  "ai": {
+   "haiku": [
+    "no",
+    "unclear"
+   ],
+   "sonnet": [
+    "no",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymas",
+  "hits": 1,
+  "art": "33",
+  "shown_art": "33",
+  "state": "right article, same"
+ },
+ {
+  "id": "0b4e5b8cb65f",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "16349bb94e8d",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "1c4a6c7d55cc",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "2cd76c02e07b",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "2eceefdca87b",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "32d328b23d8e",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "32d328b23d8e",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "32d328b23d8e",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "32d328b23d8e",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "3952fe181525",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "42624d538f99",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "60e7c970e927",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "682e7a2c0b99",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "86919f7b7f71",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "8c2475295b12",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "8c3638ee1d39",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "9cba6c4712d3",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "a6cf498bdb95",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "cc4fe8dc0604",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "cf8ae6781543",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "dfbe5e23151c",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "e64c58267562",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "f932c1781667",
+  "run": "out/pilot-01",
+  "state": "finding not found"
+ },
+ {
+  "id": "10e22024a675",
+  "run": "out/pilot-01",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos mokėjimo įstaigų įstatymas",
+  "hits": 1,
+  "art": "4",
+  "shown_art": "4",
+  "state": "right article, same"
+ },
+ {
+  "id": "3659fb0f2704",
+  "run": "out/pilot-01",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos vartojimo kredito įstatymas",
+  "hits": 1,
+  "art": "19",
+  "shown_art": "19",
+  "state": "right article, same"
+ },
+ {
+  "id": "47bdf37ff23c",
+  "run": "out/pilot-01",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įs",
+  "hits": 1,
+  "art": "5",
+  "shown_art": "5",
+  "state": "right article, same"
+ },
+ {
+  "id": "749ffa477a67",
+  "run": "out/pilot-01",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymas",
+  "hits": 1,
+  "art": "36",
+  "shown_art": "36",
+  "state": "right article, same"
+ },
+ {
+  "id": "7d065950a9b5",
+  "run": "out/pilot-01",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos mokėjimo įstaigų įstatymas",
+  "hits": 1,
+  "art": "7",
+  "shown_art": "7",
+  "state": "right article, same"
+ },
+ {
+  "id": "92f362e0933a",
+  "run": "out/pilot-01",
+  "cls": "S6a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos centrinių kredito unijų įstatymas",
+  "hits": 1,
+  "art": "54",
+  "shown_art": "54",
+  "state": "right article, same"
+ },
+ {
+  "id": "bb9cc48c3f1b",
+  "run": "out/pilot-01",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos vartojimo kredito įstatymas",
+  "hits": 1,
+  "art": "17",
+  "shown_art": "17",
+  "state": "right article, same"
+ },
+ {
+  "id": "d04cb6a964c6",
+  "run": "out/pilot-01",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos vartojimo kredito įstatymas",
+  "hits": 1,
+  "art": "51",
+  "shown_art": "51",
+  "state": "right article, same"
+ },
+ {
+  "id": "fa1561d1bac1",
+  "run": "out/pilot-01",
+  "cls": "S6b",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymas",
+  "hits": 1,
+  "art": "24",
+  "shown_art": "24",
+  "state": "right article, same"
+ },
+ {
+  "id": "4a491dec2875",
+  "run": "out/pilot-01",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įs",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "4e91ccb43fa3",
+  "run": "out/pilot-01",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos mokėjimų įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "53127ef5e708",
+  "run": "out/pilot-01",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymas",
+  "hits": 1,
+  "art": "33",
+  "shown_art": "33",
+  "state": "right article, same"
+ },
+ {
+  "id": "69739519d03a",
+  "run": "out/pilot-01",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymas",
+  "hits": 0,
+  "art": "7",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "725e29842beb",
+  "run": "out/pilot-01",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymas",
+  "hits": 0,
+  "art": "18",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "8352edc281a7",
+  "run": "out/pilot-01",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymas",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "86936bbc7974",
+  "run": "out/pilot-01",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės privalomojo drau",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "b535179ba279",
+  "run": "out/pilot-01",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymas",
+  "hits": 1,
+  "art": "35",
+  "shown_art": "35",
+  "state": "right article, different"
+ },
+ {
+  "id": "de01fa5cec28",
+  "run": "out/pilot-01",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymas",
+  "hits": 2,
+  "art": "16",
+  "shown_art": "16",
+  "state": "right article, same"
+ },
+ {
+  "id": "e033bd09b903",
+  "run": "out/pilot-01",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "unclear"
+   ]
+  },
+  "law": "Lietuvos Respublikos alternatyviųjų kolektyvinio investavimo subjektų valdytojų įstatymas",
+  "hits": 0,
+  "art": "22",
+  "shown_art": null,
+  "state": "found by a shorter line"
+ },
+ {
+  "id": "e4fa0f4e2d1b",
+  "run": "out/pilot-01",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "no"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos transporto priemonių valdytojų civilinės atsakomybės privalomojo drau",
+  "state": "no sentence on the card"
+ },
+ {
+  "id": "f4b3c81c8970",
+  "run": "out/pilot-01",
+  "cls": "S3a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymas",
+  "hits": 2,
+  "art": "7",
+  "shown_art": "7",
+  "state": "right article, same"
+ },
+ {
+  "id": "3c322667d57c",
+  "run": "out/pilot-01",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos indėlių ir įsipareigojimų investuotojams draudimo įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "427b2c78f857",
+  "run": "out/pilot-01",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos draudimo įstatymas",
+  "hits": 1,
+  "art": "143",
+  "shown_art": "143",
+  "state": "right article, same"
+ },
+ {
+  "id": "a6b16359021a",
+  "run": "out/pilot-01",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "yes",
+    "yes"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos centrinių kredito unijų įstatymas",
+  "hits": 1,
+  "art": "68",
+  "shown_art": "68",
+  "state": "right article, same"
+ },
+ {
+  "id": "cc66ac19c267",
+  "run": "out/pilot-01",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos draudimo įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ },
+ {
+  "id": "e4e52b5875ef",
+  "run": "out/pilot-01",
+  "cls": "S4a",
+  "ai": {
+   "haiku": [
+    "unclear",
+    "unclear"
+   ],
+   "sonnet": [
+    "yes",
+    "no"
+   ]
+  },
+  "law": "Lietuvos Respublikos finansinio užtikrinimo susitarimų įstatymas",
+  "hits": 1,
+  "art": "2",
+  "shown_art": "2",
+  "state": "right article, same"
+ }
+]

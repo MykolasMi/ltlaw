@@ -1,0 +1,205 @@
+{
+ "split": "test",
+ "tally": {
+  "articles_readings_differ": 47,
+  "laws": 545,
+  "laws_citing_law_irregular": 5,
+  "laws_citing_law_spent": 58,
+  "laws_flat_page": 51,
+  "laws_multi_segment": 7,
+  "laws_no_articles": 28,
+  "laws_readings_differ": 25,
+  "laws_structure_not_ok": 29,
+  "laws_text_from_file": 2,
+  "outcome_abbrev": 74,
+  "outcome_anaphor": 10,
+  "outcome_bare": 632,
+  "outcome_checked": 20446,
+  "outcome_const": 66,
+  "outcome_foreign": 1101,
+  "outcome_self_no_article": 3,
+  "outcome_self_noun_mismatch": 29,
+  "outcome_skipped_amend_title": 49,
+  "outcome_skipped_letter": 9,
+  "outcome_this_art_odd": 7,
+  "outcome_this_part_means_part_named_before": 3,
+  "outcome_this_part_odd": 3,
+  "outcome_title_ambiguous": 35,
+  "outcome_title_law_not_in_force": 25,
+  "outcome_title_no_article": 2,
+  "outcome_title_older_than_target": 16,
+  "outcome_title_unresolved": 116,
+  "refs": 22626,
+  "residue_tokens": 222,
+  "units_article": 14693,
+  "units_implicit_part": 4958,
+  "units_part": 54841,
+  "units_point": 35044,
+  "units_repealed": 917,
+  "units_sub": 1305
+ },
+ "refs_by_designator": {
+  "this_art": 9066,
+  "self": 8607,
+  "title": 1248,
+  "self+inherited": 1143,
+  "foreign": 1042,
+  "bare": 476,
+  "this_part": 392,
+  "bare+inherited": 172,
+  "title+inherited": 157,
+  "this_art+inherited": 102,
+  "foreign+inherited": 67,
+  "abbrev": 67,
+  "const": 63,
+  "anaphor": 10,
+  "abbrev+inherited": 7,
+  "this_part+inherited": 4,
+  "const+inherited": 3
+ },
+ "findings_by_class_tier": {
+  "A1/candidate": 9,
+  "A1/strong": 7,
+  "A2/candidate": 27,
+  "A2/strong": 4,
+  "B/candidate": 25,
+  "C1/candidate": 1,
+  "C2/candidate": 8,
+  "C2/strong": 5,
+  "D/candidate": 22,
+  "E2/info": 17,
+  "G1/candidate": 13,
+  "G2/info": 3
+ },
+ "weak_reasons": {
+  "law_level": 25,
+  "missing_none": 17,
+  "citing_structure": 16,
+  "needs_lawyer": 16,
+  "inherited_designator": 14,
+  "ctx_final": 12,
+  "ctx_entry": 8,
+  "target_structure": 7,
+  "predecessor_window": 6,
+  "missing_implicit": 5,
+  "this_part_ambiguous": 4,
+  "target_readings_differ": 3,
+  "ctx_dated": 2,
+  "citing_readings_differ": 2,
+  "word_ordinal": 2,
+  "ctx_repeal": 2,
+  "maybe_lost_superscript": 1,
+  "range_endpoint": 1
+ },
+ "laws_with_findings": 64,
+ "text_from_file": [
+  {
+   "doc": "8020cab2a58911ef90b5ee8931e5ce5e",
+   "format": "MSO2010_DOCX"
+  },
+  {
+   "doc": "TAR.AA897E69B47C",
+   "format": "MSO2003_DOC"
+  }
+ ],
+ "adopted_text_but_edition_in_force": [],
+ "readings_differ": {
+  "0d1f5740990711ea9515f752ff221ec9": [
+   "22",
+   "23",
+   "34",
+   "40",
+   "41",
+   "50",
+   "66"
+  ],
+  "420f4dd0927c11e9ae2e9d61b1f977b3": [
+   "143"
+  ],
+  "7d678490760b11f1b53dfa020e517810": [
+   "27"
+  ],
+  "TAR.0B0253BB424C": [
+   "26"
+  ],
+  "TAR.29CFE27F6B13": [
+   "53"
+  ],
+  "TAR.42837E5A79DD": [
+   "2"
+  ],
+  "TAR.438A78A26F38": [
+   "4"
+  ],
+  "TAR.47BB952431DA": [
+   "72",
+   "77",
+   "84",
+   "87",
+   "88",
+   "90"
+  ],
+  "TAR.59F99B2B61F2": [
+   "2"
+  ],
+  "TAR.82B3923041D2": [
+   "2"
+  ],
+  "TAR.8A16A03D98D4": [
+   "12",
+   "15"
+  ],
+  "TAR.8A39C83848CB": [
+   "1.100",
+   "6.1018"
+  ],
+  "TAR.9B79C0912E2D": [
+   "285",
+   "297"
+  ],
+  "TAR.9E5C5C16B6E6": [
+   "37^1"
+  ],
+  "TAR.A127A78008DD": [
+   "5"
+  ],
+  "TAR.AB49C444DFB5": [
+   "1"
+  ],
+  "TAR.BE3136A78E80": [
+   "27^1"
+  ],
+  "TAR.C5DA698A4015": [
+   "16"
+  ],
+  "TAR.CF3E2829B861": [
+   "14",
+   "2"
+  ],
+  "TAR.D54C700D9EBD": [
+   "3^8",
+   "8^1"
+  ],
+  "TAR.DBCAF0AFD52A": [
+   "12",
+   "13",
+   "2",
+   "6",
+   "9"
+  ],
+  "TAR.DEEB2C5600E3": [
+   "56",
+   "7",
+   "77"
+  ],
+  "TAR.E78E0266D260": [
+   "2"
+  ],
+  "TAR.EB50E2AED7BD": [
+   "2"
+  ],
+  "TAR.ED38F243563C": [
+   "18"
+  ]
+ }
+}

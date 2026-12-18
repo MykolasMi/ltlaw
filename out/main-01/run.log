@@ -1,0 +1,383 @@
+the working files are the frozen ones
+== check 2026-12-13 22:54:49
+== restarted 2026-12-14 09:05:50 (the first start was cut off before any law was checked)
+the working files are the frozen ones
+== check 2026-12-14 09:05:50
+{
+ "split": "test",
+ "tally": {
+  "articles_readings_differ": 47,
+  "laws": 545,
+  "laws_citing_law_irregular": 5,
+  "laws_citing_law_spent": 58,
+  "laws_flat_page": 51,
+  "laws_multi_segment": 7,
+  "laws_no_articles": 28,
+  "laws_readings_differ": 25,
+  "laws_structure_not_ok": 29,
+  "laws_text_from_file": 2,
+  "outcome_abbrev": 74,
+  "outcome_anaphor": 10,
+  "outcome_bare": 632,
+  "outcome_checked": 20449,
+  "outcome_const": 66,
+  "outcome_foreign": 1101,
+  "outcome_self_no_article": 3,
+  "outcome_self_noun_mismatch": 29,
+  "outcome_skipped_amend_title": 49,
+  "outcome_skipped_letter": 9,
+  "outcome_this_art_odd": 7,
+  "outcome_this_part_odd": 3,
+  "outcome_title_ambiguous": 35,
+  "outcome_title_law_not_in_force": 25,
+  "outcome_title_no_article": 2,
+  "outcome_title_older_than_target": 16,
+  "outcome_title_unresolved": 116,
+  "refs": 22626,
+  "residue_tokens": 222,
+  "units_article": 14693,
+  "units_implicit_part": 4958,
+  "units_part": 54841,
+  "units_point": 35043,
+  "units_repealed": 917,
+  "units_sub": 1306
+ },
+ "refs_by_designator": {
+  "this_art": 9066,
+  "self": 8607,
+  "title": 1248,
+  "self+inherited": 1143,
+  "foreign": 1042,
+  "bare": 476,
+  "this_part": 392,
+  "bare+inherited": 172,
+  "title+inherited": 157,
+  "this_art+inherited": 102,
+  "foreign+inherited": 67,
+  "abbrev": 67,
+  "const": 63,
+  "anaphor": 10,
+  "abbrev+inherited": 7,
+  "this_part+inherited": 4,
+  "const+inherited": 3
+ },
+ "findings_by_class_tier": {
+  "A1/candidate": 9,
+  "A1/strong": 7,
+  "A2/candidate": 37,
+  "A2/strong": 13,
+  "B/candidate": 25,
+  "C1/candidate": 1,
+  "C2/candidate": 8,
+  "C2/strong": 5,
+  "D/candidate": 22,
+  "E2/info": 17,
+  "G1/candidate": 13,
+  "G2/info": 3
+ },
+ "weak_reasons": {
+  "missing_none": 27,
+  "law_level": 25,
+  "citing_structure": 22,
+  "needs_lawyer": 16,
+  "inherited_designator": 14,
+  "ctx_final": 12,
+  "ctx_entry": 8,
+  "target_structure": 7,
+  "predecessor_window": 6,
+  "missing_implicit": 5,
+  "target_readings_differ": 3,
+  "ctx_dated": 2,
+  "citing_readings_differ": 2,
+  "word_ordinal": 2,
+  "ctx_repeal": 2,
+  "maybe_lost_superscript": 1,
+  "range_endpoint": 1
+ },
+ "laws_with_findings": 67,
+ "text_from_file": [
+  {
+   "doc": "8020cab2a58911ef90b5ee8931e5ce5e",
+   "format": "MSO2010_DOCX"
+  },
+  {
+   "doc": "TAR.AA897E69B47C",
+   "format": "MSO2003_DOC"
+  }
+ ],
+ "adopted_text_but_edition_in_force": [],
+ "readings_differ": {
+  "0d1f5740990711ea9515f752ff221ec9": [
+   "22",
+   "23",
+   "34",
+   "40",
+   "41",
+   "50",
+   "66"
+  ],
+  "420f4dd0927c11e9ae2e9d61b1f977b3": [
+   "143"
+  ],
+  "7d678490760b11f1b53dfa020e517810": [
+   "27"
+  ],
+  "TAR.0B0253BB424C": [
+   "26"
+  ],
+  "TAR.29CFE27F6B13": [
+   "53"
+  ],
+  "TAR.42837E5A79DD": [
+   "2"
+  ],
+  "TAR.438A78A26F38": [
+   "4"
+  ],
+  "TAR.47BB952431DA": [
+   "72",
+   "77",
+   "84",
+   "87",
+   "88",
+   "90"
+  ],
+  "TAR.59F99B2B61F2": [
+   "2"
+  ],
+  "TAR.82B3923041D2": [
+   "2"
+  ],
+  "TAR.8A16A03D98D4": [
+   "12",
+   "15"
+  ],
+  "TAR.8A39C83848CB": [
+   "1.100",
+   "6.1018"
+  ],
+  "TAR.9B79C0912E2D": [
+   "285",
+   "297"
+  ],
+  "TAR.9E5C5C16B6E6": [
+   "37^1"
+  ],
+  "TAR.A127A78008DD": [
+   "5"
+  ],
+  "TAR.AB49C444DFB5": [
+   "1"
+  ],
+  "TAR.BE3136A78E80": [
+   "27^1"
+  ],
+  "TAR.C5DA698A4015": [
+   "16"
+  ],
+  "TAR.CF3E2829B861": [
+   "14",
+   "2"
+  ],
+  "TAR.D54C700D9EBD": [
+   "3^8",
+   "8^1"
+  ],
+  "TAR.DBCAF0AFD52A": [
+   "12",
+   "13",
+   "2",
+   "6",
+   "9"
+  ],
+  "TAR.DEEB2C5600E3": [
+   "56",
+   "7",
+   "77"
+  ],
+  "TAR.E78E0266D260": [
+   "2"
+  ],
+  "TAR.EB50E2AED7BD": [
+   "2"
+  ],
+  "TAR.ED38F243563C": [
+   "18"
+  ]
+ }
+}
+== serious 2026-12-14 09:07:49
+25/545 laws
+50/545 laws
+75/545 laws
+100/545 laws
+125/545 laws
+150/545 laws
+175/545 laws
+200/545 laws
+225/545 laws
+250/545 laws
+275/545 laws
+300/545 laws
+325/545 laws
+350/545 laws
+375/545 laws
+400/545 laws
+425/545 laws
+450/545 laws
+475/545 laws
+500/545 laws
+525/545 laws
+{'B2/candidate': 180, 'S1/candidate': 53, 'S1/strong': 9, 'S2/candidate': 32, 'S4a/candidate': 23, 'S4b/candidate': 3, 'S5/candidate': 238, 'S6a/candidate': 6, 'S6b/candidate': 56}
+{'B2_not_in_force': 182, 'B2_resolved': 6322, 'B2_unresolved': 1864, 'S1_acts': 296, 'S1_outcome_bare': 27, 'S1_outcome_checked': 413, 'S1_outcome_foreign': 10, 'S1_outcome_skipped_amend_title': 1, 'S1_outcome_skipped_letter': 1, 'S1_outcome_title_ambiguous': 1, 'S1_outcome_title_law_not_in_force': 2, 'S1_outcome_title_no_article': 3, 'S1_outcome_title_older_than_target': 7, 'S1_outcome_title_unresolved': 16, 'S1_preamble_amended': 32, 'S1_preamble_found': 295, 'S1_refs': 481, 'S1_then_None': 9, 'S1_then_absent_then': 2, 'S1_then_error:FileNotFoundError': 5, 'S1_then_existed_then': 26, 'S1_then_in_force_soon_after': 5, 'S1_then_unreadable_then': 15, 'S2_moved': 32, 'S2_reference_not_traced': 317, 'S2_refs_considered': 13913, 'S2_rewritten_in_place': 573, 'S2_same': 11500, 'S2_skipped_not_plain': 1697, 'S2_target_absent_then': 195, 'S2_target_edition_unchanged': 1236, 'S2_target_has_no_edition_then': 7, 'S2_too_short': 53, 'S4_address_mismatch': 3, 'S4_address_ok': 7, 'S4_address_ok_term_in_target_text': 17, 'S4_address_unresolved': 9, 'S4_foreign': 156, 'S4_generic_clause': 138, 'S4_law_mentions': 803, 'S4_law_no_such_term': 23, 'S4_law_not_in_force_see_B2': 3, 'S4_law_ok': 135, 'S4_no_checkable_target': 43, 'S4_phrases': 531, 'S4_title_ambiguous': 5, 'S4_title_unresolved': 73, 'S5_dropped_active_namesake': 56, 'S5_institutions_on_list': 120, 'S6_delegating_edges': 4954, 'laws': 545, 'laws_taken_from_an_earlier_start': 0, 'refs': 22626, 'refs_resolved_to_one_unit': 15610}
+== consol 2026-12-14 09:30:24
+25/545 laws
+50/545 laws
+== continued 2026-12-14 10:19:19: the consol step was cut at 09:37 after 73 laws, and the register could not be reached while it ran; 8 laws judged without an act are done again
+the working files are the frozen ones
+requeue: 65 laws kept, 0 laws with an unread act will be done again
+== consol (start 1) 2026-12-14 10:19:19
+25/545 laws
+50/545 laws
+75/545 laws
+100/545 laws
+125/545 laws
+150/545 laws
+175/545 laws
+200/545 laws
+225/545 laws
+250/545 laws
+275/545 laws
+300/545 laws
+325/545 laws
+350/545 laws
+375/545 laws
+400/545 laws
+425/545 laws
+450/545 laws
+475/545 laws
+500/545 laws
+525/545 laws
+acts: {'fetched': 454, 'failed_RemoteDisconnected': 1, 'failed_URLError': 1, 'linked_under_an_id_the_register_serves_no_text_for': 9, 'stopped_after_5_failures_in_a_row': False}
+{'S3a': 327, 'articles_changed': 11320, 'articles_changed_with_new_act': 10537, 'articles_compared': 421915, 'edition_pairs': 2637, 'editions': 3075, 'editions_unreadable': 2, 'explained_by_named_act': 456, 'laws': 545, 'laws_taken_from_an_earlier_start': 65, 'pairs_skipped_whole_law_reenacted': 135}
+acts_ok: NO {'fetched': 454, 'failed_RemoteDisconnected': 1, 'failed_URLError': 1, 'linked_under_an_id_the_register_serves_no_text_for': 9, 'stopped_after_5_failures_in_a_row': False}
+requeue: 541 laws kept, 4 laws with an unread act will be done again
+== consol (start 2) 2026-12-14 10:57:34
+25/545 laws
+50/545 laws
+75/545 laws
+100/545 laws
+125/545 laws
+150/545 laws
+175/545 laws
+200/545 laws
+225/545 laws
+250/545 laws
+275/545 laws
+300/545 laws
+325/545 laws
+350/545 laws
+375/545 laws
+400/545 laws
+425/545 laws
+450/545 laws
+475/545 laws
+500/545 laws
+525/545 laws
+acts: {'fetched': 2, 'linked_under_an_id_the_register_serves_no_text_for': 9, 'stopped_after_5_failures_in_a_row': False}
+{'S3a': 327, 'articles_changed': 11320, 'articles_changed_with_new_act': 10537, 'articles_compared': 421915, 'edition_pairs': 2637, 'editions': 3075, 'editions_unreadable': 2, 'explained_by_named_act': 456, 'laws': 545, 'laws_taken_from_an_earlier_start': 541, 'pairs_skipped_whole_law_reenacted': 135}
+acts_ok: yes {'fetched': 2, 'linked_under_an_id_the_register_serves_no_text_for': 9, 'stopped_after_5_failures_in_a_row': False}
+== history 2026-12-14 10:58:07
+history checked: 80
+== origin (start 1) 2026-12-14 11:18:03
+acts: {'fetched': 243, 'failed_URLError': 6, 'failed_RemoteDisconnected': 1, 'linked_under_an_id_the_register_serves_no_text_for': 3, 'stopped_after_5_failures_in_a_row': False}
+665 {'in_amending_act': 218, 'whole_law_reenacted_not_traced': 128, 'in_original_text': 265, 'acts_unavailable': 26, 'no_linked_act': 20, 'not_in_original_text': 5, 'not_in_linked_acts': 3}
+acts_ok: NO {'fetched': 243, 'failed_URLError': 6, 'failed_RemoteDisconnected': 1, 'linked_under_an_id_the_register_serves_no_text_for': 3, 'stopped_after_5_failures_in_a_row': False}
+== origin (start 2) 2026-12-14 11:41:02
+acts: {'fetched': 7, 'linked_under_an_id_the_register_serves_no_text_for': 3, 'stopped_after_5_failures_in_a_row': False}
+665 {'in_amending_act': 229, 'whole_law_reenacted_not_traced': 131, 'in_original_text': 270, 'no_linked_act': 20, 'not_in_original_text': 5, 'not_in_linked_acts': 3, 'acts_unavailable': 7}
+acts_ok: yes {'fetched': 7, 'linked_under_an_id_the_register_serves_no_text_for': 3, 'stopped_after_5_failures_in_a_row': False}
+== then 2026-12-14 11:42:00
+== serious-again 2026-12-14 11:42:42
+25/545 laws
+50/545 laws
+75/545 laws
+100/545 laws
+125/545 laws
+150/545 laws
+175/545 laws
+200/545 laws
+225/545 laws
+250/545 laws
+275/545 laws
+300/545 laws
+325/545 laws
+350/545 laws
+375/545 laws
+400/545 laws
+425/545 laws
+450/545 laws
+475/545 laws
+500/545 laws
+525/545 laws
+{'B2/candidate': 180, 'S1/candidate': 52, 'S1/strong': 10, 'S2/candidate': 32, 'S4a/candidate': 23, 'S4b/candidate': 3, 'S5/candidate': 238, 'S6a/candidate': 6, 'S6b/candidate': 56}
+{'B2_not_in_force': 182, 'B2_resolved': 6322, 'B2_unresolved': 1864, 'S1_acts': 296, 'S1_outcome_bare': 27, 'S1_outcome_checked': 413, 'S1_outcome_foreign': 10, 'S1_outcome_skipped_amend_title': 1, 'S1_outcome_skipped_letter': 1, 'S1_outcome_title_ambiguous': 1, 'S1_outcome_title_law_not_in_force': 2, 'S1_outcome_title_no_article': 3, 'S1_outcome_title_older_than_target': 7, 'S1_outcome_title_unresolved': 16, 'S1_preamble_amended': 32, 'S1_preamble_found': 295, 'S1_refs': 481, 'S1_then_None': 9, 'S1_then_absent_then': 2, 'S1_then_existed_then': 29, 'S1_then_in_force_soon_after': 5, 'S1_then_unreadable_then': 17, 'S2_moved': 32, 'S2_reference_not_traced': 317, 'S2_refs_considered': 13913, 'S2_rewritten_in_place': 573, 'S2_same': 11500, 'S2_skipped_not_plain': 1697, 'S2_target_absent_then': 195, 'S2_target_edition_unchanged': 1236, 'S2_target_has_no_edition_then': 7, 'S2_too_short': 53, 'S4_address_mismatch': 3, 'S4_address_ok': 7, 'S4_address_ok_term_in_target_text': 17, 'S4_address_unresolved': 9, 'S4_foreign': 156, 'S4_generic_clause': 138, 'S4_law_mentions': 803, 'S4_law_no_such_term': 23, 'S4_law_not_in_force_see_B2': 3, 'S4_law_ok': 135, 'S4_no_checkable_target': 43, 'S4_phrases': 531, 'S4_title_ambiguous': 5, 'S4_title_unresolved': 73, 'S5_dropped_active_namesake': 56, 'S5_institutions_on_list': 120, 'S6_delegating_edges': 4954, 'laws': 545, 'laws_taken_from_an_earlier_start': 545, 'refs': 22626, 'refs_resolved_to_one_unit': 15610}
+== report 2026-12-14 11:43:00
+report: out/main-01/report.md strong: 23
+the working files are the frozen ones
+== done 2026-12-14 11:43:00
+== history-online 2026-12-14 11:44:08: 42 of 80 history checks had no page on disk because the step ran offline; they are done again with the network on
+the working files are the frozen ones
+history_online: 80 findings, 42 without a verdict
+1 4f1d1a24cb1b broke_later 
+2 ba2538054dca broke_later 
+3 5780dfc2f1a2 broke_later 
+4 45bfac2c2def never_existed 
+5 a6140494fb85 removed_without_placeholder 
+6 320129e83404 removed_without_placeholder 
+7 792713412a21 removed_without_placeholder 
+8 2c15b1a6fd5c removed_without_placeholder 
+9 928c2c3de121 removed_without_placeholder 
+10 a6abb33be058 never_existed 
+11 9a84e79c9b55 never_existed 
+12 e0a93eafc72d never_existed 
+13 bbac0377fa99 never_existed 
+14 ddce016f8a18 never_existed 
+15 e38e4923e7fb never_existed 
+16 f8dc856fd1c7 never_existed 
+17 5046bafa50bc never_existed 
+18 c730a192b955 never_existed 
+19 34494b372c95 never_existed 
+20 c0f89ae9f682 error URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>
+== history-online continued 2026-12-14 11:55:08 (the session closed at check 20 of 42; verdicts already found are kept)
+the working files are the frozen ones
+history_online: 80 findings, 23 without a verdict
+1 c0f89ae9f682 never_existed 
+2 3c05d9b2aa2c never_existed 
+3 9a342dfbca7a never_existed 
+4 e6ab4907e8e6 never_existed 
+5 a6d9c404a2b1 never_existed 
+6 cff7620ea479 never_existed 
+7 75be07b0ed38 never_existed 
+8 9432551caf7b never_existed 
+9 ad0a454f407a never_existed 
+10 1a3ae0f82c57 never_existed 
+11 83a4c26696cc never_existed 
+12 19d85dd49435 never_existed 
+13 6b6057e9d83c never_existed 
+14 f111a7524e3e never_existed 
+15 c94f2589b773 never_existed 
+16 c7f1afaf8e1b never_existed 
+17 374fdd457f6f never_existed 
+18 d78a7f6c96b5 never_existed 
+19 f7c387844899 never_existed 
+20 ef6fc7f544f1 never_existed 
+21 a2016705c649 never_existed 
+22 cf1182206a73 never_existed 
+23 e4c77259e726 removed_without_placeholder 
+history_online: done, 0 still with an error
+== history-online ended with code 0 2026-12-14 12:04:39
+== report 2026-12-14 12:04:39
+report: out/main-01/report.md strong: 23
+the working files are the frozen ones
+== done 2026-12-14 12:04:40

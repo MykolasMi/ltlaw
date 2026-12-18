@@ -1,0 +1,19 @@
+{"law": "L1", "art": "3 str. 1 d.", "kind": "contradiction", "quote": "paskoloms, išduotoms su valstybės garantija, grąžinti", "against": "PASKOLOMS, GAUTOMS SU VALSTYBĖS GARANTIJA, GRĄŽINTI", "why": "Art. 3 says loans issued with state guarantee; the 5 priedėlis title says loans obtained with state guarantee.", "sure": "medium"}
+{"law": "L1", "art": "4 priedėlis", "kind": "other", "quote": "481112", "against": "", "why": "City list omits Kaunas; the listed dotacijos sum to 466107, not the table total 481112.", "sure": "medium"}
+{"law": "L1", "art": "4 priedėlis", "kind": "text", "quote": "Iš juridinių amenų", "against": "Iš juridinių asmenų pelno mokesčio", "why": "Typo: amenų instead of asmenų in the column heading.", "sure": "high"}
+{"law": "L1", "art": "3 priedėlis", "kind": "contradiction", "quote": "IŠ VISO 6717586", "against": "6782586", "why": "Expenditure total differs from 1 priedėlis by 65000, the amount of extra revenue line; may be intended.", "sure": "low"}
+{"law": "L1", "art": "", "kind": "text", "quote": "Straipnio pakeitimai:", "against": "", "why": "Typo in editorial note: Straipnio instead of Straipsnio.", "sure": "low"}
+{"law": "L2", "art": "priedėlis, išlaidos", "kind": "numbering", "quote": "Kasos apyvartos lėšos", "against": "", "why": "Expenditure code 08 is missing between 07 and 09, with no note that it was repealed.", "sure": "high"}
+{"law": "L2", "art": "priedėlis, pajamos", "kind": "numbering", "quote": "1 05 03", "against": "1 05 01", "why": "Income code 1 05 02 is missing between 1 05 01 and 1 05 03, with no note.", "sure": "medium"}
+{"law": "L2", "art": "priedėlis, pajamos", "kind": "numbering", "quote": "1 10", "against": "1 08", "why": "Income code 1 09 is missing between 1 08 and 1 10, with no note (same pattern in later laws).", "sure": "low"}
+{"law": "L3", "art": "priedėlis, pajamos", "kind": "numbering", "quote": "1 05 04", "against": "03", "why": "Blood-donor compensation of 4382 is in income, but expenditure code 03 is missing between 02 and 04, with no note.", "sure": "medium"}
+{"law": "L3", "art": "priedėlis, pajamos", "kind": "text", "quote": "#REF!", "against": "", "why": "Spreadsheet error left in the annex next to Pokytis, %.", "sure": "high"}
+{"law": "L3", "art": "priedėlis, pajamos", "kind": "contradiction", "quote": "Iš viso: 2027210", "against": "2049310", "why": "Unlabelled total 2027210 differs from the income and expenditure totals 2049310 by 22100.", "sure": "low"}
+{"law": "L3", "art": "priedėlis, pajamos", "kind": "numbering", "quote": "1 05 03", "against": "1 05 01", "why": "Income code 1 05 02 is missing between 1 05 01 and 1 05 03, with no note.", "sure": "low"}
+{"law": "L4", "art": "priedėlis, pajamos", "kind": "numbering", "quote": "1 05 03", "against": "1 05 01", "why": "Income code 1 05 02 is missing between 1 05 01 and 1 05 03, with no note.", "sure": "low"}
+{"law": "L5", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L6", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L7", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L8", "art": "1 str. 1 p.", "kind": "date", "quote": "iki 1997 m. rugsėjo 1 d. parengia ir patvirtintina", "against": "", "why": "Deadline of 1 September 1997 is written as a future duty; long expired in this text.", "sure": "medium"}
+{"law": "L8", "art": "1 str. 3 p.", "kind": "date", "quote": "iki 1997 m. rugsėjo 1 d. parengia ir pateikia Seimui", "against": "", "why": "Deadline of 1 September 1997 is written as a future duty; long expired in this text.", "sure": "medium"}
+{"law": "L9", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

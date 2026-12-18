@@ -1,0 +1,566 @@
+{
+ "vertical-dev-01": {
+  "V4": {
+   "all": {
+    "places": 24135,
+    "acts": 19637
+   },
+   "kept": {
+    "places": 24050,
+    "acts": 19592
+   },
+   "kept, rule title": {
+    "places": 12472,
+    "acts": 10147
+   },
+   "kept, other title": {
+    "places": 11578,
+    "acts": 9445
+   },
+   "title": {
+    "places": 85,
+    "acts": 81
+   },
+   "cut": {
+    "places": 9,
+    "acts": 6
+   }
+  },
+  "V3": {
+   "all": {
+    "places": 363,
+    "acts": 330
+   },
+   "kept": {
+    "places": 362,
+    "acts": 329
+   },
+   "kept, other title": {
+    "places": 101,
+    "acts": 98
+   },
+   "kept, rule title": {
+    "places": 261,
+    "acts": 231
+   },
+   "cut": {
+    "places": 1,
+    "acts": 1
+   },
+   "title": {
+    "places": 1,
+    "acts": 1
+   }
+  },
+  "L-1": {
+   "all": {
+    "places": 702,
+    "acts": 486
+   },
+   "kept": {
+    "places": 698,
+    "acts": 483
+   },
+   "kept, other title": {
+    "places": 441,
+    "acts": 354
+   },
+   "kept, rule title": {
+    "places": 257,
+    "acts": 129
+   },
+   "title": {
+    "places": 4,
+    "acts": 4
+   },
+   "cut": {
+    "places": 1,
+    "acts": 1
+   }
+  },
+  "Xo": {
+   "all": {
+    "places": 706,
+    "acts": 556
+   },
+   "kept": {
+    "places": 697,
+    "acts": 552
+   },
+   "kept, rule title": {
+    "places": 261,
+    "acts": 221
+   },
+   "kept, other title": {
+    "places": 436,
+    "acts": 331
+   },
+   "title": {
+    "places": 9,
+    "acts": 7
+   }
+  },
+  "V1b": {
+   "all": {
+    "places": 1142,
+    "acts": 651
+   },
+   "kept": {
+    "places": 1135,
+    "acts": 646
+   },
+   "kept, other title": {
+    "places": 510,
+    "acts": 379
+   },
+   "kept, rule title": {
+    "places": 625,
+    "acts": 267
+   },
+   "title": {
+    "places": 7,
+    "acts": 5
+   },
+   "quoted": {
+    "places": 1,
+    "acts": 1
+   },
+   "cut": {
+    "places": 2,
+    "acts": 1
+   }
+  },
+  "H": {
+   "all": {
+    "places": 32,
+    "acts": 25
+   },
+   "kept": {
+    "places": 32,
+    "acts": 25
+   },
+   "kept, other title": {
+    "places": 11,
+    "acts": 10
+   },
+   "kept, rule title": {
+    "places": 21,
+    "acts": 15
+   }
+  },
+  "V2": {
+   "all": {
+    "places": 285,
+    "acts": 258
+   },
+   "kept": {
+    "places": 276,
+    "acts": 249
+   },
+   "kept, rule title": {
+    "places": 190,
+    "acts": 174
+   },
+   "kept, other title": {
+    "places": 86,
+    "acts": 75
+   },
+   "title": {
+    "places": 9,
+    "acts": 9
+   }
+  },
+  "P": {
+   "all": {
+    "places": 256,
+    "acts": 126
+   },
+   "kept": {
+    "places": 255,
+    "acts": 126
+   },
+   "kept, other title": {
+    "places": 95,
+    "acts": 77
+   },
+   "kept, rule title": {
+    "places": 160,
+    "acts": 49
+   },
+   "cut": {
+    "places": 1,
+    "acts": 1
+   },
+   "title": {
+    "places": 1,
+    "acts": 1
+   }
+  },
+  "A": {
+   "all": {
+    "places": 164,
+    "acts": 32
+   },
+   "kept": {
+    "places": 161,
+    "acts": 32
+   },
+   "kept, other title": {
+    "places": 145,
+    "acts": 21
+   },
+   "kept, rule title": {
+    "places": 16,
+    "acts": 11
+   },
+   "title": {
+    "places": 3,
+    "acts": 1
+   }
+  },
+  "V1": {
+   "all": {
+    "places": 669,
+    "acts": 228
+   },
+   "kept": {
+    "places": 651,
+    "acts": 213
+   },
+   "kept, rule title": {
+    "places": 356,
+    "acts": 187
+   },
+   "kept, other title": {
+    "places": 295,
+    "acts": 26
+   },
+   "title": {
+    "places": 18,
+    "acts": 17
+   },
+   "quoted": {
+    "places": 4,
+    "acts": 2
+   }
+  },
+  "Xn": {
+   "all": {
+    "places": 957,
+    "acts": 284
+   },
+   "kept": {
+    "places": 948,
+    "acts": 283
+   },
+   "kept, rule title": {
+    "places": 884,
+    "acts": 258
+   },
+   "kept, other title": {
+    "places": 64,
+    "acts": 25
+   },
+   "title": {
+    "places": 9,
+    "acts": 5
+   },
+   "cut": {
+    "places": 1,
+    "acts": 1
+   }
+  },
+  "L-m": {
+   "all": {
+    "places": 115,
+    "acts": 72
+   },
+   "kept": {
+    "places": 115,
+    "acts": 72
+   },
+   "kept, rule title": {
+    "places": 84,
+    "acts": 60
+   },
+   "kept, other title": {
+    "places": 31,
+    "acts": 12
+   }
+  }
+ },
+ "vertical-test1-01": {
+  "V4": {
+   "all": {
+    "places": 12017,
+    "acts": 9794
+   },
+   "kept": {
+    "places": 11978,
+    "acts": 9773
+   },
+   "kept, other title": {
+    "places": 5821,
+    "acts": 4727
+   },
+   "kept, rule title": {
+    "places": 6157,
+    "acts": 5046
+   },
+   "title": {
+    "places": 39,
+    "acts": 37
+   },
+   "cut": {
+    "places": 3,
+    "acts": 3
+   }
+  },
+  "Xo": {
+   "all": {
+    "places": 323,
+    "acts": 258
+   },
+   "kept": {
+    "places": 320,
+    "acts": 256
+   },
+   "kept, other title": {
+    "places": 162,
+    "acts": 142
+   },
+   "kept, rule title": {
+    "places": 158,
+    "acts": 114
+   },
+   "title": {
+    "places": 3,
+    "acts": 3
+   },
+   "cut": {
+    "places": 1,
+    "acts": 1
+   }
+  },
+  "V1b": {
+   "all": {
+    "places": 504,
+    "acts": 347
+   },
+   "kept": {
+    "places": 491,
+    "acts": 338
+   },
+   "kept, other title": {
+    "places": 243,
+    "acts": 200
+   },
+   "kept, rule title": {
+    "places": 248,
+    "acts": 138
+   },
+   "quoted": {
+    "places": 1,
+    "acts": 1
+   },
+   "title": {
+    "places": 13,
+    "acts": 10
+   },
+   "cut": {
+    "places": 2,
+    "acts": 1
+   }
+  },
+  "L-1": {
+   "all": {
+    "places": 333,
+    "acts": 234
+   },
+   "kept": {
+    "places": 331,
+    "acts": 233
+   },
+   "kept, rule title": {
+    "places": 111,
+    "acts": 70
+   },
+   "kept, other title": {
+    "places": 220,
+    "acts": 163
+   },
+   "quoted": {
+    "places": 1,
+    "acts": 1
+   },
+   "title": {
+    "places": 2,
+    "acts": 2
+   }
+  },
+  "A": {
+   "all": {
+    "places": 79,
+    "acts": 16
+   },
+   "kept": {
+    "places": 79,
+    "acts": 16
+   },
+   "kept, other title": {
+    "places": 53,
+    "acts": 10
+   },
+   "kept, rule title": {
+    "places": 26,
+    "acts": 6
+   }
+  },
+  "V2": {
+   "all": {
+    "places": 158,
+    "acts": 143
+   },
+   "kept": {
+    "places": 153,
+    "acts": 138
+   },
+   "kept, other title": {
+    "places": 47,
+    "acts": 39
+   },
+   "kept, rule title": {
+    "places": 106,
+    "acts": 99
+   },
+   "title": {
+    "places": 5,
+    "acts": 5
+   }
+  },
+  "P": {
+   "all": {
+    "places": 111,
+    "acts": 65
+   },
+   "kept": {
+    "places": 110,
+    "acts": 64
+   },
+   "kept, other title": {
+    "places": 47,
+    "acts": 30
+   },
+   "kept, rule title": {
+    "places": 63,
+    "acts": 34
+   },
+   "title": {
+    "places": 1,
+    "acts": 1
+   }
+  },
+  "V3": {
+   "all": {
+    "places": 196,
+    "acts": 172
+   },
+   "kept": {
+    "places": 196,
+    "acts": 172
+   },
+   "kept, rule title": {
+    "places": 144,
+    "acts": 122
+   },
+   "kept, other title": {
+    "places": 52,
+    "acts": 50
+   }
+  },
+  "H": {
+   "all": {
+    "places": 13,
+    "acts": 11
+   },
+   "kept": {
+    "places": 13,
+    "acts": 11
+   },
+   "kept, other title": {
+    "places": 7,
+    "acts": 5
+   },
+   "kept, rule title": {
+    "places": 6,
+    "acts": 6
+   }
+  },
+  "L-m": {
+   "all": {
+    "places": 74,
+    "acts": 36
+   },
+   "kept": {
+    "places": 74,
+    "acts": 36
+   },
+   "kept, rule title": {
+    "places": 44,
+    "acts": 26
+   },
+   "kept, other title": {
+    "places": 30,
+    "acts": 10
+   }
+  },
+  "Xn": {
+   "all": {
+    "places": 449,
+    "acts": 149
+   },
+   "kept": {
+    "places": 441,
+    "acts": 148
+   },
+   "kept, rule title": {
+    "places": 413,
+    "acts": 133
+   },
+   "kept, other title": {
+    "places": 28,
+    "acts": 15
+   },
+   "title": {
+    "places": 8,
+    "acts": 4
+   },
+   "cut": {
+    "places": 1,
+    "acts": 1
+   }
+  },
+  "V1": {
+   "all": {
+    "places": 193,
+    "acts": 89
+   },
+   "kept": {
+    "places": 185,
+    "acts": 82
+   },
+   "kept, rule title": {
+    "places": 170,
+    "acts": 73
+   },
+   "title": {
+    "places": 8,
+    "acts": 7
+   },
+   "kept, other title": {
+    "places": 15,
+    "acts": 9
+   }
+  }
+ }
+}

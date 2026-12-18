@@ -1,0 +1,23 @@
+[
+{"id":"8471a3c04943","fact":"yes","defect":"yes","why":"Sakinys mini Seimo rinkimų įstatymą, negaliojantį nuo 2022-09-01; nuoroda turėtų būti atnaujinta."},
+{"id":"88d2b68e6715","fact":"yes","defect":"yes","why":"Cituojamas konsoliduotosios atskaitomybės įstatymas negalioja nuo 2024-07-01; sakinys galiojančiame tekste, reikia atnaujinti."},
+{"id":"8b537a964431","fact":"yes","defect":"yes","why":"Sakinys mini Turto ir verslo vertinimo pagrindų įstatymą, negaliojantį nuo 2026-05-01; nuoroda pasenusi."},
+{"id":"925e87570da1","fact":"no","defect":"no","why":"Sakinys mini senąjį Baudžiamąjį kodeksą (1992 amnestija); sąmoninga nuoroda į praeitį."},
+{"id":"92c225a68f31","fact":"yes","defect":"unclear","why":"Mini Komercinių bankų įstatymą (negalioja), bet 1990-ųjų vienkartinis aktas; kilmė nepatikrinta, reikia teisininko."},
+{"id":"93120024659f","fact":"yes","defect":"no","why":"Nuoroda 2.64 str. atitinka dabartinį Civilinį kodeksą; sakinys vėlesnis nei 2001, ne pasenęs."},
+{"id":"9ee93117310e","fact":"unclear","defect":"unclear","why":"Mini Archyvų įstatymą, bet registro nutraukimo data ankstesnė už aktą; gali būti pervadintas įpėdinis."},
+{"id":"a5417c411943","fact":"no","defect":"no","why":"Įstatymo pavadinimas tik dalis kito akto pavadinimo, sąraše netekusių galios aktų."},
+{"id":"a72eff75ec17","fact":"yes","defect":"yes","why":"Galiojančiame tekste nurodytas Turto ir verslo vertinimo pagrindų įstatymas negalioja nuo 2026-05-01."},
+{"id":"b6aa97803758","fact":"no","defect":"no","why":"Nuoroda 6.204 str. yra į dabartinį Civilinį kodeksą; tekstas ne senesnis."},
+{"id":"be3e243005eb","fact":"no","defect":"no","why":"Amnestijos akte tiksliai cituojamas senasis Baudžiamasis kodeksas; sąmoninga nuoroda į praeitį."},
+{"id":"c1b79226282d","fact":"yes","defect":"no","why":"Mini galiojantį Paslaugų įstatymą; nuorodos į 6.228^6 rodo vėlesnį tekstą, ne pasenusį."},
+{"id":"c6ca42299aa1","fact":"yes","defect":"no","why":"Mini galiojantį finansų konglomeratų įstatymą; 56^7 str. vėlesnis nei 2004, nuoroda tinkama."},
+{"id":"c6ef9eaedcb5","fact":"unclear","defect":"unclear","why":"Mini Archyvų įstatymą; registro data 1995 ankstesnė už aktą, gali būti pervadintas įpėdinis."},
+{"id":"ce731af9fbc9","fact":"yes","defect":"yes","why":"Galiojančiame tekste mini Turto ir verslo vertinimo pagrindų įstatymą, negaliojantį nuo 2026-05-01."},
+{"id":"d678480704f9","fact":"yes","defect":"no","why":"Pereinamoji nuostata sąmoningai taiko iki įsigaliojimo galiojusį Komercinių bankų įstatymą."},
+{"id":"d7f3cdc9c704","fact":"no","defect":"no","why":"Amnestijos akte cituojamas senasis Baudžiamasis kodeksas; sąmoninga nuoroda į praeitį."},
+{"id":"df7d4ebc6bc1","fact":"no","defect":"no","why":"Sakinys aiškiai kalba apie senąjį Baudžiamąjį kodeksą; pereinamoji nuostata, sąmoninga nuoroda."},
+{"id":"e6c5ce8d71fc","fact":"yes","defect":"no","why":"Sąrašas netekusių galios aktų, kuriuos šis įstatymas panaikina; nuoroda tinkama."},
+{"id":"f439bd4d476f","fact":"yes","defect":"unclear","why":"Mini negaliojantį VTF įstatymą, bet 1990-ųjų vienkartinis aktas; ar taisytina, neaišku."},
+{"id":"fdc33cf3957d","fact":"no","defect":"no","why":"Amnestijos akte cituojamas senasis Baudžiamasis kodeksas; sąmoninga nuoroda į praeitį."}
+]

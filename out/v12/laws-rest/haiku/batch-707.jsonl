@@ -1,0 +1,14 @@
+{"law": "L1", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L2", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L3", "art": "1 p.", "kind": "ref", "quote": "144932 tūkst. rublių (priedėlis)", "against": "", "why": "The annex cited as priedėlis is not in the printed text of this law; no annex follows the law.", "sure": "low"}
+{"law": "L4", "art": "1 p.", "kind": "contradiction", "quote": "130764 tūkst. talonų (priedėlis)", "against": "(tūkst. lt.)", "why": "The text gives the sum in talonai, but the annex with the same total 130764 is in litai.", "sure": "high"}
+{"law": "L5", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L6", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L7", "art": "6 p. a)", "kind": "text", "quote": "91 straipsnio l dalyje", "against": "", "why": "Letter l written for digit 1 in an article part number; the same law writes 1 elsewhere.", "sure": "medium"}
+{"law": "L7", "art": "6 p. a)", "kind": "text", "quote": "147 straipsnio l dalyje", "against": "", "why": "Letter l written for digit 1 in an article part number; the same law writes 1 elsewhere.", "sure": "medium"}
+{"law": "L7", "art": "6 p. a)", "kind": "text", "quote": "96 straipsnio l ir 2 dalyse", "against": "", "why": "Letter l written for digit 1 in an article part number; the same law writes 1 elsewhere.", "sure": "medium"}
+{"law": "L7", "art": "3 p.", "kind": "ref", "quote": "šio įstatymo 1 straipsnyje", "against": "1. Atleisti nuo bausmės pirmą kartą nuteistus", "why": "Numbered points of this resolution are cited as articles; the law has no articles. Consistent usage, low confidence.", "sure": "low"}
+{"law": "L8", "art": "4 str. 1 p.", "kind": "text", "quote": "Baudžiamojo kodeko 91", "against": "Baudžiamojo kodekso 105 straipsnis", "why": "Typo kodeko for kodekso; the same article uses kodekso everywhere else.", "sure": "high"}
+{"law": "L8", "art": "4 str. 1 p.", "kind": "text", "quote": "transporto priemonę vairuojančio asmens pažeidimas eismo saugumo taisyklių", "against": "", "why": "Nominative noun in a list of items that are otherwise in the accusative; should be pažeidimą.", "sure": "low"}
+{"law": "L9", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L10", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

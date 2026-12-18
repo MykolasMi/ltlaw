@@ -1,0 +1,27 @@
+{"id": "3e75ff077fe9", "verdict": "broke_later", "broken_since": "2026-04-10", "citing_edition_before": "2026-01-01"}
+{"id": "e039ce41fb02", "verdict": "no_date"}
+{"id": "a16f51b0df6f", "verdict": "broke_later", "broken_since": "2024-01-01", "citing_edition_before": "2023-04-01"}
+{"id": "97b401afebb2", "verdict": "broke_later", "broken_since": "2015-12-03", "citing_edition_before": "2015-10-01"}
+{"id": "47bc0f685e7f", "verdict": "born_broken", "reference_first_seen": "2024-01-01", "target_gone_since": "2023-01-01"}
+{"id": "0611b0f74fd6", "target_last_seen": "2026-06-30", "target_state_then": "alive", "removed_on": "2026-07-01", "verdict": "removed_without_placeholder", "broken_since": "2026-07-01", "citing_edition_before": "2026-06-30"}
+{"id": "59d0343031cf", "verdict": "never_existed", "editions_read": 6, "editions_total": 7}
+{"id": "463602c1a742", "verdict": "never_existed", "editions_read": 30, "editions_total": 41}
+{"id": "b000eb109119", "verdict": "never_existed", "editions_read": 30, "editions_total": 41}
+{"id": "ef4de027b80d", "target_last_seen": "2018-04-28", "target_state_then": "alive", "removed_on": "2018-06-15", "verdict": "removed_without_placeholder", "broken_since": "2018-06-15", "citing_edition_before": "2018-04-28"}
+{"id": "9683c3fb203d", "target_last_seen": "2018-04-28", "target_state_then": "alive", "removed_on": "2018-06-15", "verdict": "removed_without_placeholder", "broken_since": "2018-06-15", "citing_edition_before": "2018-04-28"}
+{"id": "5de8e53cfdc7", "target_last_seen": "2014-06-12", "target_state_then": "alive", "removed_on": "2014-10-04", "verdict": "born_broken", "reference_first_seen": "2015-11-01", "target_gone_since": "2014-10-04"}
+{"id": "b7b41fe81405", "target_last_seen": "2014-06-12", "target_state_then": "alive", "removed_on": "2014-10-04", "verdict": "born_broken", "reference_first_seen": "2015-11-01", "target_gone_since": "2014-10-04"}
+{"id": "0f1c941d46a1", "target_last_seen": "2014-06-12", "target_state_then": "alive", "removed_on": "2014-10-04", "verdict": "born_broken", "reference_first_seen": "2015-11-01", "target_gone_since": "2014-10-04"}
+{"id": "ef3ad2ad1fca", "target_last_seen": "2014-06-12", "target_state_then": "alive", "removed_on": "2014-10-04", "verdict": "born_broken", "reference_first_seen": "2015-11-01", "target_gone_since": "2014-10-04"}
+{"id": "ee45a27cc9f7", "target_last_seen": "2014-06-12", "target_state_then": "alive", "removed_on": "2014-10-04", "verdict": "born_broken", "reference_first_seen": "2015-11-01", "target_gone_since": "2014-10-04"}
+{"id": "1beace5b2185", "target_last_seen": "2014-06-12", "target_state_then": "alive", "removed_on": "2014-10-04", "verdict": "born_broken", "reference_first_seen": "2015-11-01", "target_gone_since": "2014-10-04"}
+{"id": "d6d2446a2437", "target_last_seen": "2014-06-12", "target_state_then": "alive", "removed_on": "2014-10-04", "verdict": "born_broken", "reference_first_seen": "2015-11-01", "target_gone_since": "2014-10-04"}
+{"id": "d1aa74579048", "verdict": "never_existed", "editions_read": 15, "editions_total": 17}
+{"id": "b39a59b8a00a", "verdict": "never_existed", "editions_read": 15, "editions_total": 17}
+{"id": "7a859b368521", "verdict": "no_editions"}
+{"id": "e789c9542c9c", "verdict": "not_yet_in_force", "in_force_from": "2028-01-01"}
+{"id": "f43443328305", "target_last_seen": "2025-11-26", "target_state_then": "alive", "removed_on": "2026-06-01", "verdict": "removed_without_placeholder", "broken_since": "2026-06-01", "citing_edition_before": "2025-07-01"}
+{"id": "46bd9a4eaa07", "target_last_seen": "2025-11-26", "target_state_then": "alive", "removed_on": "2026-06-01", "verdict": "removed_without_placeholder", "broken_since": "2026-06-01", "citing_edition_before": "2025-07-01"}
+{"id": "79534f287bf5", "target_last_seen": "2025-11-26", "target_state_then": "alive", "removed_on": "2026-06-01", "verdict": "removed_without_placeholder", "broken_since": "2026-06-01", "citing_edition_before": "2025-07-01"}
+{"id": "a07f22c3c231", "target_last_seen": "2024-01-01", "target_state_then": "alive", "removed_on": "2024-07-01", "verdict": "removed_without_placeholder", "broken_since": "2024-07-01", "citing_edition_before": "2024-01-01"}
+{"id": "c6446e9d8b71", "target_last_seen": "2024-01-01", "target_state_then": "alive", "removed_on": "2024-07-01", "verdict": "removed_without_placeholder", "broken_since": "2024-07-01", "citing_edition_before": "2024-05-01"}

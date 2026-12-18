@@ -1,0 +1,6 @@
+{"law": "L1", "art": "31 str. 4 d.", "kind": "text", "quote": "Čekio i?rašymo data", "against": "", "why": "Corrupted character: 'i?rašymo' should read 'išrašymo' (issue date).", "sure": "high"}
+{"law": "L1", "art": "45 str. 3 d.", "kind": "text", "quote": "i?ieškotos", "against": "", "why": "Corrupted character: 'i?ieškotos' should read 'išieškotos' (recovered).", "sure": "high"}
+{"law": "L1", "art": "57 str.", "kind": "text", "quote": "Šiame įstatyme nustatyti terminai prasideda rytojaus dieną nuo termino pradžios.", "against": "", "why": "Circular: the term starts the day after 'the start of the term'; the event it runs from is not named.", "sure": "low"}
+{"law": "L2", "art": "3 str. 1 d. 1 p. ir 2 d. 1 p.", "kind": "contradiction", "quote": "nuo 7 metų iki 15 metų imtinai", "against": "iki 7 metų imtinai", "why": "Both ranges include exactly 7 years, so a 7-year sentence gets two different reduction rules (1/3 up to 2 years, or 1/5 up to 1.5 years).", "sure": "high"}
+{"law": "L3", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L4", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

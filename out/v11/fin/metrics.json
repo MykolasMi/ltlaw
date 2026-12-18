@@ -1,0 +1,208 @@
+{
+ "split": "pilot:fin-test",
+ "tally": {
+  "laws": 12,
+  "laws_flat_page": 0,
+  "laws_multi_segment": 0,
+  "laws_no_articles": 0,
+  "laws_structure_not_ok": 0,
+  "outcome_bare": 50,
+  "outcome_checked": 2093,
+  "outcome_foreign": 137,
+  "outcome_skipped_letter": 6,
+  "outcome_title_no_article": 2,
+  "refs": 2288,
+  "residue_tokens": 19,
+  "units_article": 778,
+  "units_implicit_part": 109,
+  "units_part": 4079,
+  "units_point": 2840,
+  "units_repealed": 82,
+  "units_sub": 70
+ },
+ "refs_by_designator": {
+  "this_art": 969,
+  "self": 813,
+  "title": 172,
+  "foreign": 142,
+  "self+inherited": 69,
+  "this_part": 60,
+  "bare": 46,
+  "title+inherited": 10,
+  "bare+inherited": 4,
+  "this_art+inherited": 2,
+  "foreign+inherited": 1
+ },
+ "findings_by_class_tier": {
+  "A1/candidate": 1,
+  "C2/candidate": 4,
+  "G1/candidate": 1
+ },
+ "weak_reasons": {
+  "missing_none": 3,
+  "range_endpoint": 1,
+  "missing_implicit": 1
+ },
+ "laws_with_findings": 4,
+ "text_from_file": [],
+ "adopted_text_but_edition_in_force": [],
+ "readings_differ": {},
+ "per_law": [
+  {
+   "doc": "TAR.291FFED8D558",
+   "articles": 15,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2022-12-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.29EEB33AFCD0",
+   "articles": 71,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-16",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 6,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.2C94E75C224B",
+   "articles": 21,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-30",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 2,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.3BAADED2C30B",
+   "articles": 49,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2024-07-03",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 8,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.3E5A0E0D14C8",
+   "articles": 63,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-11-20",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 4,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4961DA7FA79F",
+   "articles": 41,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-24",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 4,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.4A05AB3730DD",
+   "articles": 42,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 3,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.8447F63760E9",
+   "articles": 241,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-02",
+   "findings": 3,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 18,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C44837068B55",
+   "articles": 62,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-06-30",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 8,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.C6C5599DD9A1",
+   "articles": 98,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-02",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 9,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "TAR.D38B48DC3EF0",
+   "articles": 10,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-04-09",
+   "findings": 1,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 1,
+    "nested_article": 0
+   }
+  },
+  {
+   "doc": "e68da860903411e4bb408baba2bdddf3",
+   "articles": 65,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2025-07-01",
+   "findings": 0,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 14,
+    "nested_article": 0
+   }
+  }
+ ]
+}

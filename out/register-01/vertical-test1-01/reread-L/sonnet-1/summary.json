@@ -1,0 +1,21 @@
+{
+ "reader": "sonnet-1",
+ "cards": 20,
+ "answered": 20,
+ "missing": [],
+ "bad_lines": [],
+ "strata": {
+  "L-m": {
+   "n": 20,
+   "fact_yes": 20,
+   "defect_yes": 13,
+   "both_yes": 13,
+   "defect_no": 6,
+   "defect_unclear": 1,
+   "wilson": [
+    0.433,
+    0.819
+   ]
+  }
+ }
+}

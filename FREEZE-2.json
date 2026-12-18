@@ -1,0 +1,22 @@
+{
+ "label": "v2.0",
+ "frozen_at": "2026-12-15T15:26:52",
+ "python": "3.11.9",
+ "copy": "register-2026-12-15",
+ "hashing": "SHA-256; text files with CRLF read as LF, copy/* as they are; 'all' is the SHA-256 of this list as sorted JSON",
+ "all": "464d6024b54e2038c82b4b1287896824e0d1a6417ae461942f0b57ad129c7760",
+ "files": {
+  "PROTOCOL-2.md": "1a0eed188a19b84b1f62a04eac7d4e4ecb5cbd8b74b772ea4cd0a1d29dc6903b",
+  "FREEZE.json": "fee7296d57433b7a053a539f8b594390a8078370937285f0b73f11e47c9b2034",
+  "ops/flatlaw.py": "c9c6c1ac8c749dfc2113c6dfb4a649f6b87a6608fb7e1c4ffb1a4b4e8189b921",
+  "ops/vertical_run.py": "98f3aef1e65b93672944a7461d36c9decd52ac88e56c323591f0adfea78c5fd4",
+  "ops/vertical_report.py": "1b0b7cb4dedef033e1f765450c43c42838f1fc1a7a1c8c64cb38e09414c244b3",
+  "ops/vertical_sample.py": "5d0acc25e9b4cc99a4103dc6f9ad1efa509d81b66ce2b18ed692e325a9b4d607",
+  "ops/radiniai_vertical.py": "441e632dd22dd0a761e81ff83daf664f8b1675c670c90fd8178b3de4c06a4434",
+  "ops/branches.py": "779b425f9d167bbcd1b6acbacb2ef6c79abba82b8e584dea4934c056a53f4ae4",
+  "ops/freeze2.py": "1056565b4db5f98ee9e5ae3db067ad43a6f724e0f462c728b6b6284c7d77916a",
+  "out/register-01/flatlaw_validation.json": "b5b16e3dffa9e1c65a917013291f82da36a4d4895d964cfc9bcd6565cdb3b4ca",
+  "copy/index.sqlite": "6988e1391c4022056a743b612faf99e32b35bae1431b582a5948b1677892dc71",
+  "copy/laws.sqlite": "7f193139398c92491a2cf544cf27e1992ef2887a1a46009f7add9ae23e7576e5"
+ }
+}

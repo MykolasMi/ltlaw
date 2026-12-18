@@ -1,0 +1,126 @@
+{
+ "batches": {
+  "nuorodos-01": [
+   "2568df3df696",
+   "624480a04e47",
+   "6aba93e86c7e",
+   "b123629b5e4d",
+   "e1798eeabb4f"
+  ],
+  "istatymai-01": [
+   "9e90f33f195b",
+   "f56377ea6ac8"
+  ],
+  "pagrindas-01": [
+   "03439b1cb790",
+   "06af495d8d96",
+   "0977ef573016",
+   "0d9937733a69",
+   "0fba1e62466a",
+   "14233cc9820b",
+   "14b37d3140be",
+   "3430c7b96bf3",
+   "349bd2303de2",
+   "4698b126f296",
+   "4ec85bbf20df",
+   "512edb5bcc3c",
+   "53c127649b0d",
+   "590472b77efc",
+   "71a5512f6116",
+   "7a2da08a1111",
+   "7c9f6b539ca3",
+   "883c1ebf51df",
+   "93afde943731",
+   "996dc450170d",
+   "ab65f513248e",
+   "b4a25068d1b3",
+   "beb719268849",
+   "c2a9755cd271",
+   "c5e6e8b1770e",
+   "c745d3cd4dee",
+   "c977542e1e41",
+   "ce9fbdbabe56"
+  ],
+  "pagrindas-02": [
+   "cf35d13e29a9",
+   "d48859e92f86",
+   "d5169587342c",
+   "e042e9d2bb5d",
+   "e86ce3b53ca3",
+   "eadb9cd77d1e",
+   "ee76a72be894",
+   "fa3dbb95968c"
+  ],
+  "forma-01": [
+   "6e5b4a5b8a8b"
+  ],
+  "perkelta-01": [
+   "06b40b15123c",
+   "0b4e5b8cb65f",
+   "16349bb94e8d",
+   "1c4a6c7d55cc",
+   "2cd76c02e07b",
+   "2eceefdca87b",
+   "32d328b23d8e",
+   "32d328b23d8e",
+   "32d328b23d8e",
+   "32d328b23d8e",
+   "3952fe181525",
+   "42624d538f99",
+   "60e7c970e927",
+   "682e7a2c0b99",
+   "86919f7b7f71",
+   "8c2475295b12",
+   "8c3638ee1d39",
+   "9cba6c4712d3",
+   "a6cf498bdb95",
+   "cc4fe8dc0604",
+   "cf8ae6781543",
+   "dfbe5e23151c",
+   "e64c58267562",
+   "f932c1781667"
+  ],
+  "redakcijos-01": [
+   "4a491dec2875",
+   "4e91ccb43fa3",
+   "53127ef5e708",
+   "69739519d03a",
+   "725e29842beb",
+   "8352edc281a7",
+   "86936bbc7974",
+   "b535179ba279",
+   "de01fa5cec28",
+   "e033bd09b903",
+   "e4fa0f4e2d1b",
+   "f4b3c81c8970"
+  ],
+  "savokos-01": [
+   "3c322667d57c",
+   "427b2c78f857",
+   "a6b16359021a",
+   "cc66ac19c267",
+   "e4e52b5875ef"
+  ],
+  "institucijos-01": [
+   "aece03d3535d"
+  ],
+  "ratas-01": [
+   "10e22024a675",
+   "3659fb0f2704",
+   "47bdf37ff23c",
+   "749ffa477a67",
+   "7d065950a9b5",
+   "92f362e0933a",
+   "bb9cc48c3f1b",
+   "d04cb6a964c6",
+   "fa1561d1bac1"
+  ],
+  "recheck-01": [
+   "6aba93e86c7e"
+  ]
+ },
+ "stats": {
+  "cards": 95,
+  "sentence_located_by_second_reader": 89
+ }
+}

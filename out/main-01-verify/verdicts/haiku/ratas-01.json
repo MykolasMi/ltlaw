@@ -1,0 +1,12 @@
+[
+{"id": "1de10f6c73b6", "fact": "yes", "defect": "unclear", "why": "Self-reference to part 3 is visible; the exception it names is cut off, so the defect cannot be judged."},
+{"id": "24a1b92d9037", "fact": "yes", "defect": "no", "why": "Self-reference to art. 34 part 17; point 4 sits inside that same list, so the reference is normal."},
+{"id": "2dddbe9c20cb", "fact": "yes", "defect": "unclear", "why": "Part 3 refers to a list within part 3; shown text has no list, and parts 1-2 are not shown."},
+{"id": "415c5362163c", "fact": "yes", "defect": "no", "why": "Mutual reference between art. 30 and art. 35 is consistent in both quoted texts."},
+{"id": "48e7ed9f40e6", "fact": "yes", "defect": "no", "why": "Mutual reference between art. 5 part 6 point 8 and art. 7 part 1 is consistent in both texts."},
+{"id": "59a80e073508", "fact": "yes", "defect": "no", "why": "Mutual reference between art. 5 part 9 and art. 20 part 1 point 5 is consistent."},
+{"id": "6cdb989a76c5", "fact": "yes", "defect": "no", "why": "Point 13 refers to part 2, whose points it sits in; the reference is within the same list."},
+{"id": "81253c2e516c", "fact": "unclear", "defect": "unclear", "why": "Article 4 is not on the page at all; the evidence cannot confirm or refute the reference."},
+{"id": "94fce32f643e", "fact": "yes", "defect": "no", "why": "Mutual reference between art. 20 parts 2 and 3 is consistent with both quoted texts."},
+{"id": "d80b93060b0a", "fact": "no", "defect": "no", "why": "Quoted backward reference to art. 16 is absent, and the text is labelled part 10, not part 12."}
+]

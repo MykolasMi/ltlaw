@@ -1,0 +1,22 @@
+{
+ "reader": "haiku-1",
+ "cards": 20,
+ "answered": 20,
+ "missing": [],
+ "bad_lines": [],
+ "strata": {
+  "L-m": {
+   "n": 20,
+   "fact_yes": 19,
+   "defect_yes": 15,
+   "both_yes": 15,
+   "defect_no": 3,
+   "fact_unclear": 1,
+   "defect_unclear": 2,
+   "wilson": [
+    0.531,
+    0.888
+   ]
+  }
+ }
+}

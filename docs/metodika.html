@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metodika – ltlaw</title>
+<meta name="description" content="Kaip ieškojome klaidų Lietuvos įstatymuose: kokias klaidų rūšis surašėme iš anksto, ką tikrino programa, ko ieškojo dirbtinis intelektas ir kaip rastas vietas tikrinome dar kartą.">
+<meta property="og:title" content="Kaip ieškojome klaidų Lietuvos įstatymuose – ltlaw">
+<meta property="og:description" content="Kaip ieškojome klaidų Lietuvos įstatymuose: kokias klaidų rūšis surašėme iš anksto, ką tikrino programa, ko ieškojo dirbtinis intelektas ir kaip rastas vietas tikrinome dar kartą.">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --white: #ffffff;
+    --grey: #f3f4f6;
+    --dark: #222425;
+    --ink: #000000;
+    --text: #222425;
+    --fade: #84888d;
+    --fade-dark: #8b8f94;
+    --line: #e2e4e8;
+    --line-dark: #3a3d3f;
+    --pen: #d4302a;
+    --pen-light: #ff6a5c;
+    --ok: #1f7a3a;
+    --wait: #b5600b;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --hand: "Caveat", "Segoe Print", "Bradley Hand", cursive;
+    --wrap: min(100% - 7.5rem, 76rem);
+  }
+  * { box-sizing: border-box; }
+  em, i { font-style: normal; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--white); color: var(--text); font-family: var(--sans); font-size: 16px; line-height: 1.4; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  p, h1, h2, h3, h4 { margin: 0; }
+  .wrap { width: var(--wrap); margin: 0 auto; }
+  .fade { color: var(--fade); }
+  h1, h2, .ask, .statement, .stat .num, .card h3, .codes, .read-row .lab { font-variation-settings: "opsz" 22; }
+  .dark .fade { color: var(--fade-dark); }
+
+  /* ---------- Buttons ---------- */
+  .pill { display: inline-flex; align-items: center; gap: .4rem; padding: .55rem 1.05rem .6rem; border: 1px solid var(--ink); border-radius: 999px; background: var(--ink); color: #fff; font-family: var(--sans); font-size: 1rem; font-weight: 500; letter-spacing: .01em; line-height: 1.3; text-decoration: none; white-space: nowrap; transition: background .2s, color .2s; }
+  .pill:hover { background: #333; border-color: #333; }
+  .pill.ghost { background: transparent; color: var(--ink); }
+  .pill.ghost:hover { background: var(--ink); color: #fff; }
+  .pill.lg { padding: .7rem 1.35rem .75rem; }
+
+  /* ---------- Nav ---------- */
+  .nav { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, .96); border-bottom: 1px solid var(--line); backdrop-filter: saturate(1.4) blur(8px); }
+  .nav .wrap { height: 4rem; display: flex; align-items: center; gap: 2.25rem; }
+  .logo { position: relative; display: inline-block; text-decoration: none; color: var(--ink); font-family: var(--serif); font-variation-settings: "opsz" 22; font-weight: 500; font-size: 1.55rem; line-height: 1; letter-spacing: -.035em; white-space: nowrap; }
+  .logo svg { position: absolute; left: -3px; bottom: -7px; width: calc(100% + 6px); height: 8px; overflow: visible; filter: url(#pen-tex); }
+  .logo path { fill: none; stroke: var(--pen); stroke-width: 2.6; stroke-linecap: round; }
+  .links { display: flex; gap: 1.75rem; font-size: .92rem; }
+  .links a { text-decoration: none; color: #222; white-space: nowrap; }
+  .links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .nav .right { margin-left: auto; display: flex; gap: .5rem; }
+
+  /* ---------- Hero ---------- */
+  .hero { padding: 6.5rem 0 6rem; text-align: center; }
+  h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.7rem, 5.2vw, 4.4rem); line-height: 1.02; letter-spacing: -.02em; color: var(--ink); max-width: 11.5em; margin: 0 auto; }
+  .sub { max-width: 34rem; margin: 1.6rem auto 0; font-size: 1.12rem; line-height: 1.5; color: #222; }
+  .ask { margin-top: 4.5rem; font-family: var(--serif); font-size: 1.3rem; color: var(--ink); }
+  .tiles { margin: 1.4rem auto 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .6rem; max-width: 52rem; }
+  .tile { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .9rem; min-height: 9.5rem; padding: 1.25rem 1rem; background: var(--grey); border-radius: 12px; text-decoration: none; color: var(--ink); font-size: .95rem; line-height: 1.3; transition: background .2s; }
+  .tile:hover { background: #e9ebee; }
+  .tile img { width: 7.5rem; height: 4.5rem; object-fit: contain; transition: opacity .5s ease calc(.15s + var(--i) * .12s), transform .5s ease calc(.15s + var(--i) * .12s); }
+  .tiles.rv:not(.on) img { opacity: 0; transform: translateY(6px); }
+  .hero .cta { margin-top: 1.75rem; }
+
+  /* ---------- Red pen ---------- */
+  .ink { position: relative; white-space: nowrap; }
+  .ink > svg { position: absolute; pointer-events: none; overflow: visible; }
+  .pen path, .ink path, .doodle path { fill: none; stroke: var(--pen); stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 1s cubic-bezier(.65, .05, .3, 1) var(--d, .2s); }
+  .dark .ink path { stroke: var(--pen-light); }
+  .ink > svg, svg.pen, svg.doodle { filter: url(#pen-tex); }
+  .ink path, .pen path:not(.base) { stroke-width: 2.8; }
+  .note { filter: url(#hand-tex); }
+  .circ > svg { left: -9px; top: -6px; width: calc(100% + 18px); height: calc(100% + 12px); }
+  .under > svg { left: -2px; bottom: -6px; width: calc(100% + 4px); height: 10px; }
+  .strike > svg { left: -4px; top: 54%; width: calc(100% + 8px); height: 12px; transform: translateY(-50%); }
+  h1 .circ > svg { left: -14px; top: -2px; width: calc(100% + 28px); height: calc(100% + 6px); }
+  h1 .ink path { stroke-width: 2.6; }
+  .note { font-family: var(--hand); font-weight: 500; color: var(--pen); line-height: 1.05; transform: rotate(-3deg); transform-origin: left top; transition: opacity .6s ease .8s, transform .6s ease .8s; }
+  .rv:not(.on) .ink path, .rv:not(.on) .pen path:not(.base), .rv.doodle:not(.on) path { stroke-dashoffset: 1; }
+  .rv:not(.on) .note { opacity: 0; transform: rotate(-3deg) translateY(6px); }
+
+  /* ---------- Dark bands ---------- */
+  .dark { background: var(--dark); color: #fff; }
+  .read-row { display: grid; grid-template-columns: 15rem 1fr; gap: 2rem; align-items: center; padding: 2.4rem 0; border-bottom: 1px solid var(--line-dark); }
+  .read-row .lab { font-family: var(--serif); font-size: 1rem; line-height: 1.3; color: #b9d3e6; }
+  .codes { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; font-family: var(--serif); font-size: 1.08rem; color: #e9e9e9; white-space: nowrap; }
+  .statement { padding: 6rem 0 6.5rem; font-family: var(--serif); font-size: clamp(1.9rem, 3.2vw, 2.7rem); line-height: 1.08; max-width: 58rem; }
+
+  /* ---------- Grey split section ---------- */
+  .grey { background: var(--grey); }
+  .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 5rem; align-items: center; padding: 6.5rem 0 4.5rem; }
+  h2.h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.75rem, 2.4vw, 2rem); line-height: 1.05; color: var(--ink); max-width: 22ch; }
+  .steps { margin-top: 2.75rem; list-style: none; padding: 0; }
+  .steps li { position: relative; padding: 1.4rem 0 1.4rem 2.1rem; border-bottom: 1px solid #d9dce0; }
+  .steps li:first-child { padding-top: 0; }
+  .steps li::before { content: ""; position: absolute; left: .3rem; top: 1.95rem; width: 7px; height: 7px; border-radius: 50%; background: #a8adb3; }
+  .steps li:first-child::before { top: .55rem; background: var(--pen); }
+  .steps h3 { font-size: 1.2rem; font-weight: 500; line-height: 1.35; color: var(--ink); }
+  .steps p { margin-top: .5rem; font-size: 1rem; line-height: 1.4; max-width: 30rem; }
+  .split .cta { margin-top: 2.5rem; }
+
+  /* Watercolor frame with a law page inside */
+  .frame {
+    position: relative; padding: 2.75rem 2.5rem; border-radius: 22px;
+    background-color: #a9c9e3;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .42  0 0 0 0 .62  0 0 0 0 .80  0 0 0 1.6 -.55'/%3E%3C/filter%3E%3Crect width='600' height='600' filter='url(%23w)'/%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .5 -.1'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
+    background-size: cover, 220px;
+  }
+  .doc { position: relative; background: #fff; border-radius: 10px; padding: 1.6rem 1.6rem 1.4rem; box-shadow: 0 1px 2px rgba(0, 0, 0, .08), 0 12px 30px -14px rgba(20, 40, 70, .35); }
+  .doc-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-bottom: .9rem; margin-bottom: 1rem; border-bottom: 1px solid var(--line); font-size: .8rem; color: #666; }
+  .doc-top b { font-weight: 600; color: var(--ink); }
+  .law { font-family: var(--serif); font-size: 1.02rem; line-height: 1.6; color: #1d1d1d; }
+  .law .head { font-weight: 500; margin-bottom: .45rem; }
+  .law + .law { margin-top: 1.1rem; padding-top: 1rem; border-top: 1px dashed var(--line); }
+  .doc .note { font-size: 1.45rem; }
+  .doc .n1 { position: absolute; right: -1.2rem; top: -1.9rem; transform: rotate(4deg); background: #fff; padding: .15rem .6rem; border-radius: 8px; box-shadow: 0 6px 16px -8px rgba(0, 0, 0, .35); }
+  .doc.rv:not(.on) .n1 { transform: rotate(4deg) translateY(6px); }
+  .doc .n2 { display: block; margin-top: .5rem; }
+
+  .tag { display: inline-flex; align-items: center; gap: .4rem; font-size: .8rem; font-weight: 500; color: var(--ok); white-space: nowrap; }
+  .tag::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: currentColor; }
+
+  /* Stats row */
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); padding: 1rem 0 0; }
+  .stat { padding: .5rem 2.5rem 0; border-left: 1px solid #d3d6da; }
+  .stat:first-child { padding-left: 0; border-left: 0; }
+  .stat .num { font-family: var(--serif); font-size: clamp(2.6rem, 4vw, 3.3rem); line-height: 1; letter-spacing: -.02em; color: var(--ink); }
+  .stat p { margin-top: 1.1rem; font-size: 1rem; line-height: 1.4; max-width: 15rem; }
+  .source { padding: 3.25rem 0 4.5rem; text-align: center; font-size: .82rem; color: var(--fade); }
+
+  /* ---------- Findings: staggered cards ---------- */
+  .findings { padding: 7rem 0 7rem; }
+  .cards { margin-top: 3.5rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; align-items: stretch; }
+  .col { display: flex; flex-direction: column; }
+  .col:nth-child(1) { padding-top: 5.5rem; }
+  .col:nth-child(3) { padding-top: 8.5rem; }
+  .card { background: var(--grey); border-radius: 12px; padding: 1.4rem 1.4rem 1.25rem; }
+  .card h3 { font-family: var(--serif); font-weight: 400; font-size: 1.35rem; line-height: 1.15; color: var(--ink); }
+  .card > p { margin-top: .7rem; font-size: .95rem; line-height: 1.45; }
+  .excerpt { margin-top: 1rem; padding: .9rem 1rem; background: #fff; border-radius: 8px; font-family: var(--serif); font-size: .98rem; line-height: 1.6; color: #1d1d1d; }
+  .excerpt b { font-weight: 500; }
+  .card .note { display: block; margin-top: .7rem; font-size: 1.35rem; }
+  .card .foot { margin-top: 1rem; display: flex; justify-content: space-between; align-items: center; gap: .75rem; font-size: .85rem; }
+  .card .foot a { color: #555; }
+  .card .foot a:hover { color: var(--ink); }
+  .card .foot .links2 { display: flex; gap: .9rem; flex-wrap: wrap; justify-content: flex-end; }
+  .card .case { margin-top: 1rem; padding: .8rem .95rem; background: #fff; border-left: 2px solid var(--pen); border-radius: 0 8px 8px 0; font-size: .9rem; line-height: 1.5; }
+  .stem { flex: 1; min-height: 3rem; margin-left: 1.6rem; border-left: 1px dashed #b9bdc2; }
+  .chip { align-self: flex-start; display: inline-flex; align-items: center; gap: .55rem; padding: .45rem .9rem .45rem .45rem; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-size: .88rem; color: var(--ink); text-decoration: none; }
+  .chip i { display: grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--grey); font-family: var(--serif); font-size: .85rem; }
+  a.chip:hover { border-color: var(--ink); }
+  .card.more { background: var(--dark); color: #e6e6e6; }
+  .card.more h3 { color: #fff; }
+  .card.more .pill { margin-top: 1.25rem; background: #fff; color: var(--ink); border-color: #fff; }
+  .card.more .pill:hover { background: #e6e6e6; }
+
+  /* ---------- Dark "is it real" ---------- */
+  .real { padding: 6.5rem 0 7rem; }
+  .real h2.h2 { color: #fff; font-size: clamp(1.9rem, 3.2vw, 2.7rem); max-width: 30ch; }
+  .cols3 { margin-top: 4rem; display: grid; grid-template-columns: repeat(3, 1fr); }
+  .cols3 > div { padding: 0 2.25rem; border-left: 1px solid var(--line-dark); }
+  .cols3 > div:first-child { padding-left: 0; border-left: 0; }
+  .cols3 h3 { display: flex; align-items: center; gap: .55rem; font-size: 1.2rem; font-weight: 500; line-height: 1.3; }
+  .cols3 h3 .sq { width: 10px; height: 10px; border-radius: 2px; flex: none; }
+  .cols3 p { margin-top: .8rem; font-size: 1rem; line-height: 1.45; color: #cfd2d5; }
+  .bar { margin-top: 4.5rem; }
+  .bar .track { display: flex; height: 10px; border-radius: 999px; overflow: hidden; background: #333; }
+  .cols3 .big { margin: 0 0 1.1rem; font-family: var(--serif); font-variation-settings: "opsz" 22; font-size: clamp(2.6rem, 4vw, 3.3rem); line-height: 1; letter-spacing: -.02em; color: #fff; }
+  .bar .track { gap: 3px; }
+  .bar .ok { width: 4.54%; background: #3f9b5e; }
+  .bar .no { width: 48.51%; background: #d9822b; }
+  .bar .weak { width: 46.95%; background: #6b7075; }
+  .bar .legend { margin-top: .9rem; display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; font-size: .85rem; color: #b8bcc0; }
+  .bar .legend span { display: inline-flex; align-items: center; gap: .45rem; }
+  .bar .legend i { width: 8px; height: 8px; border-radius: 2px; }
+  .real .self { margin-top: 2.25rem; max-width: 46rem; font-size: 1rem; line-height: 1.5; color: #cfd2d5; }
+  .real .self a { color: #fff; }
+
+  /* ---------- Who we are ---------- */
+  .team { padding: 7rem 0; }
+  .team-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 4rem; align-items: start; }
+  .people { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .person { margin: 0; padding: 1.5rem 1.4rem 1.4rem; background: var(--grey); border-radius: 12px; }
+  .person .ph { width: 5.5rem; height: 5.5rem; border-radius: 50%; background: #dfe2e6; display: grid; place-items: center; overflow: hidden; font-family: var(--serif); font-size: 1.5rem; color: #8a8f95; }
+  .person .ph img { width: 100%; height: 100%; object-fit: cover; }
+  .person b { display: block; margin-top: 1.2rem; font-family: var(--serif); font-variation-settings: "opsz" 22; font-weight: 400; font-size: 1.35rem; line-height: 1.15; color: var(--ink); }
+  .person .role { display: block; margin-top: .3rem; font-size: .92rem; color: var(--fade); }
+  .person p { margin-top: .8rem; font-size: .95rem; line-height: 1.45; }
+  .person a { display: inline-block; margin-top: .9rem; font-size: .88rem; color: #555; }
+  .person a:hover { color: var(--ink); }
+
+  /* ---------- Final CTA card ---------- */
+  .end { padding: 6rem 0; }
+  .cta-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .8fr); gap: 3rem; align-items: center; padding: 5rem 3.25rem; background: #fff; border-radius: 40px; }
+  .cta-card h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 3.2vw, 2.7rem); line-height: 1.05; color: var(--ink); }
+  .cta-card p { margin-top: 1.2rem; max-width: 32rem; font-size: 1.05rem; line-height: 1.5; }
+  .cta-card .btns { margin-top: 2rem; display: flex; gap: .6rem; flex-wrap: wrap; }
+  .cta-card .lic { margin-top: 1.5rem; font-size: .85rem; color: var(--fade); }
+  .doodle { width: 100%; max-width: 22rem; justify-self: center; overflow: visible; }
+  .doodle path { stroke-width: 3.6; }
+  .doodle text { font-family: var(--hand); font-size: 30px; fill: var(--pen); transition: opacity .6s ease 1.2s; }
+  .rv.doodle:not(.on) text { opacity: 0; }
+
+  footer { border-top: 1px solid var(--line); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 2rem; padding: 2.25rem 0 3rem; font-size: .85rem; line-height: 1.55; color: #666; }
+  footer p { max-width: 40rem; }
+  footer nav { display: flex; gap: 1.5rem; white-space: nowrap; }
+  footer a { color: #444; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .rv:not(.on) .ink path, .rv:not(.on) .pen path:not(.base), .rv.doodle:not(.on) path { stroke-dashoffset: 0; }
+    .rv:not(.on) .note, .rv.doodle:not(.on) text { opacity: 1; }
+    .tiles.rv:not(.on) img { opacity: 1; transform: none; }
+    .ink path, .pen path, .doodle path, .note, .doodle text { transition: none; }
+  }
+
+  @media (max-width: 1000px) {
+    :root { --wrap: min(100% - 3rem, 76rem); }
+    .links { display: none; }
+    .split { grid-template-columns: 1fr; gap: 3.5rem; }
+    .cards { grid-template-columns: 1fr; gap: 0; }
+    .col:nth-child(n) { padding-top: 0; }
+    .col + .col { margin-top: 1.25rem; }
+    .stem { min-height: 1.25rem; }
+    .cta-card { grid-template-columns: 1fr; padding: 3rem 1.75rem; border-radius: 28px; }
+    .doodle { max-width: 16rem; justify-self: start; }
+    .team-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  }
+  @media (max-width: 700px) {
+    :root { --wrap: min(100% - 2.5rem, 76rem); }
+    .nav .wrap { gap: 1rem; }
+    .nav .right .ghost { display: none; }
+    .logo { font-size: 1.4rem; }
+    .hero { padding: 4rem 0 4.5rem; }
+    .sub { font-size: 1.02rem; }
+    .ask { margin-top: 3rem; }
+    .tiles { grid-template-columns: 1fr 1fr; }
+    .tile { min-height: 8rem; font-size: .9rem; }
+    .tile img { width: 6rem; height: 3.6rem; }
+    .read-row { grid-template-columns: 1fr; gap: 1rem; }
+    .codes { justify-content: flex-start; font-size: 1rem; gap: .6rem 1.4rem; }
+    .statement { padding: 4rem 0 4.5rem; }
+    .split { padding: 4.5rem 0 3.5rem; }
+    .frame { padding: 2.25rem 1rem 1.25rem; border-radius: 16px; }
+    .doc { padding: 1.2rem 1.1rem 1.1rem; }
+    .doc .n1 { right: -.25rem; top: -1.6rem; font-size: 1.25rem; }
+    .stats { grid-template-columns: 1fr; }
+    .stat, .stat:first-child { padding: 1.5rem 0; border-left: 0; border-top: 1px solid #d3d6da; }
+    .stat:first-child { border-top: 0; padding-top: 0; }
+    .findings { padding: 4.5rem 0; }
+    .real { padding: 4.5rem 0 5rem; }
+    .cols3 { grid-template-columns: 1fr; margin-top: 2.5rem; }
+    .cols3 > div, .cols3 > div:first-child { padding: 1.5rem 0; border-left: 0; border-top: 1px solid var(--line-dark); }
+    .cols3 > div:first-child { border-top: 0; padding-top: 0; }
+    .end { padding: 3.5rem 0; }
+    .team { padding: 4.5rem 0; }
+    .people { grid-template-columns: 1fr; }
+    footer .wrap { flex-direction: column; }
+  }
+
+  /* ---------- Metodika: this page only ---------- */
+  .links a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--pen); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+  section[id] { scroll-margin-top: 5rem; }
+  .read { width: min(var(--wrap), 42rem); margin: 0 auto; }
+  .wide { width: min(var(--wrap), 58rem); margin: 0 auto; }
+  .read + .wide { margin-top: 2.25rem; }
+  .wide + .read { margin-top: 2.75rem; }
+
+  .page-head { padding: 5rem 0 4rem; }
+  .page-head h1 { margin: 0; max-width: none; font-size: clamp(2.3rem, 4.6vw, 3.5rem); line-height: 1.06; }
+  .page-head .lead { margin-top: 1.5rem; font-size: 1.15rem; line-height: 1.55; color: #222; }
+  .page-head .by { margin-top: 1.1rem; font-size: .9rem; line-height: 1.5; color: var(--fade); }
+  .page-head .by a { color: #444; text-underline-offset: 3px; }
+  .toc { margin-top: 2.5rem; padding: 1.2rem 1.4rem 1.3rem; background: var(--grey); border-radius: 12px; }
+  .toc p { font-size: .92rem; font-weight: 500; color: var(--ink); }
+  .toc ol { margin: .6rem 0 0; padding-left: 1.3rem; columns: 2; column-gap: 2.5rem; font-size: .95rem; line-height: 1.45; }
+  .toc li { break-inside: avoid; padding: .15rem 0; }
+  .toc a { color: #222; text-decoration: none; }
+  .toc a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  .sec { padding: 5rem 0; }
+  .sec.plain + .sec.plain { padding-top: 0; }
+  .prose h2.h2 { max-width: none; }
+  .prose > p { margin-top: 1.1rem; font-size: 1.07rem; line-height: 1.62; }
+  .prose > p:first-child { margin-top: 0; }
+  .prose > h2 + p { margin-top: 1.75rem; }
+  .prose a { text-underline-offset: 3px; }
+  .prose .steps { margin-top: 2.25rem; }
+  .prose .steps + p { margin-top: 2rem; }
+  .list { margin: 1.75rem 0 0; padding: 0; list-style: none; }
+  .list li { position: relative; padding: .9rem 0 .9rem 1.6rem; border-bottom: 1px solid var(--line); font-size: 1.04rem; line-height: 1.5; }
+  .list li:first-child { border-top: 1px solid var(--line); }
+  .list li::before { content: ""; position: absolute; left: .3rem; top: 1.5rem; width: 7px; height: 7px; border-radius: 50%; background: #a8adb3; }
+
+  /* Details for specialists */
+  details.more { margin-top: 2.25rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  details.more summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .95rem 0; cursor: pointer; list-style: none; font-size: .97rem; font-weight: 500; line-height: 1.35; color: var(--ink); }
+  details.more summary::-webkit-details-marker { display: none; }
+  details.more summary::after { content: "+"; flex: none; font-family: var(--serif); font-size: 1.4rem; line-height: 1; color: var(--fade); }
+  details.more[open] summary::after { content: "\2013"; }
+  details.more summary:hover { text-decoration: underline; text-underline-offset: 3px; }
+  details.more .in { padding: 0 0 1.4rem; font-size: .95rem; line-height: 1.55; color: #3a3d40; }
+  details.more .in p + p, details.more .in p + h4, details.more .in table + p { margin-top: .8rem; }
+  details.more .in h4 { margin: 1.2rem 0 .35rem; font-size: .93rem; font-weight: 500; color: var(--ink); }
+  details.more .in h4:first-child { margin-top: 0; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .86em; background: rgba(0, 0, 0, .05); padding: .05em .3em; border-radius: 4px; overflow-wrap: anywhere; }
+  code.hash { word-break: break-all; }
+  table.types { width: 100%; margin-top: 1.9rem; border-collapse: collapse; font-size: .97rem; line-height: 1.42; }
+  table.types th { padding: 0 1rem .6rem 0; border-bottom: 1px solid var(--ink); text-align: left; font-size: .88rem; font-weight: 400; color: #555a60; }
+  table.types td { padding: .75rem 1rem .75rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.types td:first-child { width: 10.5rem; font-weight: 500; color: var(--ink); }
+  table.types td:nth-child(3) { width: 7.5rem; color: #3a3d40; }
+  table.types th:last-child, table.types td:last-child { padding-right: 0; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  table.types + p { margin-top: 1.75rem; }
+  table.cls { width: 100%; border-collapse: collapse; font-size: .9rem; line-height: 1.4; }
+  table.cls td { padding: .42rem .75rem .42rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.cls td:first-child { width: 4.4rem; white-space: nowrap; font-weight: 500; color: var(--ink); }
+
+  /* Flow: texts → readers → checks → groups */
+  .flow { list-style: none; margin: .75rem 0 0; padding: 0; }
+  .flow > li { position: relative; }
+  .flow > li + li { margin-top: 2.4rem; }
+  .flow > li + li::before { content: ""; position: absolute; left: 50%; top: -2rem; height: 1.45rem; border-left: 1.5px solid #9aa0a6; }
+  .flow > li + li::after { content: ""; position: absolute; left: calc(50% - 4.25px); top: -.6rem; border-style: solid; border-width: 6px 5px 0; border-color: #9aa0a6 transparent transparent; }
+  .flow .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .flow .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+  .flow .box { height: 100%; padding: 1.05rem 1.2rem 1.1rem; background: #fff; border-radius: 12px; text-align: center; }
+  .flow .box small { display: block; margin-bottom: .35rem; font-size: .8rem; color: var(--fade); }
+  .flow .box b { display: block; font-family: var(--serif); font-variation-settings: "opsz" 22; font-weight: 400; font-size: 1.15rem; line-height: 1.25; color: var(--ink); }
+  .flow .box span { display: block; margin-top: .35rem; font-size: .9rem; line-height: 1.4; color: #555; }
+  .flow .trio b { font-size: 1.75rem; line-height: 1.05; letter-spacing: -.01em; }
+  .flow .trio span { display: inline-flex; align-items: center; gap: .45rem; }
+  .flow .trio span::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: var(--c); }
+
+  /* Three groups */
+  .c-ok { --c: #3f9b5e; }
+  .c-no { --c: #d9822b; }
+  .c-weak { --c: #6b7075; }
+  .groups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+  .groups > div { padding: 1.5rem 1.4rem 1.6rem; background: #fff; border-radius: 12px; }
+  .groups .big { font-family: var(--serif); font-variation-settings: "opsz" 22; font-size: clamp(2.4rem, 3.6vw, 3rem); line-height: 1; letter-spacing: -.02em; color: var(--ink); }
+  .groups h3 { margin-top: 1rem; display: flex; align-items: center; gap: .55rem; font-size: 1.12rem; font-weight: 500; line-height: 1.3; color: var(--ink); }
+  .groups h3::before { content: ""; width: 10px; height: 10px; border-radius: 2px; flex: none; background: var(--c); }
+  .groups p.d { margin-top: .7rem; font-size: .97rem; line-height: 1.45; }
+  .gbar { margin-top: 1.5rem; }
+  .gbar .track { display: flex; gap: 3px; height: 10px; border-radius: 999px; overflow: hidden; }
+  .gbar .track span { display: block; background: var(--c); }
+  .gbar .t-ok { width: 4.54%; }
+  .gbar .t-no { width: 48.51%; }
+  .gbar .t-weak { width: 46.95%; }
+  .gbar .legend { margin-top: .8rem; display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; font-size: .85rem; color: #555; }
+  .gbar .legend span { display: inline-flex; align-items: center; gap: .45rem; }
+  .gbar .legend span::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: var(--c); }
+
+  .cta-card.one { grid-template-columns: minmax(0, 1fr); }
+  .cta-card.one p { max-width: 38rem; }
+
+  @media (max-width: 1150px) {
+    .nav .wrap { gap: 1.6rem; }
+    .links { gap: 1.15rem; }
+  }
+  @media (max-width: 700px) {
+    .page-head { padding: 3.25rem 0 3rem; }
+    .page-head .lead { font-size: 1.05rem; }
+    .toc { padding: 1.1rem 1.1rem 1.2rem; }
+    .toc ol { columns: 1; }
+    .sec { padding: 3.75rem 0; }
+    .prose > p { font-size: 1.02rem; }
+    .flow .pair, .flow .trio, .groups { grid-template-columns: minmax(0, 1fr); }
+    table.cls td:first-child { width: 3.5rem; }
+    table.types thead { display: none; }
+    table.types tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .2rem 1rem; padding: .85rem 0; border-bottom: 1px solid var(--line); }
+    table.types td, table.types td:first-child, table.types td:nth-child(3) { width: auto; padding: 0; border: 0; }
+    table.types td:nth-child(2) { grid-area: 2 / 1 / 3 / 3; }
+    table.types td:nth-child(3) { grid-area: 3 / 1 / 4 / 3; font-size: .9rem; color: #6b7075; }
+    table.types td:last-child { grid-area: 1 / 2; }
+    table.types td:nth-child(3)::before { content: "Kas ieškojo: "; }
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="pen-tex" x="-10%" y="-30%" width="120%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="2" result="wob"/>
+    <feDisplacementMap in="SourceGraphic" in2="wob" scale="2.6" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+    <feTurbulence type="fractalNoise" baseFrequency="1.3" numOctaves="1" seed="9" result="grain"/>
+    <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.5 1.55" result="mask"/>
+    <feComposite in="rough" in2="mask" operator="in"/>
+  </filter>
+  <filter id="hand-tex" x="-5%" y="-10%" width="110%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="5" result="grain"/>
+    <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 1.55" result="mask"/>
+    <feComposite in="SourceGraphic" in2="mask" operator="in" result="g"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="1" result="wob"/>
+    <feDisplacementMap in="g" in2="wob" scale="1.4" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="ltlaw, į pradžią">ltlaw<svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 5 C 22 2, 48 7, 70 4 S 92 3, 98 5"/></svg></a>
+    <nav class="links" aria-label="Puslapiai">
+      <a href="./">Pradžia</a>
+      <a href="radiniai.html">Radiniai</a>
+      <a href="metodika.html" aria-current="page">Metodika</a>
+    </nav>
+    <div class="right">
+      <!-- TODO: nuoroda veiks, kai repozitorija bus vieša -->
+      <a class="pill ghost" href="https://github.com/MykolasMi/ltlaw">GitHub</a>
+      <a class="pill" href="radiniai.html">Visos klaidos</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- Title -->
+  <section class="page-head">
+    <div class="read">
+      <h1 class="rv">Kaip ieškojome klaidų <span class="fade">ir kaip <span class="ink under" style="--d:.5s">tikrinome<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M2 7 C 50 2, 90 11, 130 6 S 185 5, 198 8"/></svg></span>, ką radome</span></h1>
+      <p class="lead">Galimas klaidas suskirstėme į 24 rūšis. Pagal jas visus galiojančius įstatymus patikrino programa, tada dirbtinis intelektas, o rastas vietas tikrinome dar kartą. Čia aprašyta, kaip tai darėme ir kiek mūsų metodas klysta.</p>
+      <p class="by">Parengė <a href="./#mes">Andrius Viljamas Gontier ir Mykolas Miškinis</a>: Andrius atsakingas už teisinę pusę, Mykolas sukūrė sistemą. Klaidos surinktos iki 2026 m. gruodžio 17 d.</p>
+      <nav class="toc" aria-label="Turinys">
+        <p>Turinys</p>
+        <ol>
+          <li><a href="#trumpai">Ką padarėme</a></li>
+          <li><a href="#tekstai">Kokius tekstus tikrinome</a></li>
+          <li><a href="#rusys">Kokių klaidų ieškojome</a></li>
+          <li><a href="#programa">Ką tikrino programa</a></li>
+          <li><a href="#di">Ko ieškojo dirbtinis intelektas</a></li>
+          <li><a href="#taisykles">Kodėl taisykles užrakinome iš anksto</a></li>
+          <li><a href="#tikrinimas">Kaip tikrinome, ką radome</a></li>
+          <li><a href="#grupes">Kiek patikimos rastos klaidos</a></li>
+          <li><a href="#nepatikrinta">Ko dar nepatikrinome</a></li>
+          <li><a href="#patys">Kaip pasitikrinti patiems</a></li>
+        </ol>
+      </nav>
+    </div>
+  </section>
+
+  <!-- 1. In short -->
+  <section class="sec grey" id="trumpai">
+    <div class="read prose">
+      <h2 class="h2">Ką padarėme? <span class="fade">Suskirstėme klaidas į rūšis ir jų ieškojome visuose įstatymuose.</span></h2>
+      <p>Iš oficialaus Teisės aktų registro paėmėme visus 908 galiojančius Lietuvos įstatymus ir kodeksus. Prie jų pridėjome dar 164&nbsp;970 kitų galiojančių teisės aktų: Vyriausybės nutarimų, ministrų įsakymų, kitų institucijų ir savivaldybių aktų.</p>
+      <p>Prieš pradėdami surašėme, ką laikysime klaida. Pavyzdžiui, nuorodą į panaikintą straipsnį, dvi viena kitai prieštaraujančias taisykles arba datą, kurios kalendoriuje nėra.</p>
+      <p>Dalį rūšių tiksliai patikrina programa: ar nurodytas straipsnis yra, ji sužino palyginusi tekstą su registro duomenimis. Kitoms reikia suprasti sakinio prasmę, todėl jų ieškojo dirbtinis intelektas (toliau – DI). Programa rado 6&nbsp;774 vietas, DI – 6&nbsp;714.</p>
+      <p>Iš viso tai 13&nbsp;488 galimos klaidos. Prie kiekvienos parašyta, kiek ji patikima.</p>
+    </div>
+    <div class="wide">
+      <ol class="flow" aria-label="Kaip ėjo darbas">
+        <li class="pair">
+          <div class="box"><b>Klaidų rūšys</b><span>Surašytos prieš pradedant ieškoti</span></div>
+          <div class="box"><b>Oficialūs tekstai</b><span>908 įstatymai ir 164&nbsp;970 kitų teisės aktų iš Teisės aktų registro</span></div>
+        </li>
+        <li class="pair">
+          <div class="box"><b>Programa tikrina nuorodas</b><span>Ir datas, numerius, pakeitimus: visuose įstatymuose ir kituose aktuose</span></div>
+          <div class="box"><b>DI ieško prasmės klaidų</b><span>Visuose 908 įstatymuose, du kartus nuo pradžios iki galo</span></div>
+        </li>
+        <li>
+          <div class="box"><b>Antra patikra</b><span>DI iš naujo įvertina rastą vietą, matydamas visą straipsnį ir tai, į ką jis rodo</span></div>
+        </li>
+        <li>
+          <div class="box"><b>Sulyginimas su oficialiu tekstu</b><span>Svarbiausias vietas stipresnis DI modelis palygina su e-tar tekstu ir registro duomenimis</span></div>
+        </li>
+        <li class="trio">
+          <div class="box c-ok"><b>613</b><span>Patikrinta</span></div>
+          <div class="box c-no"><b>6&nbsp;543</b><span>Tikėtina klaida</span></div>
+          <div class="box c-weak"><b>6&nbsp;332</b><span>Reikia pažiūrėti</span></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 2. Texts -->
+  <section class="sec plain" id="tekstai">
+    <div class="read prose">
+      <h2 class="h2">Kokius tekstus tikrinome? <span class="fade">Tik oficialius, iš Teisės aktų registro.</span></h2>
+      <p>Tikrinome 908 galiojančius įstatymus ir kodeksus, iš viso 7&nbsp;443&nbsp;288 žodžius, maždaug 30&nbsp;000 puslapių po 250 žodžių. Keičiančių ir ratifikavimo įstatymų neėmėme. Tekstus parsisiuntėme iš Teisės aktų registro svetainės e-tar.lt 2026 m. gruodžio 11–13 d.</p>
+      <p>Tikrinome suvestines redakcijas. Suvestinė redakcija yra įstatymo tekstas, į kurį jau sudėti visi iki tos dienos padaryti pakeitimai. Ją ir skaito beveik visi. Kiekviena klaida nurodyta toje redakcijoje, kurią tikrinome. Jei įstatymas po to pakeistas, klaidos jau gali nebebūti.</p>
+      <p>Kitų 164&nbsp;970 teisės aktų tekstus paėmėme iš registro atvirų duomenų (data.gov.lt) kopijos, padarytos 2026 m. gruodžio 15 d. Tai Vyriausybės nutarimai, ministrų įsakymai, kitų valstybės institucijų ir savivaldybių aktai. Seimo nutarimų ir keičiančių aktų čia neėmėme.</p>
+      <p>Ankstesnes įstatymų redakcijas ėmėme iš e-tar.lt ir registro atvirų duomenų. Iš jų matyti, kada nuoroda sugedo. ES aktų datas tikrinome EUR-Lex svetainėje.</p>
+      <p>Kiekvienam parsiųstam puslapiui įrašėme jo skaitmeninį atspaudą (SHA-256). Pagal jį galima patikrinti, kad tekstas po parsiuntimo nepakeistas.</p>
+      <details class="more">
+        <summary>Specialistams: šaltiniai ir jų ribos</summary>
+        <div class="in">
+          <p>Į 908 įeina Konstitucija, konstituciniai įstatymai, kodeksai ir statutai. Keičiantys, ratifikavimo, įgyvendinimo ir panašūs aktai neįtraukti. Sąrašas sudarytas iš registro atvirų duomenų (CC BY 4.0).</p>
+          <p>Įstatymų tekstus ėmėme iš oficialių e-tar puslapių, ne iš atvirų duomenų, nes atviruose duomenyse dingsta viršutiniai indeksai: 5¹ straipsnis virsta 51.</p>
+          <p>Kitų aktų patikra remiasi atvirų duomenų tekstu. Ten abi pusės, aktas ir įstatymas, suplokštinamos vienodai, o vieta, kurią randame plokščiame dabartiniame įstatymo tekste, atmetama. Todėl dalis tikrų klaidų straipsniuose su indeksais lieka nepastebėta.</p>
+          <p>Kitų aktų aibė: galiojantys valstybės institucijų ir savivaldybių aktai, kurie nėra įstatymo lygio ir kurių nepriėmė Seimas, be keitimo aktų. Kopijos rodyklių <code>index.sqlite</code> ir <code>laws.sqlite</code> SHA-256 įrašyti faile <code>FREEZE-3.json</code>.</p>
+          <p>Registro kopijoje įstatymų redakcijų istorija iki maždaug 2000 m. nepilna.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 3. The types, written down first -->
+  <section class="sec plain" id="rusys">
+    <div class="read prose">
+      <h2 class="h2">Kokių klaidų ieškojome? <span class="fade">Rūšis surašėme prieš paiešką.</span></h2>
+      <p>Programai kiekviena rūšis aprašyta kaip tiksli taisyklė. DI gavo rūšių sąrašą su paaiškinimais, kas yra klaida ir kas ne. Iš viso tai 24 rūšys. 16 iš jų tiksliai patikrina programa, o kitoms 8 reikia suprasti prasmę, todėl jų ieškojo DI. Kartu DI rado ir tokių klaidų, kokių ieško programa, pavyzdžiui, pasikartojančių numerių. Svetainėje visas rūšis sujungėme į devynias.</p>
+      <table class="types">
+        <thead><tr><th>Rūšis</th><th>Kas tai</th><th>Kas ieškojo</th><th>Rasta</th></tr></thead>
+        <tbody>
+          <tr><td>Bloga nuoroda</td><td>Nurodytas straipsnis panaikintas, jo niekada nebuvo arba jis apie ką kita</td><td>Programa ir DI</td><td>5&nbsp;837</td></tr>
+          <tr><td>Teksto klaida</td><td>Praleistas, pakartotas ar supainiotas žodis, dėl kurio keičiasi prasmė</td><td>Daugiausia DI</td><td>2&nbsp;233</td></tr>
+          <tr><td>Nevienodos sąvokos</td><td>Tas pats dalykas vadinamas skirtingai arba sąvoka nepaaiškinta</td><td>Daugiausia DI</td><td>1&nbsp;253</td></tr>
+          <tr><td>Blogas terminas ar data</td><td>Data neįmanoma arba seniai praėjusi, nors sakinys skamba kaip apie ateitį</td><td>Programa ir DI</td><td>1&nbsp;144</td></tr>
+          <tr><td>Prieštaravimas</td><td>Dvi taisyklės negali galioti kartu arba nesutampa skaičiai</td><td>DI</td><td>956</td></tr>
+          <tr><td>Neaiškus pakeitimas</td><td>Straipsnio tekstas pasikeitė, bet nenurodyta, kuris įstatymas jį pakeitė</td><td>Daugiausia programa</td><td>650</td></tr>
+          <tr><td>Institucijų painiava</td><td>Minima institucija, kurios nebėra, arba ji vadinama keliais vardais</td><td>Programa ir DI</td><td>630</td></tr>
+          <tr><td>Numeracijos klaida</td><td>Tas pats numeris pavartotas du kartus arba praleistas</td><td>Daugiausia DI</td><td>612</td></tr>
+          <tr><td>Kita</td><td>Kitos klaidos, kurias turėtų pataisyti įstatymo leidėjas</td><td>DI</td><td>173</td></tr>
+        </tbody>
+      </table>
+      <p>Klaida nelaikėme to, kas yra politikos ar stiliaus klausimas: ar įstatymas geras, ar jį galima parašyti gražiau.</p>
+    </div>
+  </section>
+  <!-- 4. Program -->
+  <section class="sec plain" id="programa">
+    <div class="read prose">
+      <h2 class="h2">Ką tikrino programa? <span class="fade">Ar kiekviena nuoroda veda ten, kur turėtų.</span></h2>
+      <p>Teisės aktuose daug sakinių, kurie siunčia į kitą vietą, pavyzdžiui, „pagal šio įstatymo 45 straipsnio 4 dalį“. Kartais tos vietos nebėra: ją panaikino, o sakinio, kuris į ją rodo, nepataisė.</p>
+      <p>Programa randa tokias nuorodas ir atsako į du klausimus. Ar nurodytas straipsnis, dalis ar punktas yra šiandien? Ar jis buvo tą dieną, kai aktas priimtas? Antrasis klausimas padeda atskirti nuorodą, kuri buvo gera ir sugedo vėliau, nuo nuorodos, kuri buvo klaidinga jau pasirašant aktą.</p>
+      <p>Taip programa patikrino 164&nbsp;970 kitų teisės aktų nuorodas į įstatymus ir nuorodas pačiuose 908 įstatymuose. Tą pačią nuorodą ji visada įvertina vienodai. Kai tiksliai pasakyti negali, ji vietos neišmeta, o pažymi ją kaip nepatikrintą ir nurodo priežastį.</p>
+      <p>Daugumą programos rastų vietų dar patikrino DI. Jis matė akto ištrauką ir visą įstatymo straipsnį, į kurį rodoma, kiekvienoje svarbioje redakcijoje. Iš 3&nbsp;646 tokių vietų 2&nbsp;366 jis pavadino klaida, 1&nbsp;225 – ne klaida, o dėl 55 liko neaišku.</p>
+      <p>Dažniausiai „ne klaida“ reiškė, kad aktas vienkartinis ir jau įvykdytas, kad sakinys aprašo praeitį arba kad jis sąmoningai cituoja ankstesnę įstatymo redakciją. Tokias vietas galite peržiūrėti <a href="radiniai.html#atmesta">atmestų sąraše</a>, prie kiekvienos parašyta priežastis.</p>
+      <details class="more">
+        <summary>Specialistams: ką tiksliai tikrina programa</summary>
+        <div class="in">
+          <h4>Nuorodos pačiuose įstatymuose</h4>
+          <table class="cls">
+            <tbody>
+              <tr><td>A1, C1</td><td>nuoroda į panaikintą vietą tame pačiame (A1) ar kitame (C1) įstatyme</td></tr>
+              <tr><td>A2, C2</td><td>nuoroda į vietą, kurios tame pačiame (A2) ar kitame (C2) įstatyme nėra</td></tr>
+              <tr><td>B</td><td>minimas įstatymas, kuris pats nebegalioja</td></tr>
+              <tr><td>D</td><td>nuoroda senesnė už aktą, kuris dabar turi tą pavadinimą</td></tr>
+              <tr><td>G1</td><td>tas pats numeris išspausdintas du kartus</td></tr>
+              <tr><td>G2</td><td>numeris praleistas be jokios žymos</td></tr>
+              <tr><td>E1</td><td>neįmanoma data, pavyzdžiui, birželio 31 d.</td></tr>
+              <tr><td>E2</td><td>tas pats žodis du kartus iš eilės</td></tr>
+              <tr><td>K</td><td>klaidinga cituojamo akto data ar numeris</td></tr>
+              <tr><td>T1</td><td>seniai praėjęs terminas</td></tr>
+              <tr><td>S1</td><td>poįstatyminio akto teisinis pagrindas, kurio įstatyme nebėra</td></tr>
+              <tr><td>S2</td><td>nuoroda veda į vietą, iš kurios tekstas persikėlė kitur</td></tr>
+              <tr><td>S3a</td><td>tekstas pasikeitė nenurodžius keičiančio akto</td></tr>
+              <tr><td>S4</td><td>sąvoka „kaip apibrėžta X įstatyme“, kurios ten nėra</td></tr>
+              <tr><td>S5</td><td>minima institucija, kurios nebėra</td></tr>
+              <tr><td>S6</td><td>nuoroda į save arba nuorodų ratas</td></tr>
+            </tbody>
+          </table>
+          <h4>Kitų teisės aktų nuorodos į įstatymus</h4>
+          <table class="cls">
+            <tbody>
+              <tr><td>V1</td><td>keistame akte gyva nuoroda į nuostatą, kurios įstatyme nebėra</td></tr>
+              <tr><td>V1b</td><td>tas pats niekada nekeistame akte</td></tr>
+              <tr><td>V2</td><td>nuostatos nebuvo jau tą dieną, kai aktas priimtas</td></tr>
+              <tr><td>V3</td><td>supainiotas vienetas: nurodyta dalis vietoj punkto</td></tr>
+              <tr><td>L</td><td>nuoroda į nebegaliojantį įstatymą</td></tr>
+              <tr><td>P</td><td>akto tekstas senesnis už įstatymą, kuris dabar turi tą pavadinimą</td></tr>
+              <tr><td>X</td><td>vietos nepavyko pastatyti ant laiko ašies</td></tr>
+              <tr><td>V4</td><td>akto pagrindas paseno jau po priėmimo; tik suskaičiuota, ar tai trūkumas, turi pasakyti teisininkas</td></tr>
+            </tbody>
+          </table>
+          <p>Programą išbandėme ir dirbtinai „sugadintais“ įstatymais: 259 įstatymuose 1&nbsp;105 cituojamas galiojančias vietas pažymėjome kaip panaikintas ir žiūrėjome, ar programa tai pastebės. Ji nepastebėjo vienos. Šis bandymas matuoja tik tas nuorodas, kurias programa moka perskaityti.</p>
+          <p>Kiekvienas programos pataisymas padarytas su testu ant tikro oficialaus puslapio ir užrašytas darbo žurnale (<code>docs/LOG.md</code>). Klaidos, rastos jau užrakinus taisykles, tame pačiame paleidime netaisytos: jos aprašytos žurnale, o paveiktos vietos perkeltos peržiūrai.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 5. What the AI looked for -->
+  <section class="sec plain" id="di">
+    <div class="read prose">
+      <h2 class="h2">Ko ieškojo dirbtinis intelektas? <span class="fade">Klaidų, kurių programa nemato, nes reikia suprasti sakinį.</span></h2>
+      <p>Programa pastebės, kad nurodyto straipsnio nebėra. Tačiau ji nesupras, kad viename straipsnyje tam pačiam veiksmui duodama 10 darbo dienų, o kitame 14. Tokių klaidų ieškojo DI.</p>
+      <p>DI gavo klaidų rūšių sąrašą ir pagal jį patikrino kiekvieną įstatymą nuo pirmo iki paskutinio straipsnio. Prie kiekvienos rastos vietos jis turėjo pateikti pažodinę citatą ir paaiškinti, kas negerai. Ilgus įstatymus dalijome į dalis ties straipsnių riba, o prie kiekvienos dalies pridėjome straipsnius, į kuriuos ji rodo.</p>
+      <p>Tada visą paiešką pakartojome iš naujo, nerodydami DI, ką jis rado pirmą kartą. Taip radome klaidų, kurias pirmoji paieška praleido.</p>
+      <p>Abi paieškos davė 8&nbsp;381 pranešimą apie galimą klaidą. Kiekvieną jų patikrinome atskirai: DI dar kartą gavo visą straipsnį ir straipsnius, į kuriuos rodoma, ir turėjo atsakyti, ar tai klaida, ne klaida, ar neaišku.</p>
+      <p>DI klysta į abi puses: kartais klaida pavadina tai, kas nėra klaida, o kartais tikros nepastebi. Kiek tiksliai, parašyta žemiau.</p>
+      <details class="more">
+        <summary>Specialistams: modeliai ir kiek jie klysta</summary>
+        <div class="in">
+          <p>Užduotyje išvardytos aštuonios rūšys: nuoroda, prieštaravimas, sąvoka, institucija ar dokumentas, numeracija, tekstas, data ir kita. Pranešime turėjo būti vieta, rūšis, pažodinė citata, kita vieta, su kuria ji nesutampa, ir paaiškinimas. Visa užduotis yra faile <code>ops/whole_laws.py</code>.</p>
+          <p>Abi paieškas ir antrą patikrą atliko Claude Haiku. Pirmoji paieška davė 5&nbsp;719 pranešimų, antroji – 2&nbsp;662 naujus; kiti antrosios paieškos pranešimai kartojo jau žinomus.</p>
+          <p>Abu kartus ieškojo tas pats modelis su ta pačia užduotimi, todėl paieškos nėra visiškai nepriklausomos. Lengvas klaidas randa abi, o sunkias gali praleisti abi.</p>
+          <p>Viena paieška praleidžia nemažai. Iš 357 klaidų, kurias rado pirmoji paieška ir kurios vėliau patvirtintos tekste, antroji savarankiškai vėl rado 273 (76 %).</p>
+          <p>Antra patikra retai atmeta tikrą klaidą, bet dažnai palieka ir netikrą. 200 dar nesulygintų pranešimų patikrino stipresnis modelis, Claude Opus, ir rado tarp jų 38 tikras klaidas. Haiku iš tų 38 klaida pavadino 36, bet klaida pavadino ir 83 vietas, kuriose klaidos nėra. Todėl vien antros patikros „taip“ nepakanka, kad klaida būtų pažymėta kaip „Patikrinta“.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+  <!-- 5. Rules locked in advance -->
+  <section class="sec plain" id="taisykles">
+    <div class="read prose">
+      <h2 class="h2">Kodėl taisykles užrakinome iš anksto? <span class="fade">Kad negalėtume jų pritaikyti prie norimo rezultato.</span></h2>
+      <p>Programos taisykles lengva derinti tol, kol rezultatas atrodo gražiai. Tačiau tada jis nieko neįrodo. Tai tas pats, kas mokytis iš tų pačių uždavinių, kurie bus egzamine.</p>
+      <p>Todėl kitus teisės aktus atsitiktinai padalijome į dalis. Pusėje jų taisykles kūrėme ir taisėme žiūrėdami į rezultatus. Paskutinio ketvirčio, 40&nbsp;988 aktų, niekas nematė, kol taisyklės nebuvo užrašytos ir užrakintos.</p>
+      <p>Prieš atverdami tą ketvirtį užrašėme, kiek kiekvienos rūšies vietų tikimės jame rasti. Visi septyni skaičiai pateko į iš anksto užrašytas ribas. Vadinasi, naujuose duomenyse taisyklės elgiasi taip pat, kaip tuose, į kuriuos žiūrėjome.</p>
+      <p>Derinimo pusėje taisyklės kurtos žiūrint į tuos pačius duomenis, todėl ten jos gali atrodyti tikslesnės, nei yra iš tikrųjų. Tų aktų klaidos sąraše irgi yra.</p>
+      <p>Taip pat užrakinome ir programą, kuri tikrina nuorodas pačiuose įstatymuose: 545 įstatymus ji patikrino tik po to. DI paieškai tokio padalijimo nebuvo.</p>
+      <details class="more">
+        <summary>Specialistams: protokolai, datos ir užrakto failai</summary>
+        <div class="in">
+          <p>Įstatymai: <code>PROTOCOL.md</code>, versija 1.0-R1, užrakinta 2026-12-13 (<code>FREEZE.json</code>). Įstatymai padalyti pagal SHA-256(dokumento id): derinimo dalis – 351 įstatymas, nepaliesta – 557, iš jų 12 panaudoti bandomajam etapui. Vėliau rastos programos klaidos ištaisytos (versija 1.1), ir visi 908 įstatymai perskaityti iš naujo.</p>
+          <p>Kiti aktai: <code>PROTOCOL-2.md</code>, versija 2.0, užrakinta 2026-12-15 (<code>FREEZE-2.json</code>). Derinimo pusė – 82&nbsp;751 aktas. Pagal 2.0 versiją vieną kartą perskaitytas pirmasis bandymo ketvirtis (41&nbsp;231 aktas); visos aštuonios iš anksto užrašytos ribos išlaikytos.</p>
+          <p>Po to rastos taisyklių klaidos ištaisytos (<code>PROTOCOL-3.md</code>). Versija 3.1 užrakinta 2026-12-16 14:02 (<code>FREEZE-3.json</code>), ir vieną kartą perskaitytas paskutinis ketvirtis (40&nbsp;988 aktai, SHA-256(dokumento id) mod 4 = 3). Pirmasis bandymo ketvirtis tuo metu jau buvo matytas, todėl 3.1 versijai iš tikrųjų nematytas liko tik paskutinis.</p>
+          <p>Bendras <code>FREEZE-3.json</code> SHA-256: <code class="hash">6f8522ccbd33f5b2e8edf5bbc9d51cada894feef0f9f009099fbba4d12074299</code>. Faile įrašyti protokolo, programų, testų ir registro kopijos rinkmenų SHA-256; paleidimas pats patikrina, ar niekas nepakeista.</p>
+          <p>Iš paskutinio ketvirčio iš anksto nustatyta tvarka parinktas 125 vietas patikrino DI: 74 pavadino klaida, 43 – ne klaida, 8 – neaišku. Tai vienos patikros rezultatas, ne tikslumo matavimas.</p>
+          <p>Riba: užrakinimo laiko nepatvirtina joks išorinis liudytojas. Yra tik užrakto failai ir darbo žurnalas tame pačiame kompiuteryje.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 6. How findings were checked -->
+  <section class="sec plain" id="tikrinimas">
+    <div class="read prose">
+      <h2 class="h2">Kaip tikrinome, ką radome? <span class="fade">Kiekvieną DI rastą vietą tikrinome dar kartą, o svarbiausias sulyginome su oficialiu tekstu.</span></h2>
+      <ul class="steps">
+        <li>
+          <h3>Antra patikra su visu straipsniu</h3>
+          <p>DI iš naujo įvertina rastą vietą ir atsako, ar tai klaida. Visą straipsnį rodome todėl, kad iš vieno sakinio dažnai neįmanoma to pasakyti. Taip patikrintas kiekvienas DI pranešimas ir dauguma programos rastų vietų.</p>
+        </li>
+        <li>
+          <h3>Programos patikra</h3>
+          <p>Ar nurodyta vieta yra, ar ji panaikinta, ar ji buvo tą dieną, kai aktas priimtas. Daugumą svarbiausių DI citatų programa dar surado įstatymo tekste žodis į žodį.</p>
+        </li>
+        <li>
+          <h3>Sulyginimas su oficialiu tekstu</h3>
+          <p>Svarbiausias vietas stipresnis DI modelis palygino su e-tar tekstu ir registro duomenimis. Jei klaida pasitvirtino, ji pažymėta kaip „Patikrinta“.</p>
+        </li>
+      </ul>
+      <p>„Patikrinta“ reiškia, kad sutikrintas faktas, kurį galima pamatyti tekste: ar straipsnis yra, ar jis panaikintas, kokia data. Ar klaida teisiškai svarbi, turi pasakyti teisininkas.</p>
+      <p>Vietų, kurios pasirodė ne klaidos, neištrynėme. Jos sudėtos į <a href="radiniai.html#atmesta">atmestų sąrašą</a> su priežastimis. Savo pačių klaidas irgi užrašome darbo žurnale.</p>
+      <p>Daliai vietų DI dar įvertino galimą poveikį: kiek klaida galėtų pakeisti žmogaus teises, pareigas ar institucijos veiksmus. Tokios sąraše rodomos pirmiau.</p>
+      <details class="more">
+        <summary>Specialistams: kas ką tikrino</summary>
+        <div class="in">
+          <p>DI pranešimai: antrą patikrą kiekvienam atliko Claude Haiku. Stipriausius su įstatymo tekstu palygino Claude, dalį naujesnių – Claude Opus.</p>
+          <p>Kitų aktų vietos: pirmiausia programa pagal užrakintas taisykles, paskui Claude Haiku su visu kontekstu, t. y. su visu aktu arba 3&nbsp;500 ženklų prieš ir po nuorodos ir su visu cituojamu straipsniu kiekvienoje svarbioje redakcijoje. Neaiškias vietas jis tikrino du kartus.</p>
+          <p>483 klaidų iš DI paieškos ir registro pastabų citatos programa surastos įstatymo tekste žodis į žodį.</p>
+          <p>Sprendimus „klaida“, „tikėtina“, „abejotina“, „ne klaida“ ir poveikio lygius parinko Claude. Nė vieno jų dar netikrino teisininkas.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 7. Three groups -->
+  <section class="sec grey" id="grupes">
+    <div class="read prose">
+      <h2 class="h2">Kiek patikimos rastos klaidos? <span class="fade">Kiekviena turi vieną iš trijų žymų.</span></h2>
+      <p>Žyma rodo, kiek klaida patikrinta, o ne kokia ji svarbi. Visoje svetainėje žymos reiškia tą patį.</p>
+    </div>
+    <div class="wide">
+      <div class="groups">
+        <div class="c-ok">
+          <p class="big rv"><span class="ink circ" style="--d:.4s">613<svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M34 9 C 86 -1, 172 3, 194 24 C 208 42, 150 58, 92 56 C 32 54, 3 45, 6 28 C 9 14, 44 5, 76 4"/></svg></span></p>
+          <h3>Patikrinta</h3>
+          <p class="d">Stipresnis DI modelis sulygino vietą su oficialiu tekstu ir patvirtino klaidą.</p>
+        </div>
+        <div class="c-no">
+          <p class="big">6&nbsp;543</p>
+          <h3>Tikėtina klaida</h3>
+          <p class="d">Dvi patikros sutaria, kad tai klaida, bet su oficialiu tekstu jos dar nelyginome. Dalis pasirodys ne klaidos.</p>
+        </div>
+        <div class="c-weak">
+          <p class="big">6&nbsp;332</p>
+          <h3>Reikia pažiūrėti</h3>
+          <p class="d">Antra patikra abejojo arba programa negalėjo nustatyti. Daug šių vietų pasirodys ne klaidos.</p>
+        </div>
+      </div>
+      <div class="gbar" role="img" aria-label="Iš 13 488 pažymėtų vietų: 613 patikrinta, 6 543 tikėtinos klaidos, 6 332 reikia pažiūrėti">
+        <div class="track"><span class="t-ok c-ok"></span><span class="t-no c-no"></span><span class="t-weak c-weak"></span></div>
+        <div class="legend" aria-hidden="true"><span class="c-ok">Patikrinta 613</span><span class="c-no">Tikėtina klaida 6&nbsp;543</span><span class="c-weak">Reikia pažiūrėti 6&nbsp;332</span></div>
+      </div>
+    </div>
+    <div class="read prose">
+      <p>„Tikėtiną klaidą“ sudaro trys dalys. 2&nbsp;366 kitų teisės aktų nuorodos, dėl kurių sutaria programa ir DI. 4&nbsp;073 DI pranešimai, kuriuos klaida pavadino ir antra patikra arba Claude, pažiūrėjęs į tekstą. Dar 104 klaidos, kurios aprašytos, bet su oficialiu tekstu nesulygintos.</p>
+      <p>3&nbsp;240 vietų patikros atmetė kaip ne klaidas. Į 13&nbsp;488 jos neįskaičiuotos.</p>
+    </div>
+  </section>
+
+  <!-- 8. Not checked yet -->
+  <section class="sec plain" id="nepatikrinta">
+    <div class="read prose">
+      <h2 class="h2">Ko dar nepatikrinome? <span class="fade">Darbas nebaigtas, todėl surašome, ko jame trūksta.</span></h2>
+      <ul class="list">
+        <li>Sąrašo dar neperžiūrėjo nei teisininkas, nei Seimo kanceliarija.</li>
+        <li>Teismų sprendimų sistemingai nežiūrėjome.</li>
+        <li>Kitų teisės aktų nuorodas tikrinome tik į įstatymus. Nuorodų tarp pačių poįstatyminių aktų, pavyzdžiui, ministro įsakymo į Vyriausybės nutarimą, dar netikrinome.</li>
+        <li>Seimo nutarimų ir keičiančių aktų į šią patikrą neįtraukėme.</li>
+        <li>Kai kurių vietų programa negalėjo pastatyti ant laiko ašies, nes trūksta senų įstatymo redakcijų arba įstatymo dalys nenumeruotos. Tokios vietos pažymėtos „Reikia pažiūrėti“.</li>
+        <li>587 vietų, kur įstatymo tekstas pasikeitė nenurodžius keičiančio akto, DI netikrino. Jas reikia lyginti su keitimo aktais.</li>
+        <li>DI galėjo praleisti klaidų, ypač tų, kurias galima pamatyti tik lyginant kelis įstatymus ar jų istoriją.</li>
+        <li>Įstatymai keičiasi. Tikrinome tas redakcijas, kurios galiojo 2026 m. gruodžio 11–13 d.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 9. Check it yourself -->
+  <section class="grey end" id="patys">
+    <div class="wide">
+      <div class="cta-card one">
+        <div>
+          <h2>Kaip pasitikrinti patiems? <span class="fade">Kiekvieną klaidą galite atsiversti oficialiame tekste.</span></h2>
+          <p>Sąraše prie klaidų yra nuoroda į tą pačią teisės akto redakciją e-tar.lt, kurią tikrinome. Atsidarykite ją ir patys pažiūrėkite, ar nurodyta vieta yra ir kas joje parašyta.</p>
+          <p>Kodas (MIT licencija) ir duomenys (CC BY 4.0) atviri visiems. Taisyklės, jų užrakto failai ir darbo žurnalas, kuriame užrašytas kiekvienas žingsnis ir mūsų pačių klaidos, paskelbti kartu su kodu.</p>
+          <p>Jei radote klaidą, kurios mes nepastebėjome, ar manote, kad kuri nors mūsų rasta klaida yra ne klaida, parašykite mums. Ypač laukiame teisininkų ir teisės studentų.</p>
+          <div class="btns">
+            <a class="pill lg" href="radiniai.html">Žiūrėti visas klaidas</a>
+            <a class="pill ghost lg" href="./#padeti">Kaip prisidėti</a>
+            <!-- TODO: nuoroda veiks, kai repozitorija bus vieša -->
+            <a class="pill ghost lg" href="https://github.com/MykolasMi/ltlaw">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Nepriklausomas studentų projektas. Įstatymų tekstai paimti iš Teisės aktų registro (e-tar.lt).</p>
+    <nav aria-label="Apačia">
+      <a href="./">Pradžia</a>
+      <a href="radiniai.html">Visos klaidos</a>
+      <a href="https://github.com/MykolasMi/ltlaw">GitHub</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Draw the red pen marks when each block comes into view.
+  (function () {
+    var els = document.querySelectorAll(".rv");
+    if (!("IntersectionObserver" in window)) { els.forEach(function (el) { el.classList.add("on"); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px -12% 0px" });
+    els.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+</body>
+</html>

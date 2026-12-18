@@ -1,0 +1,3 @@
+{"law": "L1", "art": "9 priedas", "kind": "contradiction", "quote": "Iš šios sumos 183 808 tūkst. eurų", "against": "188 808", "why": "Footnote amount 183 808 differs from item 1 opening balance 188 808 of the same annex; may be a misprint, cannot be confirmed here.", "sure": "low"}
+{"law": "L1", "art": "12 priedas", "kind": "text", "quote": "2.2.", "against": "", "why": "Item 2.2 has no description or amount; item 3 follows directly with its own text.", "sure": "low"}
+{"law": "L1", "art": "1 priedas", "kind": "term", "quote": "KITOS PAJAMOS", "against": "Kitos pajamos", "why": "Name 'Kitos pajamos' is used both for the top-level group and for a sub-item of 'Pajamos už prekes ir paslaugas' with a different amount.", "sure": "low"}

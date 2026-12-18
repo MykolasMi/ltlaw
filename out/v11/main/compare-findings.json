@@ -1,0 +1,679 @@
+{
+ "lost": [
+  {
+   "id": "5046bafa50bc",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "missing_none"
+   ],
+   "doc": "TAR.95C79D036AA4",
+   "law": "Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "18^1",
+    "part": "12",
+    "point": null
+   },
+   "ref": "7 ir 8 punktus",
+   "designator": "this_part",
+   "level": "point",
+   "target": "18^1 str. 12 d. 7 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "18^1",
+    "part": "12",
+    "point": "7"
+   },
+   "status": "missing",
+   "target_doc": "TAR.95C79D036AA4",
+   "target_law": "Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2026-06-02",
+   "timing": "unknown",
+   "quote": "Valstybinė darbo inspekcija sustabdo leidimo galiojimą, panaikina leidimo galiojimo sustabdymą ar leidimo galiojimą ir praneša apie leidimo galiojimo sustabdymą, leidimo galiojimo sustabdymo panaikinimą ar leidimo galiojimo panaikinimą darbdaviui ne vėliau kaip per 3 darbo dienas nuo šio straipsnio 9, 10 ar 11 dalyje, išskyrus šios dalies 7 ir 8 punktus, nurodytų aplinkybių paaiškėjimo dienos.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.95C79D036AA4/asr"
+  },
+  {
+   "id": "c730a192b955",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "missing_none"
+   ],
+   "doc": "TAR.95C79D036AA4",
+   "law": "Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "18^1",
+    "part": "12",
+    "point": null
+   },
+   "ref": "7 ir 8 punktus",
+   "designator": "this_part",
+   "level": "point",
+   "target": "18^1 str. 12 d. 8 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "18^1",
+    "part": "12",
+    "point": "8"
+   },
+   "status": "missing",
+   "target_doc": "TAR.95C79D036AA4",
+   "target_law": "Lietuvos Respublikos darbuotojų saugos ir sveikatos įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2026-06-02",
+   "timing": "unknown",
+   "quote": "Valstybinė darbo inspekcija sustabdo leidimo galiojimą, panaikina leidimo galiojimo sustabdymą ar leidimo galiojimą ir praneša apie leidimo galiojimo sustabdymą, leidimo galiojimo sustabdymo panaikinimą ar leidimo galiojimo panaikinimą darbdaviui ne vėliau kaip per 3 darbo dienas nuo šio straipsnio 9, 10 ar 11 dalyje, išskyrus šios dalies 7 ir 8 punktus, nurodytų aplinkybių paaiškėjimo dienos.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.95C79D036AA4/asr"
+  },
+  {
+   "id": "c0f89ae9f682",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "citing_structure",
+    "missing_none"
+   ],
+   "doc": "TAR.9E5C5C16B6E6",
+   "law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "34",
+    "part": "2",
+    "point": null
+   },
+   "ref": "4, 5, 6, 8, 9, 11 punktuose",
+   "designator": "this_part",
+   "level": "point",
+   "target": "34 str. 2 d. 4 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "34",
+    "part": "2",
+    "point": "4"
+   },
+   "status": "missing",
+   "target_doc": "TAR.9E5C5C16B6E6",
+   "target_law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2015-06-23",
+   "timing": "unknown",
+   "quote": "Už alkoholio produktų, neatitinkančių Lietuvos Respublikoje galiojančių saugos ar kokybės reikalavimų, gaminimą ir pardavimą, žemės ūkio kilmės etilo alkoholio importą, alkoholio produktų gaminimą, laikymą, gabenimą ir pardavimą neturint šiai veiklai atitinkamos licencijos, šio Įstatymo 17 straipsnio 1 dalies 2, 3, 7, 10 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 6, 8, 9, 11 punktuose, 2 dalies 2, 3, 6, 8 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 7, 9 punktuose, 5–11, 13 ir 15 dalyse nustatytų reikalavimų nesilaikymą, taip pat už savivaldybių tarybų nustatytų prekybos alkoholiniais gėrimais švenčių ir masinių renginių d",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.9E5C5C16B6E6/asr"
+  },
+  {
+   "id": "3c05d9b2aa2c",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "citing_structure",
+    "missing_none"
+   ],
+   "doc": "TAR.9E5C5C16B6E6",
+   "law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "34",
+    "part": "2",
+    "point": null
+   },
+   "ref": "4, 5, 6, 8, 9, 11 punktuose",
+   "designator": "this_part",
+   "level": "point",
+   "target": "34 str. 2 d. 5 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "34",
+    "part": "2",
+    "point": "5"
+   },
+   "status": "missing",
+   "target_doc": "TAR.9E5C5C16B6E6",
+   "target_law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2015-06-23",
+   "timing": "unknown",
+   "quote": "Už alkoholio produktų, neatitinkančių Lietuvos Respublikoje galiojančių saugos ar kokybės reikalavimų, gaminimą ir pardavimą, žemės ūkio kilmės etilo alkoholio importą, alkoholio produktų gaminimą, laikymą, gabenimą ir pardavimą neturint šiai veiklai atitinkamos licencijos, šio Įstatymo 17 straipsnio 1 dalies 2, 3, 7, 10 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 6, 8, 9, 11 punktuose, 2 dalies 2, 3, 6, 8 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 7, 9 punktuose, 5–11, 13 ir 15 dalyse nustatytų reikalavimų nesilaikymą, taip pat už savivaldybių tarybų nustatytų prekybos alkoholiniais gėrimais švenčių ir masinių renginių d",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.9E5C5C16B6E6/asr"
+  },
+  {
+   "id": "9a342dfbca7a",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "citing_structure",
+    "missing_none"
+   ],
+   "doc": "TAR.9E5C5C16B6E6",
+   "law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "34",
+    "part": "2",
+    "point": null
+   },
+   "ref": "4, 5, 6, 8, 9, 11 punktuose",
+   "designator": "this_part",
+   "level": "point",
+   "target": "34 str. 2 d. 6 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "34",
+    "part": "2",
+    "point": "6"
+   },
+   "status": "missing",
+   "target_doc": "TAR.9E5C5C16B6E6",
+   "target_law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2015-06-23",
+   "timing": "unknown",
+   "quote": "Už alkoholio produktų, neatitinkančių Lietuvos Respublikoje galiojančių saugos ar kokybės reikalavimų, gaminimą ir pardavimą, žemės ūkio kilmės etilo alkoholio importą, alkoholio produktų gaminimą, laikymą, gabenimą ir pardavimą neturint šiai veiklai atitinkamos licencijos, šio Įstatymo 17 straipsnio 1 dalies 2, 3, 7, 10 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 6, 8, 9, 11 punktuose, 2 dalies 2, 3, 6, 8 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 7, 9 punktuose, 5–11, 13 ir 15 dalyse nustatytų reikalavimų nesilaikymą, taip pat už savivaldybių tarybų nustatytų prekybos alkoholiniais gėrimais švenčių ir masinių renginių d",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.9E5C5C16B6E6/asr"
+  },
+  {
+   "id": "e6ab4907e8e6",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "citing_structure",
+    "missing_none"
+   ],
+   "doc": "TAR.9E5C5C16B6E6",
+   "law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "34",
+    "part": "2",
+    "point": null
+   },
+   "ref": "4, 5, 6, 8, 9, 11 punktuose",
+   "designator": "this_part",
+   "level": "point",
+   "target": "34 str. 2 d. 8 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "34",
+    "part": "2",
+    "point": "8"
+   },
+   "status": "missing",
+   "target_doc": "TAR.9E5C5C16B6E6",
+   "target_law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2015-06-23",
+   "timing": "unknown",
+   "quote": "Už alkoholio produktų, neatitinkančių Lietuvos Respublikoje galiojančių saugos ar kokybės reikalavimų, gaminimą ir pardavimą, žemės ūkio kilmės etilo alkoholio importą, alkoholio produktų gaminimą, laikymą, gabenimą ir pardavimą neturint šiai veiklai atitinkamos licencijos, šio Įstatymo 17 straipsnio 1 dalies 2, 3, 7, 10 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 6, 8, 9, 11 punktuose, 2 dalies 2, 3, 6, 8 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 7, 9 punktuose, 5–11, 13 ir 15 dalyse nustatytų reikalavimų nesilaikymą, taip pat už savivaldybių tarybų nustatytų prekybos alkoholiniais gėrimais švenčių ir masinių renginių d",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.9E5C5C16B6E6/asr"
+  },
+  {
+   "id": "a6d9c404a2b1",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "citing_structure",
+    "missing_none"
+   ],
+   "doc": "TAR.9E5C5C16B6E6",
+   "law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "34",
+    "part": "2",
+    "point": null
+   },
+   "ref": "4, 5, 6, 8, 9, 11 punktuose",
+   "designator": "this_part",
+   "level": "point",
+   "target": "34 str. 2 d. 9 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "34",
+    "part": "2",
+    "point": "9"
+   },
+   "status": "missing",
+   "target_doc": "TAR.9E5C5C16B6E6",
+   "target_law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2015-06-23",
+   "timing": "unknown",
+   "quote": "Už alkoholio produktų, neatitinkančių Lietuvos Respublikoje galiojančių saugos ar kokybės reikalavimų, gaminimą ir pardavimą, žemės ūkio kilmės etilo alkoholio importą, alkoholio produktų gaminimą, laikymą, gabenimą ir pardavimą neturint šiai veiklai atitinkamos licencijos, šio Įstatymo 17 straipsnio 1 dalies 2, 3, 7, 10 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 6, 8, 9, 11 punktuose, 2 dalies 2, 3, 6, 8 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 7, 9 punktuose, 5–11, 13 ir 15 dalyse nustatytų reikalavimų nesilaikymą, taip pat už savivaldybių tarybų nustatytų prekybos alkoholiniais gėrimais švenčių ir masinių renginių d",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.9E5C5C16B6E6/asr"
+  },
+  {
+   "id": "cff7620ea479",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "citing_structure",
+    "missing_none"
+   ],
+   "doc": "TAR.9E5C5C16B6E6",
+   "law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "34",
+    "part": "2",
+    "point": null
+   },
+   "ref": "4, 5, 6, 8, 9, 11 punktuose",
+   "designator": "this_part",
+   "level": "point",
+   "target": "34 str. 2 d. 11 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "34",
+    "part": "2",
+    "point": "11"
+   },
+   "status": "missing",
+   "target_doc": "TAR.9E5C5C16B6E6",
+   "target_law": "Lietuvos Respublikos alkoholio kontrolės įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2015-06-23",
+   "timing": "unknown",
+   "quote": "Už alkoholio produktų, neatitinkančių Lietuvos Respublikoje galiojančių saugos ar kokybės reikalavimų, gaminimą ir pardavimą, žemės ūkio kilmės etilo alkoholio importą, alkoholio produktų gaminimą, laikymą, gabenimą ir pardavimą neturint šiai veiklai atitinkamos licencijos, šio Įstatymo 17 straipsnio 1 dalies 2, 3, 7, 10 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 6, 8, 9, 11 punktuose, 2 dalies 2, 3, 6, 8 punktuose (jeigu tai neužtraukia baudžiamosios atsakomybės), šios dalies 4, 5, 7, 9 punktuose, 5–11, 13 ir 15 dalyse nustatytų reikalavimų nesilaikymą, taip pat už savivaldybių tarybų nustatytų prekybos alkoholiniais gėrimais švenčių ir masinių renginių d",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.9E5C5C16B6E6/asr"
+  },
+  {
+   "id": "19d85dd49435",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "missing_none"
+   ],
+   "doc": "TAR.F31E79DEC55D",
+   "law": "Lietuvos Respublikos statybos įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "27^2",
+    "part": "1",
+    "point": null
+   },
+   "ref": "6 ir 6^1 punktus",
+   "designator": "this_part",
+   "level": "point",
+   "target": "27^2 str. 1 d. 6 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "27^2",
+    "part": "1",
+    "point": "6"
+   },
+   "status": "missing",
+   "target_doc": "TAR.F31E79DEC55D",
+   "target_law": "Lietuvos Respublikos statybos įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2025-06-10",
+   "timing": "unknown",
+   "quote": "Statytojas (užsakovas) privalo Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ pranešti apie statybos pradžią, kai šio įstatymo 27 straipsnio 1 dalyje, išskyrus šios dalies 6 ir 6^1 punktus, nurodytais atvejais privalomas statybą leidžiantis dokumentas arba šio įstatymo 27 straipsnio 1^1 dalyje nurodytais atvejais.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.F31E79DEC55D/asr"
+  },
+  {
+   "id": "6b6057e9d83c",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "missing_none"
+   ],
+   "doc": "TAR.F31E79DEC55D",
+   "law": "Lietuvos Respublikos statybos įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "27^2",
+    "part": "1",
+    "point": null
+   },
+   "ref": "6 ir 6^1 punktus",
+   "designator": "this_part",
+   "level": "point",
+   "target": "27^2 str. 1 d. 6^1 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "27^2",
+    "part": "1",
+    "point": "6^1"
+   },
+   "status": "missing",
+   "target_doc": "TAR.F31E79DEC55D",
+   "target_law": "Lietuvos Respublikos statybos įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2025-06-10",
+   "timing": "unknown",
+   "quote": "Statytojas (užsakovas) privalo Lietuvos Respublikos statybos leidimų ir statybos valstybinės priežiūros informacinėje sistemoje „Infostatyba“ pranešti apie statybos pradžią, kai šio įstatymo 27 straipsnio 1 dalyje, išskyrus šios dalies 6 ir 6^1 punktus, nurodytais atvejais privalomas statybą leidžiantis dokumentas arba šio įstatymo 27 straipsnio 1^1 dalyje nurodytais atvejais.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.F31E79DEC55D/asr"
+  },
+  {
+   "id": "9f58611e760a",
+   "class": "A2",
+   "tier": "strong",
+   "weak": [],
+   "doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+   "law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+   "at": {
+    "seg": 1,
+    "art": "256",
+    "part": "8",
+    "point": null
+   },
+   "ref": "7 dalyje",
+   "designator": "this_art",
+   "level": "part",
+   "target": "256 str. 7 d.",
+   "tgt": {
+    "seg": 1,
+    "art": "256",
+    "part": "7"
+   },
+   "status": "missing",
+   "target_doc": "4ebe66c0262311e5bf92d6af3f6a2e8b",
+   "target_law": "Lietuvos Respublikos administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. Lietuvos Respublikos administracinių nusižengimų kodeksas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2015-06-25",
+   "timing": "unknown",
+   "quote": "Šio straipsnio 7 dalyje numatytas administracinis nusižengimas, padarytas pakartotinai,",
+   "hint_lost_superscript": null,
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/4ebe66c0262311e5bf92d6af3f6a2e8b/asr"
+  },
+  {
+   "id": "81a6e30430fe",
+   "class": "A2",
+   "tier": "strong",
+   "weak": [],
+   "doc": "TAR.915C6D6EB2A5",
+   "law": "Lietuvos Respublikos socialinės paramos mokiniams įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "5",
+    "part": "4",
+    "point": null
+   },
+   "ref": "15 straipsnio 4 dalies 4 punktą",
+   "designator": "self",
+   "level": "point",
+   "target": "15 str. 4 d. 4 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "15",
+    "part": "4",
+    "point": "4"
+   },
+   "status": "missing",
+   "target_doc": "TAR.915C6D6EB2A5",
+   "target_law": "Lietuvos Respublikos socialinės paramos mokiniams įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2019-12-05",
+   "timing": "unknown",
+   "quote": "Mokiniai turi teisę į nemokamus pusryčius, pietus, pavakarius, maitinimą mokyklų organizuojamose vasaros poilsio stovyklose ir paramą mokinio reikmenims įsigyti pagal šio įstatymo 15 straipsnio 4 dalies 4 punktą.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.915C6D6EB2A5/asr"
+  },
+  {
+   "id": "c7f1afaf8e1b",
+   "class": "A2",
+   "tier": "strong",
+   "weak": [],
+   "doc": "TAR.E5509883EBB4",
+   "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "11",
+    "part": "3",
+    "point": null
+   },
+   "ref": "6 straipsnio 1 dalies 3^1 ir 3^2 punktuose",
+   "designator": "self",
+   "level": "point",
+   "target": "6 str. 1 d. 3^2 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "6",
+    "part": "1",
+    "point": "3^2"
+   },
+   "status": "missing",
+   "target_doc": "TAR.E5509883EBB4",
+   "target_law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2024-04-18",
+   "timing": "unknown",
+   "quote": "Fizinis asmuo, išskyrus šio įstatymo 6 straipsnio 1 dalies 3^1 ir 3^2 punktuose nurodytus asmenis, laikomas nepriekaištingos reputacijos, išskyrus atvejus, kai:",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.E5509883EBB4/asr"
+  },
+  {
+   "id": "374fdd457f6f",
+   "class": "A2",
+   "tier": "strong",
+   "weak": [],
+   "doc": "TAR.E5509883EBB4",
+   "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "6",
+    "part": "5",
+    "point": "2"
+   },
+   "ref": "1 dalies 2, 3, 3^1 ir 3^2 punktuose",
+   "designator": "this_art",
+   "level": "point",
+   "target": "6 str. 1 d. 3^2 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "6",
+    "part": "1",
+    "point": "3^2"
+   },
+   "status": "missing",
+   "target_doc": "TAR.E5509883EBB4",
+   "target_law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2024-04-18",
+   "timing": "unknown",
+   "quote": "2) kreiptis į Lietuvos Respublikos valstybės saugumo departamentą dėl išvadų, ar šio straipsnio 1 dalies 2, 3, 3^1 ir 3^2 punktuose ir 2 dalies 3 punkte nurodyti asmenys ir bendrovės veikla nekelia grėsmės valstybės saugumui;",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.E5509883EBB4/asr"
+  },
+  {
+   "id": "d78a7f6c96b5",
+   "class": "A2",
+   "tier": "strong",
+   "weak": [],
+   "doc": "TAR.E5509883EBB4",
+   "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "6",
+    "part": "5",
+    "point": "3"
+   },
+   "ref": "1 dalies 2, 3, 3^1 ir 3^2 punktuose",
+   "designator": "this_art",
+   "level": "point",
+   "target": "6 str. 1 d. 3^2 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "6",
+    "part": "1",
+    "point": "3^2"
+   },
+   "status": "missing",
+   "target_doc": "TAR.E5509883EBB4",
+   "target_law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2024-04-18",
+   "timing": "unknown",
+   "quote": "3) kreiptis į Finansinių nusikaltimų tyrimo tarnybą prie Vidaus reikalų ministerijos dėl turimos neigiamos informacijos apie bendrovę ir šio straipsnio 1 dalies 2, 3, 3^1 ir 3^2 punktuose ir 2 dalies 3 punkte nurodytus asmenis pateikimo;",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.E5509883EBB4/asr"
+  },
+  {
+   "id": "f7c387844899",
+   "class": "A2",
+   "tier": "strong",
+   "weak": [],
+   "doc": "TAR.E5509883EBB4",
+   "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "6",
+    "part": "5^1",
+    "point": null
+   },
+   "ref": "1 dalies 2, 3, 3^1 ir 3^2 punktuose",
+   "designator": "this_art",
+   "level": "point",
+   "target": "6 str. 1 d. 3^2 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "6",
+    "part": "1",
+    "point": "3^2"
+   },
+   "status": "missing",
+   "target_doc": "TAR.E5509883EBB4",
+   "target_law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2024-04-18",
+   "timing": "unknown",
+   "quote": "Priežiūros tarnyba, vertindama bendrovės, šio straipsnio 1 dalies 2, 3, 3^1 ir 3^2 punktuose ir 2 dalies 3 punkte nurodytų asmenų atitiktį šio įstatymo 11 straipsnyje nurodytam nepriekaištingos reputacijos reikalavimui, gali naudotis ir kitų valstybės registrų ir valstybės informacinių sistemų duomenimis.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.E5509883EBB4/asr"
+  },
+  {
+   "id": "ef6fc7f544f1",
+   "class": "A2",
+   "tier": "strong",
+   "weak": [],
+   "doc": "TAR.E5509883EBB4",
+   "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "7^4",
+    "part": "10",
+    "point": null
+   },
+   "ref": "6 straipsnio 1 dalies 2, 3^1 ir 3^2 punktuose",
+   "designator": "self",
+   "level": "point",
+   "target": "6 str. 1 d. 3^2 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "6",
+    "part": "1",
+    "point": "3^2"
+   },
+   "status": "missing",
+   "target_doc": "TAR.E5509883EBB4",
+   "target_law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2024-04-18",
+   "timing": "unknown",
+   "quote": "Lošimų organizatorius privalo Priežiūros tarnybai jos nustatyta tvarka pranešti apie šio įstatymo 6 straipsnio 1 dalies 2, 3^1 ir 3^2 punktuose nurodytų asmenų pasikeitimą ne vėliau kaip per 20 darbo dienų nuo duomenų pasikeitimo dienos ir pateikti šio įstatymo 6 straipsnio 1 dalies 2, 3^1 ir 3^2 punktuose nurodytus dokumentus ir duomenis.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.E5509883EBB4/asr"
+  },
+  {
+   "id": "a2016705c649",
+   "class": "A2",
+   "tier": "strong",
+   "weak": [],
+   "doc": "TAR.E5509883EBB4",
+   "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "7^4",
+    "part": "10",
+    "point": null
+   },
+   "ref": "6 straipsnio 1 dalies 2, 3^1 ir 3^2 punktuose",
+   "designator": "self",
+   "level": "point",
+   "target": "6 str. 1 d. 3^2 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "6",
+    "part": "1",
+    "point": "3^2"
+   },
+   "status": "missing",
+   "target_doc": "TAR.E5509883EBB4",
+   "target_law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2024-04-18",
+   "timing": "unknown",
+   "quote": "Lošimų organizatorius privalo Priežiūros tarnybai jos nustatyta tvarka pranešti apie šio įstatymo 6 straipsnio 1 dalies 2, 3^1 ir 3^2 punktuose nurodytų asmenų pasikeitimą ne vėliau kaip per 20 darbo dienų nuo duomenų pasikeitimo dienos ir pateikti šio įstatymo 6 straipsnio 1 dalies 2, 3^1 ir 3^2 punktuose nurodytus dokumentus ir duomenis.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.E5509883EBB4/asr"
+  },
+  {
+   "id": "cf1182206a73",
+   "class": "A2",
+   "tier": "strong",
+   "weak": [],
+   "doc": "TAR.E5509883EBB4",
+   "law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "7^4",
+    "part": "10",
+    "point": null
+   },
+   "ref": "6 straipsnio 1 dalies 2, 3^1 ir 3^2 punktuose",
+   "designator": "self",
+   "level": "point",
+   "target": "6 str. 1 d. 3^2 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "6",
+    "part": "1",
+    "point": "3^2"
+   },
+   "status": "missing",
+   "target_doc": "TAR.E5509883EBB4",
+   "target_law": "Lietuvos Respublikos azartinių lošimų įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2024-04-18",
+   "timing": "unknown",
+   "quote": "Priežiūros tarnyba per 3 darbo dienas nuo visų tinkamų dokumentų ir duomenų gavimo iš lošimų organizatoriaus dienos turi kreiptis į šio įstatymo 6 straipsnio 5 dalies 1–3 punktuose nurodytas institucijas dėl išvadų ir informacijos apie šio įstatymo 6 straipsnio 1 dalies 2, 3^1 ir 3^2 punktuose nurodytus asmenis gavimo.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.E5509883EBB4/asr"
+  }
+ ],
+ "new": [],
+ "same_place_new_id": [],
+ "tier": []
+}

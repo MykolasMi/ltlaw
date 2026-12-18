@@ -1,0 +1,2 @@
+{"law": "L1", "art": "19 straipsnis 4 dalis", "kind": "text", "quote": "kompensuojamas kas 6 mėnesiai", "against": "", "why": "Wrong case after 'kas': 'mėnesius' (accusative) is expected, not nominative 'mėnesiai'.", "sure": "medium"}
+{"law": "L1", "art": "Pastaba (redakcijos pastaba po 28 straipsnio)", "kind": "date", "quote": "iki 2019-12-31", "against": "", "why": "Editorial note only, not a provision; a long-expired end date stated in present tense. Probably harmless, mention for checking.", "sure": "low"}

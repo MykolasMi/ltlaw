@@ -1,0 +1,960 @@
+{
+ "summary": {
+  "date": "2026-12-17",
+  "checked_entries": 598,
+  "web_requests": 4,
+  "groups": {
+   "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA": [
+    25,
+    113,
+    114,
+    115,
+    128,
+    147,
+    148,
+    282,
+    316,
+    317,
+    318,
+    319,
+    320,
+    377,
+    504
+   ],
+   "PASENĘS TEKSTAS": [
+    44,
+    45,
+    125,
+    277,
+    278,
+    311,
+    312,
+    313,
+    541,
+    554,
+    555,
+    556
+   ],
+   "PAKEISTAS": [
+    63,
+    239,
+    439,
+    440,
+    441
+   ],
+   "ĮVYKDYTAS": [
+    133,
+    224,
+    366,
+    372,
+    379,
+    398,
+    399,
+    418,
+    443,
+    444,
+    450,
+    453,
+    464,
+    468,
+    469,
+    470,
+    471,
+    472,
+    473,
+    474,
+    475,
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483,
+    484,
+    485,
+    486,
+    487,
+    488,
+    489,
+    490,
+    491,
+    492,
+    493,
+    494,
+    495,
+    496,
+    497,
+    498,
+    499,
+    500,
+    505,
+    540,
+    574
+   ],
+   "NEAIŠKU": [
+    395,
+    396,
+    508,
+    509,
+    510,
+    542,
+    543,
+    544
+   ]
+  },
+  "newer_edition_not_in_copy": [
+   15,
+   16,
+   42,
+   84,
+   87,
+   129,
+   169,
+   220,
+   258,
+   310,
+   323,
+   344,
+   436
+  ],
+  "corpus_908": {
+   "replaced_or_repealed_confirmed": [
+    "TAR.0C2D1F38F3A7 (AB I-528)",
+    "TAR.22F9E22CD358 (ŪB I-676)",
+    "TAR.A7991130B5FA (privatizavimo I-1001)",
+    "TAR.DE63AAC4EF06 (Laikinasis Pagrindinis Įstatymas I-14; TAR pastaba: netenka galios įsigaliojus Konstitucijai)"
+   ],
+   "probable": [
+    "TAR.550E926ACCE5 (Žemės reformos 1922)",
+    "8 Seimo statuto 1993 m. dalys (I-158, I-179, I-191, I-259, I-260, I-276, I-279, I-304)"
+   ],
+   "repeal_already_scheduled": [
+    "TAR.38E82AA2664C NT registro įst. (2027-01-01)",
+    "NT registro įst. įgyvendinimo įst. (2027-01-01)",
+    "gėlo požeminio vandens gręžinių įteisinimo laikinasis (2027-01-01)",
+    "bb38ee90... pieno (2027-03-01)",
+    "ribojamųjų priemonių dėl agresijos prieš Ukrainą (2028-01-01)"
+   ],
+   "stale_text": [
+    "TAR.D0CD0966D67F Vietos savivaldos",
+    "420f4dd0927c11e9ae2e9d61b1f977b3 Specialiųjų žemės naudojimo sąlygų",
+    "TAR.6EA8AC8A483B Geležinkelių transporto kodeksas"
+   ],
+   "unnumbered_list_entries": {
+    "replaced_confirmed": 74,
+    "probable": 84,
+    "stale_own_text": 195,
+    "stale_other_acts_citing": 857
+   }
+  },
+  "examples": {
+   "64": "Galioja; skaityta red. 2026-11-01–2026-12-31 galioja šiandien; 2027-01-01 redakcijoje 207 str. nepakitęs. 2 d. (ne vėliau kaip prieš 7 darbo dienas iki konsultacijų) ir 4 d. (konsultacijos pradedamos per 5 dienas nuo informacijos gavimo) kartu neįvykdomos; 1, 3, 5 d. to neišsprendžia. Tinka pavyzdžiu.",
+   "139": "Galioja; red. nuo 2026-01-01 be pabaigos datos (paskutinė). Formaliai 3 p. neišskiria 4 p., bet 5 p. kalba apie bet kurį „žmogų“ (ir nepilnametį), o 3 p. 5 p. atvejus išskiria; be to, 4 p. – specialioji norma. Teisininkas rastų 40 BSI. Asimetrija tikra, bet „wow“ pavyzdžiu silpna."
+  }
+ },
+ "entries": [
+  {
+   "num": 25,
+   "law": "Žemės įstatymas",
+   "place": "64 str. 3 d.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2027-01-01 (XV-1067): „54 ir 59 straipsniuose“ – ištaisyta",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 44,
+   "law": "Vietos savivaldos įstatymas, TAR.D0CD0966D67F",
+   "place": "55 str. 3 d.",
+   "group": "PASENĘS TEKSTAS",
+   "evidence": "Skaityta red. nuo 2026-05-01 iki 2026-12-14. Galiojanti – nuo 2026-12-15 iki 2026-12-31 (e-tar, rs/actualedition/TAR.D0CD0966D67F/pMyQiNOHUN, žiūrėta 2026-12-17). Registro kopijoje šios redakcijos nėra.",
+   "current_law": "Klaida lieka: pažymėti žodžiai yra ir naujoje redakcijoje (55 str. 3 d. tebėra, su TAR pastaba apie KT nutarimą).",
+   "todo": "Pakeisti redakcijos datą ir nuorodą; radinys lieka."
+  },
+  {
+   "num": 45,
+   "law": "Vietos savivaldos įstatymas, TAR.D0CD0966D67F",
+   "place": "6 str. 5 p. ir 7 str. 6 p.",
+   "group": "PASENĘS TEKSTAS",
+   "evidence": "Skaityta red. nuo 2026-05-01 iki 2026-12-14. Galiojanti – nuo 2026-12-15 iki 2026-12-31 (e-tar, rs/actualedition/TAR.D0CD0966D67F/pMyQiNOHUN, žiūrėta 2026-12-17). Registro kopijoje šios redakcijos nėra.",
+   "current_law": "Klaida lieka: pažymėti žodžiai yra ir naujoje redakcijoje.",
+   "todo": "Pakeisti redakcijos datą ir nuorodą; radinys lieka."
+  },
+  {
+   "num": 63,
+   "law": "Akcinių bendrovių įstatymas Nr. I-528 (1994), TAR.0C2D1F38F3A7",
+   "place": "20 str. 4 d. 2 p.",
+   "group": "PAKEISTAS",
+   "evidence": "Naujasis įstatymas Nr. VIII-1835 (TAR.E22116F1B0E0), 79 str. 2 d.: „Nuo šio Įstatymo įsigaliojimo ... akcinių bendrovių įstatymas Nr. I-528 ... taikomas reorganizuoti ir likviduoti bendrovėms, dėl kurių ... sprendimai priimti iki 2001 m. birželio 30 d.“ Registre I-528 tebėra „galioja“.",
+   "current_law": "Klaidos nėra. VIII-1835 28 str. (red. nuo 2026-11-01): 1 d. (2/3) sąraše pirmumo teisės atšaukimo nėra; 2 d.: „Kvalifikuota balsų dauguma, kuri negali būti mažesnė kaip 3/4 ... priimamas sprendimas atšaukti visiems akcininkams pirmumo teisę“. Vienas reikalavimas.",
+   "todo": "Išimti iš numeruoto sąrašo."
+  },
+  {
+   "num": 113,
+   "law": "Statybos įstatymas",
+   "place": "24 ir 26 d.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2027-05-01 24 d. žodžių „rangos sutarties pasirašymo dieną“ nebėra, 26 d. lieka – greičiausiai ištaisyta",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 114,
+   "law": "Nekilnojamojo turto kadastro įstatymas",
+   "place": "15 str.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2027-01-01 straipsnis perrašytas, abiejų termino sakinių nebėra",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 115,
+   "law": "Žemės įstatymas",
+   "place": "32 str. 3 d. 7 p. ir 6 d. 1 p.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2027-01-01 Nacionalinės žemės tarnybos punktas „Neteko galios nuo 2027-01-01“ – prieštaravimo nebelieka",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 125,
+   "law": "Geležinkelių transporto kodeksas, TAR.6EA8AC8A483B",
+   "place": "52 str. 4 d.",
+   "group": "PASENĘS TEKSTAS",
+   "evidence": "Skaityta red. nuo 2026-01-01 iki 2026-12-11. Galiojanti – nuo 2026-12-12 iki 2026-12-31 (registro kopija, suvestinės id PdEGfWgBhj).",
+   "current_law": "Klaida lieka: pažymėti žodžiai yra 2026-12-12 ir 2027-01-01 redakcijose.",
+   "todo": "Pakeisti redakcijos datą ir nuorodą; radinys lieka."
+  },
+  {
+   "num": 128,
+   "law": "Pašarų įstatymas",
+   "place": "3 str. 16 d.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2027-01-01 nuoroda „6 straipsnio 1 dalyje“, tokia dalis yra – ištaisyta",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 133,
+   "law": "Apylinkės teismo reorganizavimo įstatymas Nr. XIV-2799 (2024)",
+   "place": "priedo 29 p.; priedo 32.1 p.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Vienkartinė reorganizacija; tekste – „Nuo 2025 m. sausio 1 d. ... perima“.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 147,
+   "law": "LRT įstatymas",
+   "place": "15 str. 5 d.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2028-01-01 įstatymas pertvarkytas, „pareikšto nepasitikėjimo“ pagrindo nebėra",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 148,
+   "law": "LRT įstatymas",
+   "place": "17 str. 5 d.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2028-01-01 kaip 147",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 224,
+   "law": "Finansų rinkos priežiūros sistemos pertvarkos įstatymas Nr. XI-1665 (2011)",
+   "place": "2 str. 2 d.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Vienkartinė pertvarka (2012 m. sujungimas su Lietuvos banku); tik pirminis tekstas.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 239,
+   "law": "Valstybės ir savivaldybių turto privatizavimo įstatymas Nr. I-1001 (1995), TAR.A7991130B5FA",
+   "place": "17 str. 2 d. 1 p.",
+   "group": "PAKEISTAS",
+   "evidence": "Paties teksto (red. nuo 1997-12-01) TAR pastaba: „Įstatymas Nr. I-1001 1997-12-01 netenka galios, išskyrus objektų privatizavimą, kurių privatizavimo programos ... patvirtintos iki 1997-12-01“; pakeitė Nr. VIII-480 (TAR.7055451E838B). Registre I-1001 – „galioja“.",
+   "current_law": "Klaidos nėra: VIII-480 (dabar – Valstybei ir savivaldybėms priklausančių akcijų privatizavimo įstatymas, red. nuo 2026-06-01) nei „Vertybinių popierių komisijos“, nei „prospekto“ nemini.",
+   "todo": "Išimti iš numeruoto sąrašo."
+  },
+  {
+   "num": 277,
+   "law": "Specialiųjų žemės naudojimo sąlygų įstatymas, 420f4dd0927c11e9ae2e9d61b1f977b3",
+   "place": "107 str.",
+   "group": "PASENĘS TEKSTAS",
+   "evidence": "Skaityta red. nuo 2026-10-28 iki 2026-12-14. Galiojanti – nuo 2026-12-15 iki 2027-02-28 (e-tar, rs/actualedition/.../TARrnsAUqR, žiūrėta 2026-12-17). Registro kopijoje jos nėra.",
+   "current_law": "Klaida lieka: pažymėti žodžiai yra naujoje redakcijoje.",
+   "todo": "Pakeisti redakcijos datą ir nuorodą; radinys lieka."
+  },
+  {
+   "num": 278,
+   "law": "Specialiųjų žemės naudojimo sąlygų įstatymas, 420f4dd0927c11e9ae2e9d61b1f977b3",
+   "place": "99 str. 12 p. a pp.",
+   "group": "PASENĘS TEKSTAS",
+   "evidence": "Skaityta red. nuo 2026-10-28 iki 2026-12-14. Galiojanti – nuo 2026-12-15 iki 2027-02-28 (e-tar, rs/actualedition/.../TARrnsAUqR, žiūrėta 2026-12-17). Registro kopijoje jos nėra.",
+   "current_law": "Klaida lieka: pažymėti žodžiai yra naujoje redakcijoje.",
+   "todo": "Pakeisti redakcijos datą ir nuorodą; radinys lieka."
+  },
+  {
+   "num": 282,
+   "law": "Nekilnojamojo turto kadastro įstatymas",
+   "place": "11 str. 10^1 ir 11^1 d.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2027-01-01 pažymėtų sakinių nebėra",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 311,
+   "law": "Geležinkelių transporto kodeksas, TAR.6EA8AC8A483B",
+   "place": "29 (puslapio žymė)",
+   "group": "PASENĘS TEKSTAS",
+   "evidence": "Skaityta red. nuo 2026-01-01 iki 2026-12-11. Galiojanti – nuo 2026-12-12 iki 2026-12-31 (registro kopija, suvestinės id PdEGfWgBhj).",
+   "current_law": "Klaida lieka: pažymėti žodžiai yra 2026-12-12 ir 2027-01-01 redakcijose.",
+   "todo": "Pakeisti redakcijos datą ir nuorodą; radinys lieka."
+  },
+  {
+   "num": 312,
+   "law": "Geležinkelių transporto kodeksas, TAR.6EA8AC8A483B",
+   "place": "29 (puslapio žymė)",
+   "group": "PASENĘS TEKSTAS",
+   "evidence": "Skaityta red. nuo 2026-01-01 iki 2026-12-11. Galiojanti – nuo 2026-12-12 iki 2026-12-31 (registro kopija, suvestinės id PdEGfWgBhj).",
+   "current_law": "Klaida lieka: pažymėti žodžiai yra 2026-12-12 ir 2027-01-01 redakcijose.",
+   "todo": "Pakeisti redakcijos datą ir nuorodą; radinys lieka."
+  },
+  {
+   "num": 313,
+   "law": "Geležinkelių transporto kodeksas, TAR.6EA8AC8A483B",
+   "place": "68 str. 2 d.",
+   "group": "PASENĘS TEKSTAS",
+   "evidence": "Skaityta red. nuo 2026-01-01 iki 2026-12-11. Galiojanti – nuo 2026-12-12 iki 2026-12-31 (registro kopija, suvestinės id PdEGfWgBhj).",
+   "current_law": "Klaida lieka: pažymėti žodžiai yra 2026-12-12 ir 2027-01-01 redakcijose.",
+   "todo": "Pakeisti redakcijos datą ir nuorodą; radinys lieka."
+  },
+  {
+   "num": 316,
+   "law": "Geležinkelių transporto eismo saugos įstatymas",
+   "place": "9 str. 19 d.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2027-05-01 dalys pernumeruotos; ar klaida lieka – nepatikrinta",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 317,
+   "law": "Geležinkelių transporto eismo saugos įstatymas",
+   "place": "30 str. 2 d.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2027-05-01 nuoroda „29 straipsnio 5 dalyje“ lieka, 29 str. pertvarkytas – nepatikrinta",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 318,
+   "law": "Geležinkelių transporto eismo saugos įstatymas",
+   "place": "7 str. 2 d. 4 p.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2027-05-01 nuoroda į 7 dalį, kuri ir yra metinis planas – ištaisyta",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 319,
+   "law": "Geležinkelių transporto eismo saugos įstatymas",
+   "place": "27 str. 13 d.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2027-05-01 pernumeruota – nepatikrinta",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 320,
+   "law": "Geležinkelių transporto eismo saugos įstatymas",
+   "place": "8 str. 22 d.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2027-05-01 pernumeruota – nepatikrinta",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 366,
+   "law": "AB „Alytaus tekstilė“ akcijų įsigijimo įstatymas Nr. IX-1724 (2003)",
+   "place": "1 str. 2 d.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Vienkartinis sandoris 2003 m.; minimas Valstybės turto fondo įstatymas negalioja nuo 2014-10-01.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 372,
+   "law": "Įstatymas dėl amnestijos akto Nr. VIII-1619 (2000)",
+   "place": "3 str.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Amnestija veikoms iki 2000 m.; registre yra ir 2018 m. amnestijos įstatymas XIII-1640.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 377,
+   "law": "LRT įstatymas",
+   "place": "13 str. 9 d. 5 p.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2028-01-01 kaip 147",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 379,
+   "law": "Gyventojų pensinio aprūpinimo gerinimo įstatymas Nr. I-422 (1990)",
+   "place": "23 str.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Paskutinė redakcija 1994-05-25; pensijų didinimas rubliais (1 str.: „10 rublių“). Panaikinimo nuostatos kopijoje nerasta.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“ (arba NEAIŠKU)."
+  },
+  {
+   "num": 395,
+   "law": "Dėl Lietuvos vystymo banko steigimo ir statuto patvirtinimo Nr. I-335 (1993)",
+   "place": "statuto 12 str.",
+   "group": "NEAIŠKU",
+   "evidence": "Registre „galioja“, paskutinė redakcija 1999-03-30; ar bankas dar veikia – nepatikrinta.",
+   "current_law": "Netaikoma.",
+   "todo": "Ne į top 15, kol nepatikrinta."
+  },
+  {
+   "num": 396,
+   "law": "Seimo statutas Nr. I-260 (1993), TAR.D54C700D9EBD",
+   "place": "8 str.",
+   "group": "NEAIŠKU",
+   "evidence": "1994-02-17 priimtas Seimo statutas Nr. I-399 (TAR.123B53F30F70) – tas, kuris taikomas. Panaikinimo nuostatos kopijoje nerasta (patikrinti I-401, I-402). Registre I-260 – „galioja“.",
+   "current_law": "Klaidos „3–8 straipsnio“ I-399 nėra.",
+   "todo": "Išimti iš numeruoto sąrašo arba aiškiai pažymėti „istorinis aktas“."
+  },
+  {
+   "num": 398,
+   "law": "Teismų reorganizavimo įstatymas Nr. XII-2474 (2016)",
+   "place": "Vilniaus aprašo 7.1.1; Marijampolės 14 p.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Vienkartinė reorganizacija; radinys – 2016 m. turto vertės perdavimo apraše.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 399,
+   "law": "Teismų reorganizavimo įstatymas Nr. XII-2474 (2016)",
+   "place": "Vilniaus aprašo 7.1.1; Marijampolės 14 p.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Vienkartinė reorganizacija; radinys – 2016 m. turto vertės perdavimo apraše.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 418,
+   "law": "Vidaus reikalų, STT, VSD ... pensijų dalies išmokėjimo įstatymas Nr. X-1435 (2008)",
+   "place": "6 str. 1 d.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Pats tekstas: mokama nuo 2008-07-01 iki 2009-06; terminas praėjęs.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 439,
+   "law": "Ūkinių bendrijų įstatymas Nr. I-676 (1990), TAR.22F9E22CD358",
+   "place": "14 str. 2 d.",
+   "group": "PAKEISTAS",
+   "evidence": "Naujasis įstatymas Nr. IX-1804 (TAR.97094B63FD95), 19 str. 3 d., ir TAR pastaba senojo teksto pradžioje: senasis įstatymas „taikomas reorganizuojant ir likviduojant tik tas bendrijas, dėl kurių ... sprendimai priimti iki šio Įstatymo įsigaliojimo“ (2004-01-01). Registre – „galioja“.",
+   "current_law": "Klaidos nėra: IX-1804 (red. nuo 2024-09-01) vartoja „bendrijos veiklos sutartis“, „tai pat“ nėra, 7 str. – „Dalyvių teisės ir pareigos“ su nuoseklia numeracija.",
+   "todo": "Išimti iš numeruoto sąrašo."
+  },
+  {
+   "num": 440,
+   "law": "Ūkinių bendrijų įstatymas Nr. I-676 (1990), TAR.22F9E22CD358",
+   "place": "7 str. 2 d. 12 p.",
+   "group": "PAKEISTAS",
+   "evidence": "Naujasis įstatymas Nr. IX-1804 (TAR.97094B63FD95), 19 str. 3 d., ir TAR pastaba senojo teksto pradžioje: senasis įstatymas „taikomas reorganizuojant ir likviduojant tik tas bendrijas, dėl kurių ... sprendimai priimti iki šio Įstatymo įsigaliojimo“ (2004-01-01). Registre – „galioja“.",
+   "current_law": "Klaidos nėra: IX-1804 (red. nuo 2024-09-01) vartoja „bendrijos veiklos sutartis“, „tai pat“ nėra, 7 str. – „Dalyvių teisės ir pareigos“ su nuoseklia numeracija.",
+   "todo": "Išimti iš numeruoto sąrašo."
+  },
+  {
+   "num": 441,
+   "law": "Ūkinių bendrijų įstatymas Nr. I-676 (1990), TAR.22F9E22CD358",
+   "place": "7 str. (dvi 2 dalys)",
+   "group": "PAKEISTAS",
+   "evidence": "Naujasis įstatymas Nr. IX-1804 (TAR.97094B63FD95), 19 str. 3 d., ir TAR pastaba senojo teksto pradžioje: senasis įstatymas „taikomas reorganizuojant ir likviduojant tik tas bendrijas, dėl kurių ... sprendimai priimti iki šio Įstatymo įsigaliojimo“ (2004-01-01). Registre – „galioja“.",
+   "current_law": "Klaidos nėra: IX-1804 (red. nuo 2024-09-01) vartoja „bendrijos veiklos sutartis“, „tai pat“ nėra, 7 str. – „Dalyvių teisės ir pareigos“ su nuoseklia numeracija.",
+   "todo": "Išimti iš numeruoto sąrašo."
+  },
+  {
+   "num": 443,
+   "law": "Senatvės ir invalidumo pensijų dalies išmokėjimo įstatymas Nr. X-1313 (2007)",
+   "place": "8 str.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Pats tekstas: išmokos už 1995–2002 m., mokamos nuo 2008-07-01.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 444,
+   "law": "Senatvės ir invalidumo pensijų dalies išmokėjimo įstatymas Nr. X-1313 (2007)",
+   "place": "8 str.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Pats tekstas: išmokos už 1995–2002 m., mokamos nuo 2008-07-01.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 450,
+   "law": "Ūkio subjektų, perkančių–parduodančių žalią pieną ... įstatymas Nr. XII-1907 (2015)",
+   "place": "13 str. 1 ir 2 d.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Radinys apie 2015–2016 m. įsigaliojimo datas; be to, įstatymas „netenka galios 2027-03-01“ (Nr. XV-1167, teksto pradžia).",
+   "current_law": "Netaikoma.",
+   "todo": "Ne į top 15; gali likti mažo poveikio sąraše."
+  },
+  {
+   "num": 453,
+   "law": "Socialinių išmokų perskaičiavimo ir mokėjimo laikinasis įstatymas Nr. XI-537 (2009)",
+   "place": "10 str. 4 d.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Pats tekstas: „galioja ... iki 2011 m. gruodžio 31 d.“, „iki 2013 m.“, „iki 2014 m. gruodžio 31 d.“; registre vis tiek „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 464,
+   "law": "AB Lietuvos akcinio inovacinio banko prievolių ... įstatymas Nr. VIII-191 (1997)",
+   "place": "4 str. 3 d.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Pats tekstas: atsiskaitymo terminai 1997–2007 m.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 468,
+   "law": "VSDF biudžeto 2023 m. rodiklių įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 469,
+   "law": "VSDF biudžeto 2015 m. rodiklių įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 470,
+   "law": "VSDF biudžeto 2014 m. rodiklių įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 471,
+   "law": "2011 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 472,
+   "law": "2010 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 473,
+   "law": "2009 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 474,
+   "law": "2009 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 475,
+   "law": "2007 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 476,
+   "law": "2007 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 477,
+   "law": "2006 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 478,
+   "law": "2006 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 479,
+   "law": "VSDF biudžeto 2005 m. rodiklių įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 480,
+   "law": "VSDF biudžeto 2005 m. rodiklių įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 481,
+   "law": "2005 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 482,
+   "law": "2005 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 483,
+   "law": "PSDF biudžeto 2004 m. rodiklių įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 484,
+   "law": "VSDF biudžeto 2004 m. rodiklių įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 485,
+   "law": "2004 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 486,
+   "law": "2003 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 487,
+   "law": "2001 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 488,
+   "law": "2001 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 489,
+   "law": "2001 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 490,
+   "law": "2000 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 491,
+   "law": "2000 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 492,
+   "law": "2000 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 493,
+   "law": "2000 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 494,
+   "law": "1999 m. biudžetų įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 495,
+   "law": "1995 m. biudžeto įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 496,
+   "law": "1995 m. biudžeto įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 497,
+   "law": "1992 m. biudžeto asignavimų patikslinimo įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 498,
+   "law": "1992 m. biudžeto įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 499,
+   "law": "1992 m. biudžeto įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 500,
+   "law": "1991 m. biudžeto įstatymas",
+   "place": "lentelė",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Metinis biudžetas, metai seniai baigėsi; registre „galioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Palikti tik kaip istorinį pavyzdį arba perkelti į atskirą „seni / įvykdyti aktai“ sąrašą; ne į top 15."
+  },
+  {
+   "num": 504,
+   "law": "Mokesčio už aplinkos teršimą įstatymas",
+   "place": "9 str. 8 d.",
+   "group": "GALIOJA, BET JAU PASKELBTA KITOKIA REDAKCIJA",
+   "evidence": "Skaityta redakcija galioja šiandien; registro kopijoje yra vėlesnė redakcija.",
+   "current_law": "nuo 2027-01-01 4 punktas yra – ištaisyta",
+   "todo": "Palikti, bet prirašyti datą, nuo kada klaidos nebebus; į top 15 neimti."
+  },
+  {
+   "num": 505,
+   "law": "Dėl Mokesčių administravimo įstatymo įsigaliojimo Nr. I-975 (1995)",
+   "place": "6 p.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Įgyvendina MAĮ Nr. I-974, kuris registre „negalioja“ (data 2004-05-01); naujas MAĮ – IX-2112.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 508,
+   "law": "Įstatymas dėl koncesijos ... Visagino AE projekte Nr. XI-2085 (2012)",
+   "place": "26.4.6–26.4.7 p.",
+   "group": "NEAIŠKU",
+   "evidence": "Registre „galioja“; ar koncesijos sutartis apskritai sudaryta – kopijoje nematyti (tik bendros žinios sako, kad projektas sustojo).",
+   "current_law": "Netaikoma.",
+   "todo": "Ne į top 15, kol nepatikrinta."
+  },
+  {
+   "num": 509,
+   "law": "Įstatymas dėl koncesijos ... Visagino AE projekte Nr. XI-2085 (2012)",
+   "place": "26.4.6–26.4.7 p.",
+   "group": "NEAIŠKU",
+   "evidence": "Registre „galioja“; ar koncesijos sutartis apskritai sudaryta – kopijoje nematyti (tik bendros žinios sako, kad projektas sustojo).",
+   "current_law": "Netaikoma.",
+   "todo": "Ne į top 15, kol nepatikrinta."
+  },
+  {
+   "num": 510,
+   "law": "Įstatymas dėl koncesijos ... Visagino AE projekte Nr. XI-2085 (2012)",
+   "place": "26.4.6–26.4.7 p.",
+   "group": "NEAIŠKU",
+   "evidence": "Registre „galioja“; ar koncesijos sutartis apskritai sudaryta – kopijoje nematyti (tik bendros žinios sako, kad projektas sustojo).",
+   "current_law": "Netaikoma.",
+   "todo": "Ne į top 15, kol nepatikrinta."
+  },
+  {
+   "num": 540,
+   "law": "Dėl gyvenamųjų namų statybos kooperatyvų Nr. I-680 (1990)",
+   "place": "1 str.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Keitė Butų kodekso 117 str.; Butų kodeksas (TAR.313250CE1780) registre „negalioja“.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  },
+  {
+   "num": 541,
+   "law": "Specialiųjų žemės naudojimo sąlygų įstatymas, 420f4dd0927c11e9ae2e9d61b1f977b3",
+   "place": "42 str. 3 ir 4 d.",
+   "group": "PASENĘS TEKSTAS",
+   "evidence": "Skaityta red. nuo 2026-10-28 iki 2026-12-14. Galiojanti – nuo 2026-12-15 iki 2027-02-28 (e-tar, rs/actualedition/.../TARrnsAUqR, žiūrėta 2026-12-17). Registro kopijoje jos nėra.",
+   "current_law": "Klaida lieka: pažymėti žodžiai yra naujoje redakcijoje.",
+   "todo": "Pakeisti redakcijos datą ir nuorodą; radinys lieka."
+  },
+  {
+   "num": 542,
+   "law": "Žemės reformos įstatymas (1922), TAR.550E926ACCE5",
+   "place": "43 §, 56 §, 46 §",
+   "group": "NEAIŠKU",
+   "evidence": "Registre „galioja“, panaikinimo nuostatos kopijoje nerasta. Sritį dabar reguliuoja 1991 m. Žemės reformos įstatymas Nr. I-1607 (TAR.075D49C59279). Kad 1922 m. aktas netaikomas – tik bendros žinios.",
+   "current_law": "Netikrinta (kitas reguliavimas).",
+   "todo": "Išimti iš numeruoto sąrašo; nenaudoti viešinant."
+  },
+  {
+   "num": 543,
+   "law": "Žemės reformos įstatymas (1922), TAR.550E926ACCE5",
+   "place": "43 §, 56 §, 46 §",
+   "group": "NEAIŠKU",
+   "evidence": "Registre „galioja“, panaikinimo nuostatos kopijoje nerasta. Sritį dabar reguliuoja 1991 m. Žemės reformos įstatymas Nr. I-1607 (TAR.075D49C59279). Kad 1922 m. aktas netaikomas – tik bendros žinios.",
+   "current_law": "Netikrinta (kitas reguliavimas).",
+   "todo": "Išimti iš numeruoto sąrašo; nenaudoti viešinant."
+  },
+  {
+   "num": 544,
+   "law": "Žemės reformos įstatymas (1922), TAR.550E926ACCE5",
+   "place": "43 §, 56 §, 46 §",
+   "group": "NEAIŠKU",
+   "evidence": "Registre „galioja“, panaikinimo nuostatos kopijoje nerasta. Sritį dabar reguliuoja 1991 m. Žemės reformos įstatymas Nr. I-1607 (TAR.075D49C59279). Kad 1922 m. aktas netaikomas – tik bendros žinios.",
+   "current_law": "Netikrinta (kitas reguliavimas).",
+   "todo": "Išimti iš numeruoto sąrašo; nenaudoti viešinant."
+  },
+  {
+   "num": 554,
+   "law": "Geležinkelių transporto kodeksas, TAR.6EA8AC8A483B",
+   "place": "19 str. 1 d.",
+   "group": "PASENĘS TEKSTAS",
+   "evidence": "Skaityta red. nuo 2026-01-01 iki 2026-12-11. Galiojanti – nuo 2026-12-12 iki 2026-12-31 (registro kopija, suvestinės id PdEGfWgBhj).",
+   "current_law": "Klaida lieka: pažymėti žodžiai yra 2026-12-12 ir 2027-01-01 redakcijose.",
+   "todo": "Pakeisti redakcijos datą ir nuorodą; radinys lieka."
+  },
+  {
+   "num": 555,
+   "law": "Geležinkelių transporto kodeksas, TAR.6EA8AC8A483B",
+   "place": "29 (puslapio žymė)",
+   "group": "PASENĘS TEKSTAS",
+   "evidence": "Skaityta red. nuo 2026-01-01 iki 2026-12-11. Galiojanti – nuo 2026-12-12 iki 2026-12-31 (registro kopija, suvestinės id PdEGfWgBhj).",
+   "current_law": "Klaida lieka: pažymėti žodžiai yra 2026-12-12 ir 2027-01-01 redakcijose.",
+   "todo": "Pakeisti redakcijos datą ir nuorodą; radinys lieka."
+  },
+  {
+   "num": 556,
+   "law": "Geležinkelių transporto kodeksas, TAR.6EA8AC8A483B",
+   "place": "24 (puslapio žymė)",
+   "group": "PASENĘS TEKSTAS",
+   "evidence": "Skaityta red. nuo 2026-01-01 iki 2026-12-11. Galiojanti – nuo 2026-12-12 iki 2026-12-31 (registro kopija, suvestinės id PdEGfWgBhj).",
+   "current_law": "Klaida lieka: pažymėti žodžiai yra 2026-12-12 ir 2027-01-01 redakcijose.",
+   "todo": "Pakeisti redakcijos datą ir nuorodą; radinys lieka."
+  },
+  {
+   "num": 574,
+   "law": "Apylinkės teismo reorganizavimo įstatymas Nr. XIV-2799 (2024)",
+   "place": "priedo 29 p.; priedo 32.1 p.",
+   "group": "ĮVYKDYTAS",
+   "evidence": "Vienkartinė reorganizacija; tekste – „Nuo 2025 m. sausio 1 d. ... perima“.",
+   "current_law": "Netaikoma.",
+   "todo": "Perkelti į „įvykdyti aktai“."
+  }
+ ]
+}

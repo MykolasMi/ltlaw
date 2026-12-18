@@ -1,0 +1,23 @@
+   25204  article_exists_as_exists
+      24  article_exists_as_missing
+      55  article_exists_as_repealed
+      11  article_repealed_as_exists
+     461  article_repealed_as_repealed
+    2583  fake_article_as_missing
+      14  fake_part_as_exists
+    2087  fake_part_as_missing
+     908  laws
+   91094  part_exists_as_exists
+     150  part_exists_as_missing
+      79  part_exists_as_repealed
+      14  part_repealed_as_exists
+     908  part_repealed_as_repealed
+   66105  point_exists_as_exists
+     872  point_exists_as_missing
+      81  point_exists_as_repealed
+       9  point_repealed_as_exists
+       6  point_repealed_as_missing
+     400  point_repealed_as_repealed
+     498  same_edition_start
+laws with no disagreement: 786 of 908
+worst: [(223, 'TAR.E2780B68DE62', 'Lietuvos Respublikos aplinkos apsaugos įstatymas'), (152, '10fb2930715211e484b9c12b550436a3', 'Lietuvos Respublikos įstatymas dėl Europos Sąjungos valstybi'), (93, '074c2b707e7311e6b969d7ae07280e89', 'Lietuvos Respublikos pagalbinio apvaisinimo įstatymas'), (63, 'TAR.DEEB2C5600E3', 'Lietuvos Respublikos Konstitucinio Teismo įstatymas'), (61, 'TAR.BE3136A78E80', 'Lietuvos Respublikos notariato įstatymas'), (59, 'TAR.38B0127A21E8', 'Lietuvos Respublikos prekybinės laivybos įstatymas'), (55, 'TAR.8FBB384266D1', 'Lietuvos Respublikos saugios laivybos įstatymas'), (47, 'TAR.3EB34933E485', 'Lietuvos Respublikos mokesčių administravimo įstatymas')]

@@ -1,0 +1,23 @@
+[
+{"id":"04534fbfb1c3","fact":"yes","defect":"no","why":"Sakinys remiasi VSD įstatymu; savarankiškai dirbantys asmenys ten apibrėžiami, tikėtina tik įrankio paieškos klaida."},
+{"id":"1ce607d0ce62","fact":"no","defect":"no","why":"Kortelėje CK 6.249 str. 1 d. skliaustuose apibrėžia „tiesioginiai nuostoliai“; sąvoka ten yra."},
+{"id":"29665e0e7961","fact":"yes","defect":"no","why":"Sakinys remiasi VPĮ; perkančioji organizacija ten apibrėžta, įrankis tikriausiai ieškojo netiksliai."},
+{"id":"30d265953cc7","fact":"yes","defect":"unclear","why":"Sakinys remiasi Paramos mirties atveju įstatymu; kortelė neleidžia patikrinti, ar ten yra laidojančio asmens sąvoka."},
+{"id":"33d75d4cfd8d","fact":"no","defect":"no","why":"Nurodyta 3 str. 25 d. 4 p. yra „Nuolatinė buveinė“ apibrėžimo punktas; sąvoka ten yra."},
+{"id":"585aee051210","fact":"yes","defect":"no","why":"Sakinys remiasi Valstybės tarnybos įstatymu; nepriekaištinga reputacija ten reglamentuota, frazė tik užfiksuota netiksliai."},
+{"id":"59582c2a3700","fact":"yes","defect":"unclear","why":"Sakinys remiasi Juridinių asmenų nemokumo įstatymu; kortelė neleidžia patikrinti, ar ten apibrėžta reputacija ir nešališkumas."},
+{"id":"5fd1021b259a","fact":"no","defect":"no","why":"Nurodyta 3 str. 25 d. 2 p. yra „Nuolatinė buveinė“ apibrėžimo punktas; sąvoka ten yra."},
+{"id":"7931f4777454","fact":"yes","defect":"no","why":"Proporcingumo principas aprašytas Teisėkūros pagrindų įstatyme; „apibrėžtas“ vartojamas laisvai, ne klaida."},
+{"id":"85b335b0602a","fact":"yes","defect":"no","why":"Smurtas apibrėžtas Apsaugos nuo smurto artimoje aplinkoje įstatyme; įrankio paieška netiksli."},
+{"id":"879c2f6a3dd5","fact":"yes","defect":"no","why":"Viešojo sektoriaus subjektas apibrėžtas Viešojo sektoriaus atskaitomybės įstatyme; įrankis išskyrė klaidingą frazę."},
+{"id":"9688d7a618f0","fact":"yes","defect":"no","why":"Rekonstravimas ir kapitalinis remontas apibrėžti Statybos įstatyme; įrankis išskyrė frazės dalį."},
+{"id":"96aa684e9421","fact":"yes","defect":"no","why":"PVM mokėtojai apibrėžti PVM įstatyme; nuoroda teisinga."},
+{"id":"a570e1d96c89","fact":"yes","defect":"no","why":"Obligacijų savininkų patikėtinis apibrėžiamas obligacijų savininkų interesų gynimo įstatyme; įrankis paėmė frazę „suprantama taip“."},
+{"id":"a70ccf8b022a","fact":"yes","defect":"no","why":"Nuoroda į nemokumo įstatymą dėl juridinio asmens vartojama laisvai; praktinės klaidos nėra."},
+{"id":"ad07cfa5293f","fact":"yes","defect":"no","why":"Perkančioji organizacija apibrėžta Viešųjų pirkimų įstatyme; nuoroda teisinga."},
+{"id":"b280b35653c3","fact":"yes","defect":"no","why":"Proporcingumo principas aprašytas Teisėkūros pagrindų įstatyme; „apibrėžtas“ vartojamas laisvai."},
+{"id":"b61d8ccc4622","fact":"no","defect":"no","why":"Kortelėje CK 6.249 str. 1 d. skliaustuose apibrėžia „tiesioginiai nuostoliai“; sąvoka ten yra."},
+{"id":"bc989864c636","fact":"yes","defect":"no","why":"Nepriekaištinga reputacija reglamentuota Finansinių priemonių rinkų įstatyme; įrankis išskyrė netikslią frazę."},
+{"id":"d12452846abe","fact":"yes","defect":"no","why":"Nepriekaištinga reputacija reglamentuota Švietimo įstatyme; įrankis išskyrė netikslią frazę."},
+{"id":"f2c462ce0a80","fact":"yes","defect":"unclear","why":"Sakinys remiasi Juridinių asmenų nemokumo įstatymu; kortelė neleidžia patikrinti, ar ten apibrėžta reputacija ir nešališkumas."}
+]

@@ -1,0 +1,22 @@
+[
+{"id":"0cd3103d76a6","fact":"yes","defect":"unclear","why":"Pridėta nuoroda į Reglamentą 2020/852; pastabose XIV-803 yra, bet formuluotė jame nerasta; galimas etapinis pakeitimas."},
+{"id":"10d9abc8bc56","fact":"yes","defect":"unclear","why":"Nuo „neteko galios“ prie pilno teksto be keičiančio akto; įtartina, bet kortelė neįrodo klaidos."},
+{"id":"191a8c7f6f03","fact":"unclear","defect":"unclear","why":"Redakcija nuo 2018-01-01 ištraukoje nukirpta; skirtumas gali būti tik ištraukos ilgis."},
+{"id":"1d2035ee800c","fact":"yes","defect":"unclear","why":"Pridėta nauja 1 dalis; pastabose XIV-1034 nurodytas, bet formuluotė nerasta; galimas etapinis įsigaliojimas."},
+{"id":"1f8573dbd9f5","fact":"yes","defect":"unclear","why":"Pridėtas tekstas apie Reglamentą 1379/2013; pastabose keli aktai, naujos formuluotės juose nerasta."},
+{"id":"2261e74eeed2","fact":"yes","defect":"unclear","why":"Straipsnio pavadinimas pasikeitė; pastabose aktų nėra, ieškota XIII-1392; patikimai neįvertinama."},
+{"id":"330d0b3cee71","fact":"unclear","defect":"unclear","why":"Antrasis skaitytuvas sakinio nerado; ištrauka nukirpta, tikrasis skirtumas neaiškus."},
+{"id":"3c6864219b8b","fact":"yes","defect":"unclear","why":"Ankstesnėje redakcijoje 4 dalis dubliuota, vėlesnėje viena; gali būti ištaisyta klaida arba ištraukos artefaktas."},
+{"id":"542fb7d1039a","fact":"yes","defect":"no","why":"Straipsnis pripažintas netekusiu galios nuo 2022-01-01; pastabose nurodytas XIII-2655, atitinka įprastą panaikinimą."},
+{"id":"54651ecb4a5f","fact":"unclear","defect":"unclear","why":"Antrasis skaitytuvas sakinio nerado; skirtumas matomas tik įrankio ištraukoje."},
+{"id":"565393310d5c","fact":"yes","defect":"unclear","why":"Pakeistas formuluotės tekstas („visos“, „tarnybai“); pastabose aktai yra, bet formuluotė juose nerasta."},
+{"id":"a9bb48ed94a7","fact":"yes","defect":"unclear","why":"Pridėtas sakinys apie biodujas; pastabose XV-935, formuluotė nerasta; gali būti etapinis pakeitimas."},
+{"id":"aa94cd5398d5","fact":"yes","defect":"unclear","why":"38^1 punkto formuluotė iš esmės pasikeitė; pastabų aktai neperskaityti, išvados padaryti negalima."},
+{"id":"c630cfe80b7f","fact":"yes","defect":"unclear","why":"Pavadinimas ir turinys pasikeitė, aktų nenurodyta; reikšmingas pakeitimas be akto, bet patikrinimas neįmanomas."},
+{"id":"d196e2c3a700","fact":"unclear","defect":"unclear","why":"Antrasis skaitytuvas sakinio nerado; negalima patvirtinti, kad ištrauka tiksli."},
+{"id":"d656acef4e03","fact":"yes","defect":"unclear","why":"Pridėtas 51^5 punktas; pastabose daug aktų, formuluotė nerasta; data 2026-07-01 primena etapinį įsigaliojimą."},
+{"id":"dc90e0ff2d9e","fact":"yes","defect":"unclear","why":"Pridėta nauja 6 dalis; pastabose XV-348, formuluotė nerasta; galimas etapinis pakeitimas."},
+{"id":"df8e011de31e","fact":"unclear","defect":"unclear","why":"Antrasis skaitytuvas nerado; ištraukos nukirptos ir regimai sutampa, skirtumo neparodo."},
+{"id":"e2bbf1ef61b3","fact":"yes","defect":"unclear","why":"Pakeistas ginčų komisijos pavadinimas; aktų nenurodyta, bet panašu į institucinę reformą su etapiniu įsigaliojimu."},
+{"id":"fed5fe4b3b0c","fact":"unclear","defect":"unclear","why":"Antrasis skaitytuvas sakinio nerado; skirtumas matomas tik įrankio ištraukoje."}
+]

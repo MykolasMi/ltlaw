@@ -1,0 +1,7 @@
+[
+{"id": "7a93a9672fcb", "fact": "yes", "defect": "yes", "why": "Text names the Army Commander and assigns current duties; the post still exists, so the claimed staleness is not a real defect."},
+{"id": "87b162b088f3", "fact": "yes", "defect": "no", "why": "Department is named, but the sentence is a transitional right to finish remaining obligations after its liquidation."},
+{"id": "93303a238ab1", "fact": "yes", "defect": "yes", "why": "Text names the Prosecutor General's office and gives it a current power to issue transfer orders."},
+{"id": "b4c9b3e0b9b2", "fact": "unclear", "defect": "unclear", "why": "Cut-off sentence ends before any body list; the Central Privatization Commission is not visibly named."},
+{"id": "bac85a0b6923", "fact": "yes", "defect": "yes", "why": "Text names notary offices and gives present rules on their establishment and operation."}
+]

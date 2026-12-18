@@ -1,0 +1,29 @@
+{
+ "role": "all",
+ "script_sha256": "f9c83116dd4890e42f272e74199046a620f3f34d210e52520956127d88029966",
+ "tally": {
+  "K1_checked_lb": 1098,
+  "K1_checked_seimas": 98,
+  "K2_acts_cited": 2388,
+  "K2_acts_cited_in_2plus_documents": 1079,
+  "K2_keys_with_2plus_dates": 9,
+  "K4_checked": 5304,
+  "N1_pairs": 45,
+  "T1_limit_before_adoption": 720,
+  "T1_with_duty_word": 25,
+  "act_head_found": 1501,
+  "citations": 7543,
+  "docs_act": 1534,
+  "docs_law": 908,
+  "docs_secondary": 585,
+  "found_E1x": 2,
+  "found_E2x": 32,
+  "found_K1": 12,
+  "found_K2": 23,
+  "found_K3": 1,
+  "found_K4": 4,
+  "found_T1": 25,
+  "found_T1i": 695,
+  "paragraphs": 690689
+ }
+}

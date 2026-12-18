@@ -1,0 +1,6 @@
+{"law": "L1", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L2", "art": "1 straipsnis; priedas, B sekcija", "kind": "contradiction", "quote": "−12 863 500 eurų investicinės veiklos įplaukas ir išlaidas", "against": "Ilgalaikio finansinio turto įsigijimas −12 995 100; Palūkanos ir dividendai 131 500", "why": "Investment section items sum to −12 863 600 (−12 995 100 + 131 500), not the stated −12 863 500.", "sure": "high"}
+{"law": "L3", "art": "1 straipsnis; priedas, A sekcija", "kind": "contradiction", "quote": "25 079 700 eurų pagrindinės veiklos įplaukas ir išlaidas", "against": "ĮPLAUKOS 29 961 300; IŠLAIDOS –4 881 500", "why": "Main-activity income minus expenses is 25 079 800 (29 961 300 - 4 881 500), not the stated 25 079 700.", "sure": "high"}
+{"law": "L4", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L5", "art": "2 straipsnis, 1–5 punktai", "kind": "date", "quote": "iki 1997 m. rugsėjo 1 d. priima Vyriausybės nutarimą", "against": "", "why": "Deadlines of 1997 for Government duties, written as future obligations; they are long expired and the provision reads as still to come.", "sure": "medium"}
+{"law": "L6", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

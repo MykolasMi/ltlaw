@@ -1,0 +1,1808 @@
+{
+ "run": "v3-test2",
+ "population": {
+  "acts": 40988,
+  "acts citing a named law": 25411,
+  "acts with a flagged place": 11442,
+  "maintained acts (>= 2 editions)": 7298
+ },
+ "by_level": {
+  "1 Vyriausybė": {
+   "acts": 6283,
+   "cite": 3276,
+   "flagged": 1179
+  },
+  "2 ministerijos": {
+   "acts": 10756,
+   "cite": 3789,
+   "flagged": 709
+  },
+  "3 Lietuvos bankas": {
+   "acts": 93,
+   "cite": 67,
+   "flagged": 20
+  },
+  "4 kitos valstybės institucijos": {
+   "acts": 8821,
+   "cite": 4466,
+   "flagged": 1153
+  },
+  "5 savivaldybių tarybos": {
+   "acts": 10234,
+   "cite": 9482,
+   "flagged": 5701
+  },
+  "7 savivaldybių administracijos": {
+   "acts": 4749,
+   "cite": 4299,
+   "flagged": 2674
+  },
+  "8 kita savivaldybių": {
+   "acts": 52,
+   "cite": 32,
+   "flagged": 6
+  }
+ },
+ "types": {
+  "A title of an amending law": {
+   "places": 79,
+   "acts": 16,
+   "places_weak_law": 6,
+   "extra": {
+    "gone over a year ago": [
+     58,
+     11
+    ]
+   },
+   "place": {
+    "body/one text": 74,
+    "body/maintained": 5
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     71,
+     10
+    ],
+    "4 kitos valstybės institucijos": [
+     8,
+     6
+    ]
+   },
+   "laws_top": [
+    [
+     "bausmių vykdymo kodekso patvirtinimo įstatymas. Bausmių vykdymo kodeksas",
+     25
+    ],
+    [
+     "žuvininkystės įstatymas",
+     13
+    ],
+    [
+     "asmens duomenų teisinės apsaugos įstatymas",
+     10
+    ],
+    [
+     "nuodingųjų medžiagų kontrolės įstatymas",
+     3
+    ],
+    [
+     "aviacijos įstatymas",
+     3
+    ],
+    [
+     "biudžeto sandaros įstatymas",
+     3
+    ],
+    [
+     "saugomų teritorijų įstatymas",
+     2
+    ],
+    [
+     "baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+     2
+    ],
+    [
+     "vartojimo kredito įstatymas",
+     2
+    ],
+    [
+     "baudžiamojo proceso ir  kriminalinės žvalgybos dalyvių, teisingumo ir teisėsaugos institucijų pareigūnų apsaugos nuo nusikalstamo poveikio įstatymas",
+     2
+    ],
+    [
+     "vertybinių popierių įstatymas",
+     1
+    ],
+    [
+     "patentų įstatymas",
+     1
+    ],
+    [
+     "mokesčių už pramoninės nuosavybės objektų registravimą įstatymas",
+     1
+    ],
+    [
+     "sveikatos draudimo įstatymas",
+     1
+    ],
+    [
+     "socialinių įmonių įstatymas",
+     1
+    ]
+   ],
+   "gone_since": {
+    "2024": 7,
+    "2019": 1,
+    "2017": 8,
+    "2020": 3,
+    "2012": 1,
+    "2026": 6,
+    "2025": 1,
+    "2023": 23,
+    "2016": 3,
+    "2021": 1,
+    "2018": 8,
+    "2013": 10
+   }
+  },
+  "H earlier edition named in the act": {
+   "places": 10,
+   "acts": 9,
+   "places_weak_law": 0,
+   "extra": {
+    "gone over a year ago": [
+     2,
+     2
+    ]
+   },
+   "place": {
+    "basis/one text": 6,
+    "body/one text": 4
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     2,
+     2
+    ],
+    "4 kitos valstybės institucijos": [
+     3,
+     2
+    ],
+    "5 savivaldybių tarybos": [
+     3,
+     3
+    ],
+    "7 savivaldybių administracijos": [
+     2,
+     2
+    ]
+   },
+   "laws_top": [
+    [
+     "vietos savivaldos įstatymas",
+     6
+    ],
+    [
+     "visuomenės informavimo įstatymas",
+     2
+    ],
+    [
+     "valstybės tarnybos įstatymas",
+     1
+    ],
+    [
+     "pensijų kaupimo įstatymas",
+     1
+    ]
+   ],
+   "gone_since": {
+    "2023": 1,
+    "2002": 1,
+    "2026": 1
+   }
+  },
+  "L law not in force": {
+   "places": 1529,
+   "acts": 937,
+   "places_weak_law": 0,
+   "extra": {},
+   "place": {
+    "body/one text": 369,
+    "basis/one text": 983,
+    "body_basis/one text": 21,
+    "body/maintained": 73,
+    "basis/maintained": 76,
+    "body_basis/maintained": 7
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     302,
+     219
+    ],
+    "2 ministerijos": [
+     197,
+     159
+    ],
+    "3 Lietuvos bankas": [
+     1,
+     1
+    ],
+    "4 kitos valstybės institucijos": [
+     812,
+     416
+    ],
+    "5 savivaldybių tarybos": [
+     199,
+     129
+    ],
+    "7 savivaldybių administracijos": [
+     18,
+     13
+    ]
+   },
+   "laws_top": [
+    [
+     "savivaldybių tarybų rinkimų įstatymas",
+     427
+    ],
+    [
+     "administracinių teisės pažeidimų kodeksas",
+     163
+    ],
+    [
+     "Seimo rinkimų įstatymas",
+     128
+    ],
+    [
+     "telekomunikacijų įstatymas",
+     96
+    ],
+    [
+     "užimtumo rėmimo įstatymas",
+     91
+    ],
+    [
+     "darbo sutarties įstatymas",
+     65
+    ],
+    [
+     "vyriausiosios rinkimų komisijos įstatymas",
+     57
+    ],
+    [
+     "aukštojo mokslo įstatymas",
+     44
+    ],
+    [
+     "peticijų įstatymas",
+     36
+    ],
+    [
+     "rinkimų į Europos Parlamentą įstatymas",
+     26
+    ],
+    [
+     "valstybės turto fondo įstatymas",
+     25
+    ],
+    [
+     "valstybės pagalbos ūkio subjektams kontrolės įstatymas",
+     24
+    ],
+    [
+     "Prezidento rinkimų įstatymas",
+     24
+    ],
+    [
+     "valdininkų įstatymas",
+     23
+    ],
+    [
+     "muitų tarifų įstatymas",
+     18
+    ]
+   ],
+   "gone_since": {}
+  },
+  "P predecessor law": {
+   "places": 276,
+   "acts": 211,
+   "places_weak_law": 0,
+   "extra": {},
+   "place": {
+    "basis/one text": 159,
+    "body/one text": 81,
+    "body_basis/one text": 3,
+    "basis/maintained": 15,
+    "body/maintained": 16,
+    "body_basis/maintained": 2
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     75,
+     58
+    ],
+    "2 ministerijos": [
+     75,
+     57
+    ],
+    "4 kitos valstybės institucijos": [
+     77,
+     63
+    ],
+    "5 savivaldybių tarybos": [
+     31,
+     17
+    ],
+    "7 savivaldybių administracijos": [
+     18,
+     16
+    ]
+   },
+   "laws_top": [
+    [
+     "darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+     119
+    ],
+    [
+     "pilietybės įstatymas",
+     70
+    ],
+    [
+     "mokesčių administravimo įstatymas",
+     33
+    ],
+    [
+     "mokslo ir studijų įstatymas",
+     13
+    ],
+    [
+     "pridėtinės vertės mokesčio įstatymas",
+     8
+    ],
+    [
+     "civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+     7
+    ],
+    [
+     "civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+     6
+    ],
+    [
+     "baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas",
+     5
+    ],
+    [
+     "Vyriausybės įstatymas",
+     3
+    ],
+    [
+     "draudimo įstatymas",
+     3
+    ],
+    [
+     "policijos įstatymas",
+     3
+    ],
+    [
+     "akcizų įstatymas",
+     1
+    ],
+    [
+     "ribojamųjų priemonių dėl karinės agresijos prieš Ukrainą nustatymo įstatymas",
+     1
+    ],
+    [
+     "Lietuvos banko įstatymas",
+     1
+    ],
+    [
+     "teismų įstatymas",
+     1
+    ]
+   ],
+   "gone_since": {}
+  },
+  "V1 live reference, maintained act": {
+   "places": 179,
+   "acts": 100,
+   "places_weak_law": 45,
+   "extra": {
+    "gone over a year ago": [
+     153,
+     88
+    ],
+    "act amended after the loss, reference kept": [
+     43,
+     32
+    ]
+   },
+   "place": {
+    "body/maintained": 179
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     38,
+     15
+    ],
+    "2 ministerijos": [
+     62,
+     40
+    ],
+    "3 Lietuvos bankas": [
+     3,
+     2
+    ],
+    "4 kitos valstybės institucijos": [
+     11,
+     6
+    ],
+    "5 savivaldybių tarybos": [
+     51,
+     29
+    ],
+    "7 savivaldybių administracijos": [
+     14,
+     8
+    ]
+   },
+   "laws_top": [
+    [
+     "vietos savivaldos įstatymas",
+     24
+    ],
+    [
+     "biudžetinių įstaigų įstatymas",
+     14
+    ],
+    [
+     "viešųjų pirkimų įstatymas",
+     13
+    ],
+    [
+     "viešojo administravimo įstatymas",
+     12
+    ],
+    [
+     "valstybės tarnybos įstatymas",
+     11
+    ],
+    [
+     "turizmo įstatymas",
+     10
+    ],
+    [
+     "valstybės informacinių išteklių valdymo įstatymas",
+     8
+    ],
+    [
+     "statybos įstatymas",
+     6
+    ],
+    [
+     "reklamos įstatymas",
+     5
+    ],
+    [
+     "valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymas",
+     4
+    ],
+    [
+     "elektroninių ryšių įstatymas",
+     4
+    ],
+    [
+     "švietimo įstatymas",
+     4
+    ],
+    [
+     "augalų apsaugos įstatymas",
+     4
+    ],
+    [
+     "piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymas",
+     4
+    ],
+    [
+     "saugomų teritorijų įstatymas",
+     4
+    ]
+   ],
+   "gone_since": {
+    "2022": 6,
+    "2026": 17,
+    "2018": 14,
+    "2017": 22,
+    "2024": 54,
+    "2023": 30,
+    "2021": 5,
+    "2020": 11,
+    "2025": 5,
+    "2013": 4,
+    "2012": 3,
+    "2006": 4,
+    "2016": 1,
+    "2019": 2
+   }
+  },
+  "V1b body reference, act never amended": {
+   "places": 450,
+   "acts": 314,
+   "places_weak_law": 88,
+   "extra": {
+    "gone over a year ago": [
+     402,
+     302
+    ]
+   },
+   "place": {
+    "body/one text": 450
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     64,
+     47
+    ],
+    "2 ministerijos": [
+     90,
+     64
+    ],
+    "3 Lietuvos bankas": [
+     3,
+     1
+    ],
+    "4 kitos valstybės institucijos": [
+     114,
+     94
+    ],
+    "5 savivaldybių tarybos": [
+     110,
+     75
+    ],
+    "7 savivaldybių administracijos": [
+     65,
+     29
+    ],
+    "8 kita savivaldybių": [
+     4,
+     4
+    ]
+   },
+   "laws_top": [
+    [
+     "valstybės tarnybos įstatymas",
+     78
+    ],
+    [
+     "vietos savivaldos įstatymas",
+     49
+    ],
+    [
+     "biudžetinių įstaigų įstatymas",
+     40
+    ],
+    [
+     "viešųjų pirkimų įstatymas",
+     26
+    ],
+    [
+     "produktų saugos įstatymas",
+     18
+    ],
+    [
+     "reklamos įstatymas",
+     17
+    ],
+    [
+     "viešųjų įstaigų įstatymas",
+     17
+    ],
+    [
+     "nepilnamečių apsaugos nuo neigiamo viešosios informacijos poveikio įstatymas",
+     16
+    ],
+    [
+     "darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+     14
+    ],
+    [
+     "labdaros ir paramos įstatymas",
+     12
+    ],
+    [
+     "biudžeto sandaros įstatymas",
+     11
+    ],
+    [
+     "socialinių paslaugų įstatymas",
+     9
+    ],
+    [
+     "korupcijos prevencijos įstatymas",
+     9
+    ],
+    [
+     "elektroninių ryšių įstatymas",
+     8
+    ],
+    [
+     "viešojo administravimo įstatymas",
+     7
+    ]
+   ],
+   "gone_since": {
+    "2022": 18,
+    "2004": 6,
+    "2023": 60,
+    "2017": 43,
+    "2024": 162,
+    "2020": 12,
+    "2016": 10,
+    "2013": 6,
+    "2010": 16,
+    "2021": 12,
+    "2025": 8,
+    "2018": 11,
+    "2000": 2,
+    "2014": 5,
+    "2012": 6,
+    "2002": 16,
+    "2026": 15,
+    "2006": 4,
+    "2019": 12,
+    "2011": 4,
+    "2015": 1,
+    "2009": 3,
+    "1998": 1
+   }
+  },
+  "V2 gone before adoption": {
+   "places": 154,
+   "acts": 131,
+   "places_weak_law": 14,
+   "extra": {},
+   "place": {
+    "basis/one text": 105,
+    "body/one text": 26,
+    "body_basis/one text": 1,
+    "basis/maintained": 17,
+    "body/maintained": 5
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     10,
+     8
+    ],
+    "2 ministerijos": [
+     6,
+     6
+    ],
+    "4 kitos valstybės institucijos": [
+     12,
+     10
+    ],
+    "5 savivaldybių tarybos": [
+     94,
+     81
+    ],
+    "7 savivaldybių administracijos": [
+     32,
+     26
+    ]
+   },
+   "laws_top": [
+    [
+     "vietos savivaldos įstatymas",
+     61
+    ],
+    [
+     "biudžetinių įstaigų įstatymas",
+     37
+    ],
+    [
+     "biudžeto sandaros įstatymas",
+     8
+    ],
+    [
+     "viešųjų įstaigų įstatymas",
+     8
+    ],
+    [
+     "visuomenės informavimo įstatymas",
+     5
+    ],
+    [
+     "viešųjų pirkimų įstatymas",
+     4
+    ],
+    [
+     "korupcijos prevencijos įstatymas",
+     4
+    ],
+    [
+     "valstybės informacinių išteklių valdymo įstatymas",
+     3
+    ],
+    [
+     "viešojo sektoriaus atskaitomybės įstatymas",
+     2
+    ],
+    [
+     "investicijų įstatymas",
+     2
+    ],
+    [
+     "vidaus kontrolės ir vidaus audito įstatymas",
+     2
+    ],
+    [
+     "akcizų įstatymas",
+     2
+    ],
+    [
+     "šilumos ūkio įstatymas",
+     2
+    ],
+    [
+     "tikslinių kompensacijų įstatymas",
+     2
+    ],
+    [
+     "asmens duomenų teisinės apsaugos įstatymas",
+     2
+    ]
+   ],
+   "gone_since": {
+    "2000": 6,
+    "2023": 50,
+    "2024": 23,
+    "2003": 3,
+    "2006": 5,
+    "2017": 5,
+    "2022": 4,
+    "2002": 1,
+    "2019": 7,
+    "2025": 35,
+    "2021": 3,
+    "2012": 1,
+    "2020": 3,
+    "2004": 3,
+    "2013": 2,
+    "2011": 1,
+    "2018": 2
+   }
+  },
+  "V3 unit mix-up": {
+   "places": 177,
+   "acts": 144,
+   "places_weak_law": 6,
+   "extra": {
+    "gone over a year ago": [
+     1,
+     1
+    ]
+   },
+   "place": {
+    "basis/one text": 118,
+    "body/one text": 9,
+    "body_basis/one text": 2,
+    "basis/maintained": 34,
+    "body/maintained": 14
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     3,
+     2
+    ],
+    "2 ministerijos": [
+     4,
+     4
+    ],
+    "4 kitos valstybės institucijos": [
+     4,
+     4
+    ],
+    "5 savivaldybių tarybos": [
+     126,
+     99
+    ],
+    "7 savivaldybių administracijos": [
+     37,
+     34
+    ],
+    "8 kita savivaldybių": [
+     3,
+     1
+    ]
+   },
+   "laws_top": [
+    [
+     "vietos savivaldos įstatymas",
+     128
+    ],
+    [
+     "geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymas",
+     19
+    ],
+    [
+     "veterinarijos įstatymas",
+     6
+    ],
+    [
+     "socialinių paslaugų įstatymas",
+     3
+    ],
+    [
+     "sveikatos sistemos įstatymas",
+     2
+    ],
+    [
+     "vaiko minimalios ir vidutinės priežiūros įstatymas",
+     2
+    ],
+    [
+     "valstybės politikų elgesio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Valstybės politikų elgesio kodeksas",
+     2
+    ],
+    [
+     "sveikatos draudimo įstatymas",
+     2
+    ],
+    [
+     "išmokų vaikams įstatymas",
+     2
+    ],
+    [
+     "bibliotekų įstatymas",
+     1
+    ],
+    [
+     "piniginės socialinės paramos nepasiturintiems gyventojams įstatymas",
+     1
+    ],
+    [
+     "moterų ir vyrų lygių galimybių įstatymas",
+     1
+    ],
+    [
+     "žemės įstatymas",
+     1
+    ],
+    [
+     "produktų saugos įstatymas",
+     1
+    ],
+    [
+     "advokatūros įstatymas",
+     1
+    ]
+   ],
+   "gone_since": {
+    "2017": 1
+   }
+  },
+  "V4 basis stale later": {
+   "places": 11815,
+   "acts": 9598,
+   "places_weak_law": 632,
+   "extra": {
+    "gone over a year ago": [
+     11095,
+     9134
+    ],
+    "act amended after the loss, reference kept": [
+     714,
+     601
+    ]
+   },
+   "place": {
+    "basis/one text": 9466,
+    "body_basis/one text": 59,
+    "basis/maintained": 2230,
+    "body_basis/maintained": 60
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     987,
+     758
+    ],
+    "2 ministerijos": [
+     345,
+     287
+    ],
+    "3 Lietuvos bankas": [
+     18,
+     14
+    ],
+    "4 kitos valstybės institucijos": [
+     713,
+     480
+    ],
+    "5 savivaldybių tarybos": [
+     6980,
+     5455
+    ],
+    "7 savivaldybių administracijos": [
+     2769,
+     2602
+    ],
+    "8 kita savivaldybių": [
+     3,
+     2
+    ]
+   },
+   "laws_top": [
+    [
+     "vietos savivaldos įstatymas",
+     8150
+    ],
+    [
+     "valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymas",
+     765
+    ],
+    [
+     "biudžetinių įstaigų įstatymas",
+     614
+    ],
+    [
+     "biudžeto sandaros įstatymas",
+     314
+    ],
+    [
+     "reklamos įstatymas",
+     189
+    ],
+    [
+     "socialinių paslaugų įstatymas",
+     172
+    ],
+    [
+     "nekilnojamojo kultūros paveldo apsaugos įstatymas",
+     135
+    ],
+    [
+     "viešųjų pirkimų įstatymas",
+     120
+    ],
+    [
+     "valstybės tarnybos įstatymas",
+     101
+    ],
+    [
+     "visuomenės informavimo įstatymas",
+     92
+    ],
+    [
+     "mokslo ir studijų įstatymas",
+     87
+    ],
+    [
+     "produktų saugos įstatymas",
+     82
+    ],
+    [
+     "viešojo sektoriaus atskaitomybės įstatymas",
+     80
+    ],
+    [
+     "viešųjų įstaigų įstatymas",
+     79
+    ],
+    [
+     "šilumos ūkio įstatymas",
+     66
+    ]
+   ],
+   "gone_since": {
+    "2023": 8188,
+    "2014": 286,
+    "2024": 1272,
+    "2018": 57,
+    "2013": 211,
+    "2020": 46,
+    "2026": 707,
+    "2019": 208,
+    "2008": 62,
+    "2017": 235,
+    "2025": 72,
+    "2012": 93,
+    "2021": 74,
+    "2022": 84,
+    "2005": 5,
+    "2006": 90,
+    "2016": 36,
+    "2011": 47,
+    "2003": 5,
+    "2004": 7,
+    "2002": 5,
+    "2015": 9,
+    "2010": 5,
+    "2000": 2,
+    "2009": 1,
+    "2001": 1,
+    "1999": 1
+   }
+  },
+  "V4b basis, provision appeared after adoption": {
+   "places": 35,
+   "acts": 29,
+   "places_weak_law": 9,
+   "extra": {
+    "gone over a year ago": [
+     23,
+     21
+    ],
+    "act amended after the loss, reference kept": [
+     8,
+     8
+    ]
+   },
+   "place": {
+    "basis/one text": 6,
+    "body_basis/one text": 4,
+    "basis/maintained": 24,
+    "body_basis/maintained": 1
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     9,
+     7
+    ],
+    "2 ministerijos": [
+     11,
+     7
+    ],
+    "3 Lietuvos bankas": [
+     1,
+     1
+    ],
+    "4 kitos valstybės institucijos": [
+     5,
+     5
+    ],
+    "5 savivaldybių tarybos": [
+     8,
+     8
+    ],
+    "7 savivaldybių administracijos": [
+     1,
+     1
+    ]
+   },
+   "laws_top": [
+    [
+     "vietos savivaldos įstatymas",
+     6
+    ],
+    [
+     "valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymas",
+     5
+    ],
+    [
+     "darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+     4
+    ],
+    [
+     "biudžetinių įstaigų įstatymas",
+     3
+    ],
+    [
+     "viešųjų pirkimų įstatymas",
+     3
+    ],
+    [
+     "saugomų teritorijų įstatymas",
+     2
+    ],
+    [
+     "vartojimo kredito įstatymas",
+     1
+    ],
+    [
+     "aplinkos apsaugos valstybinės kontrolės įstatymas",
+     1
+    ],
+    [
+     "geodezijos ir kartografijos įstatymas",
+     1
+    ],
+    [
+     "radiacinės saugos įstatymas",
+     1
+    ],
+    [
+     "prekių ženklų įstatymas",
+     1
+    ],
+    [
+     "šilumos ūkio įstatymas",
+     1
+    ],
+    [
+     "teritorijų planavimo įstatymas",
+     1
+    ],
+    [
+     "aplinkos apsaugos įstatymas",
+     1
+    ],
+    [
+     "piniginės socialinės paramos nepasiturintiems gyventojams įstatymas",
+     1
+    ]
+   ],
+   "gone_since": {
+    "2026": 7,
+    "2014": 2,
+    "2018": 1,
+    "2023": 5,
+    "2025": 1,
+    "2019": 1,
+    "2024": 7,
+    "2020": 2,
+    "2013": 1,
+    "2017": 3
+   }
+  },
+  "X current edition of the act not read": {
+   "places": 57,
+   "acts": 35,
+   "places_weak_law": 3,
+   "extra": {
+    "gone over a year ago": [
+     45,
+     28
+    ]
+   },
+   "place": {
+    "basis/maintained": 40,
+    "basis/one text": 7,
+    "body_basis/one text": 1,
+    "body/maintained": 8,
+    "body/one text": 1
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     10,
+     6
+    ],
+    "2 ministerijos": [
+     3,
+     3
+    ],
+    "4 kitos valstybės institucijos": [
+     4,
+     2
+    ],
+    "5 savivaldybių tarybos": [
+     40,
+     24
+    ]
+   },
+   "laws_top": [
+    [
+     "vietos savivaldos įstatymas",
+     26
+    ],
+    [
+     "biudžetinių įstaigų įstatymas",
+     7
+    ],
+    [
+     "valstybės informacinių išteklių valdymo įstatymas",
+     7
+    ],
+    [
+     "biudžeto sandaros įstatymas",
+     2
+    ],
+    [
+     "administracinių teisės pažeidimų kodeksas",
+     2
+    ],
+    [
+     "valstybės registrų įstatymas",
+     2
+    ],
+    [
+     "energetikos įstatymas",
+     2
+    ],
+    [
+     "darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+     1
+    ],
+    [
+     "želdynų įstatymas",
+     1
+    ],
+    [
+     "smulkiojo ir vidutinio verslo plėtros įstatymas",
+     1
+    ],
+    [
+     "pareigūnų ir karių valstybinių pensijų įstatymas",
+     1
+    ],
+    [
+     "viešųjų pirkimų įstatymas",
+     1
+    ],
+    [
+     "valstybės tarnybos įstatymas",
+     1
+    ],
+    [
+     "šilumos ūkio įstatymas",
+     1
+    ],
+    [
+     "kultūros centrų įstatymas",
+     1
+    ]
+   ],
+   "gone_since": {
+    "2023": 24,
+    "2024": 14,
+    "2021": 1,
+    "2015": 1,
+    "2017": 1,
+    "2002": 1,
+    "2012": 2,
+    "2019": 1
+   }
+  },
+  "X edition history gap": {
+   "places": 93,
+   "acts": 71,
+   "places_weak_law": 0,
+   "extra": {},
+   "place": {
+    "body/one text": 11,
+    "body_basis/one text": 59,
+    "basis/one text": 14,
+    "basis/maintained": 5,
+    "body/maintained": 4
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     10,
+     9
+    ],
+    "2 ministerijos": [
+     4,
+     1
+    ],
+    "4 kitos valstybės institucijos": [
+     70,
+     54
+    ],
+    "5 savivaldybių tarybos": [
+     9,
+     7
+    ]
+   },
+   "laws_top": [
+    [
+     "valstybės ir savivaldybių turto privatizavimo įstatymas",
+     89
+    ],
+    [
+     "Lietuvos Raudonojo Kryžiaus draugijos, Raudonojo Kryžiaus, Raudonojo Pusmėnulio ir Raudonojo Kristalo emblemos ir pavadinimo įstatymas",
+     4
+    ]
+   ],
+   "gone_since": {}
+  },
+  "X edition not reliably read": {
+   "places": 12,
+   "acts": 11,
+   "places_weak_law": 0,
+   "extra": {
+    "gone over a year ago": [
+     7,
+     6
+    ]
+   },
+   "place": {
+    "basis/one text": 7,
+    "body/one text": 1,
+    "basis/maintained": 4
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     1,
+     1
+    ],
+    "5 savivaldybių tarybos": [
+     11,
+     10
+    ]
+   },
+   "laws_top": [
+    [
+     "piniginės socialinės paramos nepasiturintiems gyventojams įstatymas",
+     11
+    ],
+    [
+     "aplinkos apsaugos valstybinės kontrolės įstatymas",
+     1
+    ]
+   ],
+   "gone_since": {
+    "2026": 5,
+    "2015": 7
+   }
+  },
+  "X never found in any edition": {
+   "places": 58,
+   "acts": 53,
+   "places_weak_law": 33,
+   "extra": {},
+   "place": {
+    "body/one text": 14,
+    "basis/one text": 22,
+    "body_basis/one text": 2,
+    "basis/maintained": 12,
+    "body/maintained": 7,
+    "body_basis/maintained": 1
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     4,
+     3
+    ],
+    "2 ministerijos": [
+     12,
+     10
+    ],
+    "3 Lietuvos bankas": [
+     1,
+     1
+    ],
+    "4 kitos valstybės institucijos": [
+     9,
+     8
+    ],
+    "5 savivaldybių tarybos": [
+     24,
+     23
+    ],
+    "7 savivaldybių administracijos": [
+     8,
+     8
+    ]
+   },
+   "laws_top": [
+    [
+     "vietos savivaldos įstatymas",
+     15
+    ],
+    [
+     "energetikos įstatymas",
+     5
+    ],
+    [
+     "civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+     5
+    ],
+    [
+     "statybos įstatymas",
+     5
+    ],
+    [
+     "švietimo įstatymas",
+     3
+    ],
+    [
+     "viešųjų pirkimų įstatymas",
+     3
+    ],
+    [
+     "socialinių paslaugų įstatymas",
+     2
+    ],
+    [
+     "viešojo administravimo įstatymas",
+     2
+    ],
+    [
+     "mokesčių administravimo įstatymas",
+     2
+    ],
+    [
+     "elektros energetikos įstatymas",
+     2
+    ],
+    [
+     "gyventojų pajamų mokesčio įstatymas",
+     2
+    ],
+    [
+     "žemės ūkio, maisto ūkio ir kaimo plėtros įstatymas",
+     2
+    ],
+    [
+     "etninės kultūros valstybinės globos pagrindų įstatymas",
+     1
+    ],
+    [
+     "nekilnojamojo turto mokesčio įstatymas",
+     1
+    ],
+    [
+     "aviacijos įstatymas",
+     1
+    ]
+   ],
+   "gone_since": {}
+  },
+  "X newer law may be meant (maintained act)": {
+   "places": 553,
+   "acts": 147,
+   "places_weak_law": 0,
+   "extra": {},
+   "place": {
+    "body/maintained": 428,
+    "body_basis/maintained": 6,
+    "basis/maintained": 119
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     254,
+     42
+    ],
+    "2 ministerijos": [
+     255,
+     81
+    ],
+    "3 Lietuvos bankas": [
+     1,
+     1
+    ],
+    "4 kitos valstybės institucijos": [
+     34,
+     16
+    ],
+    "5 savivaldybių tarybos": [
+     6,
+     4
+    ],
+    "7 savivaldybių administracijos": [
+     3,
+     3
+    ]
+   },
+   "laws_top": [
+    [
+     "narkotinių ir psichotropinių medžiagų kontrolės įstatymas",
+     77
+    ],
+    [
+     "farmacijos įstatymas",
+     40
+    ],
+    [
+     "specialiųjų žemės naudojimo sąlygų įstatymas",
+     38
+    ],
+    [
+     "valstybės informacinių išteklių valdymo įstatymas",
+     33
+    ],
+    [
+     "administracinių nusižengimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo tvarkos įstatymas. administracinių nusižengimų kodeksas",
+     23
+    ],
+    [
+     "alternatyviųjų degalų įstatymas",
+     21
+    ],
+    [
+     "darbo kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas",
+     17
+    ],
+    [
+     "mokesčių administravimo įstatymas",
+     17
+    ],
+    [
+     "darbuotojų saugos ir sveikatos įstatymas",
+     17
+    ],
+    [
+     "branduolinės saugos įstatymas",
+     14
+    ],
+    [
+     "valstybės sienos ir jos apsaugos įstatymas",
+     13
+    ],
+    [
+     "atsinaujinančių išteklių energetikos įstatymas",
+     13
+    ],
+    [
+     "užimtumo įstatymas",
+     11
+    ],
+    [
+     "asmenų delegavimo į tarptautines ir Europos Sąjungos institucijas ar užsienio valstybių institucijas įstatymas",
+     10
+    ],
+    [
+     "pirkimų, atliekamų vandentvarkos, energetikos, transporto ar pašto paslaugų srities perkančiųjų subjektų, įstatymas",
+     9
+    ]
+   ],
+   "gone_since": {}
+  },
+  "X no law text for the day": {
+   "places": 110,
+   "acts": 91,
+   "places_weak_law": 41,
+   "extra": {},
+   "place": {
+    "basis/one text": 51,
+    "body/one text": 26,
+    "basis/maintained": 14,
+    "body/maintained": 19
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     30,
+     26
+    ],
+    "2 ministerijos": [
+     32,
+     24
+    ],
+    "4 kitos valstybės institucijos": [
+     47,
+     40
+    ],
+    "5 savivaldybių tarybos": [
+     1,
+     1
+    ]
+   },
+   "laws_top": [
+    [
+     "mokslo ir studijų įstatymas",
+     28
+    ],
+    [
+     "elektroninių ryšių įstatymas",
+     24
+    ],
+    [
+     "sveikatos draudimo įstatymas",
+     13
+    ],
+    [
+     "valstybės tarnybos įstatymas",
+     11
+    ],
+    [
+     "civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinis kodeksas",
+     7
+    ],
+    [
+     "atsinaujinančių išteklių energetikos įstatymas",
+     6
+    ],
+    [
+     "centralizuotai valdomo valstybės turto valdytojo įstatymas",
+     3
+    ],
+    [
+     "pajūrio juostos įstatymas",
+     2
+    ],
+    [
+     "policijos įstatymas",
+     2
+    ],
+    [
+     "viešojo administravimo įstatymas",
+     2
+    ],
+    [
+     "juridinių asmenų nemokumo įstatymas",
+     2
+    ],
+    [
+     "finansinių priemonių rinkų įstatymas",
+     1
+    ],
+    [
+     "turto arešto aktų registro įstatymas",
+     1
+    ],
+    [
+     "pridėtinės vertės mokesčio įstatymas",
+     1
+    ],
+    [
+     "geležinkelių transporto kodekso patvirtinimo, įsigaliojimo ir taikymo įstatymas. Geležinkelių transporto kodeksas",
+     1
+    ]
+   ],
+   "gone_since": {}
+  },
+  "X provision found on second look": {
+   "places": 20,
+   "acts": 18,
+   "places_weak_law": 3,
+   "extra": {
+    "gone over a year ago": [
+     1,
+     1
+    ],
+    "act amended after the loss, reference kept": [
+     1,
+     1
+    ]
+   },
+   "place": {
+    "basis/one text": 15,
+    "body/one text": 4,
+    "body/maintained": 1
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     16,
+     15
+    ],
+    "2 ministerijos": [
+     2,
+     1
+    ],
+    "5 savivaldybių tarybos": [
+     2,
+     2
+    ]
+   },
+   "laws_top": [
+    [
+     "valstybinių pensijų įstatymas",
+     14
+    ],
+    [
+     "piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimo įstatymas",
+     3
+    ],
+    [
+     "žemės įstatymas",
+     1
+    ],
+    [
+     "principinės kariuomenės struktūros 2008 metais, planuojamos principinės kariuomenės struktūros 2013 metais nustatymo ir civilinę krašto apsaugos tarnybą atliekančių statutinių valstybės tarnautojų ribinio skaičiaus patvirtinimo įstatymas",
+     1
+    ],
+    [
+     "principinės kariuomenės struktūros 2009 metais, planuojamos principinės kariuomenės struktūros 2014 metais nustatymo ir civilinę krašto apsaugos tarnybą atliekančių statutinių valstybės tarnautojų ribinio skaičiaus patvirtinimo įstatymas",
+     1
+    ]
+   ],
+   "gone_since": {
+    "2006": 1
+   }
+  },
+  "X unnumbered parts (old law)": {
+   "places": 37,
+   "acts": 32,
+   "places_weak_law": 13,
+   "extra": {
+    "gone over a year ago": [
+     6,
+     4
+    ],
+    "act amended after the loss, reference kept": [
+     1,
+     1
+    ]
+   },
+   "place": {
+    "basis/one text": 19,
+    "body/one text": 7,
+    "basis/maintained": 7,
+    "body/maintained": 4
+   },
+   "by_level": {
+    "1 Vyriausybė": [
+     11,
+     10
+    ],
+    "2 ministerijos": [
+     9,
+     6
+    ],
+    "4 kitos valstybės institucijos": [
+     9,
+     8
+    ],
+    "5 savivaldybių tarybos": [
+     8,
+     8
+    ]
+   },
+   "laws_top": [
+    [
+     "valstybinių pensijų įstatymas",
+     9
+    ],
+    [
+     "teismų įstatymas",
+     3
+    ],
+    [
+     "notariato įstatymas",
+     3
+    ],
+    [
+     "augalų apsaugos įstatymas",
+     3
+    ],
+    [
+     "reklamos įstatymas",
+     2
+    ],
+    [
+     "sveikatos priežiūros įstaigų įstatymas",
+     2
+    ],
+    [
+     "etninės kultūros valstybinės globos pagrindų įstatymas",
+     2
+    ],
+    [
+     "valstybės ir savivaldybių turto privatizavimo įstatymas",
+     2
+    ],
+    [
+     "užimtumo įstatymas",
+     1
+    ],
+    [
+     "muziejų įstatymas",
+     1
+    ],
+    [
+     "valstybinio socialinio draudimo įstatymas",
+     1
+    ],
+    [
+     "biudžetinių įstaigų įstatymas",
+     1
+    ],
+    [
+     "alkoholio kontrolės įstatymas",
+     1
+    ],
+    [
+     "aplinkos apsaugos įstatymas",
+     1
+    ],
+    [
+     "Lietuvos banko įstatymas",
+     1
+    ]
+   ],
+   "gone_since": {
+    "2017": 2,
+    "2024": 1,
+    "2018": 1,
+    "2026": 1,
+    "2012": 2
+   }
+  }
+ },
+ "v2_gap": {
+  "over 5 years": 13,
+  "up to 30 days": 38,
+  "1-5 years": 26,
+  "181-365 days": 45,
+  "31-180 days": 32
+ }
+}

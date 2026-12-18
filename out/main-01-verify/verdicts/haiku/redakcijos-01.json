@@ -1,0 +1,7 @@
+[
+{"id": "003cebe4893a", "fact": "yes", "defect": "yes", "why": "Points 6-7 changed wording with no amending act listed; looks like a silent change, not a staged one."},
+{"id": "1da843345e24", "fact": "yes", "defect": "unclear", "why": "Excerpts differ in content but may be different article parts; no act listed, so alignment is unclear."},
+{"id": "32f9b35da934", "fact": "yes", "defect": "no", "why": "New parts 3^1 and 3^2 are traced to act XIII-655 listed in the notes."},
+{"id": "a1f00219ea0d", "fact": "yes", "defect": "no", "why": "New part 3^1 added; amending acts such as XIV-952 are listed in the notes."},
+{"id": "cd67437d0cf2", "fact": "yes", "defect": "yes", "why": "Article text rewritten between versions with no amending act listed; looks like a silent change."}
+]

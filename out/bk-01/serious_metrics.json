@@ -1,0 +1,24 @@
+{
+ "role": "bk-dev",
+ "secondary_split": null,
+ "tally": {
+  "S5_institutions_on_list": 120,
+  "S5_dropped_active_namesake": 56,
+  "laws": 1,
+  "refs": 398,
+  "refs_resolved_to_one_unit": 210,
+  "S4_phrases": 7,
+  "S4_foreign": 3,
+  "S4_law_mentions": 4,
+  "S4_law_ok": 4,
+  "B2_unresolved": 52,
+  "B2_resolved": 24,
+  "S2_skipped_not_plain": 14,
+  "S2_refs_considered": 196,
+  "S2_same": 192,
+  "S2_too_short": 2,
+  "S2_rewritten_in_place": 2,
+  "S6_delegating_edges": 7
+ },
+ "findings_by_class_tier": {}
+}

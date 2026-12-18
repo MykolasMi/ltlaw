@@ -1,0 +1,16 @@
+[
+{"id":"056d22354c2d","fact":"unclear","defect":"unclear","why":"Kortelėje nėra nei vietos, nei pasikartojančių numerių, nei teksto; nieko patikrinti."},
+{"id":"2efd2ae641df","fact":"unclear","defect":"unclear","why":"Kortelėje nėra nei vietos, nei pasikartojančių numerių, nei teksto; nieko patikrinti."},
+{"id":"4e7d5591966f","fact":"unclear","defect":"unclear","why":"Nėra teksto ar numerių; įrankis pats pažymi, kad viena kopija tik „neteko galios“ žyma."},
+{"id":"76271ecc2614","fact":"unclear","defect":"unclear","why":"Du vienodi pirmieji „5.“ atrodo kaip dubliuota ištrauka (tekstas nupjautas); „5)“ punktai – skirtingose dalyse."},
+{"id":"7d05fa828b58","fact":"no","defect":"no","why":"Viena „12)“ kopija tik „Neteko galios“ žyma, todėl galiojančių vienetų ne du; įprastas papildymas/naikinimas."},
+{"id":"98d2a47951e7","fact":"unclear","defect":"unclear","why":"Kortelėje nėra nei vietos, nei pasikartojančių numerių, nei teksto; nieko patikrinti."},
+{"id":"ad70c532e69a","fact":"yes","defect":"yes","why":"Du skirtingo turinio „14.“ su tekstu; pirmas 4-oje vietoje, numeracija klaidinga ir prieštaringa."},
+{"id":"affa62476be1","fact":"unclear","defect":"unclear","why":"Nėra teksto ar numerių; įrankis pats pažymi, kad viena kopija tik „neteko galios“ žyma."},
+{"id":"bd8e078e0257","fact":"yes","defect":"yes","why":"Du galiojantys „4.“ su tekstu viename straipsnyje; po numeracijos pakeitimo dalys dubliuoja numerį."},
+{"id":"d4ca6aad6e9f","fact":"unclear","defect":"unclear","why":"Du „6.“ su identišku (nupjautu) tekstu – gali būti ištraukos dublikatas, ne du teisės vienetai."},
+{"id":"e0bb3d49c682","fact":"yes","defect":"yes","why":"Birželio mėnuo turi 30 dienų; „2009 m. birželio 31 d.“ neegzistuojanti data, taisytina."},
+{"id":"fa6d8496fab0","fact":"no","defect":"no","why":"Viena „10.“ yra tik „Neteko galios“ žyma; galiojantis tik naujasis 10 punktas, tai ne defektas."},
+{"id":"fb2229ebe432","fact":"no","defect":"no","why":"Viena „49.“ yra tik „Neteko galios“ žyma; galiojanti tik apibrėžtis, dublikato nėra."},
+{"id":"fbe22b554c78","fact":"yes","defect":"yes","why":"Du galiojantys „15)“ punktai su tekstu; po numeracijos pakeitimo antras liko tuo pačiu numeriu."}
+]

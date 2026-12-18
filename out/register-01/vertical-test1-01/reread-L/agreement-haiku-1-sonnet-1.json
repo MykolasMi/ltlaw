@@ -1,0 +1,21 @@
+{
+ "readers": [
+  "haiku-1",
+  "sonnet-1"
+ ],
+ "cards": 20,
+ "kappa_fact": 0.0,
+ "kappa_defect": 0.46,
+ "strata": {
+  "L-m": {
+   "n": 20,
+   "yes": 12,
+   "no": 3,
+   "other": 5,
+   "wilson": [
+    0.387,
+    0.781
+   ]
+  }
+ }
+}

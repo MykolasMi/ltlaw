@@ -1,0 +1,10 @@
+[
+{"id": "03a7beebe13c", "fact": "unclear", "defect": "unclear", "why": "Sentence cites the Employment Act definition; card does not show whether that act defines the term."},
+{"id": "3ca3ccbd77c3", "fact": "unclear", "defect": "unclear", "why": "Sentence cites the death-support act; card does not show its definitions, and the term is used elsewhere."},
+{"id": "67e693b24801", "fact": "unclear", "defect": "no", "why": "Tool searched a mis-parsed phrase; 'perkancioji organizacija' is the procurement term the sentence names."},
+{"id": "780841d500fc", "fact": "unclear", "defect": "unclear", "why": "Cites the Civil Service Act definition; card does not show whether that act defines it."},
+{"id": "86b8d3173804", "fact": "yes", "defect": "yes", "why": "Cited 3(2) defines a controlled company, not the concept; the concept is in 3(3)."},
+{"id": "b2ede3d3ed18", "fact": "yes", "defect": "no", "why": "Cited 1(2) names the laws that hold the definitions, as the sentence says; not a broken reference."},
+{"id": "d6e88a0af57a", "fact": "no", "defect": "no", "why": "Cited 55(1)(1) does describe the economically most advantageous offer criteria, so the claim is contradicted."},
+{"id": "e7ce92f81f65", "fact": "unclear", "defect": "unclear", "why": "Sentence cites the health system act; card does not show whether it defines the term."}
+]

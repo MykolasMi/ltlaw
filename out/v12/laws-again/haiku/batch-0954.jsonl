@@ -1,0 +1,4 @@
+{"law": "L1", "art": "18 str. 8 d. TAR pastaba", "kind": "text", "quote": "Papildymas 8 dalimi įsigaliioja", "against": "", "why": "Doubled letter typo: 'įsigaliioja' should read 'įsigalioja'.", "sure": "high"}
+{"law": "L1", "art": "25 str. 4 d.", "kind": "text", "quote": "iki pažymėjo išdavimo dienos", "against": "", "why": "Wrong word form: 'pažymėjo' should be 'pažymėjimo' (date of issue of the certificate).", "sure": "high"}
+{"law": "L1", "art": "18 str. 8 d.", "kind": "date", "quote": "ne vėliau kaip per vienus metus nuo Jungtinės Karalystės išstojimo iš Europos Sąjungos dienos", "against": "", "why": "One-year window after Brexit (2020) has long expired, yet the provision reads as if still operative.", "sure": "low"}
+{"law": "L1", "art": "16 str. 2 d.", "kind": "text", "quote": "iš esmės kitokie skirtingi dalykai", "against": "", "why": "Redundant doubled adjective (kitokie skirtingi); the phrase likely meant 'iš esmės skirtingi dalykai'.", "sure": "low"}

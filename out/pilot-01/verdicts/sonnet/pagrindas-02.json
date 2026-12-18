@@ -1,0 +1,10 @@
+[
+{"id":"cf35d13e29a9","fact":"yes","defect":"yes","why":"Preambulė remiasi 42 str. 3 d. 1 p.; dabar 3 dalyje punktų nėra, pagrindas pasenęs."},
+{"id":"d48859e92f86","fact":"yes","defect":"yes","why":"Cituojamo 21^1 straipsnio vartojimo kredito įstatyme dabar nėra; nuostata egzistavo priimant, bet pagrindą reikia peržiūrėti."},
+{"id":"d5169587342c","fact":"yes","defect":"yes","why":"Cituojamas 8 str. 1 d. 9 p., o dabar tėra 1–5 punktai; pagrindas pasenęs."},
+{"id":"e042e9d2bb5d","fact":"yes","defect":"yes","why":"Cituojamas 8 str. 1 d. 7 p., o dabar tėra 1–5 punktai; pagrindas pasenęs."},
+{"id":"e86ce3b53ca3","fact":"yes","defect":"yes","why":"Preambulė cituoja ankstesnį to paties pavadinimo įstatymą (dabartinis nuo 2012-01-01); nuoroda pasenusi, reikia peržiūrėti."},
+{"id":"eadb9cd77d1e","fact":"yes","defect":"yes","why":"Cituojamas 8 str. 1 d. 9 p., o dabar tėra 1–5 punktai; pagrindas pasenęs."},
+{"id":"ee76a72be894","fact":"yes","defect":"yes","why":"Cituojama 20 str. 5 dalis, bet straipsnyje dabar nenumeruotas tekstas; nuostata egzistavo, bet pagrindas pasenęs."},
+{"id":"fa3dbb95968c","fact":"yes","defect":"yes","why":"Cituojamas 42 str. 3 d. 1 p., kurio dabar nėra; nuostata egzistavo, bet pagrindas pasenęs."}
+]

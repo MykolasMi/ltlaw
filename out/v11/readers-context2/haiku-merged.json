@@ -1,0 +1,1172 @@
+{
+"2becbe05aec3": {
+"id": "2becbe05aec3",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Lietuvos Respublikos archyvų įstatymo nustatyta tvarka",
+"why": "The cited Archives Act is repealed per the register, but the text does not show whether a successor law replaced it.",
+"more": "Whether a current archives statute under another title replaced the 1990 act, and whether this Finance Institutions Act provision is still in force.",
+"quote_ok": true
+},
+"9ee93117310e": {
+"id": "9ee93117310e",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Archyvų įstatymo nustatyta tvarka",
+"why": "The cited Archives Act is repealed per the register; the text does not show a successor law for the transfer procedure.",
+"more": "Whether a current archives statute under another title replaced the 1990 act, and whether this cadastre Act provision is still in force.",
+"quote_ok": true
+},
+"3ca3ccbd77c3": {
+"id": "3ca3ccbd77c3",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "kaip ši sąvoka apibrėžiama Lietuvos Respublikos paramos mirties atveju įstatyme",
+"why": "The article says the term is defined in the death-support Act, but that Act's text is not provided to check.",
+"more": "Full text of the Lietuvos Respublikos paramos mirties atveju įstatymas, to see whether it defines this term.",
+"quote_ok": true
+},
+"56d6f4b2def6": {
+"id": "56d6f4b2def6",
+"fact": "yes",
+"defect": "unclear",
+"quote": "vadovaujantis Buhalterinės apskaitos pagrindų įstatymu",
+"why": "The cited Accounting Principles Act is repealed per the register; the reorganization text does not name its successor.",
+"more": "Whether the 1990s reorganization provision is still operative and which current accounting statute should replace the reference.",
+"quote_ok": true
+},
+"81ff3aec662f": {
+"id": "81ff3aec662f",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos elektroninio parašo įstatymo 2 straipsnio 5 dalį",
+"why": "Cited Electronic Signature Law is repealed since 2018-05-09 per the register record; the citation is stale.",
+"more": "Check which current act (electronic identification and trust services law) now contains the secure-signature definition in art. 2, to name the correct replacement.",
+"quote_ok": true
+},
+"6d232efccf81": {
+"id": "6d232efccf81",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Geležinkelio transporto kodeksas",
+"why": "Cited 1996 code repealed since 2004; citing sentence uses the unprefixed generic name, possibly meaning the current code.",
+"more": "Whether a current in-force Geležinkelio transporto kodeksas exists and is the act the citing sentence means.",
+"quote_ok": true
+},
+"4dba8e12cc9c": {
+"id": "4dba8e12cc9c",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos valstybės registrų įstatyme",
+"why": "Cited 1996 law repealed 2012-01-01; register finds no in-force law of that name, and the text shows no later rewrite.",
+"more": "Whether a successor valstybės registrų įstatymas is in force under another title, and the citing law's amendment history.",
+"quote_ok": true
+},
+"542fb7d1039a": {
+"id": "542fb7d1039a",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Neteko galios nuo 2022-01-01",
+"why": "Article text did change in 2022 (now only a repeal stub), but the notes name no amending act for that change.",
+"more": "The act that repealed art. 30 from 2022-01-01, to see whether the notes omit it or the change is only editorial.",
+"quote_ok": true
+},
+"10138dd12b4a": {
+"id": "10138dd12b4a",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "24 straipsnio ketvirtojoje dalyje nustatyta tvarka",
+"why": "The heading list covers only arts. 66-139 with gaps and omits arts. 1-65, so it cannot show art. 24 is absent.",
+"more": "The full text or a complete heading list of the Seimo statutas, including arts. 1-65 and the missing numbers.",
+"quote_ok": true
+},
+"x35fa84a7491": {
+"id": "x35fa84a7491",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "2019 m. birželio 28 d. Europos Parlamento ir Tarybos reglamentu (ES) 2019/1243",
+"why": "The file shows only this one citation of Regulation 2019/1243, so the other dates the tool compares with are not visible; the defect cannot be settled here.",
+"more": "The other citations of 2019/1243 in the full law, and the act's official date from EUR-Lex. Outside the text: I believe the regulation is dated 20 June 2019, which would make this date wrong; verify before correcting.",
+"quote_ok": true
+},
+"xa3cc9fdeb71": {
+"id": "xa3cc9fdeb71",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "patvirtintas 1971 m. birželio 15 d. įstatymu Nr. VIII-7",
+"why": "The register date 1971-07-15 is only the tool's claim; the citing text alone cannot confirm the act's date.",
+"more": "The official register record of the Pataisos darbų kodeksas (adoption date and number).",
+"quote_ok": true
+},
+"16f6128d04ea": {
+"id": "16f6128d04ea",
+"fact": "yes",
+"defect": "yes",
+"quote": "bendrovės įstatų pakeitimai registruojami Įmonių rejestro įstatymo nustatyta tvarka",
+"why": "Cited act repealed since 2004-01-01; no same-titled act in force, so the reference is stale.",
+"more": "Confirm the successor act (likely the Juridinių asmenų registro įstatymas).",
+"quote_ok": true
+},
+"45bfac2c2def": {
+"id": "45bfac2c2def",
+"fact": "yes",
+"defect": "yes",
+"quote": "vadovaujantis šio įstatymo 191 straipsnio 3 dalimi",
+"why": "The energetics act has no article 191 in its list; the same act writes 16^1 with a caret, so no lost superscript.",
+"more": "Whether the intended target was article 19^1, which cannot be checked from the text.",
+"quote_ok": true
+},
+"3f968971107a": {
+"id": "3f968971107a",
+"fact": "yes",
+"defect": "yes",
+"quote": "pagal Gyventojų turto ir pajamų deklaravimo įstatymą turi būti pateikta",
+"why": "Cited act repealed since 1996-05-29; the present-tense requirement still names it and no same-titled act is in force.",
+"more": "Title of any successor act, if one exists.",
+"quote_ok": true
+},
+"61a33357918f": {
+"id": "61a33357918f",
+"fact": "yes",
+"defect": "unclear",
+"quote": "saugomi ir tvarkomi Archyvų įstatymo nustatyta tvarka",
+"why": "Record says the archives act was repealed 1995-12-30, a date that suggests a same-titled replacement the register search missed.",
+"more": "Whether a current archives act with the same title is in force.",
+"quote_ok": true
+},
+"635618d5f5eb": {
+"id": "635618d5f5eb",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Vertybinių popierių rinkos įstatymo reikalavimai pateikti privalomą oficialų pasiūlymą",
+"why": "Record says the 1996 securities act was repealed 2007-02-08; a same-titled 2007 act may replace it, so the citation may be fine.",
+"more": "Whether a current securities market act with this title exists.",
+"quote_ok": true
+},
+"39ac7217758e": {
+"id": "39ac7217758e",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "pagal šio statuto 147 ir 148 straipsnius",
+"why": "The 27-heading list starts at article 242, so it is not a complete list and cannot show article 147 is absent.",
+"more": "The full article list of the Seimo statutas, including articles 1 to 241.",
+"quote_ok": true
+},
+"aa44a6a0e8cb": {
+"id": "aa44a6a0e8cb",
+"fact": "yes",
+"defect": "yes",
+"quote": "naudojant saugų elektroninį parašą, kaip nustatyta Lietuvos Respublikos elektroninio parašo įstatyme",
+"why": "E-signature act repealed 2018-05-09 with no same-titled act in force; the road code still names it in present tense.",
+"more": "Title of the act that replaced it, which the given text does not show.",
+"quote_ok": true
+},
+"c6ef9eaedcb5": {
+"id": "c6ef9eaedcb5",
+"fact": "yes",
+"defect": "unclear",
+"quote": "perduoti dokumentus saugoti Archyvų įstatymo nustatyta tvarka",
+"why": "Record says the archives act was repealed 1995-12-30, which suggests a same-titled replacement the register search missed.",
+"more": "Whether a current archives act with the same title is in force.",
+"quote_ok": true
+},
+"307dd6a7a3a1": {
+"id": "307dd6a7a3a1",
+"fact": "yes",
+"defect": "unclear",
+"quote": "nusikaltimą, numatytą Lietuvos Respublikos baudžiamojo kodekso 199 straipsnio 2 dalyje",
+"why": "Old 199(2) was doping smuggling (now 276^4(1)); current 199(2) is customs smuggling; precursor smuggling sat in old 199(4).",
+"more": "Which offence the precursor act meant, and which Criminal Code edition it was drafted against.",
+"quote_ok": true
+},
+"fc35e2b525d7": {
+"id": "fc35e2b525d7",
+"fact": "yes",
+"defect": "yes",
+"quote": "išskyrus Statybos įstatymo 10 straipsnio 12 dalyje ir 18^1 straipsnio 2 dalyje nustatytą reikalavimą",
+"why": "The 75 headings of the Statybos įstatymas include no 18^1, and the exception is written in present tense.",
+"more": "Whether 18^1 was repealed or renumbered, and when.",
+"quote_ok": true
+},
+"4b381b5f141e": {
+"id": "4b381b5f141e",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "pagal šio statuto 63 straipsnio reikalavimus",
+"why": "The 27-heading list starts at article 242, so it is not complete and cannot prove article 63 is absent.",
+"more": "The full article list of the Seimo statutas.",
+"quote_ok": true
+},
+"05116c332c46": {
+"id": "05116c332c46",
+"fact": "yes",
+"defect": "yes",
+"quote": "Sveikatos draudimo įstatymo 20 straipsnio 3 dalies nuostatai",
+"why": "Article 20 of the Sveikatos draudimo įstatymas is printed with one part only, so the cited part 3 does not exist.",
+"more": "Whether article 20 had a part 3 in the 1997 edition when this allocation was enacted.",
+"quote_ok": true
+},
+"f5fbc2338c82": {
+"id": "f5fbc2338c82",
+"fact": "yes",
+"defect": "unclear",
+"quote": "pagal Valstybinio turto pirminio privatizavimo įstatymą (toliau – VTPPĮ)",
+"why": "The act was repealed 1997-12-01 and the definition still relies on it; a successor under the same title may exist.",
+"more": "Whether later editions replaced VTPPĮ; the >>> marks paragraph 5, but the reference is in paragraph 6.",
+"quote_ok": true
+},
+"5ce70ae38581": {
+"id": "5ce70ae38581",
+"fact": "yes",
+"defect": "yes",
+"quote": "veikianti pagal Visuomeninių organizacijų įstatymą",
+"why": "Visuomeninių organizacijų įstatymas repealed 2004-02-14; the present-tense sentence still names it, so it is stale.",
+"more": "Confirm that the Asociacijų įstatymas replaced it.",
+"quote_ok": true
+},
+"affa62476be1": {
+"id": "affa62476be1",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "34^6 straipsnis.",
+"why": "The duplicate 34^6 is not visible in the given text; only this article is shown, so the claim cannot be checked.",
+"more": "The list of article numbers of the Atliekų tvarkymo įstatymas, to find the second 34^6.",
+"quote_ok": true
+},
+"97b401afebb2": {
+"id": "97b401afebb2",
+"fact": "yes",
+"defect": "yes",
+"quote": "nustatytas šio Įstatymo 88 straipsnio 1 dalyje",
+"why": "Article 88 is absent from the cited law's full article list and marked repealed; the current paragraph points to nothing.",
+"more": "",
+"quote_ok": true
+},
+"3188bb78f32e": {
+"id": "3188bb78f32e",
+"fact": "yes",
+"defect": "unclear",
+"quote": "pagal šio statuto 147 ir 148 straipsnius",
+"why": "Neither 147 nor 148 appears in the 27-item list, but that list looks too short for a full statute, so absence is not certain.",
+"more": "The complete current text of the Seimo statute, to confirm that articles 147 and 148 do not exist under another heading.",
+"quote_ok": true
+},
+"x7716d2ff076": {
+"id": "x7716d2ff076",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "",
+"why": "The marked annex line is not visible in the given text, and no listed act matches 1990-10-29 or 93/96.",
+"more": "The full text of the annex line marked with >>> in article 146 and the register record for the cited act.",
+"quote_ok": false
+},
+"x63eea3c4889": {
+"id": "x63eea3c4889",
+"fact": "yes",
+"defect": "no",
+"quote": "2014 m. gegužės 15 d. Europos Parlamento ir Tarybos direktyva 2014/65/ES",
+"why": "This line gives the correct date of Directive 2014/65/EU (15 May 2014); the mismatch lies in the other citations using 14 May.",
+"more": "The other five citations that give 2014-05-14, to check which of them are wrong.",
+"quote_ok": true
+},
+"b4c9b3e0b9b2": {
+"id": "b4c9b3e0b9b2",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "Centrinė privatizavimo komisija",
+"why": "The register shows only that the commission's last act was 2013; that does not prove it was abolished or that the law is still in force.",
+"more": "A legal act abolishing the Central Privatization Commission, and whether the agricultural privatization law is still in force.",
+"quote_ok": true
+},
+"cb75ec73d0e7": {
+"id": "cb75ec73d0e7",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Taikyti Lietuvos Respublikos įsisenėjusių skolų biudžetui įstatymą (Žin., 1996, Nr. 28-670)",
+"why": "The cited act lapsed in 1996, so the reference is dead, but the citing law may itself be historical and not in force.",
+"more": "Whether the citing law is in force today, and its adoption date and status in the register.",
+"quote_ok": true
+},
+"x1ff96f70259": {
+"id": "x1ff96f70259",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "1990 m. birželio 8 d. nutarimu Nr. I-276",
+"why": "The text gives 1990 and number I-276, but the register date 1993-10-14 may be a registration date or a different act with the same number.",
+"more": "The register entry for act I-276: its title, adoption date and whether it is the same act.",
+"quote_ok": true
+},
+"8b537a964431": {
+"id": "8b537a964431",
+"fact": "yes",
+"defect": "unclear",
+"quote": "pagal Turto ir verslo vertinimo pagrindų įstatymą išduotą galiojantį",
+"why": "The old valuation law lapsed in 2026, but the clause may intend certificates issued under that law, which stay valid.",
+"more": "The successor valuation law and whether certificates issued under the old law remain valid after 2026-05-01.",
+"quote_ok": true
+},
+"92c225a68f31": {
+"id": "92c225a68f31",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Komercinių bankų įstatymo 39 straipsnio 3 dalyje",
+"why": "The commercial banks law lapsed in 2004, and the provision is spent, but old texts often keep references to repealed acts.",
+"more": "Whether the restructuring law is still in force, and whether the Banks Act took over the 39(3) terms.",
+"quote_ok": true
+},
+"82643514ffaf": {
+"id": "82643514ffaf",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "kaip ši sąvoka apibrėžta Lietuvos Respublikos elektroninių ryšių įstatyme",
+"why": "The tool found no definition of this term in the electronic communications law, but the full definitions list of that law is not given.",
+"more": "The full list of definitions in the electronic communications law, to see whether it defines telecommunications services under another name.",
+"quote_ok": true
+},
+"05985bd01611": {
+"id": "05985bd01611",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Valstybės registrų įstatymo, Nekilnojamojo kultūros paveldo apsaugos įstatymo",
+"why": "The cited state registers law lapsed in 2012, but the register shows no same-name law in force, so a successor may exist under another name.",
+"more": "Whether a successor act on state registers applies, and whether the cultural heritage law is in force.",
+"quote_ok": true
+},
+"2efd2ae641df": {
+"id": "2efd2ae641df",
+"fact": "yes",
+"defect": "no",
+"quote": "29^1 straipsnio redakcija, įsigaliojanti kitą darbo dieną",
+"why": "The second 29^1 is a note announcing a future edition, not a second unit in force, so the repeated number is intended.",
+"more": "The text of the future 29^1 edition, to confirm it is not in force now.",
+"quote_ok": true
+},
+"4626941c2d4a": {
+"id": "4626941c2d4a",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos savivaldybių tarybų rinkimų įstatymo nustatytais atvejais",
+"why": "Current candidate-declaration provision cites a municipal elections act repealed in 2022; no same-title act is in force.",
+"more": "The successor act for municipal council elections, to see whether it replaces this reference.",
+"quote_ok": true
+},
+"0a63dece04de": {
+"id": "0a63dece04de",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "53 straipsnio redakcija nuo 2025 m. sausio 1 d.",
+"why": "The second '53' is an older-redaction heading marked 53^; unclear whether two in-force units exist.",
+"more": "Consolidated list of the act's article numbers, to see whether 53 and 53^ are both in force or one is a redaction label.",
+"quote_ok": true
+},
+"7a859b368521": {
+"id": "7a859b368521",
+"fact": "yes",
+"defect": "yes",
+"quote": "146 straipsnio 2 ir 3 dalyse",
+"why": "Amnesty act cites part 3 of Criminal Code art. 146; today's art. 146 has only parts 1 and 2.",
+"more": "Whether Criminal Code art. 146 ever had a part 3 in the edition this act was written against.",
+"quote_ok": true
+},
+"b535179ba279": {
+"id": "b535179ba279",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Reglamento (ES) Nr. 2017/2361 nustatyta tvarka",
+"why": "Article 35 text differs between the 2015 and 2016 editions; the notes shown name no amending act for it.",
+"more": "Full notes (pastabos) of article 35 listing the amending acts for each edition.",
+"quote_ok": true
+},
+"a646dcf08189": {
+"id": "a646dcf08189",
+"fact": "yes",
+"defect": "yes",
+"quote": "1. Asmenys, dirbantys pagal darbo sutartis Lietuvos Respublikos teritorijoje",
+"why": "Cited article 4 part 1 has no numbered points, so the reference to part 1 point 1 points to nothing.",
+"more": "The official e-TAR text of article 4 part 1, in case point numbers are missing from this copy only.",
+"quote_ok": true
+},
+"96aa684e9421": {
+"id": "96aa684e9421",
+"fact": "yes",
+"defect": "unclear",
+"quote": "PVM mokėtojas – asmuo, kuriam pagal šį Įstatymą nustatyta prievolė",
+"why": "The exact phrase is not a defined term, but PVM law point 29 defines 'PVM mokėtojas', the same concept.",
+"more": "Whether the abbreviated defined term is the drafting convention; the full definitions list of the PVM law.",
+"quote_ok": true
+},
+"6871ee6302a2": {
+"id": "6871ee6302a2",
+"fact": "yes",
+"defect": "yes",
+"quote": "pagal Lietuvos Respublikos įmonių atskaitomybės įstatymo reikalavimus",
+"why": "Current article requires audits under an act repealed in 2024; no same-name act is in force.",
+"more": "Which act now governs the audit requirement, so the correct reference can be named.",
+"quote_ok": true
+},
+"x55cedc9718c": {
+"id": "x55cedc9718c",
+"fact": "yes",
+"defect": "unclear",
+"quote": "2016 m. kovo 29 d. Europos Parlamento ir Tarybos reglamento (ES) 2016/429",
+"why": "The tool shows this EU act cited with two different dates (29 and 09 March 2016); the given text does not settle which is right.",
+"more": "The other citation of Regulation 2016/429 in the law, and the official date of the regulation.",
+"quote_ok": true
+},
+"583077051b83": {
+"id": "583077051b83",
+"fact": "yes",
+"defect": "unclear",
+"quote": "prilyginami apdovanotiesiems pagal Ordinų, medalių ir kitų pasižymėjimo ženklų įstatymą",
+"why": "Cited act was repealed in 2003; the provision may deliberately refer to awards made under it.",
+"more": "Adoption date of the citing act, to see whether the cited act was then in force.",
+"quote_ok": true
+},
+"84187dfed327": {
+"id": "84187dfed327",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "šio statuto 63 straipsnyje nustatyta tvarka",
+"why": "The tool's 'complete' heading list covers only part of the Statute, so the absence of article 63 is not shown.",
+"more": "The full table of contents of the Seimo Statute, to see whether article 63 exists and what it governs.",
+"quote_ok": true
+},
+"c50a5997a25d": {
+"id": "c50a5997a25d",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "šio statuto 24 straipsnio ketvirtojoje dalyje nustatyta tvarka",
+"why": "The heading list shown is partial (articles 66-139 only), so the absence of article 24 is not established.",
+"more": "The full table of contents of the Seimo Statute, and the text of article 24 part 4.",
+"quote_ok": true
+},
+"e13a91e3b197": {
+"id": "e13a91e3b197",
+"fact": "yes",
+"defect": "unclear",
+"quote": "vadovaujantis Buhalterinės apskaitos pagrindų įstatymu bei kitais teisės aktais",
+"why": "The cited accounting act was repealed in 2002; whether the citing act predates that repeal is not shown.",
+"more": "Adoption date of the Lietuvos dujos reorganization act.",
+"quote_ok": true
+},
+"6ca7ac99fb50": {
+"id": "6ca7ac99fb50",
+"fact": "yes",
+"defect": "no",
+"quote": "Įmonių įstatymo 6 straipsnis (Žin., 1990, Nr. 14-395",
+"why": "Old act cited on purpose with gazette history up to 1995, for enterprises formed under it; likely valid when enacted.",
+"more": "Adoption date of the citing act, to confirm the Įmonių įstatymas was in force then.",
+"quote_ok": true
+},
+"d918308c9645": {
+"id": "d918308c9645",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos įmonių atskaitomybės įstatyme",
+"why": "The cited Company Reporting Act has been out of force since 2024-07-01, so this reference is stale.",
+"more": "",
+"quote_ok": true
+},
+"73330567d30f": {
+"id": "73330567d30f",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "netaikant jų sudarymui šio straipsnio 5 dalyje numatytų sąlygų",
+"why": "Old part 5 was about service duty; today part 5 covers use conditions of joint units. The sense does not settle it.",
+"more": "The earlier numbering history of article 4 and the Government procedure on forming units.",
+"quote_ok": true
+},
+"e6e0e619fb91": {
+"id": "e6e0e619fb91",
+"fact": "yes",
+"defect": "no",
+"quote": "ir 6 straipsnio bei Įstatymo priedo pripažinimo netekusiais galios",
+"why": "Article 6 is repealed, but it is named inside the title of an amending act, which is a deliberate citation.",
+"more": "The full title of the amending act, to confirm the article list belongs to that title.",
+"quote_ok": true
+},
+"b8cc20cd2ed9": {
+"id": "b8cc20cd2ed9",
+"fact": "yes",
+"defect": "yes",
+"quote": "Įmonių rejestro įstatymo nustatyta tvarka",
+"why": "The cited Enterprise Register Act has been out of force since 2004-01-01; the registration reference should name the current register law.",
+"more": "",
+"quote_ok": true
+},
+"a0e2907ede7e": {
+"id": "a0e2907ede7e",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "256 straipsnis. Reikalavimų dėl",
+"why": "Only one article 256 appears in the text shown; the reported duplicate is not visible here.",
+"more": "The full article list of the Code, to see whether a second article 256 exists and which one is meant.",
+"quote_ok": true
+},
+"14c3f3bb1d86": {
+"id": "14c3f3bb1d86",
+"fact": "yes",
+"defect": "yes",
+"quote": "4 straipsnio 22 dalyje",
+"why": "Article 4 of the cited law has only parts 1 to 7 (with 2^1 and 2^2), so there is no part 22.",
+"more": "The intended part, possibly 2^2; confirm with the drafter's intent.",
+"quote_ok": true
+},
+"abeaec385809": {
+"id": "abeaec385809",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos administracinių teisės pažeidimų kodekso",
+"why": "The cited Administrative Offences Code has been repealed since 2017-01-01; the fine reference is stale.",
+"more": "",
+"quote_ok": true
+},
+"9e4588eee2ee": {
+"id": "9e4588eee2ee",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "Šio straipsnio 2 dalyje numatytas pažeidimas",
+"why": "The tool reads the citing article as 94, which is absent from the list; it may be 94^1 with a lost caret.",
+"more": "The number of the citing article and whether its part 2 exists.",
+"quote_ok": true
+},
+"1547fe5a6cea": {
+"id": "1547fe5a6cea",
+"fact": "yes",
+"defect": "yes",
+"quote": "Darbo sutarties įstatymo nustatyta tvarka",
+"why": "The cited Labour Contract Act has been out of force since 2003-01-01; the dismissal reference is stale.",
+"more": "",
+"quote_ok": true
+},
+"x8dfff2ca66c": {
+"id": "x8dfff2ca66c",
+"fact": "unclear",
+"defect": "no",
+"quote": "2016 m. kovo 9 d. Europos Parlamento ir Tarybos reglamente (ES) 2016/429",
+"why": "The date given here is consistent with this citation; the conflicting 29 March date is in another citation not shown.",
+"more": "The other citation of Regulation 2016/429 elsewhere in the law, to see which date it gives.",
+"quote_ok": true
+},
+"6f6d4a0c6272": {
+"id": "6f6d4a0c6272",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "išžaginimą (Baudžiamojo kodekso 118 straipsnio 3 ir 4 dalys)",
+"why": "The Amnesty Act names Criminal Code articles; the register dates for the code are inconsistent, so the age of the reference is not settled.",
+"more": "The adoption date of the Amnesty Act and the Criminal Code numbering history.",
+"quote_ok": true
+},
+"3aa2ac4c8744": {
+"id": "3aa2ac4c8744",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "turto prievartavimą (Baudžiamojo kodekso 273 straipsnis)",
+"why": "Same situation as the 118 reference: the Amnesty Act cites Criminal Code numbers whose currency is not settled here.",
+"more": "The same as for the previous place: the Amnesty Act date and the Criminal Code numbering history.",
+"quote_ok": true
+},
+"cc306bd8f91a": {
+"id": "cc306bd8f91a",
+"fact": "yes",
+"defect": "yes",
+"quote": "netaikomi Vertybinių popierių rinkos įstatymo 19 straipsnio reikalavimai",
+"why": "The securities market act was repealed in 2007, yet the citing act still names it with no successor.",
+"more": "Whether the citing act is still in force and where the rule now sits in the current securities act.",
+"quote_ok": true
+},
+"88baff2dad57": {
+"id": "88baff2dad57",
+"fact": "yes",
+"defect": "yes",
+"quote": "perduoti dokumentus saugoti Archyvų įstatymo nustatyta tvarka",
+"why": "The archives act was repealed in 1995; the current state enterprises act still refers to it with no successor.",
+"more": "Whether a current archives act exists under another title; the register check reported none.",
+"quote_ok": true
+},
+"922746eab1a1": {
+"id": "922746eab1a1",
+"fact": "yes",
+"defect": "yes",
+"quote": "pagal Lietuvos Respublikos vertybinių popierių rinkos įstatymą",
+"why": "The securities market act was repealed in 2007; a provision of a still-in-force act names it.",
+"more": "Whether the Alytaus tekstilė act is still in force and whether the rule now sits in the current securities act.",
+"quote_ok": true
+},
+"e789c9542c9c": {
+"id": "e789c9542c9c",
+"fact": "yes",
+"defect": "yes",
+"quote": "Papildomo savanoriško pensijų kaupimo įstatymo 7^1 straipsnyje nustatytos profesinės civilinės atsakomybės",
+"why": "Article 7^1 is absent from the cited act's list of article numbers, so the reference points to nothing.",
+"more": "Whether 7^1 was renumbered or repealed, and which current article covers professional civil liability.",
+"quote_ok": true
+},
+"f2c462ce0a80": {
+"id": "f2c462ce0a80",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "nepriekaištingą reputaciją ir nešališkumą, kaip tai apibrėžta Juridinių asmenų nemokumo įstatyme",
+"why": "The insolvency act sets out irreproachable-reputation conditions, but whether impartiality is defined there is not settled.",
+"more": "The full definitions article and the article on irreproachable reputation, to see whether impartiality is covered.",
+"quote_ok": true
+},
+"eecb1b975e57": {
+"id": "eecb1b975e57",
+"fact": "yes",
+"defect": "yes",
+"quote": "pagal Įmonių restruktūrizavimo įstatymą",
+"why": "The restructuring act was repealed on 2020-01-01; the current founder-eligibility rule still names it.",
+"more": "Whether restructuring services are now governed by the insolvency act itself, given the transition wording in paragraph 6.",
+"quote_ok": true
+},
+"f43443328305": {
+"id": "f43443328305",
+"fact": "yes",
+"defect": "yes",
+"quote": "įstatymo 23^1 straipsnio 5 dalyje nurodytus bendruosius reikalavimus",
+"why": "The cited act has articles 1 to 27 only, so there is no article 23^1 for the reference to point to.",
+"more": "The current text of article 23 of the cited act, to confirm where these requirements now sit.",
+"quote_ok": true
+},
+"46bd9a4eaa07": {
+"id": "46bd9a4eaa07",
+"fact": "yes",
+"defect": "yes",
+"quote": "įstatymo 23^1 straipsnio 5 ir 7 dalyse nurodytus bendruosius ir nepriklausomumo reikalavimus",
+"why": "The cited act has articles 1 to 27 only, so there is no article 23^1 for the reference to point to.",
+"more": "The current text of article 23 of the cited act, to confirm where these requirements now sit.",
+"quote_ok": true
+},
+"79534f287bf5": {
+"id": "79534f287bf5",
+"fact": "yes",
+"defect": "yes",
+"quote": "įstatymo 23^1 straipsnio 5 dalyje nurodytus bendruosius reikalavimus",
+"why": "The cited act has articles 1 to 27 only, so there is no article 23^1 for the reference to point to.",
+"more": "The current text of article 23 of the cited act, to confirm where these requirements now sit.",
+"quote_ok": true
+},
+"30d265953cc7": {
+"id": "30d265953cc7",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "kaip ši sąvoka apibrėžta Lietuvos Respublikos paramos mirties atveju įstatyme",
+"why": "The tool says the definition is absent from the death-benefit act, but no text of that act is given to check.",
+"more": "The definitions article of the death-benefit act, to see whether the term is defined there.",
+"quote_ok": true
+},
+"b391ec7510d2": {
+"id": "b391ec7510d2",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatymą",
+"why": "The valuation act was repealed on 2026-05-01; the current valuation rule in the forestry act still names it.",
+"more": "Whether the valuation rules moved to a successor act under another title.",
+"quote_ok": false
+},
+"66291df29ccf": {
+"id": "66291df29ccf",
+"fact": "yes",
+"defect": "yes",
+"quote": "pagal Administracinių teisės pažeidimų kodekso 173^2 straipsnį",
+"why": "The old offences code was repealed in 2017; the census act still cites its article 173^2 as current law.",
+"more": "Whether the current offences code, under any title, holds the same liability rule and its article number.",
+"quote_ok": true
+},
+"056d22354c2d": {
+"id": "056d22354c2d",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "48 straipsnis. Nutarimo vykdymas",
+"why": "Only one article 48 is shown; the second article 48 the tool reports is not in the given text.",
+"more": "The full list of article numbers of the consumer rights protection act, to see the duplicate.",
+"quote_ok": true
+},
+"3c1f8474f69c": {
+"id": "3c1f8474f69c",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "nepriekaištingą reputaciją ir nešališkumą, kaip tai apibrėžta Juridinių asmenų nemokumo įstatyme",
+"why": "The insolvency act sets out irreproachable-reputation conditions, but whether impartiality is defined there is not settled.",
+"more": "The full definitions article and the article on irreproachable reputation, to see whether impartiality is covered.",
+"quote_ok": true
+},
+"388cab808be7": {
+"id": "388cab808be7",
+"fact": "yes",
+"defect": "yes",
+"quote": "Aplinkos ministerijos ir Statistikos departamento nustatyta tvarka",
+"why": "The register shows the Statistics Department adopted no acts after 2011, yet the forestry act still names it as current.",
+"more": "Whether the body was renamed or reorganised in 2011 and what its successor is called.",
+"quote_ok": true
+},
+"9f40e9bcf5ce": {
+"id": "9f40e9bcf5ce",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos valstybės registrų įstatymo ir Lietuvos Respublikos Vyriausybės nustatyta tvarka",
+"why": "The state registers act was repealed in 2012; the current river-cadastre rule still names it.",
+"more": "Whether the state registers rules moved to another act and whether paragraph 2 was amended after 2012.",
+"quote_ok": true
+},
+"160d4a01d8ea": {
+"id": "160d4a01d8ea",
+"fact": "yes",
+"defect": "yes",
+"quote": "perduoti individualios įmonės dokumentus saugoti Lietuvos Respublikos archyvų įstatymo nustatyta tvarka",
+"why": "The archives act was repealed in 1995; the current liquidation duty in the individual enterprises act still names it.",
+"more": "Whether a current archives act exists under another title; the register check reported none.",
+"quote_ok": true
+},
+"f82372ab7d36": {
+"id": "f82372ab7d36",
+"fact": "yes",
+"defect": "no",
+"quote": "naudojamus Lietuvos Respublikos laikinojo solidarumo įnašo įstatyme",
+"why": "Cited act was repealed in 2026, after this 2024-2025 budget provision was made; the reference was valid when enacted and the provision is spent.",
+"more": "Whether the 2024 budget act was amended after 2026-06-17.",
+"quote_ok": true
+},
+"0b65cfd2c10c": {
+"id": "0b65cfd2c10c",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Archyvų įstatymo nustatyta tvarka",
+"why": "Tool matched the 1995-repealed archives act; unclear whether a same-named current archives act exists, which would make the reference correct.",
+"more": "Whether the register holds a current archives act under the same title, and whether this health-care act is in force.",
+"quote_ok": true
+},
+"11c7a0f71622": {
+"id": "11c7a0f71622",
+"fact": "yes",
+"defect": "no",
+"quote": "Vyriausybės vertybinių popierių emisijos bankams restruktūrizuoti įstatymo nustatyta tvarka",
+"why": "One-off restructuring of a state bank; the cited act was valid when this was adopted, and the restructuring is likely already spent.",
+"more": "Whether the bank restructuring has already been completed.",
+"quote_ok": true
+},
+"dc2cd0a48ae1": {
+"id": "dc2cd0a48ae1",
+"fact": "yes",
+"defect": "no",
+"quote": "vadovaujantis Buhalterinės apskaitos pagrindų įstatymu",
+"why": "2001 reorganization act cited the accounting act then in force; the reorganization is spent, so no correction is needed.",
+"more": "Whether the reorganization provisions of this act are still operative.",
+"quote_ok": true
+},
+"880fd024d903": {
+"id": "880fd024d903",
+"fact": "yes",
+"defect": "unclear",
+"quote": "saugoti Archyvų įstatymo nustatyta tvarka",
+"why": "Same archives-act question as the health-care act: the matched act is repealed, but a same-named current act may exist.",
+"more": "Whether a current archives act under this title is in the register, and whether this company-law text is in force.",
+"quote_ok": true
+},
+"x6eedf3f48a2": {
+"id": "x6eedf3f48a2",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "Lietuvos banko valdybos 2004 m. sausio 29 d. nutarimą Nr. 4",
+"why": "Register shows two acts with this key, dated 2004-01-29 and 2004-02-12; the text alone cannot say which is the cited one.",
+"more": "The full cited title, and the register record for the 2004-02-12 act.",
+"quote_ok": true
+},
+"8471a3c04943": {
+"id": "8471a3c04943",
+"fact": "yes",
+"defect": "unclear",
+"quote": "šiurkščiai pažeidžiamas Seimo rinkimų įstatymas",
+"why": "Matched elections act was repealed in 2022; if a same-titled current elections act replaced it, the reference is correct.",
+"more": "Whether a current Seimo elections act with this title is in force.",
+"quote_ok": true
+},
+"1f0f883a5f92": {
+"id": "1f0f883a5f92",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos organizuoto nusikalstamumo užkardymo įstatymo nustatyta tvarka",
+"why": "Court obligations are still tied to an organised-crime act repealed in 2020; no current act of that name exists to take its place.",
+"more": "Whether the 2020 repeal moved these court obligations to another act that this provision should name.",
+"quote_ok": true
+},
+"463602c1a742": {
+"id": "463602c1a742",
+"fact": "yes",
+"defect": "yes",
+"quote": "šio įstatymo 152 straipsnyje nurodytą priežiūrinį tikrinimą ir vertinimą",
+"why": "The cited article 152 is absent from the official list of article numbers; the reference points to nothing in this act.",
+"more": "Confirmation that the official article list is complete.",
+"quote_ok": true
+},
+"15987de52dd6": {
+"id": "15987de52dd6",
+"fact": "yes",
+"defect": "no",
+"quote": "Šio kodekso 90-94 straipsnių nuostatos",
+"why": "Range includes article 94, repealed in 2012, but the numbering is still valid; no legal gap or wrong reference results.",
+"more": "",
+"quote_ok": true
+},
+"1e52d44501d8": {
+"id": "1e52d44501d8",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Lietuvos Respublikos Seimo rinkimų įstatymo",
+"why": "Same elections-act question as the Seimas statute: matched act repealed in 2022, a same-titled replacement may exist.",
+"more": "Whether a current Seimo elections act with this title is in force.",
+"quote_ok": true
+},
+"0e3550d0379e": {
+"id": "0e3550d0379e",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "užregistruojami Seimo posėdžių sekretoriate ir paskelbiami Seimo interneto svetainėje",
+"why": "Last register act in 2012 does not prove the secretariat was abolished; the text alone cannot show it no longer exists.",
+"more": "Whether the Seimas Chancellery still has a posėdžių sekretoriatas unit.",
+"quote_ok": true
+},
+"58ff64eebbb0": {
+"id": "58ff64eebbb0",
+"fact": "yes",
+"defect": "yes",
+"quote": "Turto ir verslo vertinimo pagrindų įstatymo nustatyta tvarka",
+"why": "Cited valuation act was repealed in May 2026; the water-supply act still points to it, so the reference is stale and needs updating.",
+"more": "Name of the act that replaced the valuation act, if any.",
+"quote_ok": true
+},
+"7a98d526d8b7": {
+"id": "7a98d526d8b7",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos Respublikos darbo sutarties įstatymo 40 straipsnio pirmojoje dalyje",
+"why": "Provision on 1990s severance for former Supreme Council members; the cited 1991 act was in force then and the payment is spent.",
+"more": "Whether this provision still produces any payments.",
+"quote_ok": true
+},
+"5eba65bb04f6": {
+"id": "5eba65bb04f6",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "papildomos priežiūros įstatymo 12^1 straipsnio 1 dalyje",
+"why": "Register shows the cited act is in force, but the date argument does not show the paragraph is wrong; 12^1(1) text is not given.",
+"more": "Current text of article 12^1 part 1 of the Įmonių, priklausančių finansų konglomeratui, papildomos priežiūros įstatymas, to see if it still covers the public list.",
+"quote_ok": true
+},
+"0433d39cd307": {
+"id": "0433d39cd307",
+"fact": "yes",
+"defect": "yes",
+"quote": "Įmonių bankroto įstatymo nustatyta tvarka",
+"why": "The cited Įmonių bankroto įstatymas ceased on 2020-01-01; the rule still points to it for current bankruptcy procedure, with no transition wording.",
+"more": "",
+"quote_ok": true
+},
+"xfa9d5419a4a": {
+"id": "xfa9d5419a4a",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "1991 m. sausio 12 d. nutarimu Nr. I-934",
+"why": "Register dates number I-934 to 1995-06-08, which may be a different act with the same number; the register entry itself is not shown.",
+"more": "Register entry for the 1991-01-12 Supreme Council resolution and what act I-934 of 1995-06-08 is.",
+"quote_ok": true
+},
+"x775c7e34c01": {
+"id": "x775c7e34c01",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "1991 m. sausio 12 d. nutarimu Nr. I-934",
+"why": "Same place as the other flag: register date for number I-934 may belong to a different act; the register entry itself is not shown.",
+"more": "Register entry for the 1991-01-12 Supreme Council resolution and what act I-934 of 1995-06-08 is.",
+"quote_ok": true
+},
+"59582c2a3700": {
+"id": "59582c2a3700",
+"fact": "unclear",
+"defect": "no",
+"quote": "Fizinis asmuo nelaikomas nepriekaištingos reputacijos, jeigu:",
+"why": "The cited law has defining lines for reputation, so the term is partly defined; whether impartiality is defined there is not shown.",
+"more": "Full text of the cited Juridinių asmenų nemokumo įstatymas article with the reputation lines, to see if impartiality is defined.",
+"quote_ok": true
+},
+"df079068753e": {
+"id": "df079068753e",
+"fact": "yes",
+"defect": "yes",
+"quote": "Archyvų įstatymo nustatyta tvarka",
+"why": "The cited 1990 archives act was repealed on 1995-12-30; the rule should name the current archives act that replaced it.",
+"more": "Exact title and number of the current archives act that replaced the 1990 act.",
+"quote_ok": true
+},
+"x019dad4dbc2": {
+"id": "x019dad4dbc2",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "",
+"why": "The 2022-08-31 date sits in shortened lines that are not shown, so I cannot tell if it is a transitional deadline or an error.",
+"more": "Full text of article 38 part 5 and the hidden lines of article 8^1, where the 2022-08-31 date appears, plus the adoption date of the amending act.",
+"quote_ok": false
+},
+"53d3057d75ed": {
+"id": "53d3057d75ed",
+"fact": "unclear",
+"defect": "no",
+"quote": "Fizinis asmuo nelaikomas nepriekaištingos reputacijos, jeigu:",
+"why": "Same cited Juridinių asmenų nemokumo įstatymas as the other flag: reputation is defined there by negative lines, impartiality not shown.",
+"more": "Full text of the cited article with the reputation lines, to see if impartiality is defined.",
+"quote_ok": true
+},
+"5e82973af3ad": {
+"id": "5e82973af3ad",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "kaip tai apibrėžta Lietuvos Respublikos pridėtinės vertės mokesčio įstatyme",
+"why": "The excerpts shown from the VAT law are not its definitions article, so I cannot confirm the term is absent there.",
+"more": "Definitions article of the VAT law (pridėtinės vertės mokesčio įstatymas) to check for susijusių asmenų.",
+"quote_ok": true
+},
+"40fc865c2112": {
+"id": "40fc865c2112",
+"fact": "yes",
+"defect": "yes",
+"quote": "reglamentuoja ir Lietuvos Respublikos įmonių bankroto įstatymas",
+"why": "The Įmonių bankroto įstatymas ceased on 2020-01-01; the article still names it as the governing bankruptcy act for payment institutions.",
+"more": "",
+"quote_ok": true
+},
+"31a1f4db12c4": {
+"id": "31a1f4db12c4",
+"fact": "yes",
+"defect": "yes",
+"quote": "Įmonių rejestro įstatymo nustatyta tvarka",
+"why": "The Įmonių rejestro įstatymas ceased in 2004; the article already mentions the juridinių asmenų registras, so the old reference is a leftover.",
+"more": "Whether any transition provision keeps the old register rule alive; none seen in this article.",
+"quote_ok": true
+},
+"2c71c81b5c5c": {
+"id": "2c71c81b5c5c",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "šio statuto 96 straipsnyje numatytais atvejais",
+"why": "The tool's heading list covers only part of the statute (183 onward), so the absence of article 96 is not established.",
+"more": "Complete list of the statute's article headings, including 1 to 182, to check whether article 96 exists.",
+"quote_ok": true
+},
+"5477fc9be940": {
+"id": "5477fc9be940",
+"fact": "yes",
+"defect": "unclear",
+"quote": "vadovaudamasis Vertybinių popierių komisijos nustatytais reikalavimais",
+"why": "The Vertybinių popierių komisija stopped adopting acts in 2011; whether this 1990s privatization article still operates or has a successor clause is unclear.",
+"more": "Whether this privatization law still applies to any sale, and whether a successor body (for example Lietuvos bankas) is named.",
+"quote_ok": true
+},
+"b52a4f3f93ae": {
+"id": "b52a4f3f93ae",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Lietuvos Respublikos vertybinių popierių rinkos įstatymo",
+"why": "The 1996 securities market act ceased in 2007; the exemption names it with Žin. dates, which may be a deliberate historical reference.",
+"more": "Whether a 2007 transition clause or the current securities act takes over these exemption rules.",
+"quote_ok": true
+},
+"89512dddffc4": {
+"id": "89512dddffc4",
+"fact": "yes",
+"defect": "no",
+"quote": "atlikti Centrinės privatizavimo komisijos funkcijas",
+"why": "The Central Privatization Commission no longer exists, but the sentence says the current commission performs its functions, a deliberate succession reference.",
+"more": "",
+"quote_ok": true
+},
+"x485dc1ba0c5": {
+"id": "x485dc1ba0c5",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "",
+"why": "The shown article has no marked line and no citation to Directive 2014/65 or a dated EU act, so the flagged place cannot be located.",
+"more": "The exact line the tool flagged and the full text of the paragraph that cites the directive.",
+"quote_ok": false
+},
+"c6446e9d8b71": {
+"id": "c6446e9d8b71",
+"fact": "yes",
+"defect": "yes",
+"quote": "24^1 straipsnio 10 ir 11 dalyse",
+"why": "The cited Protected Areas Act has no article 24^1 in its complete article list, so the reference points to nothing.",
+"more": "Older editions of the Protected Areas Act, to see whether 24^1 was removed by amendment and the reference left behind.",
+"quote_ok": true
+},
+"5e4f292265b0": {
+"id": "5e4f292265b0",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos Prezidento rinkimų įstatymo",
+"why": "A present-tense rule on candidates cites a presidential election act repealed in 2022; no same-title act is in force.",
+"more": "Whether the presidential election act was re-enacted under another title, and the citing law's latest amendment date.",
+"quote_ok": true
+},
+"524851ab0803": {
+"id": "524851ab0803",
+"fact": "yes",
+"defect": "yes",
+"quote": "Politinių kampanijų finansavimo ir finansavimo kontrolės įstatymas",
+"why": "A present-tense rule on political advertising names a campaign finance act repealed in 2022; no same-title act is in force.",
+"more": "Whether the campaign finance act was re-enacted under a new title or number.",
+"quote_ok": true
+},
+"dc02c88d351e": {
+"id": "dc02c88d351e",
+"fact": "yes",
+"defect": "yes",
+"quote": "šio straipsnio 10 dalyje nustatytą terminą",
+"why": "The ID-document retention text, formerly part 10, moved to part 11; part 10 now concerns registration journals, so the reference is stale.",
+"more": "",
+"quote_ok": true
+},
+"4acd6cbc3bd5": {
+"id": "4acd6cbc3bd5",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Komercinių bankų įstatymo 34 straipsnio 6 dalį",
+"why": "The cited Commercial Banks Act was repealed in 2004; whether the reference was valid when this act was adopted is unclear.",
+"more": "Adoption date of the restructuring act, and whether it was amended after 2004-05-01.",
+"quote_ok": true
+},
+"b0e27a3f1c47": {
+"id": "b0e27a3f1c47",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "kaip tai apibrėžiama Nacionaliniam saugumui užtikrinti svarbių objektų apsaugos įstatyme",
+"why": "The tool's evidence lines come from an unrelated investment act; the cited act's definitions are not shown.",
+"more": "Full text of the national security objects protection act, especially its definitions article.",
+"quote_ok": true
+},
+"cd67437d0cf2": {
+"id": "cd67437d0cf2",
+"fact": "unclear",
+"defect": "no",
+"quote": "Finansinių nusikaltimų tyrimo tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos",
+"why": "The two editions do differ, but whether the notes name an amending act is not shown; a database gap is not a law error.",
+"more": "Official notes of the sanctions act for the 2022-05-17 edition.",
+"quote_ok": true
+},
+"4e7d5591966f": {
+"id": "4e7d5591966f",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "25^1 straipsnis. Vežimo geležinkelių transportu rinkos segmentų nustatymas",
+"why": "Only one unit numbered 25^1 is shown; the second unit with the same number is not visible in the text.",
+"more": "Full list of article numbers of the railway code act, to see whether 25^1 appears twice.",
+"quote_ok": true
+},
+"x45558989a3c": {
+"id": "x45558989a3c",
+"fact": "yes",
+"defect": "yes",
+"quote": "ne vėliau kaip iki 2021 m. rugpjūčio 1 d.",
+"why": "The 1 August 2021 deadline precedes the 4 November 2021 adoption, so the duty cannot be met as written.",
+"more": "Entry-into-force date of the amending act, and whether the deadline was changed later.",
+"quote_ok": true
+},
+"47bc0f685e7f": {
+"id": "47bc0f685e7f",
+"fact": "yes",
+"defect": "yes",
+"quote": "turi šio įstatymo 53 straipsnyje nustatytas garantijas",
+"why": "Present-tense guarantees reference article 53, which the official page marks repealed from 2023-01-01.",
+"more": "Whether these guarantees were moved to another article of the act after 2023.",
+"quote_ok": true
+},
+"x47734d836a7": {
+"id": "x47734d836a7",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Lietuvos Respublikos 1990 m. balandžio 3 d. įstatymą Nr. I-108",
+"why": "The register shows number I-108 with another date (1993-03-25); which act is meant is not settled by the text.",
+"more": "The register record for I-108 and the full citing sentence, to see which act is intended.",
+"quote_ok": true
+},
+"x6cca5d7d20c": {
+"id": "x6cca5d7d20c",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "",
+"why": "The mismatch claimed for I-693 (1990-10-23) cannot be checked; the citing text containing it is not shown.",
+"more": "The full citing sentence with 1990-10-23 and number I-693, and the register record.",
+"quote_ok": false
+},
+"x0e04827e89e": {
+"id": "x0e04827e89e",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "",
+"why": "The mismatch claimed for I-922 (1991-01-09) cannot be checked; the citing text containing it is not shown.",
+"more": "The full citing sentence with 1991-01-09 and number I-922, and the register record.",
+"quote_ok": false
+},
+"xb29b2cd3631": {
+"id": "xb29b2cd3631",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "",
+"why": "The mismatch claimed for I-1628 (1991-07-30) cannot be checked; the citing text containing it is not shown.",
+"more": "The full citing sentence with 1991-07-30 and number I-1628, and the register record.",
+"quote_ok": false
+},
+"x8b1ff62af25": {
+"id": "x8b1ff62af25",
+"fact": "yes",
+"defect": "unclear",
+"quote": "2004 m. vasario 12 d. nutarimą Nr. 4",
+"why": "The tool's dates for this 2004 act differ across citations (2004-01-29 and 2004-02-12); which date is correct is not settled.",
+"more": "Official record of the Securities Commission resolution No. 4 of 2004, to fix its date.",
+"quote_ok": true
+},
+"x3fe2a466bba": {
+"id": "x3fe2a466bba",
+"fact": "yes",
+"defect": "unclear",
+"quote": "2004 m. vasario 12 d. nutarimą Nr. 4",
+"why": "The dates for this 2004 act differ across citations (2004-01-29 and 2004-02-12); the tool's issuer field is garbled, so the record is needed.",
+"more": "Official record of the Securities Commission resolution No. 4 of 2004, to fix its date.",
+"quote_ok": true
+},
+"xcfd3e9bbe5f": {
+"id": "xcfd3e9bbe5f",
+"fact": "yes",
+"defect": "unclear",
+"quote": "2004 m. vasario 12 d. nutarimą Nr. 4",
+"why": "The tool's dates for this 2004 act differ across citations (2004-01-29 and 2004-02-12); which date is correct is not settled.",
+"more": "Official record of the Securities Commission resolution No. 4 of 2004, to fix its date.",
+"quote_ok": true
+},
+"xf8033f4012d": {
+"id": "xf8033f4012d",
+"fact": "yes",
+"defect": "unclear",
+"quote": "2004 m. vasario 12 d. nutarimą Nr. 4",
+"why": "The tool's dates for this 2004 act differ across citations (2004-01-29 and 2004-02-12); which date is correct is not settled.",
+"more": "Official record of the Securities Commission resolution No. 4 of 2004, to fix its date.",
+"quote_ok": true
+},
+"x8445941b648": {
+"id": "x8445941b648",
+"fact": "yes",
+"defect": "unclear",
+"quote": "2004 m. vasario 12 d. nutarimą Nr. 4",
+"why": "The tool's dates for this 2004 act differ across citations (2004-01-29 and 2004-02-12); which date is correct is not settled.",
+"more": "Official record of the Securities Commission resolution No. 4 of 2004, to fix its date.",
+"quote_ok": true
+},
+"x6a57e448f42": {
+"id": "x6a57e448f42",
+"fact": "yes",
+"defect": "unclear",
+"quote": "2004 m. vasario 12 d. nutarimą Nr. 4",
+"why": "The tool's dates for this 2004 act differ across citations (2004-01-29 and 2004-02-12); which date is correct is not settled.",
+"more": "Official record of the Securities Commission resolution No. 4 of 2004, to fix its date.",
+"quote_ok": true
+}
+}

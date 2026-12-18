@@ -1,0 +1,12 @@
+[
+{"id":"1de10f6c73b6","fact":"yes","defect":"unclear","why":"3 d. refers to its own 3 d. exception; quoted text cut off, exception not visible."},
+{"id":"24a1b92d9037","fact":"yes","defect":"no","why":"Point 4 of 17 d. refers to workers named in 17 d.; ordinary same-part reference, likely fine."},
+{"id":"2dddbe9c20cb","fact":"yes","defect":"yes","why":"3 d. says court decisions listed in 3 d. take effect; self-reference gives no content, number clearly wrong."},
+{"id":"415c5362163c","fact":"yes","defect":"no","why":"30/3 refers to 35, and 35/6 refers back to 30; ordinary mutual cross-reference."},
+{"id":"48e7ed9f40e6","fact":"yes","defect":"no","why":"5/6/8 refers to 7 art., 7/1 refers back to 5/6; normal mutual reference."},
+{"id":"59a80e073508","fact":"yes","defect":"no","why":"5/9 refers to 20 art., 20/1/5 refers back to 5/9; normal mutual reference."},
+{"id":"6cdb989a76c5","fact":"yes","defect":"no","why":"Point 13 refers to grounds in same 2 d. (excluding 9 p.); same-part reference, sensible."},
+{"id":"81253c2e516c","fact":"no","defect":"no","why":"Sentence cites 3 str. 4 d. and Constitution articles, not 4 str. 2 d.; no self-reference shown."},
+{"id":"94fce32f643e","fact":"yes","defect":"no","why":"2 d. refers to 3 d. exception and 3 d. refers back to 2 d.; normal within one article."},
+{"id":"d80b93060b0a","fact":"no","defect":"no","why":"Quoted 17/12 back-reference text has no mention of 16 str.; mutual reference not shown."}
+]

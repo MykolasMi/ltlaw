@@ -1,0 +1,4439 @@
+[
+ {
+  "kind": "external_missing",
+  "doc": "TAR.9390A9F9A815",
+  "law": "Lietuvos Respublikos finansinių nusikaltimų tyrimo tarnybos įstatymas",
+  "version": "rlNdrjjMpC",
+  "source": "suv",
+  "citing_art": [
+   23,
+   0
+  ],
+  "target_art": [
+   8,
+   1
+  ],
+  "target_law": "policijos įstatym",
+  "ctx": "Įsigaliojus šiam Įstatymui, netenka galios Lietuvos Respublikos policijos įstatymo 8(1) straipsnis (Žin., 1991, Nr. 2-22; 2000, Nr. 109-3478; 2001, Nr. 60-2139, Nr. 112-4091)."
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.7E60B29052C0",
+  "law": "Lietuvos Respublikos valstybės pareigūnų darbo užmokesčio įstatymas",
+  "version": "JpPOgBmbxg",
+  "source": "suv",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   9,
+   0
+  ],
+  "target_law": null,
+  "ctx": ".\nLietuvos Respublikos Seimas, Įstatymas\nVALSTYBĖS POLITIKŲ, TEISĖJŲ IR VALSTYBĖS PAREIGŪNŲ DARBO APMOKĖJIMO ĮSTATYMO PAVADINIMO, 1, 2, 3, 4, 5, 7 STRAIPSNIŲ IR ĮSTATYMO PRIEDĖLIO PAKEITIMO ĮSTATYMAS\nŠio įstatymo 9 straipsnis įsigalioja 2009 m. sausio 1 d.\n24.\nLietuvos Respublikos Seimas, Įstatymas\nVALSTYBĖS POLITIKŲ IR VALSTYBĖS PAREIGŪNŲ DAR"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.06C50B65B6B2",
+  "law": "Lietuvos Respublikos žalos, atsiradusios dėl valdžios institucijų neteisėtų veiksmų, atlyginimo ir atstovavimo valstybei ir Lietuvos Respublikos Vyriausybei įstatymas",
+  "version": "NAwISVwCZs",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   5,
+   2
+  ],
+  "target_law": null,
+  "ctx": "usą reglamentuojantys teisės aktai. Ši žala atlyginama iš žalą padariusiai institucijai skiriamų valstybės biudžeto asignavimų.\n9. Be to, iš šio straipsnio 1 dalyje numatytų asignavimų kompensuojamos šio įstatymo 5(2) straipsnio 4 dalyje numatytos lėšos. Šios lėšos yra sumokamos per 3 mėnesius nuo reikiamų dokumentų gavimo dienos.\n10. Valdžios in"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.29FB2C8807FE",
+  "law": "Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymas",
+  "version": "zDRcpBIRSr",
+  "source": "suv",
+  "citing_art": [
+   10,
+   0
+  ],
+  "target_art": [
+   231,
+   0
+  ],
+  "target_law": "valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatym",
+  "ctx": " sudaroma 4 metams iš ne mažiau kaip 5 narių. Valdybai vadovauja valdybos pirmininkas, kurį iš savo narių renka valdyba.\n2. Valdybos nariais turi būti skiriami:\n1) valstybės tarnautojai, atitinkantys Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo 231 straipsnio 5 dalyje nurodytus bendruosius reikalavimus ir įmonės savininko teises ir pareigas įgyvendinančios institucijos nustaty"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.29FB2C8807FE",
+  "law": "Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymas",
+  "version": "zDRcpBIRSr",
+  "source": "suv",
+  "citing_art": [
+   10,
+   0
+  ],
+  "target_art": [
+   231,
+   0
+  ],
+  "target_law": "valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatym",
+  "ctx": "lavimus;\n2) kiti fiziniai asmenys (nepriklausomi nariai), kurių skaičius įmonėje turi sudaryti ne mažiau kaip 1/2 įmonės įstatuose nurodyto valdybos narių skaičiaus ir kurie mutatis mutandis atitinka Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo 231 straipsnio 5 ir 7 dalyse nurodytus bendruosius ir nepriklausomumo reikalavimus, taip pat įmonės savininko teises ir pareigas įgyve"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.29FB2C8807FE",
+  "law": "Lietuvos Respublikos valstybės ir savivaldybės įmonių įstatymas",
+  "version": "zDRcpBIRSr",
+  "source": "suv",
+  "citing_art": [
+   10,
+   0
+  ],
+  "target_art": [
+   231,
+   0
+  ],
+  "target_law": "valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatym",
+  "ctx": "avimus;\n3) darbuotojų atstovai, kurių skaičius įmonėje turi sudaryti ne mažiau kaip 1/5 įmonės įstatuose nurodyto valdybos narių skaičiaus, bet kurių turi būti ne mažiau kaip vienas ir kurie atitinka Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo 231 straipsnio 5 dalyje nurodytus bendruosius reikalavimus ir įmonės savininko teises ir pareigas įgyvendinančios institucijos nustaty"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.E687EC571F8D",
+  "law": "Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto 2010 metų rodiklių patvirtinimo įstatymas",
+  "version": "TAIS_378146",
+  "source": "suv",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   3,
+   0
+  ],
+  "target_law": null,
+  "ctx": "lpoms, – 16 procentų valstybinio pensijų socialinio\ndraudimo ir motinystės, tėvystės bei motinystės (tėvystės) socialinio draudimo\npašalpoms valstybinio socialinio draudimo įmokų tarifą (proporcingai šio\nįstatymo 3 straipsnio 8 dalies 1 ir 2 punktuose nurodytoms valstybinio\nsocialinio draudimo rūšims, tai yra: pensijų socialiniam draudimui – 1"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.E687EC571F8D",
+  "law": "Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto 2010 metų rodiklių patvirtinimo įstatymas",
+  "version": "TAIS_378146",
+  "source": "suv",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   3,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ems pajamas iš\nsporto veiklos ar atlikėjo veiklos iš draudėjo, su kuriuo asmuo yra susijęs\ndarbo santykiais arba jų esmę atitinkančiais santykiais: draudėjui – 14\nprocentų dydžio tarifą (proporcingai šio įstatymo 3 straipsnio 1 dalies 1, 2 ir\n3 punktuose ir 2 dalyje nurodytoms valstybinio socialinio draudimo rūšims, tai\nyra: pensijų\nsocialinia"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.DD80CF948782",
+  "law": "Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymas",
+  "version": "GTvlwxWKmS",
+  "source": "suv",
+  "citing_art": [
+   151,
+   0
+  ],
+  "target_art": [
+   363,
+   0
+  ],
+  "target_law": "viešojo administravimo įstatym",
+  "ctx": "katos priežiūros veiklą reglamentuojančių teisės aktų taikymo visuomenės sveikatos priežiūros veiklos klausimais išaiškinimus teikia ir skelbia Sveikatos apsaugos ministerija jos nustatyta tvarka.\n2. Konsultacijos visuomenės sveikatos priežiūros veiklos klausimais Viešojo administravimo įstatymo 363 straipsnio pagrindu teikiamos Sveikatos apsaugos ministerijos nustatyta tvarka.\nTrečiasis skirsnis\nVALSTYBINIS VISUOMENĖS SVEIKATO"
+ },
+ {
+  "kind": "internal_repealed",
+  "doc": "TAR.DD80CF948782",
+  "law": "Lietuvos Respublikos visuomenės sveikatos priežiūros įstatymas",
+  "version": "GTvlwxWKmS",
+  "source": "suv",
+  "citing_art": [
+   47,
+   0
+  ],
+  "target_art": [
+   8,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ĮSTATYMAS\nŠis įstatymas, išskyrus 8 straipsnio 5 dalyje išdėstyto Visuomenės sveikatos priežiūros įstatymo 21 straipsnio 7 dalies 4 punktą ir šio įstatymo 17 straipsnį, įsigalioja 2010 m. liepos 1 d.\nŠio įstatymo 8 straipsnio 5 dalyje išdėstyto Visuomenės sveikatos priežiūros įstatymo 21 straipsnio 7 dalies 4 punktas įsigalioja 2012 m. sausio "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.EDC729F58160",
+  "law": "Lietuvos Respublikos vienos valstybės ribas peržengiančio ribotos atsakomybės bendrovių pertvarkymo, jungimosi ar skaidymo įstatymas",
+  "version": "zpyruOwIWg",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   41,
+   0
+  ],
+  "target_law": "juridinių asmenų registro įstatym",
+  "ctx": " vienos valstybės ribas peržengiančio pertvarkymo.\n5. Pertvarkyta bendrovė – po vienos valstybės ribas peržengiančio bendrovės pertvarkymo proceso atvykimo valstybėje narėje įregistruota bendrovė.\n6. Registrų sąveikos sistema – kaip tai apibrėžiama Lietuves Respublikos juridinių asmenų registro įstatymo 41 straipsnyje.\n7. Skaidoma bendrovė – bendrovė, kuri vienos valstybės ribas peržengiančio visiško skaidymo atveju visą savo turtą ir "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   742,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "li būti netaikomas itin pavojingiems recidyvistams, taip pat, jei taip nusprendžia Amnestijos komisija, asmenims, atliekantiems laisvės atėmimo bausmę:\n1) už piktnaudžiavimą oficialiais įgaliojimais (Baudžiamojo kodekso 742 straipsnis); susisiekimo kelių ir transporto priemonių sugadinimą (Baudžiamojo kodekso 85 straipsnis); tyčinį nužudymą (Baudžiamoj"
+ },
+ {
+  "kind": "external_repealed",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   104,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "bausmę:\n1) už piktnaudžiavimą oficialiais įgaliojimais (Baudžiamojo kodekso 742 straipsnis); susisiekimo kelių ir transporto priemonių sugadinimą (Baudžiamojo kodekso 85 straipsnis); tyčinį nužudymą (Baudžiamojo kodekso 104 straipsnis); motinos tyčinį nužudymą savo naujagimio (Baudžiamojo kodekso 106 straipsnis); tyčinį sunkų kūno sužalojimą, užkrėtimą"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   2321,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "alys); chuliganizmą (Baudžiamojo kodekso 225 straipsnio 2 ir 3 dalys); neteisėtą psichotropinių ar narkotinių medžiagų gaminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą ar kitokį platinimą (Baudžiamojo kodekso 2321 straipsnio 2 dalis); neteisėtą šaunamojo ginklo, šaudmenų, sprogmenų ir sprogstamųjų medžiagų nešiojimą, laikymą, įsigijimą, gamin"
+ },
+ {
+  "kind": "external_repealed",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   298,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "oveikį liudytojui, nukentėjusiajam, ekspertui, specialistui, revizoriui ar vertėjui (Baudžiamojo kodekso 297 straipsnis); kišimąsi į kvotėjo, tardytojo, prokuroro, teisėjo ar teismo antstolio veiklą (Baudžiamojo kodekso 298 straipsnio 3 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 1 ir 2 dalys); pinigų plovimą (Baudžiamojo kodekso 326 straip"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   821,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "odekso 329 straipsnis);\n2) už neteisėtą užsieniečių gabenimą per Lietuvos Respublikos valstybės sieną arba neteisėtai valstybės sieną perėjusių užsieniečių gabenimą Lietuvos Respublikos teritorijoje (Baudžiamojo kodekso 821 straipsnio 2 dalis); išžaginimą (Baudžiamojo kodekso 118 straipsnio 3 dalis); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnio "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   1311,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "valstybės sieną perėjusių užsieniečių gabenimą Lietuvos Respublikos teritorijoje (Baudžiamojo kodekso 821 straipsnio 2 dalis); išžaginimą (Baudžiamojo kodekso 118 straipsnio 3 dalis); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnio 1 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1313 straipsnio 1 dalis); nusikalstamą susivienijimą (Baudžiamojo kodek"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   1313,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "kos teritorijoje (Baudžiamojo kodekso 821 straipsnio 2 dalis); išžaginimą (Baudžiamojo kodekso 118 straipsnio 3 dalis); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnio 1 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1313 straipsnio 1 dalis); nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnio 1 dalis); žmogaus terorizavimą (Baudžiamojo k"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   2271,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "(Baudžiamojo kodekso 118 straipsnio 3 dalis); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnio 1 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1313 straipsnio 1 dalis); nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnio 1 dalis); žmogaus terorizavimą (Baudžiamojo kodekso 2272 straipsnis); teroro aktą (Baudžiamojo kodekso 2273 straipsnio "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   2272,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "amojo kodekso 1311 straipsnio 1 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1313 straipsnio 1 dalis); nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnio 1 dalis); žmogaus terorizavimą (Baudžiamojo kodekso 2272 straipsnis); teroro aktą (Baudžiamojo kodekso 2273 straipsnio 1 ir 2 dalys); neteisėtą psichotropinių ar narkotinių medžiagų gamin"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   2273,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "nėmis (Baudžiamojo kodekso 1313 straipsnio 1 dalis); nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnio 1 dalis); žmogaus terorizavimą (Baudžiamojo kodekso 2272 straipsnis); teroro aktą (Baudžiamojo kodekso 2273 straipsnio 1 ir 2 dalys); neteisėtą psichotropinių ar narkotinių medžiagų gaminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardav"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   2321,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "snis); teroro aktą (Baudžiamojo kodekso 2273 straipsnio 1 ir 2 dalys); neteisėtą psichotropinių ar narkotinių medžiagų gaminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą ar kitokį platinimą (Baudžiamojo kodekso 2321 straipsnio 3 dalis); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 1 ir 2 dalys); šaunamojo g"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   2322,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ių ar narkotinių medžiagų gaminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą ar kitokį platinimą (Baudžiamojo kodekso 2321 straipsnio 3 dalis); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 1 ir 2 dalys); šaunamojo ginklo, šaudmenų, sprogmenų ar sprogstamųjų medžiagų grobimą (Baudžiamojo kodekso 2341 straips"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   2341,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "kso 2321 straipsnio 3 dalis); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 1 ir 2 dalys); šaunamojo ginklo, šaudmenų, sprogmenų ar sprogstamųjų medžiagų grobimą (Baudžiamojo kodekso 2341 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 straipsnio 1 dalis); plėšimą (Baudžiamojo kodekso 272 straipsnio 2 dalis)"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   2492,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ų medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 1 ir 2 dalys); šaunamojo ginklo, šaudmenų, sprogmenų ar sprogstamųjų medžiagų grobimą (Baudžiamojo kodekso 2341 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 straipsnio 1 dalis); plėšimą (Baudžiamojo kodekso 272 straipsnio 2 dalis); turto prievartavimą (Baudžiamojo kodekso 273 straipsnio"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   821,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "o 78 straipsnis); neteisėto užsieniečių gabenimo per Lietuvos Respublikos valstybės sieną arba neteisėtai valstybės sieną perėjusių užsieniečių slėpimo ar gabenimo Lietuvos Respublikoje organizavimą (Baudžiamojo kodekso 821 straipsnio 3 dalis); tyčinį nužudymą sunkinančiomis aplinkybėmis (Baudžiamojo kodekso 105 straipsnis); išžaginimą (Baudžiamojo kod"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   1311,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "Baudžiamojo kodekso 821 straipsnio 3 dalis); tyčinį nužudymą sunkinančiomis aplinkybėmis (Baudžiamojo kodekso 105 straipsnis); išžaginimą (Baudžiamojo kodekso 118 straipsnio 4 dalis); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnio 2 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1313 straipsnio 2 dalis); kėsinimąsi į policininko ar policijos rėmėjo "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   1313,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "kinančiomis aplinkybėmis (Baudžiamojo kodekso 105 straipsnis); išžaginimą (Baudžiamojo kodekso 118 straipsnio 4 dalis); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnio 2 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1313 straipsnio 2 dalis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); nusikalstamą susiv"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2031,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnio 4 dalis); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnio 2 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1313 straipsnio 2 dalis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnio 2 dalis); teroro aktą (Baudžiamojo kodekso 2273 strai"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2271,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ipsnio 2 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1313 straipsnio 2 dalis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnio 2 dalis); teroro aktą (Baudžiamojo kodekso 2273 straipsnio 3 dalis); neteisėtą psichotropinių ar narkotinių medžiagų ga"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2273,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": " straipsnio 2 dalis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnio 2 dalis); teroro aktą (Baudžiamojo kodekso 2273 straipsnio 3 dalis); neteisėtą psichotropinių ar narkotinių medžiagų gaminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą a"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2321,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "o 2 dalis); teroro aktą (Baudžiamojo kodekso 2273 straipsnio 3 dalis); neteisėtą psichotropinių ar narkotinių medžiagų gaminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą ar kitokį platinimą (Baudžiamojo kodekso 2321 straipsnio 4 ir 5 dalys); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 3 dalis); radioaktyvi"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2322,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": " narkotinių medžiagų gaminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą ar kitokį platinimą (Baudžiamojo kodekso 2321 straipsnio 4 ir 5 dalys); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 3 dalis); radioaktyviųjų medžiagų grobimą (Baudžiamojo kodekso 2342 straipsnis); nusikalstamų grupių ginklavimą (Baudži"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2342,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ą ar kitokį platinimą (Baudžiamojo kodekso 2321 straipsnio 4 ir 5 dalys); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 3 dalis); radioaktyviųjų medžiagų grobimą (Baudžiamojo kodekso 2342 straipsnis); nusikalstamų grupių ginklavimą (Baudžiamojo kodekso 2344 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 str"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2344,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "s); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 3 dalis); radioaktyviųjų medžiagų grobimą (Baudžiamojo kodekso 2342 straipsnis); nusikalstamų grupių ginklavimą (Baudžiamojo kodekso 2344 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 straipsnio 2 ir 3 dalys); plėšimą (Baudžiamojo kodekso 272 straipsnio 3 d"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2492,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "amojo kodekso 2322 straipsnio 3 dalis); radioaktyviųjų medžiagų grobimą (Baudžiamojo kodekso 2342 straipsnis); nusikalstamų grupių ginklavimą (Baudžiamojo kodekso 2344 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 straipsnio 2 ir 3 dalys); plėšimą (Baudžiamojo kodekso 272 straipsnio 3 dalis); turto prievartavimą (Baudžiamojo kodekso 273 strai"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   333,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "is); sukčiavimą (Baudžiamojo kodekso 274 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 2 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai);\n6) asmenims, nuteistiems už nusikaltimus, padarytus laisvės atėmimo vietose."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   334,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "is); sukčiavimą (Baudžiamojo kodekso 274 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 2 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai);\n6) asmenims, nuteistiems už nusikaltimus, padarytus laisvės atėmimo vietose."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   335,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "is); sukčiavimą (Baudžiamojo kodekso 274 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 2 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai);\n6) asmenims, nuteistiems už nusikaltimus, padarytus laisvės atėmimo vietose."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   336,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "is); sukčiavimą (Baudžiamojo kodekso 274 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 2 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai);\n6) asmenims, nuteistiems už nusikaltimus, padarytus laisvės atėmimo vietose."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   337,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "is); sukčiavimą (Baudžiamojo kodekso 274 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 2 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai);\n6) asmenims, nuteistiems už nusikaltimus, padarytus laisvės atėmimo vietose."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   338,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "is); sukčiavimą (Baudžiamojo kodekso 274 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 2 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai);\n6) asmenims, nuteistiems už nusikaltimus, padarytus laisvės atėmimo vietose."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   339,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "is); sukčiavimą (Baudžiamojo kodekso 274 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 2 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai);\n6) asmenims, nuteistiems už nusikaltimus, padarytus laisvės atėmimo vietose."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   742,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "1. Asmenims (išskyrus nepilnamečius), kurie atlieka laisvės atėmimo bausmę už piktnaudžiavimą oficialiais įgaliojimais (Baudžiamojo kodekso 742 straipsnis); neteisėtą šaunamojo ginklo, šaudmenų, sprogmenų ir sprogstamųjų medžiagų nešiojimą, laikymą, įgijimą, gaminimą ir rea"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   3261,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "); paskolos panaudojimą ne pagal paskirtį (Baudžiamojo kodekso 314 straipsnio 2 dalis); mokesčių ir įmokų vengimą (Baudžiamojo kodekso 325 straipsnio 2 ir 4 dalys); neteisėtą banko paskolos išdavimą (Baudžiamojo kodekso 3261 straipsnio 2 dalis); nepateisinamai rizikingą banko operaciją (Baudžiamojo kodekso 3262 straipsnis); netikrų pinigų ar vertybinių "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   3262,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "mokesčių ir įmokų vengimą (Baudžiamojo kodekso 325 straipsnio 2 ir 4 dalys); neteisėtą banko paskolos išdavimą (Baudžiamojo kodekso 3261 straipsnio 2 dalis); nepateisinamai rizikingą banko operaciją (Baudžiamojo kodekso 3262 straipsnis); netikrų pinigų ar vertybinių popierių pagaminimą, laikymą arba paleidimą apyvarton (Baudžiamojo kodekso 327 straipsni"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   3281,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "lis); netikrų pašto ženklų, važiavimo bilietų pagaminimą (Baudžiamojo kodekso 328 straipsnio 2 dalis); netikrų banderolių prekėms ar kitų specialių ženklų gaminimą, realizavimą, laikymą ar naudojimą (Baudžiamojo kodekso 3281 straipsnis); banko paskolos gavimą apgaule (Baudžiamojo kodekso 3291 straipsnis); piktybinį vengimą sugrąžinti paskolą (Baudžiamoj"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   3291,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": " kodekso 328 straipsnio 2 dalis); netikrų banderolių prekėms ar kitų specialių ženklų gaminimą, realizavimą, laikymą ar naudojimą (Baudžiamojo kodekso 3281 straipsnis); banko paskolos gavimą apgaule (Baudžiamojo kodekso 3291 straipsnis); piktybinį vengimą sugrąžinti paskolą (Baudžiamojo kodekso 3292 straipsnis), amnestija taikoma tik tuo atveju, jei jie"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.83DF3DDA0AAA",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   3292,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ių ženklų gaminimą, realizavimą, laikymą ar naudojimą (Baudžiamojo kodekso 3281 straipsnis); banko paskolos gavimą apgaule (Baudžiamojo kodekso 3291 straipsnis); piktybinį vengimą sugrąžinti paskolą (Baudžiamojo kodekso 3292 straipsnis), amnestija taikoma tik tuo atveju, jei jie yra atlyginę ne mažiau kaip trečdalį nusikaltimu padarytos materialinės žal"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.B8A886BF69F7",
+  "law": "Lietuvos Respublikos amnestijos už kai kurių operacijų užsienio valiuta norminių aktų pažeidimą įstatymas",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   1,
+   0
+  ],
+  "target_art": [
+   414,
+   0
+  ],
+  "target_law": "baudžiamojo proceso kodeks",
+  "ctx": "misariatai – asmenims, nuteistiems pataisos darbais be laisvės atėmimo.\n7. Kvotos, tardymo ir policijos institucijų nutarimai dėl amnestijos taikymo turi būti patvirtinti apylinkės teismo teisėjo.\n8. Ginčytinus klausimus dėl amnestijos taikymo sprendžia Lietuvos Respublikos teismai Baudžiamojo proceso kodekso 414 straipsnio nustatyta tvarka.\nSkelbiu šį Lietuvos Respublikos Seimo priimtą įstatymą.\nRESPUBLIKOS PREZIDENTAS                      "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.33DE665E5E0E",
+  "law": "Lietuvos Respublikos savivaldybių administracinės priežiūros įstatymas",
+  "version": "bkgfqESTKG",
+  "source": "suv",
+  "citing_art": [
+   14,
+   0
+  ],
+  "target_art": [
+   44,
+   0
+  ],
+  "target_law": "valstybės tarnybos įstatym",
+  "ctx": "), 11 straipsnio (2002 m. gruodžio 10 d. redakcija), Lietuvos Respublikos savivaldybių administracinės priežiūros įstatymo pakeitimo įstatymo (2002 m. gruodžio 10 d. redakcija) 2 straipsnio 2 dalies, Lietuvos Respublikos valstybės tarnybos įstatymo 44 straipsnio 1 dalies (2002 m. gruodžio 10 d. redakcija), 62 straipsnio 12 dalies (2000 m. lapkričio 21 d. redakcija), Lietuvos Resp"
+ },
+ {
+  "kind": "external_repealed",
+  "doc": "TAR.BD83D2A7535D",
+  "law": "Dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos priėmimą",
+  "version": "TAIS_28712",
+  "source": "suv",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   104,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ar\nvisuomeninį  turtą   (Baudžiamojo   kodekso   92\nstraipsnis);\nprievartavimą  valstybinio  ar  visuomeninio  turto\nsunkinančiomis\naplinkybėmis  (Baudžiamojo kodekso 96 straipsnis);\ntyčinį nužudymą\n(Baudžiamojo kodekso  104  straipsnis);  motinos\ntyčinį  nužudymą\nsavo  naujagimio    (Baudžiamojo  kodekso  106\nstraipsnis);\nnužudymą  dėl neatsargumo  (Bau"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   471,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "usikaltimų, padarytų grupės asmenų, grupės iš anksto susitarusių asmenų bei organizuotos grupės, organizatoriams;\n4) asmenims, pripažintiems itin pavojingais recidyvistais;\n5) asmenims, kuriems pagal Baudžiamojo kodekso 471 straipsnį bausmės vykdymas yra atidėtas;\n6) asmenims, nuteistiems už itin pavojingus valstybinius nusikaltimus (Baudžiamojo kodek"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   821,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "jo kodekso 75 straipsnis), masines riaušes (Baudžiamojo kodekso 78 straipsnis), nelegalų asmenų gabenimą į Lietuvos Respublikos teritoriją, joje arba iš jos ar jų slėpimą sunkinančiomis aplinkybėmis (Baudžiamojo kodekso 821 straipsnio 2 dalis), tyčinį nužudymą sunkinančiomis aplinkybėmis (Baudžiamojo kodekso 105 straipsnis), išžaginimą itin sunkinančio"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   1311,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "o 2 dalis), tyčinį nužudymą sunkinančiomis aplinkybėmis (Baudžiamojo kodekso 105 straipsnis), išžaginimą itin sunkinančiomis aplinkybėmis (Baudžiamojo kodekso 118 straipsnio 4 dalis), įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnis), itin piktybinį chuliganizmą (Baudžiamojo kodekso 225 straipsnio 3 dalis), nusikalstamą susivienijimą (Baudžiamojo kod"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2271,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "audžiamojo kodekso 118 straipsnio 4 dalis), įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnis), itin piktybinį chuliganizmą (Baudžiamojo kodekso 225 straipsnio 3 dalis), nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnis), asmens terorizavimą (Baudžiamojo kodekso 2272 straipsnis), teroro aktą (Baudžiamojo kodekso 2273 straipsnis), plėšimą"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2272,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "(Baudžiamojo kodekso 1311 straipsnis), itin piktybinį chuliganizmą (Baudžiamojo kodekso 225 straipsnio 3 dalis), nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnis), asmens terorizavimą (Baudžiamojo kodekso 2272 straipsnis), teroro aktą (Baudžiamojo kodekso 2273 straipsnis), plėšimą (Baudžiamojo kodekso 272 straipsnis), turto prievartavimą "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2273,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "nį chuliganizmą (Baudžiamojo kodekso 225 straipsnio 3 dalis), nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnis), asmens terorizavimą (Baudžiamojo kodekso 2272 straipsnis), teroro aktą (Baudžiamojo kodekso 2273 straipsnis), plėšimą (Baudžiamojo kodekso 272 straipsnis), turto prievartavimą (Baudžiamojo kodekso 273 straipsnis), turto pasisav"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   333,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnis), turto pasisavinimą arba iššvaistymą stambiu mastu (Baudžiamojo kodekso 275 straipsnio 3 dalis), kontrabandą stambiu mastu (Baudžiamojo kodekso 312 straipsnio 3 dalis), karo nusikaltimus (Baudžiamojo kodekso 333-344 straipsniai).\n2. Amnestija pagal šio įstatymo 3 straipsnį netaikoma asmenims, išvardytiems šio straipsnio 1 dalies 1-5 punktuose, t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   334,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnis), turto pasisavinimą arba iššvaistymą stambiu mastu (Baudžiamojo kodekso 275 straipsnio 3 dalis), kontrabandą stambiu mastu (Baudžiamojo kodekso 312 straipsnio 3 dalis), karo nusikaltimus (Baudžiamojo kodekso 333-344 straipsniai).\n2. Amnestija pagal šio įstatymo 3 straipsnį netaikoma asmenims, išvardytiems šio straipsnio 1 dalies 1-5 punktuose, t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   335,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnis), turto pasisavinimą arba iššvaistymą stambiu mastu (Baudžiamojo kodekso 275 straipsnio 3 dalis), kontrabandą stambiu mastu (Baudžiamojo kodekso 312 straipsnio 3 dalis), karo nusikaltimus (Baudžiamojo kodekso 333-344 straipsniai).\n2. Amnestija pagal šio įstatymo 3 straipsnį netaikoma asmenims, išvardytiems šio straipsnio 1 dalies 1-5 punktuose, t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   336,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnis), turto pasisavinimą arba iššvaistymą stambiu mastu (Baudžiamojo kodekso 275 straipsnio 3 dalis), kontrabandą stambiu mastu (Baudžiamojo kodekso 312 straipsnio 3 dalis), karo nusikaltimus (Baudžiamojo kodekso 333-344 straipsniai).\n2. Amnestija pagal šio įstatymo 3 straipsnį netaikoma asmenims, išvardytiems šio straipsnio 1 dalies 1-5 punktuose, t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   337,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnis), turto pasisavinimą arba iššvaistymą stambiu mastu (Baudžiamojo kodekso 275 straipsnio 3 dalis), kontrabandą stambiu mastu (Baudžiamojo kodekso 312 straipsnio 3 dalis), karo nusikaltimus (Baudžiamojo kodekso 333-344 straipsniai).\n2. Amnestija pagal šio įstatymo 3 straipsnį netaikoma asmenims, išvardytiems šio straipsnio 1 dalies 1-5 punktuose, t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   338,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnis), turto pasisavinimą arba iššvaistymą stambiu mastu (Baudžiamojo kodekso 275 straipsnio 3 dalis), kontrabandą stambiu mastu (Baudžiamojo kodekso 312 straipsnio 3 dalis), karo nusikaltimus (Baudžiamojo kodekso 333-344 straipsniai).\n2. Amnestija pagal šio įstatymo 3 straipsnį netaikoma asmenims, išvardytiems šio straipsnio 1 dalies 1-5 punktuose, t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   339,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnis), turto pasisavinimą arba iššvaistymą stambiu mastu (Baudžiamojo kodekso 275 straipsnio 3 dalis), kontrabandą stambiu mastu (Baudžiamojo kodekso 312 straipsnio 3 dalis), karo nusikaltimus (Baudžiamojo kodekso 333-344 straipsniai).\n2. Amnestija pagal šio įstatymo 3 straipsnį netaikoma asmenims, išvardytiems šio straipsnio 1 dalies 1-5 punktuose, t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   340,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnis), turto pasisavinimą arba iššvaistymą stambiu mastu (Baudžiamojo kodekso 275 straipsnio 3 dalis), kontrabandą stambiu mastu (Baudžiamojo kodekso 312 straipsnio 3 dalis), karo nusikaltimus (Baudžiamojo kodekso 333-344 straipsniai).\n2. Amnestija pagal šio įstatymo 3 straipsnį netaikoma asmenims, išvardytiems šio straipsnio 1 dalies 1-5 punktuose, t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   341,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnis), turto pasisavinimą arba iššvaistymą stambiu mastu (Baudžiamojo kodekso 275 straipsnio 3 dalis), kontrabandą stambiu mastu (Baudžiamojo kodekso 312 straipsnio 3 dalis), karo nusikaltimus (Baudžiamojo kodekso 333-344 straipsniai).\n2. Amnestija pagal šio įstatymo 3 straipsnį netaikoma asmenims, išvardytiems šio straipsnio 1 dalies 1-5 punktuose, t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   342,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnis), turto pasisavinimą arba iššvaistymą stambiu mastu (Baudžiamojo kodekso 275 straipsnio 3 dalis), kontrabandą stambiu mastu (Baudžiamojo kodekso 312 straipsnio 3 dalis), karo nusikaltimus (Baudžiamojo kodekso 333-344 straipsniai).\n2. Amnestija pagal šio įstatymo 3 straipsnį netaikoma asmenims, išvardytiems šio straipsnio 1 dalies 1-5 punktuose, t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   343,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnis), turto pasisavinimą arba iššvaistymą stambiu mastu (Baudžiamojo kodekso 275 straipsnio 3 dalis), kontrabandą stambiu mastu (Baudžiamojo kodekso 312 straipsnio 3 dalis), karo nusikaltimus (Baudžiamojo kodekso 333-344 straipsniai).\n2. Amnestija pagal šio įstatymo 3 straipsnį netaikoma asmenims, išvardytiems šio straipsnio 1 dalies 1-5 punktuose, t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.BF754985A4A0",
+  "law": "Lietuvos Respublikos įstatymas dėl dalinės amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   344,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnis), turto pasisavinimą arba iššvaistymą stambiu mastu (Baudžiamojo kodekso 275 straipsnio 3 dalis), kontrabandą stambiu mastu (Baudžiamojo kodekso 312 straipsnio 3 dalis), karo nusikaltimus (Baudžiamojo kodekso 333-344 straipsniai).\n2. Amnestija pagal šio įstatymo 3 straipsnį netaikoma asmenims, išvardytiems šio straipsnio 1 dalies 1-5 punktuose, t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "b1eee4909be911ea9515f752ff221ec9",
+  "law": "Lietuvos Respublikos savivaldybių infrastruktūros plėtros įstatymas",
+  "version": "wABMytcHfq",
+  "source": "suv",
+  "citing_art": [
+   11,
+   0
+  ],
+  "target_art": [
+   104,
+   0
+  ],
+  "target_law": "vietos savivaldos įstatym",
+  "ctx": "1. Savivaldybės infrastruktūros plėtros finansavimas planuojamas vadovaujantis Vietos savivaldos įstatymo 104 straipsnio nuostatomis.\n2. Prioritetinės savivaldybės infrastruktūros plėtra finansuojama iš:\n1) Programos lėšų dalies, sudarytos "
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FBB1B23555EE",
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   247,
+   0
+  ],
+  "target_art": [
+   147,
+   0
+  ],
+  "target_law": null,
+  "ctx": "igu yra Lietuvos Respublikos generalinio prokuroro teikimas dėl Ministro Pirmininko, ministro ar teisėjo patraukimo baudžiamojon atsakomybėn, sudaroma tyrimo komisija ir atliekami kiti veiksmai pagal šio statuto 147 ir 148 straipsnius.\n29 skirsnis. Paklausimai"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FBB1B23555EE",
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   247,
+   0
+  ],
+  "target_art": [
+   148,
+   0
+  ],
+  "target_law": null,
+  "ctx": "igu yra Lietuvos Respublikos generalinio prokuroro teikimas dėl Ministro Pirmininko, ministro ar teisėjo patraukimo baudžiamojon atsakomybėn, sudaroma tyrimo komisija ir atliekami kiti veiksmai pagal šio statuto 147 ir 148 straipsnius.\n29 skirsnis. Paklausimai"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FBB1B23555EE",
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   259,
+   0
+  ],
+  "target_art": [
+   63,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ariantiems atsakymui į interpeliaciją Seimo nariams;\n5) baigiamasis interpeliaciją gavusio pareigūno žodis;\n6) redakcinės komisijos rezoliucijos dėl interpeliacijos projektui parengti sudarymas pagal šio statuto 63 straipsnio reikalavimus. Ne mažiau kaip 1/3 komisijos narių turi sudaryti interpeliacijos pateikėjai."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.85653B338C83",
+  "law": "Lietuvos Respublikos Lietuvos valstybinio komercinio banko restruktūrizavimo įstatymas",
+  "version": "TAIS_43348",
+  "source": "suv",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   471,
+   0
+  ],
+  "target_law": "civilinio kodeks",
+  "ctx": "Valstybės garantijos Lietuvos valstybinio komercinio\nbanko indėliams\nLietuvos\nvalstybinio komercinio banko gyventojų indėliams, padėtiems į banką iki šio\nbanko privatizavimo, taikomos Civilinio kodekso 471 straipsnyje nustatytos\ngarantijos."
+ },
+ {
+  "kind": "external_repealed",
+  "doc": "TAR.85653B338C83",
+  "law": "Lietuvos Respublikos Lietuvos valstybinio komercinio banko restruktūrizavimo įstatymas",
+  "version": "TAIS_43348",
+  "source": "suv",
+  "citing_art": [
+   7,
+   0
+  ],
+  "target_art": [
+   39,
+   0
+  ],
+  "target_law": "bankų įstatym",
+  "ctx": "ti pagal šio įstatymo 2 straipsnį išduotos\npaskolos ar jos dalies grąžinimo terminą, bet ne ilgiau kaip 12 mėnesių.\n2. Lietuvos valstybiniam komerciniam bankui iki jo privatizavimo pabaigos netaikomi\nKomercinių bankų įstatymo 39 straipsnio 3 dalyje nurodyti terminai bei 45\n3. Didinant Lietuvos valstybinio komercinio banko akcinį kapitalą, netaikoma\nAkcinių "
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.C7E57DF3CEC5",
+  "law": "Lietuvos Respublikos investicijų įstatymas",
+  "version": "vokqPuccHW",
+  "source": "suv",
+  "citing_art": [
+   151,
+   0
+  ],
+  "target_art": [
+   153,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ajamų.\n2. Viešojo ir privataus sektorių partnerystės būdai:\n1) koncesija, kaip tai apibrėžta Lietuvos Respublikos koncesijų įstatyme;\n2) valdžios ir privataus subjektų partnerystė, kaip tai apibrėžta šio įstatymo 153 straipsnyje.\n3. Viešasis subjektas yra:\n1) įgyvendinant valdžios ir privataus subjektų partnerystę – valdžios subjektas, nurodytas "
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.C7E57DF3CEC5",
+  "law": "Lietuvos Respublikos investicijų įstatymas",
+  "version": "vokqPuccHW",
+  "source": "suv",
+  "citing_art": [
+   151,
+   0
+  ],
+  "target_art": [
+   153,
+   0
+  ],
+  "target_law": null,
+  "ctx": " privataus subjektų partnerystė, kaip tai apibrėžta šio įstatymo 153 straipsnyje.\n3. Viešasis subjektas yra:\n1) įgyvendinant valdžios ir privataus subjektų partnerystę – valdžios subjektas, nurodytas šio įstatymo 153 straipsnio 2 dalies 1 punkte;\n2) suteikiant koncesiją – atitinkamai Lietuvos Respublikos Vyriausybės arba savivaldybės tarybos įga"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.C7E57DF3CEC5",
+  "law": "Lietuvos Respublikos investicijų įstatymas",
+  "version": "vokqPuccHW",
+  "source": "suv",
+  "citing_art": [
+   151,
+   0
+  ],
+  "target_art": [
+   153,
+   0
+  ],
+  "target_law": null,
+  "ctx": "įgaliota suteikiančioji institucija, kaip ji suprantama pagal Koncesijų įstatymą.\n4. Privatus subjektas yra:\n1) įgyvendinant valdžios ir privataus subjektų partnerystę – privatus subjektas, nurodytas šio įstatymo 153 straipsnio 2 dalies 2 punkte;\n2) suteikiant koncesiją – koncesininkas, kaip jis apibrėžtas Koncesijų įstatyme, arba koncesijos sut"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.DD49A6FFBCA3",
+  "law": "Lietuvos Respublikos 1999 metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymas",
+  "version": "TAIS_102336",
+  "source": "suv",
+  "citing_art": [
+   1,
+   0
+  ],
+  "target_art": [
+   2,
+   0
+  ],
+  "target_law": null,
+  "ctx": "čiui tvarkyti - 15000 tūkst. litų;\nc) savivaldybių\nbiudžetų pajamoms išlyginti - 33047 tūkst. litų.\n3\nstraipsnis. Savivaldybių biudžetų pajamos išlaidų struktūros skirtumams\nišlyginti\nAtsižvelgiant į\nšio įstatymo 2 straipsnio 1 dalies 1 punkto nuostatą, prognozuojamas\nsavivaldybių biudžetų pajamas - 614856 tūkst. litų (3 priedėlis) paskirstyti"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.2E4D502CC822",
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   75,
+   0
+  ],
+  "target_art": [
+   24,
+   0
+  ],
+  "target_law": null,
+  "ctx": "r Respublikos Prezidentui.\nSesijos darbų programos projektą apsvarsto Seniūnų sueiga, gavusi raštiškus Vyriausybės ir Respublikos Prezidento pasiūlymus. Ji gali projekte daryti pataisas ir papildymus šio statuto 24 straipsnio ketvirtojoje dalyje nustatyta tvarka. Projektas su Seniūnų sueigos pataisomis bei papildymais, taip pat su patariamosio"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.2E4D502CC822",
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   76,
+   0
+  ],
+  "target_art": [
+   24,
+   0
+  ],
+  "target_law": null,
+  "ctx": " yra tinkamai parengti įstatymų, nutarimų ar kitų aktų projektai, išskyrus šio statuto numatytus atvejus.\nSeniūnų sueiga savo posėdyje sprendžia, ar pritarti kiekvienam pateiktos darbotvarkės punktui šio statuto 24 straipsnio ketvirtojoje dalyje nustatyta tvarka. Jei kurie nors punktai priimami tik balsų dauguma, Seimui jie pateikiami kaip rek"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.2E4D502CC822",
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   84,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "arstomi su jų veikla susiję klausimai. Seimo posėdžius gali stebėti 1990 m. kovo 11 d. Akto signatarai, Respublikos Prezidento bei Vyriausybės atstovai. Kitų asmenų dalyvavimas posėdžiuose nustatytas šio statuto 85 ir 85-1 straipsniuose.\nSeimui nutarus, taip pat Seimo Pirmininkui, Respublikos Prezidentui ar Ministrui Pirmininkui pareikalavus, išimties"
+ },
+ {
+  "kind": "internal_repealed",
+  "doc": "422c8b5042b811e6a8ae9e1795984391",
+  "law": "Lietuvos Respublikos užimtumo įstatymas",
+  "version": "EmmHNGunRq",
+  "source": "suv",
+  "citing_art": [
+   52,
+   0
+  ],
+  "target_art": [
+   51,
+   0
+  ],
+  "target_law": null,
+  "ctx": "intų teisinių santykių;\n5) negauna Lietuvos Respublikos nedarbo socialinio draudimo įstatyme nustatytos nedarbo socialinio draudimo išmokos;\n6) negauna išmokos savarankiškai dirbančiam asmeniui pagal šio įstatymo 51 straipsnį.\n2. Kai Lietuvos Respublikos Vyriausybė paskelbia ekstremaliąją situaciją ir karantiną, individualią žemės ūkio veiklą "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.1F58348F79F7",
+  "law": "Lietuvos Respublikos pensijų kaupimo įstatymas",
+  "version": "xfKIQJABpb",
+  "source": "suv",
+  "citing_art": [
+   21,
+   0
+  ],
+  "target_art": [
+   71,
+   0
+  ],
+  "target_law": "papildomo savanoriško pensijų kaupimo įstatym",
+  "ctx": "estavimo objektus negali būti sudaromi.\n6. Pensijų fondo turtą investuojant pagal Papildomo savanoriško pensijų kaupimo įstatyme nustatytus reikalavimus ir tvarką, pensijų kaupimo bendrovėms taikomos Papildomo savanoriško pensijų kaupimo įstatymo 71 straipsnyje nustatytos profesinės civilinės atsakomybės rizikos valdymo priemonės."
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.123B53F30F70",
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "version": "GfbQNCnTRG",
+  "source": "suv",
+  "citing_art": [
+   291,
+   0
+  ],
+  "target_art": [
+   29,
+   3
+  ],
+  "target_law": null,
+  "ctx": "areigų, sesijos metu nedelsiant šaukiamas nenumatytas Seimo posėdis, o laikotarpiu tarp sesijų – neeilinė sesija, kad būtų priimtas šio straipsnio 7 dalyje nurodytas Seimo nutarimas.\n4. Seimas, gavęs šio statuto 29(3) straipsnio nustatyta tvarka patvirtintos gydytojų komisijos išvadą dėl Respublikos Prezidento sveikatos būklės, nutarimu, priimtu "
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.123B53F30F70",
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "version": "GfbQNCnTRG",
+  "source": "suv",
+  "citing_art": [
+   30,
+   0
+  ],
+  "target_art": [
+   29,
+   1
+  ],
+  "target_law": null,
+  "ctx": "eimo Pirmininką, laikinai išvykusį arba susirgusį ir dėl to laikinai negalintį eiti savo pareigų, tuo laiku pavaduoja Seimo Pirmininko pirmasis pavaduotojas arba Seimo pavedimu kitas pavaduotojas.\n4. Šio statuto 29(1) straipsnyje nurodytais atvejais Seimo Pirmininko pavaduotojas, kuriam Seimas pavedė laikinai eiti Seimo Pirmininko pareigas, šias p"
+ },
+ {
+  "kind": "internal_repealed",
+  "doc": "TAR.123B53F30F70",
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "version": "GfbQNCnTRG",
+  "source": "suv",
+  "citing_art": [
+   18021,
+   0
+  ],
+  "target_art": [
+   56,
+   0
+  ],
+  "target_law": null,
+  "ctx": "žsienio reikalų komiteto posėdžiuose, taip pat bendruose šių komitetų posėdžiuose svarstant Europos Sąjungos reikalus, taikomos specialios taisyklės, nustatytos šio statuto 18021–18024 straipsniuose. Šio statuto 48–57 straipsniuose nustatyta bendra komitetų posėdžių darbo tvarka taikoma tiek, kiek neprieštarauja šioms taisyklėms.\n3. Europos Sąjun"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.E10919A79385",
+  "law": "Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto 2009 metų rodiklių patvirtinimo įstatymas",
+  "version": "TAIS_343534",
+  "source": "suv",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   3,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ajamų, gautų iš sporto veiklos\nar atlikėjo veiklos arba pajamų, gautų pagal autorines sutartis, kai asmuo tuo\npat metu yra susijęs su draudėju darbo santykiais arba jų esmę atitinkančiais\nsantykiais (šio įstatymo 3 straipsnio 6 dalis), draudėjui – 7 procentų dydžio\ntarifą valstybinio pensijų, ligos ir motinystės, nedarbo bei nelaimingų\natsitik"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.E10919A79385",
+  "law": "Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto 2009 metų rodiklių patvirtinimo įstatymas",
+  "version": "TAIS_343534",
+  "source": "suv",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   3,
+   0
+  ],
+  "target_law": null,
+  "ctx": "tų iš sporto\nveiklos, asmenų pajamų, gautų iš atlikėjo veiklos, bei pajamų, gautų pagal\nautorines sutartis, kai asmuo su draudėju nėra susijęs darbo santykiais arba jų\nesmę atitinkančiais santykiais (šio įstatymo 3 straipsnio 7 dalis), draudėjui –\n7 procentų dydžio tarifą valstybiniam pensijų socialiniam draudimui ir ligos ir\nmotinystės social"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.E10919A79385",
+  "law": "Lietuvos Respublikos valstybinio socialinio draudimo fondo biudžeto 2009 metų rodiklių patvirtinimo įstatymas",
+  "version": "TAIS_343534",
+  "source": "suv",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   3,
+   0
+  ],
+  "target_law": null,
+  "ctx": " ir ligos ir\nmotinystės socialiniam draudimui arba ligos ir motinystės socialiniam\ndraudimui, kai draudžiama motinystės, tėvystės bei motinystės (tėvystės)\nsocialinio draudimo pašalpoms (proporcingai šio įstatymo 3 straipsnio 5 ar 8\ndalyse nurodytoms valstybinio socialinio draudimo rūšims) ir 3 procentų dydžio\nsveikatos draudimo įmokos tarifą;"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.E2780B68DE62",
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "version": "kEPpxJavON",
+  "source": "suv",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   121,
+   0
+  ],
+  "target_law": "aplinkos apsaugos valstybinės kontrolės įstatym",
+  "ctx": "ti savivaldybės administracijos valstybės tarnautojai, pateikę teismo nutartį, turi teisę patekti į tikrinamo fizinio asmens gyvenamąsias patalpas (tarp jų ir nuomojamas ar naudojamas kitu pagrindu). Teismo nutartis gaunama mutatis mutandis vadovaujantis Lietuvos Respublikos aplinkos apsaugos valstybinės kontrolės įstatymo 121 straipsniu. Jeigu pradėjus administracinio nusižengimo teiseną nustatoma, kad padaryta veika turi administracinio nusižengimo, kur"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.E2780B68DE62",
+  "law": "Lietuvos Respublikos aplinkos apsaugos įstatymas",
+  "version": "kEPpxJavON",
+  "source": "suv",
+  "citing_art": [
+   32,
+   0
+  ],
+  "target_art": [
+   241,
+   0
+  ],
+  "target_law": "saugomų teritorijų įstatym",
+  "ctx": "aldymą siekiant sumažinti ar išvengti didesnės žalos aplinkai, neigiamo poveikio žmonių sveikatai ar tolesnio aplinkos elementų funkcijų pablogėjimo, taip pat pritaikytas aplinkos atkūrimo priemones.\nŽala natūralioms buveinėms ir saugomoms rūšims nelaikomas Lietuvos Respublikos saugomų teritorijų įstatymo 241 straipsnio 10 ir 11 dalyse, Lietuvos Respublikos saugomų gyvūnų, augalų ir grybų rūšių įstatymo 14, 16 straipsnių ir 17 straipsnio"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.ABF3AEE57087",
+  "law": "Lietuvos Respublikos profesinių sąjungų įstatymas",
+  "version": "TAIS_452476",
+  "source": "suv",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   6,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ų registrui\nProfesinės\nsąjungos arba jų susivienijimai teisės aktų nustatyta tvarka turi pateikti\nJuridinių asmenų registrui profesinės sąjungos įstatus (statutą) ir kitus\ndokumentus, patvirtinančius šio įstatymo 6 straipsnio 2 dalyje nurodytų\naplinkybių buvimą.\nProfesinės\nsąjungos įstatuose (statute) turi būti nurodyta:\n1) profesinės\nsąjungos"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "946da260a67b11e69ad4c8713b612d0f",
+  "law": "Lietuvos Respublikos energijos vartojimo efektyvumo didinimo įstatymas",
+  "version": "hufeCzDccB",
+  "source": "suv",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   57,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "1. Jeigu pagal Atsinaujinančių išteklių energetikos įstatymo 57 straipsnį savivaldybių rengiamuose savivaldybių atsinaujinančių išteklių energijos naudojimo plėtros veiksmų planuose ir (ar) pag"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   7,
+   0
+  ],
+  "target_art": [
+   742,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "te, 4 straipsnio 1 dalyje ir 5 straipsnyje nustatytais atvejais ir sąlygomis amnestija netaikoma asmenims, nuteistiems laisvės atėmimu už šiuos nusikaltimus: piktnaudžiavimą oficialiais įgaliojimais (Baudžiamojo kodekso 742 straipsnis); neteisėtą užsieniečių gabenimą per Lietuvos Respublikos valstybės sieną arba neteisėtai valstybės sieną perėjusių užs"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   7,
+   0
+  ],
+  "target_art": [
+   821,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "mojo kodekso 742 straipsnis); neteisėtą užsieniečių gabenimą per Lietuvos Respublikos valstybės sieną arba neteisėtai valstybės sieną perėjusių užsieniečių gabenimą Lietuvos Respublikos teritorijoje (Baudžiamojo kodekso 821 straipsnio 2 dalis); susisiekimo kelių ir transporto priemonių sugadinimą (Baudžiamojo kodekso 85 straipsnio 1 dalis); tyčinį sunk"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   7,
+   0
+  ],
+  "target_art": [
+   1311,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": " kitokį susargdinimą (Baudžiamojo kodekso 111 straipsnis); išžaginimą (Baudžiamojo kodekso 118 straipsnio 1 ir 3 dalys); tvirkinamuosius veiksmus (Baudžiamojo kodekso 121 straipsnis); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnio 1 dalis); chuliganizmą (Baudžiamojo kodekso 225 straipsnio 3 dalis); nusikalstamą susivienijimą (Baudžiamojo kodekso 22"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   7,
+   0
+  ],
+  "target_art": [
+   2271,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ius veiksmus (Baudžiamojo kodekso 121 straipsnis); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnio 1 dalis); chuliganizmą (Baudžiamojo kodekso 225 straipsnio 3 dalis); nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnio 1 dalis); neteisėtą psichotropinių ar narkotinių medžiagų gaminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą a"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   7,
+   0
+  ],
+  "target_art": [
+   2321,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnio 1 dalis); neteisėtą psichotropinių ar narkotinių medžiagų gaminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą ar kitokį platinimą (Baudžiamojo kodekso 2321 straipsnio 3 dalis); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 1 dalis); lindynių psichot"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   7,
+   0
+  ],
+  "target_art": [
+   2322,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ių ar narkotinių medžiagų gaminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą ar kitokį platinimą (Baudžiamojo kodekso 2321 straipsnio 3 dalis); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 1 dalis); lindynių psichotropinėms ar narkotinėms medžiagoms vartoti organizavimą ar laikymą (Baudžiamojo kodekso 2324 "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   7,
+   0
+  ],
+  "target_art": [
+   2324,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "1 straipsnio 3 dalis); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 1 dalis); lindynių psichotropinėms ar narkotinėms medžiagoms vartoti organizavimą ar laikymą (Baudžiamojo kodekso 2324 straipsnis); lenkimą vartoti psichotropines ar narkotines medžiagas (Baudžiamojo kodekso 2325 straipsnio 1 dalis); šaunamojo ginkl"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   7,
+   0
+  ],
+  "target_art": [
+   2325,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": " straipsnio 1 dalis); lindynių psichotropinėms ar narkotinėms medžiagoms vartoti organizavimą ar laikymą (Baudžiamojo kodekso 2324 straipsnis); lenkimą vartoti psichotropines ar narkotines medžiagas (Baudžiamojo kodekso 2325 straipsnio 1 dalis); šaunamojo ginklo, šaudmenų, sprogmenų ar sprogstamųjų medžiagų grobimą (Baudžiamojo kodekso 2341 straipsnis);"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   7,
+   0
+  ],
+  "target_art": [
+   2341,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "kodekso 2324 straipsnis); lenkimą vartoti psichotropines ar narkotines medžiagas (Baudžiamojo kodekso 2325 straipsnio 1 dalis); šaunamojo ginklo, šaudmenų, sprogmenų ar sprogstamųjų medžiagų grobimą (Baudžiamojo kodekso 2341 straipsnis); vagystę (Baudžiamojo kodekso 271 straipsnio 4 dalis); plėšimą (Baudžiamojo kodekso 272 straipsnio 1 dalis); turto pri"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   821,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "o 78 straipsnis); neteisėto užsieniečių gabenimo per Lietuvos Respublikos valstybės sieną arba neteisėtai valstybės sieną perėjusių užsieniečių slėpimo ar gabenimo Lietuvos Respublikoje organizavimą (Baudžiamojo kodekso 821 straipsnio 3 dalis); susisiekimo kelių ir transporto priemonių sugadinimą (Baudžiamojo kodekso 85 straipsnio 2 ir 3 dalys); tyčinį"
+ },
+ {
+  "kind": "external_repealed",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   104,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ietuvos Respublikoje organizavimą (Baudžiamojo kodekso 821 straipsnio 3 dalis); susisiekimo kelių ir transporto priemonių sugadinimą (Baudžiamojo kodekso 85 straipsnio 2 ir 3 dalys); tyčinį nužudymą (Baudžiamojo kodekso 104 straipsnis); tyčinį nužudymą sunkinančiomis aplinkybėmis (Baudžiamojo kodekso 105 straipsnis); išžaginimą (Baudžiamojo kodekso 118"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   1311,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ą (Baudžiamojo kodekso 104 straipsnis); tyčinį nužudymą sunkinančiomis aplinkybėmis (Baudžiamojo kodekso 105 straipsnis); išžaginimą (Baudžiamojo kodekso 118 straipsnio 2 ir 4 dalys); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnio 2 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1313 straipsnis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę ("
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   1313,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "čiomis aplinkybėmis (Baudžiamojo kodekso 105 straipsnis); išžaginimą (Baudžiamojo kodekso 118 straipsnio 2 ir 4 dalys); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnio 2 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1313 straipsnis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); nusikalstamą susivienijimą"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   2031,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "18 straipsnio 2 ir 4 dalys); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnio 2 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1313 straipsnis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnio 2 dalis); teroro aktą (Baudžiamojo kodekso 2273 strai"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   2271,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "311 straipsnio 2 dalis); prekybą žmonėmis (Baudžiamojo kodekso 1313 straipsnis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnio 2 dalis); teroro aktą (Baudžiamojo kodekso 2273 straipsnis); neteisėtą stipriai veikiančių ar nuodingųjų medžiagų gamin"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   2273,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "kso 1313 straipsnis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); nusikalstamą susivienijimą (Baudžiamojo kodekso 2271 straipsnio 2 dalis); teroro aktą (Baudžiamojo kodekso 2273 straipsnis); neteisėtą stipriai veikiančių ar nuodingųjų medžiagų gaminimą arba realizavimą (Baudžiamojo kodekso 232 straipsnio 2 "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   2321,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "aminimą arba realizavimą (Baudžiamojo kodekso 232 straipsnio 2 dalis); neteisėtą psichotropinių ar narkotinių medžiagų gaminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą ar kitokį platinimą (Baudžiamojo kodekso 2321 straipsnio 4 ir 5 dalys); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 2 ir 3 dalys); lenkim"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   2322,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": " narkotinių medžiagų gaminimą, įsigijimą, laikymą, gabenimą, siuntimą, pardavimą ar kitokį platinimą (Baudžiamojo kodekso 2321 straipsnio 4 ir 5 dalys); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 2 ir 3 dalys); lenkimą vartoti psichotropines ar narkotines medžiagas (Baudžiamojo kodekso 2325 straipsnio 2 ir 3 dalys"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   2325,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "iamojo kodekso 2321 straipsnio 4 ir 5 dalys); psichotropinių ar narkotinių medžiagų grobimą (Baudžiamojo kodekso 2322 straipsnio 2 ir 3 dalys); lenkimą vartoti psichotropines ar narkotines medžiagas (Baudžiamojo kodekso 2325 straipsnio 2 ir 3 dalys); radioaktyviųjų medžiagų grobimą (Baudžiamojo kodekso 2342 straipsnis); nusikalstamų grupių ginklavimą (B"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   2342,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "grobimą (Baudžiamojo kodekso 2322 straipsnio 2 ir 3 dalys); lenkimą vartoti psichotropines ar narkotines medžiagas (Baudžiamojo kodekso 2325 straipsnio 2 ir 3 dalys); radioaktyviųjų medžiagų grobimą (Baudžiamojo kodekso 2342 straipsnis); nusikalstamų grupių ginklavimą (Baudžiamojo kodekso 2344 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 str"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   2344,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "rtoti psichotropines ar narkotines medžiagas (Baudžiamojo kodekso 2325 straipsnio 2 ir 3 dalys); radioaktyviųjų medžiagų grobimą (Baudžiamojo kodekso 2342 straipsnis); nusikalstamų grupių ginklavimą (Baudžiamojo kodekso 2344 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 straipsnis); plėšimą (Baudžiamojo kodekso 272 straipsnio 2 ir 3 dalys); t"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   2492,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": " kodekso 2325 straipsnio 2 ir 3 dalys); radioaktyviųjų medžiagų grobimą (Baudžiamojo kodekso 2342 straipsnis); nusikalstamų grupių ginklavimą (Baudžiamojo kodekso 2344 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 straipsnis); plėšimą (Baudžiamojo kodekso 272 straipsnio 2 ir 3 dalys); turto prievartavimą (Baudžiamojo kodekso 273 straipsnio 3 "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   333,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "o prievartavimą (Baudžiamojo kodekso 273 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 3 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai)."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   334,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "o prievartavimą (Baudžiamojo kodekso 273 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 3 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai)."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   335,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "o prievartavimą (Baudžiamojo kodekso 273 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 3 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai)."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   336,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "o prievartavimą (Baudžiamojo kodekso 273 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 3 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai)."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   337,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "o prievartavimą (Baudžiamojo kodekso 273 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 3 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai)."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   338,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "o prievartavimą (Baudžiamojo kodekso 273 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 3 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai)."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   8,
+   0
+  ],
+  "target_art": [
+   339,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "o prievartavimą (Baudžiamojo kodekso 273 straipsnio 3 dalis); kyšio priėmimą (Baudžiamojo kodekso 282 straipsnio 3 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnio 3 dalis); karo nusikaltimus (Baudžiamojo kodekso 333–339 straipsniai)."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.147E995BC3F0",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos pažymint Lietuvos Respublikos Konstitucijos dešimties metų sukaktį",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   9,
+   0
+  ],
+  "target_art": [
+   542,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "mimo vietose;\n6) asmenims, nuteistiems laisvės atėmimu, atidedant paskirtos bausmės vykdymą;\n7) lygtinai atleistiems nuo bausmės prieš terminą, taip pat lygtinai paleistiems iš laisvės atėmimo vietų (Baudžiamojo kodekso 54, 542, 55 straipsniai) laisvės atėmimo bausmės daliai, nuo kurios jie lygtinai atleisti ar prieš laiką paleisti;\n8) asmenims, pripažintiems i"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.8CD6BB6A607C",
+  "law": "Lietuvos Respublikos Seimo statutas",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   203,
+   0
+  ],
+  "target_art": [
+   96,
+   0
+  ],
+  "target_law": null,
+  "ctx": " vieną kartą;\n4) padaryti projekto svarstymo pertrauką, jeigu svarstyti nebaigiama tame pačiame posėdyje arba jeigu paaiškėja, kad Seimo nariams reikia papildomos informacijos įstatymui priimti, arba šio statuto 96 straipsnyje numatytais atvejais. Pertrauka negali tęstis iki kitos sesijos;\n5) grąžinti iniciatoriams projektą tobulinti iš esmės. "
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   11,
+   0
+  ],
+  "target_art": [
+   16,
+   0
+  ],
+  "target_law": null,
+  "ctx": "mą, iki tol, kol Lietuvos elektros energetikos sektorius taps visiškai klimatui neutralus, kompetentingoms institucijoms ar elektros tinklų operatoriams vykdant leidimų išdavimo procedūras, nurodytas šio įstatymo 16 straipsnio 3 dalies 1–7 punktuose, dėl saulės šviesos energijos elektrinių, vėjo elektrinių ir energijos kaupimo įrenginių plėtros"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "s kalendorinius metus, pradedant 2026 metais, naujai įrengtų atsinaujinančių išteklių energijos gamybos pajėgumų sudarė pažangios energijos iš atsinaujinančių išteklių gamybos technologijos, siekiant šio įstatymo 1 straipsnio 5 dalies 5 punkte nurodyto uždavinio.\nANTRASIS SKIRSNIS\nVEIKLOS ATSINAUJINANČIŲ IŠTEKLIŲ ENERGETIKOS SEKTORIUJE VALDYMA"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "a turi būti suderinta su Aplinkos ministerija ir Žemės ūkio ministerija;\n15) pagal kompetenciją kartu su Ekonomikos ir inovacijų ministerija, Aplinkos ministerija ir Susisiekimo ministerija, siekiant šio įstatymo 1 straipsnio 5 dalies 4 punkte nurodyto uždavinio, koordinuoja iš atsinaujinančių energijos išteklių pagaminto nebiologinės kilmės k"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   13,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "gijai gaminti plėtra yra viena iš valstybės energetikos politikos vystymosi krypčių, į kurią turi būti atsižvelgiama rengiant Nacionalinį pažangos planą ir nacionalines plėtros programas.\n2. Siekiant šio įstatymo 1 straipsnio 5 dalies 2 punkte nurodyto uždavinio, iki 2030 metų sausumos teritorijoje pagamintas metinis elektros energijos iš atsi"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   23,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "atinama ir remiama šio įstatymo ir kitų teisės aktų nustatyta tvarka.\n2. Aprūpinimas šilumos energija organizuojamas vadovaujantis šilumos ūkio specialiaisiais planais, kurie rengiami atsižvelgiant į šio įstatymo 1 straipsnio 5 dalies 3 punkte nurodytus uždavinius bei šilumos ir vėsumos energijos gamybos iš atsinaujinančių energijos išteklių p"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   29,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": " priemonių rūšis;\n5) data, kada įrenginys pradėjo veikti;\n6) išdavimo data bei valstybė ir unikalus identifikacinis numeris.\n8. Neteko galios nuo 2020-05-31.\n9. Kilmės garantija nenaudojama, siekiant šio įstatymo 1 straipsnio 4 dalyje nustatytos energijos gamybos iš atsinaujinančių išteklių energijos dalies, palyginti su šalies bendruoju galut"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   29,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "jos ar dujų perdavimu nedaro jokio poveikio sprendimui naudoti statistinius energijos perdavimus, bendrus projektus ar bendras paramos schemas, nurodytas šio įstatymo dvyliktajame skirsnyje, siekiant šio įstatymo 1 straipsnio 4 dalyje nustatytos energijos gamybos iš atsinaujinančių energijos išteklių energijos dalies, palyginti su šalies bendr"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   37,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "snyje nustatytus tvarumo ir išmetamųjų šiltnamio efektą sukeliančių dujų kiekio sumažėjimo kriterijus, nepaisant to, kurioje pasaulio šalyje užauginta (gauta) žaliava jiems gaminti:\n1) apskaičiuojant šio įstatymo 1 straipsnio 4 dalyje nustatytą energijos gamybos iš atsinaujinančių išteklių energijos dalį ir šio įstatymo 5 dalyje nustatytas ats"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   37,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ių energiją;\n3) teikiant finansinę paramą už biodegalų ir skystųjų bioproduktų naudojimą;\n4) įmaišant biodegalus į benziną ar dyzeliną, kaip nurodyta Alternatyviųjų degalų įstatyme.\n2. Apskaičiuojant šio įstatymo 1 straipsnio 4 dalyje nustatytą energijos gamybos iš atsinaujinančių išteklių energijos dalį, palyginti su šalies bendruoju galutini"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   37,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "s kilmės.\n15. Biodegalai ir skystieji bioproduktai, taip pat biomasės kuras, pagaminti iš atliekų ir liekanų, susidariusių ne miško žemėje, bet žemės ūkio paskirties žemėje, įvertinami apskaičiuojant šio įstatymo 1 straipsnio 4 dalyje nustatytą energijos gamybos iš atsinaujinančių išteklių energijos dalį, palyginti su šalies bendruoju galutini"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   391,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "asmenų naudojant šio įstatymo 393 straipsnyje nustatytus kriterijus atitinkantį biomasės kurą pagaminta elektros energija, šilumos ir (ar) vėsumos energija įskaitoma šiais atvejais:\n1) apskaičiuojant šio įstatymo 1 straipsnio 4 dalyje nustatytą energijos gamybos iš atsinaujinančių išteklių energijos dalį, palyginti su šalies bendruoju galutini"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   55,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "1. Nacionaliniai bendrieji planiniai rodikliai 2030 m. turi atitikti šio įstatymo 1 straipsnyje nustatytus tikslus ir uždavinius.\n2. Nacionaliniai bendrieji planiniai rodikliai ir tarpiniai nacionaliniai planiniai r"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   55,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "aujinančių išteklių energiją ir atsinaujinančių išteklių kurą ir (ar) energiją, pagamintą iš atsinaujinančių energijos išteklių, ir pagamintą atsinaujinančių išteklių kurą, taip pat informacijos apie šio įstatymo 1 straipsnio 4 ir 5 dalyse nurodytų uždavinių pasiekimą surinkimą ir paskelbimą savo interneto svetainėje."
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   56,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "1. Energetikos plėtros programą pagal kompetenciją įgyvendina valstybės ir savivaldybių institucijos, įstaigos, įmonės, organizacijos ir privatūs subjektai.\n2. Paaiškėjus, kad šio įstatymo 1 straipsnio 4 dalyje nurodytas nacionalinis planinis rodiklis nebus pasiektas dėl nenugalimos jėgos, Energetikos ministerija nedels"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   58,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ta tvarka.\n3. Lietuvos Respublika gali perduoti statistinį atsinaujinančių išteklių energijos kiekį kitai valstybei narei, jeigu Lietuvos Respublikos atsinaujinančių išteklių energijos kiekis viršija šio įstatymo 1 straipsnio 4 dalyje nustatytą energijos gamybos iš atsinaujinančių išteklių energijos dalį, palyginti su šalies bendruoju galutini"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   58,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "išteklių energijos dalį, palyginti su šalies bendruoju galutiniu energijos suvartojimu.\n4. Jeigu prognozuojamas Lietuvos Respublikos atsinaujinančių išteklių energijos sunaudojimas yra mažesnis, negu šio įstatymo 1 straipsnio 4 dalyje nustatyta energijos gamybos iš atsinaujinančių išteklių energijos dalis, palyginti su šalies bendruoju galutin"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   58,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": " valstybės narės.\n5. Perduotas atsinaujinančių išteklių energijos kiekis yra:\n1) atimamas iš atsinaujinančių išteklių energijos kiekio, į kurį atsižvelgiama vertinant, kaip Lietuvos Respublika siekia šio įstatymo 1 straipsnio 4 dalyje nustatytos energijos gamybos iš atsinaujinančių išteklių energijos dalies, palyginti su šalies bendruoju galut"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   58,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "rgijos perdavimas įvykdomas iš Lietuvos Respublikos į kitą valstybę narę;\n2) pridedamas prie atsinaujinančių išteklių energijos kiekio, į kurį atsižvelgiama vertinant, kaip Lietuvos Respublika siekia šio įstatymo 1 straipsnio 4 dalyje nustatytos energijos gamybos iš atsinaujinančių išteklių energijos dalies, palyginti su šalies bendruoju galut"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   581,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": " energijos išteklių pagaminto nebiologinės kilmės kuro kiekis ar jo dalis yra:\n1) atimami iš atsinaujinančių išteklių energijos kiekio, į kurį atsižvelgiama vertinant, kaip Lietuvos Respublika siekia šio įstatymo 1 straipsnio 4 dalyje nustatytos energijos gamybos iš atsinaujinančių išteklių energijos dalies, palyginti su šalies bendruoju galut"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   581,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": " dalies perdavimas įvykdomas iš Lietuvos Respublikos į kitą valstybę narę;\n2) pridedami prie atsinaujinančių išteklių energijos kiekio, į kurį atsižvelgiama vertinant, kaip Lietuvos Respublika siekia šio įstatymo 1 straipsnio 4 dalyje nustatytos energijos gamybos iš atsinaujinančių išteklių energijos dalies, palyginti su šalies bendruoju galut"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   59,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "os valstybės narės (ar kitų valstybių narių) trukmė gali būti ilgesnė kaip iki 2030 m.\n10. Lietuvos Respublikoje vykdomi bendri projektai su kitomis valstybėmis narėmis negali turėti neigiamos įtakos šio įstatymo 1 straipsnio 4 dalyje nustatytos energijos gamybos iš atsinaujinančių išteklių energijos dalies, palyginti su šalies bendruoju galut"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   60,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "tybių narių) bendrus projektus šiame straipsnyje nustatyta tvarka:\n1) atimamas iš atsinaujinančių išteklių elektros energijos, šilumos ar vėsumos energijos kiekio, į kurį atsižvelgiama apskaičiuojant šio įstatymo 1 straipsnio 4 dalyje nustatytą energijos gamybos iš atsinaujinančių išteklių energijos dalį, palyginti su šalies bendruoju galutini"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   60,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ietuvos Respublikoje pagaminamas kitos valstybės narės naudai;\n2) pridedamas prie atsinaujinančių išteklių elektros energijos, šilumos ar vėsumos energijos kiekio, į kurį atsižvelgiama apskaičiuojant šio įstatymo 1 straipsnio 4 dalyje nustatytą energijos gamybos iš atsinaujinančių išteklių energijos dalį, palyginti su šalies bendruoju galutini"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   61,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "tybėmis vykdymo sudaromi Vyriausybės nustatyta tvarka.\n3. Įgyvendinant bendrus projektus, užsienio valstybėje pagamintas atsinaujinančių išteklių elektros energijos kiekis, kuris laikomas įskaitomu į šio įstatymo 1 straipsnio 4 dalyje nustatytą energijos gamybos iš atsinaujinančių išteklių energijos dalį, palyginti su šalies bendruoju galutini"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   61,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ų energijos išteklių šio straipsnio 3 dalies 2 punkte nurodytame įrenginyje yra susiję su tuo pačiu laikotarpiu.\n5. Vyriausybė ar jos įgaliota institucija gali kreiptis į Europos Komisiją, prašydamos šio įstatymo 1 straipsnio 4 dalyje nustatytos energijos gamybos iš atsinaujinančių išteklių energijos dalies, palyginti su šalies bendruoju galut"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   61,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "tame pranešime Europos Komisijai:\n1) aprašomas siūlomas įrenginys arba nurodomas rekonstruotas įrenginys;\n2) nurodoma įrenginyje pagamintos elektros energijos dalis arba kiekis, laikomi įskaitomais į šio įstatymo 1 straipsnio 4 dalyje nustatytą energijos gamybos iš atsinaujinančių išteklių energijos dalį, palyginti su šalies bendruoju galutini"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   61,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "nfidencialumo reikalavimų, atitinkami finansiniai susitarimai;\n3) nurodomas kalendoriniais metais išreikštas laikotarpis, per kurį įrenginyje pagaminta elektros energija turi būti laikoma įskaitoma į šio įstatymo 1 straipsnio 4 dalyje nustatytą energijos gamybos iš atsinaujinančių išteklių energijos dalį, palyginti su šalies bendruoju galutini"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   61,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "kto tarp Lietuvos Respublikos ir užsienio valstybių trukmė gali būti ilgesnė kaip iki 2030 m.\n10. Lietuvos Respublikoje vykdomi bendri projektai su užsienio valstybėmis negali turėti neigiamos įtakos šio įstatymo 1 straipsnio 4 dalyje nustatytos energijos gamybos iš atsinaujinančių išteklių energijos dalies, palyginti su šalies bendruoju galut"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   62,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": " Komisijai pateiktame pranešime bendro projekto tikslais;\n2) elektros energijos kiekį, kuris per tuos metus pagamintas įrenginyje iš atsinaujinančių energijos išteklių ir kuris turi būti įskaitomas į šio įstatymo 1 straipsnio 4 dalyje nustatytą energijos gamybos iš atsinaujinančių išteklių energijos dalį, palyginti su šalies bendruoju galutini"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   62,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ergijos išteklių, apie kurį pranešta pagal šio straipsnio 1 dalies 2 punktą, pridedamas prie atsinaujinančių išteklių energijos kiekio, į kurį atsižvelgiama vertinant, kaip Lietuvos Respublika siekia šio įstatymo 1 straipsnio 4 dalyje nustatytos energijos gamybos iš atsinaujinančių išteklių energijos dalies, palyginti su šalies bendruoju galut"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   63,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "teklių, kiekis, apie kurį pranešta pagal šio straipsnio 2 dalį, paskirstomas pagal 2 dalyje nurodytą taisyklę.\n5. Bendros paramos schemos su kitomis valstybėmis narėmis negali turėti neigiamos įtakos šio įstatymo 1 straipsnio 5 dalyje nustatytų uždavinių įgyvendinimui."
+ },
+ {
+  "kind": "internal_repealed",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   67,
+   0
+  ],
+  "target_art": [
+   36,
+   0
+  ],
+  "target_law": null,
+  "ctx": "1. Šis įstatymas, išskyrus 3, 16, 17, 19, 23, 24, 25, 32, 36, 39, 41, 44, 45, 48, 49 ir 50 straipsnius, įsigalioja nuo paskelbimo leidinyje „Valstybės žinios“ dienos.\n2. Šio įstatymo 3, 16, 17, 19, 23, 24, 25, 32, 36, 39, 41, 44, 48, 49 ir 50 straipsniai įsigalioja 2011 m. gruodžio 31 d.\n3. Šio įstatymo 45 straipsnis įsigalioja 2012 m. gruodžio 31 d.\nSkelbiu šį Lietuvos R"
+ },
+ {
+  "kind": "internal_repealed",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   67,
+   0
+  ],
+  "target_art": [
+   39,
+   0
+  ],
+  "target_law": null,
+  "ctx": "1. Šis įstatymas, išskyrus 3, 16, 17, 19, 23, 24, 25, 32, 36, 39, 41, 44, 45, 48, 49 ir 50 straipsnius, įsigalioja nuo paskelbimo leidinyje „Valstybės žinios“ dienos.\n2. Šio įstatymo 3, 16, 17, 19, 23, 24, 25, 32, 36, 39, 41, 44, 48, 49 ir 50 straipsniai įsigalioja 2011 m. gruodžio 31 d.\n3. Šio įstatymo 45 straipsnis įsigalioja 2012 m. gruodžio 31 d.\nSkelbiu šį Lietuvos R"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.FC7AB69BE291",
+  "law": "Lietuvos Respublikos atsinaujinančių išteklių energetikos įstatymas",
+  "version": "zxXTligBet",
+  "source": "suv",
+  "citing_art": [
+   67,
+   0
+  ],
+  "target_art": [
+   41,
+   0
+  ],
+  "target_law": null,
+  "ctx": "1. Šis įstatymas, išskyrus 3, 16, 17, 19, 23, 24, 25, 32, 36, 39, 41, 44, 45, 48, 49 ir 50 straipsnius, įsigalioja nuo paskelbimo leidinyje „Valstybės žinios“ dienos.\n2. Šio įstatymo 3, 16, 17, 19, 23, 24, 25, 32, 36, 39, 41, 44, 48, 49 ir 50 straipsniai įsigalioja 2011 m. gruodžio 31 d.\n3. Šio įstatymo 45 straipsnis įsigalioja 2012 m. gruodžio 31 d.\nSkelbiu šį Lietuvos R"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.8DDDD8D87491",
+  "law": "Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatymas",
+  "version": "IuertJGjlg",
+  "source": "suv",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   38,
+   0
+  ],
+  "target_law": null,
+  "ctx": "iteisėjus nuobaudai;\n3) yra teistas už nusikalstamos veikos, nurodytos Baudžiamojo kodekso 310 straipsnyje, padarymą ar atleistas nuo baudžiamosios atsakomybės pagal Baudžiamojo kodekso 310 straipsnį šio kodekso 38, 39, 40 straipsniuose nurodytais pagrindais, – vykdant teismo sprendimą ir 10 metų įvykdžius teismo sprendimą.\n3. Šio straipsnio 2 dalies "
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.8DDDD8D87491",
+  "law": "Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatymas",
+  "version": "IuertJGjlg",
+  "source": "suv",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   39,
+   0
+  ],
+  "target_law": null,
+  "ctx": "iteisėjus nuobaudai;\n3) yra teistas už nusikalstamos veikos, nurodytos Baudžiamojo kodekso 310 straipsnyje, padarymą ar atleistas nuo baudžiamosios atsakomybės pagal Baudžiamojo kodekso 310 straipsnį šio kodekso 38, 39, 40 straipsniuose nurodytais pagrindais, – vykdant teismo sprendimą ir 10 metų įvykdžius teismo sprendimą.\n3. Šio straipsnio 2 dalies "
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.8DDDD8D87491",
+  "law": "Lietuvos Respublikos gyvūnų gerovės ir apsaugos įstatymas",
+  "version": "IuertJGjlg",
+  "source": "suv",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   40,
+   0
+  ],
+  "target_law": null,
+  "ctx": "iteisėjus nuobaudai;\n3) yra teistas už nusikalstamos veikos, nurodytos Baudžiamojo kodekso 310 straipsnyje, padarymą ar atleistas nuo baudžiamosios atsakomybės pagal Baudžiamojo kodekso 310 straipsnį šio kodekso 38, 39, 40 straipsniuose nurodytais pagrindais, – vykdant teismo sprendimą ir 10 metų įvykdžius teismo sprendimą.\n3. Šio straipsnio 2 dalies "
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.47CDD06DC042",
+  "law": "Lietuvos Respublikos valstybinių socialinio draudimo senatvės ir invalidumo pensijų dalies išmokėjimo įstatymas",
+  "version": "TAIS_361843",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   3,
+   0
+  ],
+  "target_law": null,
+  "ctx": "s\natitiko šio straipsnio 1 dalyje nustatytas sąlygas, turi asmenys, kuriems\npaveldėjimo  tvarka pereina mirusiojo asmens turtas.\n4\nstraipsnis. Senatvės ar invalidumo pensijos dalies apskaičiavimas\n1. Šio įstatymo\n3 straipsnyje nustatytas sąlygas atitinkančiam asmeniui paskirtos senatvės ar\ninvalidumo pensijos, jeigu ši pensija būtų mokama netai"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.58398896D322",
+  "law": "Lietuvos Respublikos probacijos įstatymas",
+  "version": "MApxJkbvTp",
+  "source": "suv",
+  "citing_art": [
+   29,
+   0
+  ],
+  "target_art": [
+   75,
+   0
+  ],
+  "target_law": null,
+  "ctx": "baudžiamojo poveikio priemones ir (ar) pareigas, taip pat šio įstatymo  15 straipsnyje nustatytas pareigas kitomis Baudžiamojo kodekso IX skyriuje numatytomis baudžiamojo poveikio priemonėmis ir (ar) šio kodekso 75 straipsnio 5 ar 6 dalyje numatytomis pareigomis arba šio kodekso 82 straipsnyje numatytomis auklėjamojo poveikio priemonėmis arba "
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.58398896D322",
+  "law": "Lietuvos Respublikos probacijos įstatymas",
+  "version": "MApxJkbvTp",
+  "source": "suv",
+  "citing_art": [
+   29,
+   0
+  ],
+  "target_art": [
+   82,
+   0
+  ],
+  "target_law": null,
+  "ctx": "mo  15 straipsnyje nustatytas pareigas kitomis Baudžiamojo kodekso IX skyriuje numatytomis baudžiamojo poveikio priemonėmis ir (ar) šio kodekso 75 straipsnio 5 ar 6 dalyje numatytomis pareigomis arba šio kodekso 82 straipsnyje numatytomis auklėjamojo poveikio priemonėmis arba paskirti papildomas Baudžiamojo kodekso IX skyriuje numatytas baudžia"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.58398896D322",
+  "law": "Lietuvos Respublikos probacijos įstatymas",
+  "version": "MApxJkbvTp",
+  "source": "suv",
+  "citing_art": [
+   29,
+   0
+  ],
+  "target_art": [
+   75,
+   0
+  ],
+  "target_law": null,
+  "ctx": "tomis pareigomis arba šio kodekso 82 straipsnyje numatytomis auklėjamojo poveikio priemonėmis arba paskirti papildomas Baudžiamojo kodekso IX skyriuje numatytas baudžiamojo poveikio priemones ir (ar) šio kodekso 75 straipsnio 5 ar 6 dalyje numatytas pareigas arba šio kodekso 82 straipsnyje numatytas auklėjamojo poveikio priemones."
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.58398896D322",
+  "law": "Lietuvos Respublikos probacijos įstatymas",
+  "version": "MApxJkbvTp",
+  "source": "suv",
+  "citing_art": [
+   29,
+   0
+  ],
+  "target_art": [
+   82,
+   0
+  ],
+  "target_law": null,
+  "ctx": "lėjamojo poveikio priemonėmis arba paskirti papildomas Baudžiamojo kodekso IX skyriuje numatytas baudžiamojo poveikio priemones ir (ar) šio kodekso 75 straipsnio 5 ar 6 dalyje numatytas pareigas arba šio kodekso 82 straipsnyje numatytas auklėjamojo poveikio priemones."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.04F64676CE77",
+  "law": "Lietuvos Respublikos branduolinės (atominės) elektrinės įstatymas",
+  "version": "VJDbTahvGN",
+  "source": "suv",
+  "citing_art": [
+   10,
+   0
+  ],
+  "target_art": [
+   211,
+   0
+  ],
+  "target_law": "koncesijų įstatym",
+  "ctx": "oma tarp šio straipsnio 2 dalyje nurodytų asmenų;\n4) nėra taikomas Koncesijų įstatymo 17 straipsnio 4 punkte nustatytas 6 mėnesių terminas priimti sprendimą dėl koncesijos suteikimo;\n5) nėra taikomas Koncesijų įstatymo 211 straipsnio reikalavimas koncesijų sutartį sudaryti išimtinai tik tarp suteikiančiosios institucijos ir koncesininko;\n6) nėra taiko"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.4FC026AC03AE",
+  "law": "Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymas",
+  "version": "iaxUfCRWzC",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   47,
+   0
+  ],
+  "target_law": "policijos įstatym",
+  "ctx": "idaus tarnybos įstatymo (Žin., 1992, Nr. 3-34; 1995, Nr. 92-2056) I, II, III, V ir VI skirsniai;\n2) Lietuvos Respublikos policijos įstatymas (Žin., 1991, Nr. 2-22);\n3) Lietuvos Respublikos įstatymas „Dėl Lietuvos Respublikos policijos įstatymo 47 straipsnio dalinio pakeitimo“ (Žin., 1991, Nr. 16-410);\n4) Lietuvos Respublikos policijos įstatymo 12, 13, 37, 50 straipsnių pakei"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.4FC026AC03AE",
+  "law": "Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymas",
+  "version": "iaxUfCRWzC",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   37,
+   0
+  ],
+  "target_law": "policijos įstatym",
+  "ctx": "os Respublikos policijos įstatymas (Žin., 1991, Nr. 2-22);\n3) Lietuvos Respublikos įstatymas „Dėl Lietuvos Respublikos policijos įstatymo 47 straipsnio dalinio pakeitimo“ (Žin., 1991, Nr. 16-410);\n4) Lietuvos Respublikos policijos įstatymo 12, 13, 37, 50 straipsnių pakeitimo ir papildymo 16(3), 16(4), 16(5), 21(2), 39(2) straipsniais įstatymas (Žin., 1997, Nr. 69-1734);\n5) Lietuvos "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.4FC026AC03AE",
+  "law": "Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymas",
+  "version": "iaxUfCRWzC",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   50,
+   0
+  ],
+  "target_law": "policijos įstatym",
+  "ctx": "os Respublikos policijos įstatymas (Žin., 1991, Nr. 2-22);\n3) Lietuvos Respublikos įstatymas „Dėl Lietuvos Respublikos policijos įstatymo 47 straipsnio dalinio pakeitimo“ (Žin., 1991, Nr. 16-410);\n4) Lietuvos Respublikos policijos įstatymo 12, 13, 37, 50 straipsnių pakeitimo ir papildymo 16(3), 16(4), 16(5), 21(2), 39(2) straipsniais įstatymas (Žin., 1997, Nr. 69-1734);\n5) Lietuvos "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.4FC026AC03AE",
+  "law": "Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymas",
+  "version": "iaxUfCRWzC",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   48,
+   0
+  ],
+  "target_law": "policijos įstatym",
+  "ctx": " 16(4), 16(5), 21(2), 39(2) straipsniais įstatymas (Žin., 1997, Nr. 69-1734);\n5) Lietuvos Respublikos policijos įstatymo 5, 27 straipsnių pakeitimo ir papildymo įstatymas (Žin., 1998, Nr. 20-505);\n6) Lietuvos Respublikos policijos įstatymo 48 straipsnio pakeitimo ir papildymo 48(1) straipsniu įstatymas (Žin., 1998, Nr. 57-1579);\n7) Lietuvos Respublikos policijos įstatymo"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.4FC026AC03AE",
+  "law": "Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymas",
+  "version": "iaxUfCRWzC",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   8,
+   1
+  ],
+  "target_law": "policijos įstatym",
+  "ctx": "9(1) straipsnio pripažinimo netekusiais galios įstatymo 1 ir 2 straipsnių pripažinimo netekusiais galios, 7 straipsnio pakeitimo bei papildymo 8(1) straipsniu įstatymas (Žin., 2000, Nr. 109-3478);\n9) Lietuvos Respublikos policijos įstatymo 8(1) straipsnio pakeitimo įstatymas (Žin., 2001, Nr. 60-2139);\n10) Lietuvos Respublikos policijos įstatymo 8(1) straipsnio pakeitimo įs"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.4FC026AC03AE",
+  "law": "Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymas",
+  "version": "iaxUfCRWzC",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   8,
+   1
+  ],
+  "target_law": "policijos įstatym",
+  "ctx": " straipsnio pakeitimo bei papildymo 8(1) straipsniu įstatymas (Žin., 2000, Nr. 109-3478);\n9) Lietuvos Respublikos policijos įstatymo 8(1) straipsnio pakeitimo įstatymas (Žin., 2001, Nr. 60-2139);\n10) Lietuvos Respublikos policijos įstatymo 8(1) straipsnio pakeitimo įstatymas (Žin., 2001, Nr. 112-4091);\n11) Lietuvos Respublikos policijos įstatymo 31 straipsnio pripažinimo n"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.4FC026AC03AE",
+  "law": "Lietuvos Respublikos vidaus tarnybos statuto patvirtinimo įstatymas",
+  "version": "iaxUfCRWzC",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   31,
+   0
+  ],
+  "target_law": "policijos įstatym",
+  "ctx": "likos policijos įstatymo 8(1) straipsnio pakeitimo įstatymas (Žin., 2001, Nr. 60-2139);\n10) Lietuvos Respublikos policijos įstatymo 8(1) straipsnio pakeitimo įstatymas (Žin., 2001, Nr. 112-4091);\n11) Lietuvos Respublikos policijos įstatymo 31 straipsnio pripažinimo netekusiu galios įstatymas (Žin., 2002, Nr. 54-2117)."
+ },
+ {
+  "kind": "internal_repealed",
+  "doc": "TAR.3EB34933E485",
+  "law": "Lietuvos Respublikos mokesčių administravimo įstatymas",
+  "version": "dKzWmIknmO",
+  "source": "suv",
+  "citing_art": [
+   170,
+   0
+  ],
+  "target_art": [
+   22,
+   0
+  ],
+  "target_law": null,
+  "ctx": " 84, 87, 89, 93, 97, 100, 101, 104, 105, 108, 113, 117, 118, 128, 130, 132, 133, 135, 141, 142, 164, 165 STRAIPSNIŲ IR PRIEDO PAKEITIMO BEI PAPILDYMO IR ĮSTATYMO PAPILDYMO 133(1) STRAIPSNIU ĮSTATYMAS\nŠio įstatymo 22 straipsnis įsigalioja nuo 2008 m. sausio 1 d.\n8.\nLietuvos Respublikos Seimas, Įstatymas\nMOKESČIŲ ADMINISTRAVIMO ĮSTATYMO 83 STRAIP"
+ },
+ {
+  "kind": "internal_repealed",
+  "doc": "TAR.A7D82E8EDC6B",
+  "law": "Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymas",
+  "version": "hkUNRhIwzf",
+  "source": "suv",
+  "citing_art": [
+   10,
+   0
+  ],
+  "target_art": [
+   4,
+   0
+  ],
+  "target_law": null,
+  "ctx": "YMAS\n9.\nLietuvos Respublikos Seimas, Įstatymas\nKELIŲ PRIEŽIŪROS IR PLĖTROS PROGRAMOS FINANSAVIMO ĮSTATYMO PAKEITIMO ĮSTATYMAS\nNauja įstatymo redakcija\nŠis įstatymas įsigalioja nuo 2005 m. sausio 1 d.\nŠio įstatymo 4 straipsnis ir įstatymo 1 priedėlis netenka galios nuo 2005 m. liepos 1 d. Atskaitymų nuo pajamų mokėtojai atskaitymus nuo 2005 m. "
+ },
+ {
+  "kind": "internal_repealed",
+  "doc": "TAR.A7D82E8EDC6B",
+  "law": "Lietuvos Respublikos kelių priežiūros ir plėtros programos finansavimo įstatymas",
+  "version": "hkUNRhIwzf",
+  "source": "suv",
+  "citing_art": [
+   10,
+   0
+  ],
+  "target_art": [
+   5,
+   0
+  ],
+  "target_law": null,
+  "ctx": "usio 1 d.\n19.\nLietuvos Respublikos Seimas, Įstatymas\nKELIŲ PRIEŽIŪROS IR PLĖTROS PROGRAMOS FINANSAVIMO ĮSTATYMO 2, 6 STRAIPSNIŲ IR 4 PRIEDĖLIO PAKEITIMO IR PAPILDYMO ĮSTATYMAS\nŠis įstatymas, išskyrus šio įstatymo 5 straipsnį, įsigalioja 2013 m. sausio 1 d.\n20.\nLietuvos Respublikos Seimas, Įstatymas\nKELIŲ PRIEŽIŪROS IR PLĖTROS PROGRAMOS FINANS"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.777EF02C1A9E",
+  "law": "Lietuvos Respublikos akcinės bendrovės \"Mažeikių nafta\" akcijų įsigijimo ir disponavimo jomis įstatymas",
+  "version": "TAIS_334715",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "domą akcinės bendrovės „Mažeikių nafta“ akcijų, kurių nominali vertė šio\nįstatymo įsigaliojimo metu sudaro 53,7% bendrovės įstatinio kapitalo, paketą,\nLietuvos Respublikos Vyriausybė, atsižvelgdama į šio įstatymo 1 straipsnyje\nnustatytus tikslus, vadovaudamasi 2002 m. birželio 18 d. Investicijų sutarties, sudarytos tarp Rusijos Federacijos OAO "
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.777EF02C1A9E",
+  "law": "Lietuvos Respublikos akcinės bendrovės \"Mažeikių nafta\" akcijų įsigijimo ir disponavimo jomis įstatymas",
+  "version": "TAIS_334715",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ar ateityje sudaromas sutartis dėl akcinės bendrovės „Mažeikių nafta“\nakcijų įsigijimo gali būti perleidžiamos Lietuvos Respublikos įstatymuose ir\nminėtose sutartyse nustatyta tvarka. Atsižvelgdama į šio įstatymo 1 straipsnyje\nnustatytus tikslus, teisių ir pareigų perėmėją derybų su vienu arba keliais\npretendentais būdu parenka, perleidimo sand"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.777EF02C1A9E",
+  "law": "Lietuvos Respublikos akcinės bendrovės \"Mažeikių nafta\" akcijų įsigijimo ir disponavimo jomis įstatymas",
+  "version": "TAIS_334715",
+  "source": "suv",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   1,
+   0
+  ],
+  "target_law": null,
+  "ctx": "ijos Lietuvos Respublikos Vyriausybės sprendimu gali būti\nparduodamos netaikant Lietuvos Respublikos valstybės ir savivaldybių turto\nprivatizavimo įstatymo (Žin., 1997, Nr. 107-2688). Atsižvelgdama\nį šio įstatymo 1 straipsnyje nustatytus tikslus, akcijų pirkėją (pirkėjus) bei\npardavimo būdą derybų su vienu ar keliais pretendentais būdu parenka,"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.233B5B277AC7",
+  "law": "Dėl kaimo vietovėje nuosavybės teise turinčių namus savininkų žemėnaudos  ir bendrosios jungtinės nuosavybės teisės",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   118,
+   0
+  ],
+  "target_law": "civilinio kodeks",
+  "ctx": "Pripažinti netekusiais galios Lietuvos Respublikos civilinio kodekso 118, 132-141 straipsnius, 254 straipsnio antrąją dalį ir 601 straipsnį bei Lietuvos Respublikos žemės kodekso 88 straipsnį."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.233B5B277AC7",
+  "law": "Dėl kaimo vietovėje nuosavybės teise turinčių namus savininkų žemėnaudos  ir bendrosios jungtinės nuosavybės teisės",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   132,
+   0
+  ],
+  "target_law": "civilinio kodeks",
+  "ctx": "Pripažinti netekusiais galios Lietuvos Respublikos civilinio kodekso 118, 132-141 straipsnius, 254 straipsnio antrąją dalį ir 601 straipsnį bei Lietuvos Respublikos žemės kodekso 88 straipsnį."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.233B5B277AC7",
+  "law": "Dėl kaimo vietovėje nuosavybės teise turinčių namus savininkų žemėnaudos  ir bendrosios jungtinės nuosavybės teisės",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   133,
+   0
+  ],
+  "target_law": "civilinio kodeks",
+  "ctx": "Pripažinti netekusiais galios Lietuvos Respublikos civilinio kodekso 118, 132-141 straipsnius, 254 straipsnio antrąją dalį ir 601 straipsnį bei Lietuvos Respublikos žemės kodekso 88 straipsnį."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.233B5B277AC7",
+  "law": "Dėl kaimo vietovėje nuosavybės teise turinčių namus savininkų žemėnaudos  ir bendrosios jungtinės nuosavybės teisės",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   134,
+   0
+  ],
+  "target_law": "civilinio kodeks",
+  "ctx": "Pripažinti netekusiais galios Lietuvos Respublikos civilinio kodekso 118, 132-141 straipsnius, 254 straipsnio antrąją dalį ir 601 straipsnį bei Lietuvos Respublikos žemės kodekso 88 straipsnį."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.233B5B277AC7",
+  "law": "Dėl kaimo vietovėje nuosavybės teise turinčių namus savininkų žemėnaudos  ir bendrosios jungtinės nuosavybės teisės",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   135,
+   0
+  ],
+  "target_law": "civilinio kodeks",
+  "ctx": "Pripažinti netekusiais galios Lietuvos Respublikos civilinio kodekso 118, 132-141 straipsnius, 254 straipsnio antrąją dalį ir 601 straipsnį bei Lietuvos Respublikos žemės kodekso 88 straipsnį."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.233B5B277AC7",
+  "law": "Dėl kaimo vietovėje nuosavybės teise turinčių namus savininkų žemėnaudos  ir bendrosios jungtinės nuosavybės teisės",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   136,
+   0
+  ],
+  "target_law": "civilinio kodeks",
+  "ctx": "Pripažinti netekusiais galios Lietuvos Respublikos civilinio kodekso 118, 132-141 straipsnius, 254 straipsnio antrąją dalį ir 601 straipsnį bei Lietuvos Respublikos žemės kodekso 88 straipsnį."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.233B5B277AC7",
+  "law": "Dėl kaimo vietovėje nuosavybės teise turinčių namus savininkų žemėnaudos  ir bendrosios jungtinės nuosavybės teisės",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   137,
+   0
+  ],
+  "target_law": "civilinio kodeks",
+  "ctx": "Pripažinti netekusiais galios Lietuvos Respublikos civilinio kodekso 118, 132-141 straipsnius, 254 straipsnio antrąją dalį ir 601 straipsnį bei Lietuvos Respublikos žemės kodekso 88 straipsnį."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.233B5B277AC7",
+  "law": "Dėl kaimo vietovėje nuosavybės teise turinčių namus savininkų žemėnaudos  ir bendrosios jungtinės nuosavybės teisės",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   138,
+   0
+  ],
+  "target_law": "civilinio kodeks",
+  "ctx": "Pripažinti netekusiais galios Lietuvos Respublikos civilinio kodekso 118, 132-141 straipsnius, 254 straipsnio antrąją dalį ir 601 straipsnį bei Lietuvos Respublikos žemės kodekso 88 straipsnį."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.233B5B277AC7",
+  "law": "Dėl kaimo vietovėje nuosavybės teise turinčių namus savininkų žemėnaudos  ir bendrosios jungtinės nuosavybės teisės",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   139,
+   0
+  ],
+  "target_law": "civilinio kodeks",
+  "ctx": "Pripažinti netekusiais galios Lietuvos Respublikos civilinio kodekso 118, 132-141 straipsnius, 254 straipsnio antrąją dalį ir 601 straipsnį bei Lietuvos Respublikos žemės kodekso 88 straipsnį."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.233B5B277AC7",
+  "law": "Dėl kaimo vietovėje nuosavybės teise turinčių namus savininkų žemėnaudos  ir bendrosios jungtinės nuosavybės teisės",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   140,
+   0
+  ],
+  "target_law": "civilinio kodeks",
+  "ctx": "Pripažinti netekusiais galios Lietuvos Respublikos civilinio kodekso 118, 132-141 straipsnius, 254 straipsnio antrąją dalį ir 601 straipsnį bei Lietuvos Respublikos žemės kodekso 88 straipsnį."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.233B5B277AC7",
+  "law": "Dėl kaimo vietovėje nuosavybės teise turinčių namus savininkų žemėnaudos  ir bendrosios jungtinės nuosavybės teisės",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   141,
+   0
+  ],
+  "target_law": "civilinio kodeks",
+  "ctx": "Pripažinti netekusiais galios Lietuvos Respublikos civilinio kodekso 118, 132-141 straipsnius, 254 straipsnio antrąją dalį ir 601 straipsnį bei Lietuvos Respublikos žemės kodekso 88 straipsnį."
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "418f26f0082b11edb4cae1b158f98ea5",
+  "law": "Lietuvos Respublikos rinkimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo konstitucinis įstatymas",
+  "version": "vPhaGWkPzI",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   65,
+   0
+  ],
+  "target_law": null,
+  "ctx": "1. Lietuvos Respublikos rinkimų kodeksas įsigalioja 2022 m. rugsėjo 1 d.\n2. Šio kodekso 65 straipsnio 7 dalis, 72 straipsnio 1, 2 dalyse nustatytas reikalavimas politiniams komitetams būti įregistruotiems įstatymo nustaty"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "418f26f0082b11edb4cae1b158f98ea5",
+  "law": "Lietuvos Respublikos rinkimų kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo konstitucinis įstatymas",
+  "version": "vPhaGWkPzI",
+  "source": "suv",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   122,
+   0
+  ],
+  "target_law": null,
+  "ctx": "panijos išlaidų konkrečiose rinkimų apygardose limitus ir kitus šiame kodekse numatytus dydžius, kurie apskaičiuojami pagal rinkimuose taikomą vidutinio mėnesinio darbo užmokesčio dydį, vadovaudamasi šio kodekso 122 straipsnio 1 dalies 3 punktu Lietuvos Respublikos vyriausioji rinkimų komisija paskelbia ne vėliau kaip per vieną mėnesį nuo šio k"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.EC588C321777",
+  "law": "Lietuvos Respublikos baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Baudžiamojo proceso kodeksas",
+  "version": "vBDWPBCSIb",
+  "source": "suv",
+  "citing_art": [
+   212,
+   0
+  ],
+  "target_art": [
+   39,
+   1
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "is atvejais;\n6) kai įtariamasis perduodamas asmeniui, kuris vertas teismo pasitikėjimo, pagal laidavimą Lietuvos Respublikos baudžiamojo kodekso 40 straipsnyje numatytais atvejais;\n7) kai įtariamasis Lietuvos Respublikos baudžiamojo kodekso 39(1) straipsnyje nurodytomis sąlygomis padeda atskleisti organizuotos grupės ar nusikalstamo susivienijimo padarytas nusikalstamas veika"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   16,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "iems gaminti elektros energiją ne didesnės kaip 100 kW įrengtosios galios elektros energijos iš atsinaujinančių išteklių gamybos įrenginiuose, kurių leistina generuoti galia didesnė už nulį, išskyrus Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 8 dalyje nurodytą atvejį.\n4) atsinaujinančių išteklių energijos bendrijoms ir piliečių energetikos bendrijoms, numatanč"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   16,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "tikos bendrijoms, numatančioms gaminti elektros energiją ne didesnės kaip 100 kW įrengtosios galios elektros energijos iš atsinaujinančių išteklių gamybos įrenginiuose, kai energetikos veikla vykdoma Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 8 dalyje nustatyta tvarka ir sąlygomis.\n101. Šio įstatymo 9 straipsnio 3 dalies 47 punkte nurodytuose Tarybos tvirtinam"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   16,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": " kW, o leistina generuoti galia lygi nuliui;\n3) asmenims, numatantiems statyti ar įrengti elektros energijos iš atsinaujinančių išteklių gamybos įrenginius, kurių įrengtoji galia ne didesnė kaip 100 kW, o leistina generuoti galia didesnė už nulį, išskyrus Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 8 dalyje nurodytą atvejį.\n4) atsinaujinančių išteklių energijos bendrijoms ir piliečių energetikos bendrijoms, numatanč"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   16,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": " energijos bendrijoms ir piliečių energetikos bendrijoms, numatančioms statyti ar įrengti elektros energijos iš atsinaujinančių išteklių gamybos įrenginius, kurių įrengtoji galia ne didesnė kaip 100 kW, kai energetikos veiklą planuojama vykdyti Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 8 dalyje nustatyta tvarka ir sąlygomis.\n141. Leidimas plėtoti elektros energijos gamybos pajėgumus nereikalingas, jeigu"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   16,
+   0
+  ],
+  "target_art": [
+   202,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "o straipsnio 1 dalyje, ir pratęsti šio straipsnio 1 dalies 2, 3, 8 ir 9 punktuose nurodytų leidimų galiojimo terminą:\n1) negali būti grindžiami kitaip, negu neatitiktimi šio įstatymo reikalavimams ir Atsinaujinančių išteklių energetikos įstatymo 202 straipsnio 2 ir 3 dalių reikalavimams, kai dėl leidimų, nurodytų šio straipsnio 1 dalies 1 ir 2 punktuose, išdavimo kreipiasi atsi"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   211,
+   0
+  ],
+  "target_art": [
+   20,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "inančius išteklius naudojančios elektrinės, suformuojant hibridinę elektrinę, įrengtoji galia ne daugiau kaip 5 procentais mažesnė už ketinimų protokole nurodytas galias;\n2) gamintojas, dalyvaujantis Atsinaujinančių išteklių energetikos įstatymo 20 straipsnio 4 dalyje nurodytame skatinimo kvotų paskirstymo aukcione ar Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 22"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   211,
+   0
+  ],
+  "target_art": [
+   22,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "s plėtrai ir eksploatacijai panaikinamas Atsinaujinančių išteklių energetikos įstatymo 22 ir (ar) 221 straipsniuose numatytais pagrindais;\n5) gamintojas atsisako leidimo plėtrai ir eksploatacijai;\n6) Taryba Atsinaujinančių išteklių energetikos įstatymo 22 straipsnyje nustatyta tvarka panaikina sprendimą, kuriuo konkurso dalyvis buvo paskelbtas konkurso laimėtoju;\n7) gamintojas energet"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   22,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "naudojančius elektros energijos gamybos įrenginius, gamintoją, kurio elektros energijos gamybos įrenginių įrengtoji galia ne didesnė kaip 100 kW, o leistina generuoti galia didesnė už nulį (netaikoma Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 8 dalyje nurodytu atveju), ir gamintoją, ketinantį modernizuoti iš atsinaujinančių išteklių elektros energiją gaminanči"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   22,
+   0
+  ],
+  "target_art": [
+   20,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "nurodytu atveju), ir gamintoją, ketinantį modernizuoti iš atsinaujinančių išteklių elektros energiją gaminančią elektrinę ar elektros energijos gamybos įrenginius;\n2) gamintojas, siekiantis dalyvauti Atsinaujinančių išteklių energetikos įstatymo 20 straipsnio 4 dalyje nurodytame skatinimo kvotų paskirstymo aukcione, arba gamintojas, siekiantis dalyvauti Atsinaujinančių ištekli"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   22,
+   0
+  ],
+  "target_art": [
+   14,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "iją iš atsinaujinančių energijos išteklių, elektrinę prie elektros tinklų ir užtikrinti patikimą joje pagamintos elektros energijos perdavimą ir paskirstymą per terminą, kuris negali būti ilgesnis už Atsinaujinančių išteklių energetikos įstatymo 14 straipsnio 1 ir 2 dalyse nurodytus terminus;\n11) gamintojo prievolių įvykdymo užtikrinimo dydis, jo pateikimo ir panaudojimo sąlyg"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   31,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "numatytu laiku ir atsinaujinančius energijos išteklius naudojančių elektrinių projektams, kuriems suteiktas valstybei svarbaus projekto statusas, prijungti numatytu laiku;\n2) asmenų, vykdančių veiklą Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 8 dalyje nustatyta tvarka ir sąlygomis, kai elektrinę ar jos dalį įsigyja fiziniai asmenys arba pelno nesiekiantys juri"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   31,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "bos įrenginiams prijungti;\n3) elektros energijos kaupimo įrenginiams ar hibridinėms elektrinėms, išskyrus hibridines elektrines, nurodytas šios dalies 5 punkte, prijungti;\n4) asmenų, vykdančių veiklą Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 8 dalyje nustatyta tvarka ir sąlygomis, kai elektrinę ar jos dalį įsigyja juridiniai asmenys, juridinių asmenų, kurių p"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   31,
+   0
+  ],
+  "target_art": [
+   3,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "ektros energijos priėmimą ir persiuntimą perdavimo tinklais iš:\n1) gamintojų, elektros energiją gaminančių iš atsinaujinančių energijos išteklių didelio naudingumo kogeneracijos būdu, kuriems taikoma Atsinaujinančių išteklių energetikos įstatymo 3 straipsnio 2 dalies 1 punkte nurodyta skatinimo priemonė;\n2) gamintojų, elektros energiją gaminančių iš atsinaujinančių energijos "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   31,
+   0
+  ],
+  "target_art": [
+   3,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "ų didelio naudingumo kogeneracijos būdu;\n3) gamintojų, elektros energiją gaminančių iš atsinaujinančių energijos išteklių ne kogeneracijos ar nedidelio naudingumo kogeneracijos būdu, įgijusių teisę į Atsinaujinančių išteklių energetikos įstatymo 3 straipsnio 2 dalies 1 punkte nurodytą skatinimo priemonę, ir atsinaujinančių išteklių energijos bendrijų;\n4) gamintojų, elektros e"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   39,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "energijos nepriteklių ir (ar) teikti naudą pažeidžiamiems vartotojams, atsinaujinančius energijos išteklius naudojantiems elektros energijos gamybos įrenginiams prijungti;\n2) asmenų, vykdančių veiklą Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 8 dalyje nustatyta tvarka ir sąlygomis, kai elektrinę ar jos dalį įsigyja fiziniai asmenys arba pelno nesiekiantys juri"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   39,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "bos įrenginiams prijungti;\n4) elektros energijos kaupimo įrenginiams ar hibridinėms elektrinėms, išskyrus hibridines elektrines, nurodytas šios dalies 6 punkte, prijungti;\n5) asmenų, vykdančių veiklą Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 8 dalyje nustatyta tvarka ir sąlygomis, kai elektrinę ar jos dalį įsigyja juridiniai asmenys, juridinių asmenų, kurių p"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   41,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "o 2 dalies 9 punkte nurodytas viešuosius interesus atitinkančias paslaugas, vadovaudamasis Tarybos nustatyta tvarka ir sąlygomis, kiekvienais metais ne vėliau kaip iki einamųjų metų birželio 1 dienos Tarybai pateikia ataskaitą, susijusią su gaminančių vartotojų, kuriems taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nurodyti elektros energijos kiekio apskaitos principai, nuo praėjusių metų balandžio 1 dienos iki einamųjų met"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   44,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "nio tiekimo kaina, kuri apskaičiuojama vidutinę einamojo ataskaitinio mėnesio elektros energijos biržos kainą, susiformavusią Lietuvos kainų zonoje kitos paros rinkoje, dauginant iš koeficiento 1,15. Kai toks buitinis vartotojas yra gaminantis vartotojas, kuriam taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nustatyti elektros energijos kiekio apskaitos principai, atgautos elektros energijos kiekio atveju taikoma gar"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   44,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "nio tiekimo kaina, kuri apskaičiuojama vidutinę einamojo ataskaitinio mėnesio elektros energijos biržos kainą, susiformavusią Lietuvos kainų zonoje kitos paros rinkoje, dauginant iš koeficiento 1,25. Kai toks vartotojas, išskyrus buitinį vartotoją, yra gaminantis vartotojas, kuriam taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nustatyti elektros energijos kiekio apskaitos principai, atgauto kiekio atveju taikoma garantinio tiekimo kain"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   571,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "s nustatant skirstymo paslaugų kainų viršutines ribas.\n6. Tinklų naudotojai, rinkos dalyviai, vykdantys energetikos veiklą, ir asmenys, planuojantys vykdyti ir (ar) vykdantys energetikos veiklą pagal Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 8 dalies nuostatas, energijos duomenų mainus privalo vykdyti centralizuotoje energijos duomenų platformoje. Ši pareiga "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   67,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "aslaugų sąnaudos teisės aktuose nustatyta tvarka nėra įtrauktos į elektros energijos perdavimo paslaugos kainą ar į Tarybos nustatomą įėjimo į Lietuvos Respublikos elektros energijos rinką įmoką.\n13. Taryba, vadovaudamasi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio nuostatomis, tvirtina Elektros energiją gaminančių vartotojų naudojimosi elektros tinklais paslaugų kainos skaičiavimo "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   67,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "tros energijos.\n16. Kai dėl šio straipsnio 15 dalyje nustatytų kainų ribojimų tiekėjai ir garantinis elektros energijos tiekėjas negauna visos sumos, reikalingos gaminančių vartotojų, kuriems taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nurodyti elektros energijos kiekio apskaitos principai, nuo praėjusių metų balandžio 1 dienos iki einamųjų met"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   70,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "as.\n18. Šio straipsnio nuostatos netaikomos gaminantiems vartotojams, aktyviesiems vartotojams, piliečių energetikos bendrijoms, atsinaujinančių išteklių energijos bendrijoms ir asmenims, vykdantiems Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 8 dalyje nurodytą veiklą.\n19. Gamintojo ir vartotojo, kuriam elektros energija tiekiama tiesiogine linija, ginčai dėl e"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   74,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "mas, plėtra ir (ar) rekonstravimas, užtikrinantys elektros gamybos naudojant atsinaujinančius energijos išteklius plėtrą;\n9) tiekėjų veikla, apimanti pareigą gaminantiems vartotojams, kuriems taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nustatyti elektros energijos kiekio apskaitos principai, užtikrinti per kaupimo laikotarpį, nurodytą Atsinauji"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   74,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "vartotojams, kuriems taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nustatyti elektros energijos kiekio apskaitos principai, užtikrinti per kaupimo laikotarpį, nurodytą Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalies 1 punkte, į elektros tinklus patiekto elektros energijos kiekio susigrąžinimą tokia pat (tolygia patiektam ele"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   74,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "tros energijos kiekį, išskyrus gaminančių vartotojų suvartotą elektros energijos kiekį, už kurį buvo atsiskaityta gaminančių vartotojų iš atsinaujinančių išteklių pagaminta elektros energija, taikant Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nurodytus elektros energijos kiekio apskaitos principus ir (ar) Atsinaujinančių išteklių energetikos įstatymo "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   74,
+   0
+  ],
+  "target_art": [
+   204,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": " iš atsinaujinančių išteklių pagaminta elektros energija, taikant Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nurodytus elektros energijos kiekio apskaitos principus ir (ar) Atsinaujinančių išteklių energetikos įstatymo 204 straipsnyje nustatytą grynąjį atsiskaitymą;\n2) naudoja savo pasigamintą elektros energiją savo ūkiniams poreikiams tenkinti ir kuri"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   74,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "ų elektros energiją tiesioginėmis linijomis, ūkiniams poreikiams tenkinti faktiškai suvartotą elektros energiją;\n4) yra gaminantys vartotojai, tiekiantys elektros energiją į elektros tinklus, taikant Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nurodytus elektros energijos kiekio apskaitos principus, už jų pagamintą ir kaupimo laikotarpiu į tinklų opera"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   74,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "čių išteklių energijos bendrijos ir (ar) jos dalyvių reikmėms ir ūkio poreikiams, taip pat lėšas, surinktas už šios bendrijos dalyvių į elektros tinklus patiektą elektros energijos kiekį, kai taikomi Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nustatyti elektros energijos kiekio apskaitos principai. Kompensavimas vykdomas Viešuosius interesus atitinkan"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.F57794B7899F",
+  "law": "Lietuvos Respublikos elektros energetikos įstatymas",
+  "version": "pLcaeQIMJi",
+  "source": "suv",
+  "citing_art": [
+   74,
+   0
+  ],
+  "target_art": [
+   201,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "snio 4 dalyje nurodytų asmenų ir išmokamos Vyriausybės nustatyta tvarka tiekėjams ir garantiniam elektros energijos tiekėjui proporcingai jų patirtam neigiamam elektros energijos, apskaitytos taikant Atsinaujinančių išteklių energetikos įstatymo 201 straipsnio 2 dalyje nurodytus elektros energijos kiekio apskaitos principus, vertės rezultatui.\n7. Rinkos dalyviai viešuosius inte"
+ },
+ {
+  "kind": "internal_repealed",
+  "doc": "TAR.DE0B1FF26D01",
+  "law": "Lietuvos Respublikos kredito unijų įstatymas",
+  "version": "ZgelXnxXev",
+  "source": "suv",
+  "citing_art": [
+   78,
+   0
+  ],
+  "target_art": [
+   53,
+   0
+  ],
+  "target_law": null,
+  "ctx": " turi teisę mutatis mutandis naudotis Finansinio tvarumo įstatymo 46 straipsnio 1 dalies 1, 2, 4, 12, 14, 17, 18, 19, 20 ir 21 punktuose, 3 dalyje, 51 ir 52 straipsniuose nurodytomis teisėmis ir turi šio įstatymo 53 straipsnyje nustatytas garantijas, o kredito unijos darbuotojams ir sutarties šalims mutatis mutandis taikomos Finansinio tvarumo į"
+ },
+ {
+  "kind": "internal_repealed",
+  "doc": "TAR.2B866DFF7D43",
+  "law": "Lietuvos Respublikos baudžiamojo kodekso patvirtinimo ir įsigaliojimo įstatymas. Baudžiamasis kodeksas",
+  "version": "xrGMfyvVJL",
+  "source": "suv",
+  "citing_art": [
+   81,
+   0
+  ],
+  "target_art": [
+   94,
+   0
+  ],
+  "target_law": null,
+  "ctx": "1. Šio skyriaus nuostatos taikomos asmenims, kuriems nusikalstamos veikos padarymo metu nebuvo suėję aštuoniolika metų.\n2. Šio kodekso 90-94 straipsnių nuostatos, taip pat 82 straipsnio 1 dalies 1, 2, 3 ir 5 punktuose numatytos auklėjamojo poveikio priemonės gali būti ta"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.1B4D7B687895",
+  "law": "Lietuvos Respublikos Lietuvos banko įstatymas",
+  "version": "RwuOTlYGja",
+  "source": "suv",
+  "citing_art": [
+   171,
+   0
+  ],
+  "target_art": [
+   181,
+   0
+  ],
+  "target_law": null,
+  "ctx": "vimus (toliau visi šie asmenys vadinami deleguotais nariais). Deleguotų narių skaičius negali viršyti vieno trečdalio kolegialaus organo narių sudėties. Deleguotiems nariams mutatis mutandis taikomos šio įstatymo 181 ir 19 straipsnių nuostatos."
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.810A3C4DB722",
+  "law": "Lietuvos Respublikos narkotinių ir psichotropinių medžiagų pirmtakų (prekursorių) kontrolės įstatymas",
+  "version": "qqeiQreuMF",
+  "source": "suv",
+  "citing_art": [
+   14,
+   0
+  ],
+  "target_art": [
+   364,
+   0
+  ],
+  "target_law": "viešojo administravimo įstatym",
+  "ctx": "dai, tvirtina Narkotikų, tabako ir alkoholio kontrolės departamento direktorius.\n3. Narkotikų, tabako ir alkoholio kontrolės departamentas:\n1) atlieka patikrinimą subjekto darbo laiku, vadovaudamasis Lietuvos Respublikos viešojo administravimo įstatymo 364 straipsnio reikalavimais, o kitu laiku – įstatymų nustatyta tvarka pasitelkęs teisėsaugos įstaigų pareigūnus;\n2) pagal kompetencij"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "08cb15c0f25111e88568e724760eeafa",
+  "law": "Lietuvos Respublikos įstatymas dėl amnestijos akto",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   7,
+   0
+  ],
+  "target_art": [
+   2671,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "1, 257 ir 2571 straipsniuose;\n18) nusikaltimus ir baudžiamuosius nusižengimus, susijusius su disponavimu narkotinėmis ar psichotropinėmis, nuodingomis ar stipriai veikiančiomis medžiagomis, nurodytus Baudžiamojo kodekso 260, 261, 262, 263, 264, 266, 267 ir 2671 straipsniuose;\n19) nusikaltimus ir baudžiamuosius nusižengimus aplinkai ir žmonių sveikatai, nurodytus Baudžiamojo kodekso 270 str"
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.082C8C244DCC",
+  "law": "Lietuvos Respublikos 2001 metų valstybės biudžeto ir savivaldybių biudžetų finansinių rodiklių patvirtinimo įstatymas",
+  "version": "TAIS_305071",
+  "source": "suv",
+  "citing_art": [
+   5,
+   0
+  ],
+  "target_art": [
+   6,
+   0
+  ],
+  "target_law": null,
+  "ctx": "skolos limitai\n1. Nustatyti 2001 metų valstybės\ngrynojo skolinimosi limitą – 1400000 tūkst. litų.\n2. Nustatyti\n2001 metų naujai pasirašomų valstybės garantijų limitą – 390000 tūkst. litų\n(neįskaitant šio įstatymo 6 straipsnyje nurodytų prisiimamų įsipareigojimų, dėl\nkurių teikiama valstybės garantija, sumos).\n66-2406 (2001-08-01)"
+ },
+ {
+  "kind": "internal_repealed",
+  "doc": "TAR.8D38517814F1",
+  "law": "Lietuvos Respublikos atliekų tvarkymo įstatymas",
+  "version": "yjtcSVPNoW",
+  "source": "suv",
+  "citing_art": [
+   37,
+   0
+  ],
+  "target_art": [
+   5,
+   0
+  ],
+  "target_law": null,
+  "ctx": "MAS\n7.\nLietuvos Respublikos Seimas, Įstatymas\nATLIEKŲ TVARKYMO ĮSTATYMO 2, 30, 34 STRAIPSNIŲ, 5 PRIEDO PAKEITIMO IR PAPILDYMO IR ĮSTATYMO PAPILDYMO 34(8), 34(9), 34(10), 34(11) STRAIPSNIAIS ĮSTATYMAS\nŠio įstatymo 4, 5, 6 straipsniai įsigalioja 2008 m. rugsėjo 26 d.\n8.\nLietuvos Respublikos Seimas, Įstatymas\nATLIEKŲ TVARKYMO ĮSTATYMO 1, 2, 4, 8 STRAIPS"
+ },
+ {
+  "kind": "internal_repealed",
+  "doc": "TAR.8D38517814F1",
+  "law": "Lietuvos Respublikos atliekų tvarkymo įstatymas",
+  "version": "yjtcSVPNoW",
+  "source": "suv",
+  "citing_art": [
+   37,
+   0
+  ],
+  "target_art": [
+   16,
+   0
+  ],
+  "target_law": null,
+  "ctx": "IMO IR PAPILDYMO, ĮSTATYMO PAPILDYMO ANTRUOJU(1) SKIRSNIU IR 4(1), 6(1), 7(1), 11(1), 11(2), 12(1), 18(1), 29(1) STRAIPSNIAIS, 29 STRAIPSNIO IR 1, 2, 3 PRIEDŲ PRIPAŽINIMO NETEKUSIAIS GALIOS ĮSTATYMAS\nŠio įstatymo 8 ir 16 straipsniai ir šio įstatymo 4 straipsnyje išdėstytas Atliekų tvarkymo įstatymo 31 straipsnis įsigalioja 2011 m. gruodžio 12 d.\nŠio "
+ },
+ {
+  "kind": "external_repealed",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   1,
+   0
+  ],
+  "target_art": [
+   104,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "mą (Baudžiamojo kodekso 75 straipsnis); masines riaušes (Baudžiamojo kodekso 78 straipsnis); susisiekimo kelių ir transporto priemonių sugadinimą (Baudžiamojo kodekso 85 straipsnis); tyčinį nužudymą (Baudžiamojo kodekso 104 straipsnis); tyčinį nužudymą sunkinančiomis aplinkybėmis (Baudžiamojo kodekso 105 straipsnis); tyčinį sunkų kūno sužalojimą (Baudž"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   1,
+   0
+  ],
+  "target_art": [
+   1311,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "nkybėmis (Baudžiamojo kodekso 105 straipsnis); tyčinį sunkų kūno sužalojimą (Baudžiamojo kodekso 111 straipsnio 2 dalis); išžaginimą (Baudžiamojo kodekso 118 straipsnio 3 ir 4 dalys); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); chuliganizmą (Baudžiamojo "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   1,
+   0
+  ],
+  "target_art": [
+   2031,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "dekso 111 straipsnio 2 dalis); išžaginimą (Baudžiamojo kodekso 118 straipsnio 3 ir 4 dalys); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); chuliganizmą (Baudžiamojo kodekso 225 straipsnio 3 dalis); neteisėtą narkotinių priemonių gaminimą, įsigijimą, laikym"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   1,
+   0
+  ],
+  "target_art": [
+   2321,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ybę (Baudžiamojo kodekso 2031 straipsnis); chuliganizmą (Baudžiamojo kodekso 225 straipsnio 3 dalis); neteisėtą narkotinių priemonių gaminimą, įsigijimą, laikymą, gabenimą, siuntimą arba realizavimą (Baudžiamojo kodekso 2321 straipsnio 3 ir 4 dalys); narkotinių priemonių grobimą (Baudžiamojo kodekso 2322 straipsnio 2 ir 3 dalys); neteisėtą šaunamojo gin"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   1,
+   0
+  ],
+  "target_art": [
+   2322,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "straipsnio 3 dalis); neteisėtą narkotinių priemonių gaminimą, įsigijimą, laikymą, gabenimą, siuntimą arba realizavimą (Baudžiamojo kodekso 2321 straipsnio 3 ir 4 dalys); narkotinių priemonių grobimą (Baudžiamojo kodekso 2322 straipsnio 2 ir 3 dalys); neteisėtą šaunamojo ginklo, šaudmenų ir sprogstamųjų medžiagų nešiojimą, laikymą, įsigijimą, gaminimą ir"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   1,
+   0
+  ],
+  "target_art": [
+   2341,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "enų ir sprogstamųjų medžiagų nešiojimą, laikymą, įsigijimą, gaminimą ir realizavimą (Baudžiamojo kodekso 234 straipsnio 2 dalis); šaunamojo ginklo, šaudmenų ar sprogstamųjų medžiagų grobimą, plėšimą (Baudžiamojo kodekso 2341 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 straipsnis); plėšimą (Baudžiamojo kodekso 272 straipsnis); turto prievart"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   1,
+   0
+  ],
+  "target_art": [
+   2492,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ą, gaminimą ir realizavimą (Baudžiamojo kodekso 234 straipsnio 2 dalis); šaunamojo ginklo, šaudmenų ar sprogstamųjų medžiagų grobimą, plėšimą (Baudžiamojo kodekso 2341 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 straipsnis); plėšimą (Baudžiamojo kodekso 272 straipsnis); turto prievartavimą (Baudžiamojo kodekso 273 straipsnis); laisvės atėmi"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   742,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "p 1,5 metų asmenims, nuteistiems laisvės atėmimu nuo septynerių metų iki penkiolikos metų įskaitytinai.\nAsmenims, atliekantiems laisvės atėmimo bausmę:\n1) už piktnaudžiavimą oficialiais įgaliojimais (Baudžiamojo kodekso 742 straipsnis); susisiekimo kelių ir transporto priemonių sugadinimą (Baudžiamojo kodekso 85 straipsnis); tyčinį nužudymą (Baudžiamoj"
+ },
+ {
+  "kind": "external_repealed",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   104,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "bausmę:\n1) už piktnaudžiavimą oficialiais įgaliojimais (Baudžiamojo kodekso 742 straipsnis); susisiekimo kelių ir transporto priemonių sugadinimą (Baudžiamojo kodekso 85 straipsnis); tyčinį nužudymą (Baudžiamojo kodekso 104 straipsnis); motinos tyčinį nužudymą savo naujagimio (Baudžiamojo kodekso 106 straipsnis); tyčinį sunkų kūno sužalojimą (Baudžiamo"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2321,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "džiamojo kodekso 118 straipsnio 1 ir 2 dalys); chuliganizmą (Baudžiamojo kodekso 225 straipsnio 2 ir 3 dalys); neteisėtą narkotinių priemonių gaminimą, įsigijimą, gabenimą, siuntimą arba realizavimą (Baudžiamojo kodekso 2321 straipsnio 2, 3 ir 4 dalys); narkotinių priemonių grobimą (Baudžiamojo kodekso 2322 straipsnis); neteisėtą šaunamojo ginklo, šaudm"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   2322,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": " straipsnio 2 ir 3 dalys); neteisėtą narkotinių priemonių gaminimą, įsigijimą, gabenimą, siuntimą arba realizavimą (Baudžiamojo kodekso 2321 straipsnio 2, 3 ir 4 dalys); narkotinių priemonių grobimą (Baudžiamojo kodekso 2322 straipsnis); neteisėtą šaunamojo ginklo, šaudmenų ir sprogstamųjų medžiagų nešiojimą, laikymą, įsigijimą, gaminimą ir realizavimą "
+ },
+ {
+  "kind": "external_repealed",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   4,
+   0
+  ],
+  "target_art": [
+   298,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "oveikį liudytojui, nukentėjusiajam, ekspertui, specialistui, revizoriui ar vertėjui (Baudžiamojo kodekso 297 straipsnis); kišimąsi į kvotėjo, tardytojo, prokuroro, teisėjo ar teismo antstolio veiklą (Baudžiamojo kodekso 298 straipsnio 3 dalis); kontrabandą (Baudžiamojo kodekso 312 straipsnis); neteisėtas finansines operacijas (Baudžiamojo kodekso 326 s"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   1311,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "bą (Baudžiamojo kodekso 79 straipsnis); tyčinį nužudymą sunkinančiomis aplinkybėmis (Baudžiamojo kodekso 105 straipsnis); išžaginimą (Baudžiamojo kodekso 118 straipsnio 3 ir 4 dalys); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); nusikalstamo susivienijimo"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   2031,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "amojo kodekso 105 straipsnis); išžaginimą (Baudžiamojo kodekso 118 straipsnio 3 ir 4 dalys); įkaitų paėmimą (Baudžiamojo kodekso 1311 straipsnis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); nusikalstamo susivienijimo organizavimą, vadovavimą ar dalyvavimą jame (Baudžiamojo kodekso 2271 straipsnis); asmens "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   2271,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "audžiamojo kodekso 1311 straipsnis); kėsinimąsi į policininko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); nusikalstamo susivienijimo organizavimą, vadovavimą ar dalyvavimą jame (Baudžiamojo kodekso 2271 straipsnis); asmens terorizavimą (Baudžiamojo kodekso 2272 straipsnis); šaunamojo ginklo, šaudmenų ar sprogstamųjų medžiagų grobim"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   2272,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ko ar policijos rėmėjo gyvybę (Baudžiamojo kodekso 2031 straipsnis); nusikalstamo susivienijimo organizavimą, vadovavimą ar dalyvavimą jame (Baudžiamojo kodekso 2271 straipsnis); asmens terorizavimą (Baudžiamojo kodekso 2272 straipsnis); šaunamojo ginklo, šaudmenų ar sprogstamųjų medžiagų grobimą (Baudžiamojo kodekso 2341 straipsnis); radioaktyviųjų med"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   2341,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "anizavimą, vadovavimą ar dalyvavimą jame (Baudžiamojo kodekso 2271 straipsnis); asmens terorizavimą (Baudžiamojo kodekso 2272 straipsnis); šaunamojo ginklo, šaudmenų ar sprogstamųjų medžiagų grobimą (Baudžiamojo kodekso 2341 straipsnis); radioaktyviųjų medžiagų grobimą (Baudžiamojo kodekso 2342 straipsnis); nusikalstamų grupių ginklavimą (Baudžiamojo ko"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   2342,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "ipsnis); asmens terorizavimą (Baudžiamojo kodekso 2272 straipsnis); šaunamojo ginklo, šaudmenų ar sprogstamųjų medžiagų grobimą (Baudžiamojo kodekso 2341 straipsnis); radioaktyviųjų medžiagų grobimą (Baudžiamojo kodekso 2342 straipsnis); nusikalstamų grupių ginklavimą (Baudžiamojo kodekso 2344 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 str"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   2344,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "unamojo ginklo, šaudmenų ar sprogstamųjų medžiagų grobimą (Baudžiamojo kodekso 2341 straipsnis); radioaktyviųjų medžiagų grobimą (Baudžiamojo kodekso 2342 straipsnis); nusikalstamų grupių ginklavimą (Baudžiamojo kodekso 2344 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 straipsnis); plėšimą (Baudžiamojo kodekso 272 straipsnio 3 dalis); turto "
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   6,
+   0
+  ],
+  "target_art": [
+   2492,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": " (Baudžiamojo kodekso 2341 straipsnis); radioaktyviųjų medžiagų grobimą (Baudžiamojo kodekso 2342 straipsnis); nusikalstamų grupių ginklavimą (Baudžiamojo kodekso 2344 straipsnis); orlaivio nuvarymą (Baudžiamojo kodekso 2492 straipsnis); plėšimą (Baudžiamojo kodekso 272 straipsnio 3 dalis); turto prievartavimą (Baudžiamojo kodekso 273 straipsnis); sukči"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.06438E0A26EC",
+  "law": "Dėl amnestijos",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   11,
+   0
+  ],
+  "target_art": [
+   414,
+   0
+  ],
+  "target_law": "baudžiamojo proceso kodeks",
+  "ctx": "ai ją taiko ir vykdo teismai) per tris mėnesius nuo šio įstatymo įsigaliojimo dienos.\nTeismai, taikydami šį įstatymą, neatliktąjį bausmės dalies laiką skaičiuoja nuo šio įstatymo įsigaliojimo dienos.\nGinčus dėl amnestijos taikymo, kilusius po šio įstatymo įvykdymo, sprendžia Lietuvos Respublikos teismai Baudžiamojo proceso kodekso 414 straipsnyje nustatyta tvarka."
+ },
+ {
+  "kind": "internal_missing",
+  "doc": "TAR.955166852BD7",
+  "law": "Lietuvos Respublikos valstybės politikų elgesio kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Valstybės politikų elgesio kodeksas",
+  "version": "mXKRxSgart",
+  "source": "suv",
+  "citing_art": [
+   3,
+   0
+  ],
+  "target_art": [
+   6,
+   0
+  ],
+  "target_law": null,
+  "ctx": "1. Lietuvos Respublikos savivaldybių tarybos iki 2006 m. rugsėjo 30 d. sudaro šio kodekso 6 straipsnio 1 dalies 2 punkte nurodytas komisijas ir patvirtina šiam kodeksui savivaldybių tarybose įgyvendinti būtinus teisės aktu"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.88059DE4EB75",
+  "law": "Lietuvos Respublikos baudžiamojo kodekso, patvirtinto 2000 m. rugsėjo 26 d. įstatymu Nr. VIII-1968, Baudžiamojo proceso kodekso, patvirtinto 2002 m. kovo 14 d. įstatymu Nr. IX-785, ir Bausmių vykdymo kodekso, patvirtinto 2002 m. birželio 27 d. įstatymu Nr. IX-994, įsigaliojimo ir įgyvendinimo tvarkos įstatymas",
+  "version": "sNPWRpHsIo",
+  "source": "suv",
+  "citing_art": [
+   11,
+   0
+  ],
+  "target_art": [
+   471,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "Asmenims, kuriems pataisos darbų be laisvės atėmimo arba laisvės atėmimo bausmės vykdymas atidėtas pagal senojo Baudžiamojo kodekso 471 straipsnį, nustatyti įpareigojimai po naujojo Baudžiamojo kodekso įsigaliojimo vykdomi iki bausmės vykdymo atidėjimo termino paba"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.88059DE4EB75",
+  "law": "Lietuvos Respublikos baudžiamojo kodekso, patvirtinto 2000 m. rugsėjo 26 d. įstatymu Nr. VIII-1968, Baudžiamojo proceso kodekso, patvirtinto 2002 m. kovo 14 d. įstatymu Nr. IX-785, ir Bausmių vykdymo kodekso, patvirtinto 2002 m. birželio 27 d. įstatymu Nr. IX-994, įsigaliojimo ir įgyvendinimo tvarkos įstatymas",
+  "version": "sNPWRpHsIo",
+  "source": "suv",
+  "citing_art": [
+   12,
+   0
+  ],
+  "target_art": [
+   531,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "Asmenims, pagal senojo Baudžiamojo kodekso 531 straipsnį atleistiems nuo baudžiamosios atsakomybės, kai kaltininkas ir nukentėjusysis susitaiko, ir per vienerius metus po susit"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "TAR.88059DE4EB75",
+  "law": "Lietuvos Respublikos baudžiamojo kodekso, patvirtinto 2000 m. rugsėjo 26 d. įstatymu Nr. VIII-1968, Baudžiamojo proceso kodekso, patvirtinto 2002 m. kovo 14 d. įstatymu Nr. IX-785, ir Bausmių vykdymo kodekso, patvirtinto 2002 m. birželio 27 d. įstatymu Nr. IX-994, įsigaliojimo ir įgyvendinimo tvarkos įstatymas",
+  "version": "sNPWRpHsIo",
+  "source": "suv",
+  "citing_art": [
+   24,
+   0
+  ],
+  "target_art": [
+   543,
+   0
+  ],
+  "target_law": "baudžiamojo kodeks",
+  "ctx": "tų pagal senojo Baudžiamojo kodekso 542 ar 543 straipsnį, nustatyti įpareigojimai, pareigos ir draudimai vykdomi ir po Bausmių vykdymo kodekso įsigaliojimo, kol pasibaigs paskirtos bausmės laikas.\n2. Jeigu asmuo, lygtinai paleistas iš laisvės atėmimo vietos pagal senojo Baudžiamojo kodekso 543 straipsnį, per paskirtos bausmės laiką po naujojo Baudžiamojo kodekso ir Bausmių vykdymo kodekso įsigaliojimo neatlygina likusios"
+ },
+ {
+  "kind": "external_missing",
+  "doc": "b5c313d0986d11eb9fecb5ecd3bd711c",
+  "law": "Lietuvos Respublikos alternatyviųjų degalų įstatymas",
+  "version": "YlOJKiQeoh",
+  "source": "suv",
+  "citing_art": [
+   20,
+   0
+  ],
+  "target_art": [
+   38,
+   0
+  ],
+  "target_law": "atsinaujinančių išteklių energetikos įstatym",
+  "ctx": "čiuojama į šio įstatymo 16 straipsnio 1 ir 3 dalyse nustatytų įpareigojimų  įgyvendinimą.\n4. Taikant finansinę paramą už biodegalų naudojimą ar įmaišant biodegalus į degalus, biodegalai turi atitikti Atsinaujinančių išteklių energetikos įstatymo 38 straipsnyje nustatytus tvarumo ir išmetamųjų šiltnamio efektą sukeliančių dujų kiekio sumažėjimo kriterijus. Tarnyba prižiūri ir ti"
+ },
+ {
+  "kind": "external_repealed",
+  "doc": "TAR.C74E834E3E58",
+  "law": "Lietuvos Respublikos vidaus reikalų, Specialiųjų tyrimų tarnybos, valstybės saugumo, krašto apsaugos, prokuratūros, Kalėjimų departamento, jam pavaldžių įstaigų bei valstybės įmonių pareigūnų ir karių valstybinės pensijos neišmokėtosios dalies išmokėjimo įstatymas",
+  "version": null,
+  "source": "orig",
+  "citing_art": [
+   2,
+   0
+  ],
+  "target_art": [
+   11,
+   0
+  ],
+  "target_law": "pareigūnų ir karių valstybinių pensijų įstatym",
+  "ctx": "1. Draudžiamosios pajamos – nurodytu laikotarpiu galiojusio Lietuvos Respublikos vidaus reikalų, Specialiųjų tyrimų tarnybos, valstybės saugumo, krašto apsaugos, prokuratūros, Kalėjimų departamento, jam pavaldžių įstaigų bei valstybės įmonių pareigūnų ir karių valstybinių pensijų įstatymo 11 straipsnio 2 dalyje išvardytos asmens pajamos, dėl kurių asmeniui buvo mokama ne visa paskirtoji pensija.\n2. Mokėtoji pensija – fa"
+ }
+]

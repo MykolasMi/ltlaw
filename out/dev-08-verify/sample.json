@@ -1,0 +1,122 @@
+{
+ "from": [
+  "out/dev-08/findings.jsonl",
+  "out/dev-08/serious.jsonl",
+  "out/dev-08/consol.jsonl"
+ ],
+ "candidates_per_class": 20,
+ "seed": "20261213",
+ "findings": 281,
+ "by_class": {
+  "S6b": {
+   "": {
+    "candidates": 57,
+    "candidates_sampled": 20
+   }
+  },
+  "D": {
+   "one_off_act": {
+    "candidates": 236,
+    "candidates_sampled": 10
+   },
+   "other_laws": {
+    "candidates": 46,
+    "candidates_sampled": 10
+   }
+  },
+  "A2": {
+   "": {
+    "candidates": 55,
+    "strong": 10,
+    "candidates_sampled": 20
+   }
+  },
+  "S3a": {
+   "": {
+    "candidates": 285,
+    "candidates_sampled": 20
+   }
+  },
+  "S5": {
+   "": {
+    "candidates": 173,
+    "institutions": 19,
+    "candidates_sampled": 19
+   }
+  },
+  "S1": {
+   "": {
+    "candidates": 43,
+    "strong": 10,
+    "candidates_sampled": 20
+   }
+  },
+  "C2": {
+   "": {
+    "candidates": 14,
+    "strong": 18,
+    "candidates_sampled": 14
+   }
+  },
+  "S4a": {
+   "": {
+    "candidates": 17,
+    "candidates_sampled": 17
+   }
+  },
+  "B2": {
+   "": {
+    "candidates": 109,
+    "candidates_sampled": 20
+   }
+  },
+  "G1": {
+   "": {
+    "candidates": 13,
+    "candidates_sampled": 13
+   }
+  },
+  "S2": {
+   "": {
+    "candidates": 75,
+    "candidates_sampled": 20
+   }
+  },
+  "A1": {
+   "": {
+    "candidates": 10,
+    "strong": 6,
+    "candidates_sampled": 10
+   }
+  },
+  "S4b": {
+   "": {
+    "candidates": 4,
+    "candidates_sampled": 4
+   }
+  },
+  "S6a": {
+   "": {
+    "candidates": 5,
+    "candidates_sampled": 5
+   }
+  },
+  "B": {
+   "": {
+    "candidates": 9,
+    "candidates_sampled": 9
+   }
+  },
+  "C1": {
+   "": {
+    "candidates": 5,
+    "candidates_sampled": 5
+   }
+  },
+  "E1": {
+   "": {
+    "strong": 1
+   }
+  }
+ }
+}

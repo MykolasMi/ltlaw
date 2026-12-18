@@ -1,0 +1,13 @@
+{"law": "L1", "art": "1 priedėlis", "kind": "text", "quote": "Konstitucinis Teismas 2273 2123 1267 15050", "against": "", "why": "Nepaprastosios 15050 does not fit the row: 2123 plus 15050 is not the total 2273; looks like 150 with a doubled 50.", "sure": "high"}
+{"law": "L1", "art": "3 priedėlis", "kind": "contradiction", "quote": "IŠ VISO 5562289 4781610 1314140 780679", "against": "", "why": "Darbo uzmokestis column rows add up to 1314500, not the printed 1314140; the paprastosios and nepaprastosios totals do match.", "sure": "medium"}
+{"law": "L1", "art": "3 priedėlis", "kind": "contradiction", "quote": "IŠ VISO 5562289", "against": "IŠ VISO 5654829", "why": "Functional classification total 5562289 differs from the expenditure total 5654829 of article 1 and 1 priedėlis by 92540.", "sure": "low"}
+{"law": "L1", "art": "4 priedėlis", "kind": "text", "quote": "ÖStatybos produkcijos sertifikavimo centras", "against": "", "why": "Stray character in the name of the state enterprise; the name is otherwise unclear.", "sure": "low"}
+{"law": "L2", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L3", "art": "", "kind": "text", "quote": "Žin. 1990, Nr.11-,", "against": "", "why": "Publication reference lacks the page number after the issue number.", "sure": "low"}
+{"law": "L4", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L5", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L6", "art": "5 punktas", "kind": "body", "quote": "Valstybinė mokesčių inspekcija prie Finansų ministerijos", "against": "Lietuvos Respublikos finansų ministerijos Valstybinė mokesčių inspekcija", "why": "The same inspectorate is described as attached to the ministry (prie) in item 4 but as part of the ministry in item 5.", "sure": "low"}
+{"law": "L7", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L8", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L9", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L10", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

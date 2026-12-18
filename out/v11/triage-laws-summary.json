@@ -1,0 +1,176 @@
+{
+ "old": 1772,
+ "new": 1783,
+ "listed": 3093,
+ "table": {
+  "A1": {
+   "radinys": 23,
+   "tiketina_ne": 10
+  },
+  "A2": {
+   "tiketina_ne": 39,
+   "perziureti": 63,
+   "radinys": 13
+  },
+  "B": {
+   "tiketina_ne": 18,
+   "perziureti": 16
+  },
+  "C1": {
+   "tiketina_ne": 4,
+   "radinys": 1,
+   "perziureti": 1
+  },
+  "C2": {
+   "tiketina_ne": 8,
+   "perziureti": 18,
+   "radinys": 23
+  },
+  "D": {
+   "tiketina_ne": 33,
+   "perziureti": 271
+  },
+  "E2": {
+   "silpna": 27
+  },
+  "G1": {
+   "perziureti": 12,
+   "tiketina_ne": 8,
+   "radinys": 5
+  },
+  "G2": {
+   "silpna": 24
+  },
+  "B2": {
+   "perziureti": 130,
+   "tiketina_ne": 150,
+   "radinys": 9
+  },
+  "S1": {
+   "teisininkui": 115
+  },
+  "S2": {
+   "perziureti": 95,
+   "radinys": 9,
+   "tiketina_ne": 10,
+   "silpna": 10
+  },
+  "S4a": {
+   "tiketina_ne": 33,
+   "perziureti": 12
+  },
+  "S4b": {
+   "radinys": 1,
+   "tiketina_ne": 2
+  },
+  "S5": {
+   "tiketina_ne": 13,
+   "silpna": 387,
+   "perziureti": 11,
+   "radinys": 1
+  },
+  "S6a": {
+   "tiketina_ne": 6,
+   "perziureti": 4,
+   "silpna": 1,
+   "radinys": 1
+  },
+  "S6b": {
+   "silpna": 88,
+   "tiketina_ne": 32,
+   "perziureti": 1
+  },
+  "S3a": {
+   "perziureti": 623,
+   "tiketina_ne": 1
+  },
+  "E1": {
+   "radinys": 1
+  },
+  "T1i": {
+   "silpna": 637
+  },
+  "E2x": {
+   "perziureti": 32
+  },
+  "T1": {
+   "perziureti": 24
+  },
+  "E1x": {
+   "perziureti": 2
+  },
+  "K3": {
+   "perziureti": 1
+  },
+  "K1": {
+   "perziureti": 8
+  },
+  "K4": {
+   "perziureti": 4
+  },
+  "K2": {
+   "perziureti": 22
+  }
+ },
+ "reasons": {
+  "radinys | nuostatos nėra": 32,
+  "tiketina_ne | baigiamoji, pereinamoji arba keičianti nuostata; abu DI skaitytojai": 16,
+  "radinys | nuostatos nėra; abu DI skaitytojai": 19,
+  "tiketina_ne | baigiamoji, pereinamoji arba keičianti nuostata": 11,
+  "perziureti | baigiamoji, pereinamoji arba keičianti nuostata; DI skaitytojai nesutaria": 5,
+  "perziureti | nuostata nerasta, bet skaitymas netikslus": 73,
+  "tiketina_ne | nuostata nerasta, bet skaitymas netikslus": 6,
+  "radinys | nuostata nerasta, bet skaitymas netikslus": 9,
+  "perziureti | kalba tik apie praėjusį laiką ": 4,
+  "tiketina_ne | senas įstatymas minimas sąmoningai ": 190,
+  "perziureti | minimas nebegaliojantis ar ankstesnis įstatymas": 415,
+  "perziureti | senas įstatymas minimas sąmoningai ": 2,
+  "tiketina_ne | minimas nebegaliojantis ar ankstesnis įstatymas; abu DI skaitytojai": 11,
+  "tiketina_ne | kalba tik apie praėjusį laiką ": 5,
+  "silpna | silpnas požymis": 527,
+  "perziureti | tas pats numeris du kartus": 12,
+  "tiketina_ne | tas pats numeris du kartus; abu DI skaitytojai": 8,
+  "radinys | tas pats numeris du kartus; abu DI skaitytojai": 5,
+  "radinys | minimas nebegaliojantis ar ankstesnis įstatymas; abu DI skaitytojai": 9,
+  "teisininkui | akto pagrindas dingo po priėmimo; abu DI skaitytojai": 35,
+  "teisininkui | akto pagrindas dingo po priėmimo": 80,
+  "perziureti | cituojamas tekstas persikėlė kitur": 94,
+  "radinys | cituojamas tekstas persikėlė kitur; abu DI skaitytojai": 9,
+  "tiketina_ne | cituojamas tekstas persikėlė kitur; abu DI skaitytojai": 10,
+  "tiketina_ne | sąvoka apibrėžta kitoje to įstatymo vietoje": 33,
+  "perziureti | sąvokos nurodytame įstatyme nerasta": 12,
+  "radinys | sąvokos nurodytoje vietoje nėra; abu DI skaitytojai": 1,
+  "tiketina_ne | sąvokos nurodytoje vietoje nėra; abu DI skaitytojai": 2,
+  "tiketina_ne | silpnas požymis": 51,
+  "perziureti | silpnas požymis": 16,
+  "tiketina_ne | įrankio klaida, rasta ir ištaisyta": 23,
+  "perziureti | tekstas pakito be nurodyto akto": 623,
+  "radinys | silpnas požymis": 3,
+  "silpna | cituojamas tekstas persikėlė kitur": 10,
+  "perziureti | cituojamas tekstas persikėlė kitur; DI skaitytojai nesutaria": 1,
+  "tiketina_ne | tekstas pakito be nurodyto akto; abu DI skaitytojai": 1,
+  "silpna | terminas praėjęs, bet pareigos sakinyje nėra": 637,
+  "perziureti | pasikartojantis žodis ar neįmanoma data": 34,
+  "perziureti | terminas 1991-08-20 ankstesnis už priėmimo datą 2008-04-03": 2,
+  "perziureti | terminas 1991-10-08 ankstesnis už priėmimo datą 2008-04-03": 1,
+  "perziureti | terminas 2006-01-01 ankstesnis už priėmimo datą 2008-04-03": 2,
+  "perziureti | terminas 1991-07-25 ankstesnis už priėmimo datą 2000-06-27": 1,
+  "perziureti | terminas 2012-09-01 ankstesnis už priėmimo datą 2012-09-18": 1,
+  "perziureti | cituojamo akto data ar numeris nesutampa": 35,
+  "perziureti | terminas 2000-10-31 ankstesnis už priėmimo datą 2002-09-24": 1,
+  "perziureti | terminas 2019-01-01 ankstesnis už priėmimo datą 2021-06-17": 1,
+  "perziureti | terminas 2021-08-01 ankstesnis už priėmimo datą 2022-10-10": 2,
+  "perziureti | terminas 2021-08-31 ankstesnis už priėmimo datą 2022-10-10": 1,
+  "perziureti | terminas 2022-05-31 ankstesnis už priėmimo datą 2022-10-10": 1,
+  "perziureti | terminas 1991-07-25 ankstesnis už priėmimo datą 2021-11-18": 1,
+  "perziureti | terminas 2025-01-01 ankstesnis už priėmimo datą 2025-01-14": 1,
+  "perziureti | terminas 2021-12-31 ankstesnis už priėmimo datą 2022-06-30": 1,
+  "perziureti | terminas 2023-09-01 ankstesnis už priėmimo datą 2024-05-16": 1,
+  "perziureti | terminas 2021-08-01 ankstesnis už priėmimo datą 2021-11-04": 1,
+  "perziureti | terminas 2012-07-21 ankstesnis už priėmimo datą 2014-12-18": 2,
+  "perziureti | terminas 2023-06-30 ankstesnis už priėmimo datą 2023-12-05": 1,
+  "perziureti | terminas 1991-06-25 ankstesnis už priėmimo datą 2008-04-03": 1,
+  "perziureti | terminas 2021-08-01 ankstesnis už priėmimo datą 2022-12-13": 1,
+  "perziureti | terminas 2022-08-31 ankstesnis už priėmimo datą 2022-09-15": 1
+ }
+}

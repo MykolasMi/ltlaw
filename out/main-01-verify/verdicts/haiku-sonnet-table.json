@@ -1,0 +1,226 @@
+{
+ "A1 candidate": {
+  "n": 9,
+  "H": 6,
+  "S": 5,
+  "yes": 5,
+  "no": 3,
+  "split": 1,
+  "wilson": [
+   0.267,
+   0.811
+  ]
+ },
+ "A1 strong": {
+  "n": 7,
+  "H": 6,
+  "S": 6,
+  "yes": 6,
+  "split": 1,
+  "wilson": [
+   0.487,
+   0.974
+  ]
+ },
+ "A2 candidate": {
+  "n": 10,
+  "H": 3,
+  "S": 4,
+  "split": 8,
+  "no": 1,
+  "yes": 1,
+  "wilson": [
+   0.018,
+   0.404
+  ]
+ },
+ "A2 strong": {
+  "n": 11,
+  "H": 2,
+  "S": 2,
+  "no": 8,
+  "yes": 2,
+  "split": 1,
+  "wilson": [
+   0.051,
+   0.477
+  ]
+ },
+ "B candidate": {
+  "n": 10,
+  "H": 2,
+  "S": 0,
+  "split": 3,
+  "no": 7,
+  "wilson": [
+   0.0,
+   0.278
+  ]
+ },
+ "B2 candidate": {
+  "n": 10,
+  "H": 3,
+  "S": 1,
+  "no": 6,
+  "split": 3,
+  "yes": 1,
+  "wilson": [
+   0.018,
+   0.404
+  ]
+ },
+ "C1 candidate": {
+  "n": 1,
+  "H": 0,
+  "S": 0,
+  "no": 1,
+  "wilson": [
+   0.0,
+   0.793
+  ]
+ },
+ "C2 candidate": {
+  "n": 8,
+  "H": 1,
+  "S": 1,
+  "split": 4,
+  "no": 3,
+  "yes": 1,
+  "wilson": [
+   0.022,
+   0.471
+  ]
+ },
+ "C2 strong": {
+  "n": 5,
+  "H": 1,
+  "S": 2,
+  "no": 3,
+  "split": 1,
+  "yes": 1,
+  "wilson": [
+   0.036,
+   0.624
+  ]
+ },
+ "D candidate": {
+  "n": 3,
+  "H": 0,
+  "S": 0,
+  "split": 2,
+  "no": 1,
+  "wilson": [
+   0.0,
+   0.562
+  ]
+ },
+ "G1 candidate": {
+  "n": 8,
+  "H": 2,
+  "S": 2,
+  "yes": 2,
+  "no": 5,
+  "split": 1,
+  "wilson": [
+   0.071,
+   0.591
+  ]
+ },
+ "S1 candidate": {
+  "n": 10,
+  "H": 8,
+  "S": 6,
+  "split": 4,
+  "yes": 6,
+  "wilson": [
+   0.313,
+   0.832
+  ]
+ },
+ "S1 strong": {
+  "n": 10,
+  "H": 10,
+  "S": 10,
+  "yes": 10,
+  "wilson": [
+   0.722,
+   1.0
+  ]
+ },
+ "S2 candidate": {
+  "n": 10,
+  "H": 4,
+  "S": 5,
+  "yes": 4,
+  "split": 2,
+  "no": 4,
+  "wilson": [
+   0.168,
+   0.687
+  ]
+ },
+ "S3a candidate": {
+  "n": 5,
+  "H": 2,
+  "S": 0,
+  "split": 5,
+  "wilson": [
+   0.0,
+   0.434
+  ]
+ },
+ "S4a candidate": {
+  "n": 5,
+  "H": 0,
+  "S": 0,
+  "split": 4,
+  "no": 1,
+  "wilson": [
+   0.0,
+   0.434
+  ]
+ },
+ "S4b candidate": {
+  "n": 3,
+  "H": 1,
+  "S": 1,
+  "yes": 1,
+  "no": 2,
+  "wilson": [
+   0.061,
+   0.792
+  ]
+ },
+ "S5 candidate": {
+  "n": 5,
+  "H": 3,
+  "S": 0,
+  "split": 4,
+  "no": 1,
+  "wilson": [
+   0.0,
+   0.434
+  ]
+ },
+ "S6a candidate": {
+  "n": 5,
+  "H": 0,
+  "S": 1,
+  "split": 3,
+  "no": 2,
+  "wilson": [
+   0.0,
+   0.434
+  ]
+ },
+ "S6b candidate": {
+  "n": 5,
+  "H": 0,
+  "S": 0,
+  "no": 5,
+  "wilson": [
+   0.0,
+   0.434
+  ]
+ }
+}

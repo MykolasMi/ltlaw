@@ -1,0 +1,16 @@
+{
+ "role": "fin-dev",
+ "tally": {
+  "laws_without_edition_list": 8,
+  "editions": 79,
+  "editions_not_on_disk": 109,
+  "edition_pairs": 66,
+  "articles_compared": 7463,
+  "articles_changed": 388,
+  "articles_changed_with_new_act": 368,
+  "laws": 9,
+  "pairs_skipped_whole_law_reenacted": 2,
+  "S3a": 16,
+  "explained_by_named_act": 4
+ }
+}

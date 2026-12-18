@@ -1,0 +1,18 @@
+{
+ "TAIS_48091": {
+  "converter": "office.py 1",
+  "fetched_at": "2026-12-13T13:18:13",
+  "file": "TAIS_48091.doc",
+  "format": "MSO2003_DOC",
+  "notes": {
+   "antiword": "0.37",
+   "italic_paragraphs": 1,
+   "line_breaks_restored": 1,
+   "paragraphs": 26
+  },
+  "page_sha256": "6bd32ae40f22a959fc80a51cccd479d5d5ffc08fbb5a4e2fc092e08f85d6a125",
+  "source_bytes": 36352,
+  "source_sha256": "eea81a2f9203163dd93b5c9028b9c49595bb7feda8b8cb89230bfc8cc70c7349",
+  "url": "https://www.e-tar.lt/rs/actualedition/TAR.AA897E69B47C/TAIS_48091/format/MSO2003_DOC/"
+ }
+}

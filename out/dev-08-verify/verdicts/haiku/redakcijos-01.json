@@ -1,0 +1,22 @@
+[
+{"id": "0cd3103d76a6", "fact": "yes", "defect": "no", "why": "Nuo 2022-01-01 pridėta nuoroda į Reglamentą 2020/852; pastabose minimas XIV-803."},
+{"id": "10d9abc8bc56", "fact": "yes", "defect": "unclear", "why": "Nuo 2005 neteko galios, o 2022-05-01 atkurta be nurodyto keičiančio akto; neaišku, ar tai klaida."},
+{"id": "191a8c7f6f03", "fact": "unclear", "defect": "unclear", "why": "Po redakcijos tekstas nukirstas prieš baigiant sakinį, todėl likusio skirtumo nesimato; aktų nėra."},
+{"id": "1d2035ee800c", "fact": "yes", "defect": "no", "why": "Pirmoji dalis iš esmės pakeista nuo 2023-01-01; pastabose nurodyti XIII-2655 ir XIV-1034."},
+{"id": "1f8573dbd9f5", "fact": "yes", "defect": "no", "why": "Nuo 2022-02-28 pridėta frazė dėl Reglamento 1379/2013; pastabose keturi aktai."},
+{"id": "2261e74eeed2", "fact": "yes", "defect": "unclear", "why": "Antraštė pakeista; likęs 2019 redakcijos tekstas nukirstas, o aktas pastabose nenurodytas."},
+{"id": "330d0b3cee71", "fact": "unclear", "defect": "no", "why": "Sakinio oficialiame puslapyje nerasta; pastabose nurodyta daug aktų, pakeitimas galimai teisėtas."},
+{"id": "3c6864219b8b", "fact": "yes", "defect": "yes", "why": "2022-05-01 redakcijoje 4 dalis pakartota; 2022-07-22 pašalinta. Panašu į suvestinės klaidą."},
+{"id": "542fb7d1039a", "fact": "yes", "defect": "unclear", "why": "Nuo 2022-01-01 neteko galios; pastabose XIII-2655, bet oficialus sakinys mini 17 str., ne 30."},
+{"id": "54651ecb4a5f", "fact": "unclear", "defect": "no", "why": "Sakinio oficialiame puslapyje nerasta; 11 dalis panaikinta nuo 2025-01-01, pastabose XIV-2961, XIV-875."},
+{"id": "565393310d5c", "fact": "yes", "defect": "no", "why": "Nuo 2020-07-01 pridėtas žodis „visos“; sakinys sutampa su oficialiu, pastabose keli aktai."},
+{"id": "a9bb48ed94a7", "fact": "yes", "defect": "no", "why": "Nuo 2026-07-01 pridėtas biodujų sakinys; pastabose nurodyti XV-333 ir XV-935."},
+{"id": "aa94cd5398d5", "fact": "yes", "defect": "unclear", "why": "38^1 dalies tekstas skiriasi; 2019-06-01 redakcija nesutampa su oficialiu sakiniu, neaišku, kuri teisinga."},
+{"id": "c630cfe80b7f", "fact": "yes", "defect": "unclear", "why": "Pakeistas didelis 29 str. turinys be nurodyto keičiančio akto; gali būti klaida arba etapinis pakeitimas."},
+{"id": "d196e2c3a700", "fact": "unclear", "defect": "no", "why": "Sakinio oficialiame puslapyje nerasta; 5 dalis panaikinta nuo 2022-05-26, pastabose XIV-1064, XIII-2759."},
+{"id": "d656acef4e03", "fact": "yes", "defect": "no", "why": "Nuo 2026-07-01 įterpta nauja 51^5 dalis; pastabose nurodyti keli aktai, pakeitimas paaiškintas."},
+{"id": "dc90e0ff2d9e", "fact": "yes", "defect": "no", "why": "Nuo 2026-01-01 pridėta 6 dalis; pastabose nurodyti XV-348 ir XIII-2851."},
+{"id": "df8e011de31e", "fact": "unclear", "defect": "unclear", "why": "Matomos ištraukos sutampa iki nukirtimo; skirtumas nematomas, o sakinio oficialiai nerasta."},
+{"id": "e2bbf1ef61b3", "fact": "yes", "defect": "unclear", "why": "Savivaldybių ir Vyriausiosios komisijų nuoroda išbraukta; pastabose aktų nėra, neaišku, ar teisėta."},
+{"id": "fed5fe4b3b0c", "fact": "unclear", "defect": "no", "why": "Sakinio oficialiame puslapyje nerasta; nuo 2022-01-01 pridėta nuoroda į Reglamentą 2020/852; pastabose XIV-805."}
+]

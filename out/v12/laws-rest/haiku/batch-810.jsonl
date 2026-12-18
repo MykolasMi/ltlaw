@@ -1,0 +1,4 @@
+{"law": "L1", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L2", "art": "11 str. 4 p.", "kind": "text", "quote": "Pacientų teisių ir žalos sveikatai atlyginimo įstatymo nustatytais atvejais", "against": "Lietuvos Respublikos pacientų teisių ir žalos sveikatai atlyginimo įstatymo nustatytais atvejais", "why": "Same law named differently: capital P and no Lietuvos Respublikos prefix here, lowercase with prefix in art. 10 point 3.", "sure": "medium"}
+{"law": "L2", "art": "15^1 str. 4 d.", "kind": "term", "quote": "registro tvarkymo įstaigai", "against": "registro tvarkytojui", "why": "Same recipient (registry processor) named as tvarkymo įstaiga here but tvarkytojas in parts 1 and 3; the first name is never defined.", "sure": "low"}
+{"law": "L3", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

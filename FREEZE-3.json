@@ -1,0 +1,32 @@
+{
+ "label": "v3.1",
+ "frozen_at": "2026-12-16T14:02:37",
+ "python": "3.11.9",
+ "copy": "register-2026-12-15",
+ "hashing": "SHA-256; text files with CRLF read as LF, copy/* as they are; 'all' is the SHA-256 of this list as sorted JSON",
+ "all": "6f8522ccbd33f5b2e8edf5bbc9d51cada894feef0f9f009099fbba4d12074299",
+ "files": {
+  "PROTOCOL-3.md": "80cb7e0ab1cf666ffac3907c38777a3d24e458c7755058194e35f38a47b091ed",
+  "PROTOCOL-2.md": "1a0eed188a19b84b1f62a04eac7d4e4ecb5cbd8b74b772ea4cd0a1d29dc6903b",
+  "FREEZE.json": "65100a94056e5d28479c38a7630bcfad74e204c3923a64721d83ea519aedb00a",
+  "ops/flatlaw.py": "089db0841414157f4c537ba35f6ea7296984f3e4f050577e396deb45268e7e9c",
+  "ops/vertical_run.py": "29df84c87cfc8a8ac1b4d173411c0fcae6b19e6593d2d68ee4cdcf042760da93",
+  "ops/vertical_report.py": "5651a6be72d3a08d1f403b28a716ebb93359fb339c1a293aa4c936b16ed55f6c",
+  "ops/vertical_sample.py": "0f973e205d3c9af9ce26b525424fa30f1f940d3093e0e1467bee0b5ca2f1b396",
+  "ops/radiniai_vertical.py": "08aea2d9d682aefa0c56dd556628eb4fd1df0e8f078f3015d3dcd4d697bcf7f5",
+  "ops/branches.py": "779b425f9d167bbcd1b6acbacb2ef6c79abba82b8e584dea4934c056a53f4ae4",
+  "ops/triage.py": "6140a8b3e4e85db8039b8a2a9f95ef1f39979088af5e7add8b4b0dec633b34bc",
+  "ops/next_rules.py": "6d57c1cbc4a1b0609ea60d616e160d91ac5ccc8a7881d400dfd656846598f215",
+  "ops/recheck.py": "7ec8370fb51d3c446062311123853364b8c2533f80c8e89d95a53dfefb51aeb2",
+  "ops/tests/test_act_recheck.py": "c1292be621547c6911b6d42397dc5747c3068c968118a419c6447c33670f337a",
+  "ops/act_context.py": "3066714d4404e41fc4c364cb88bb2fd3f861947c715b8af7269e70362adeb757",
+  "ops/context_collect.py": "a5e5514ae328d81532f0a8a3869b61d08515b5c74af17aa9b10dc2e2f7eac044",
+  "ops/compare_runs.py": "dc4335cf18b3d4b578cad22653914f368a65a36c4b306a9d987c684fc2f0b877",
+  "ops/l_cards.py": "adcd3354866445d7f373c66e4db3fcf3fd790bf71c38b526eb192493ee100d35",
+  "ops/readers2.py": "17b9976a3ffd959666aecd515c580d1569e89206d0de5995bf67578f8d9a16e5",
+  "ops/freeze3.py": "58d8d92790cd0d93c3faf3aa063ba73dce77fe589d8aa6548362f928631de03c",
+  "out/register-01/flatlaw_validation.json": "b5b16e3dffa9e1c65a917013291f82da36a4d4895d964cfc9bcd6565cdb3b4ca",
+  "copy/index.sqlite": "6988e1391c4022056a743b612faf99e32b35bae1431b582a5948b1677892dc71",
+  "copy/laws.sqlite": "7f193139398c92491a2cf544cf27e1992ef2887a1a46009f7add9ae23e7576e5"
+ }
+}

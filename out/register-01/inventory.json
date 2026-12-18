@@ -1,0 +1,1456 @@
+{
+ "copy": "E:/ltlaw/register-2026-12-15",
+ "Dokumentas": {
+  "rows": 483406,
+  "status": [
+   [
+    "galioja",
+    390145
+   ],
+   [
+    "negalioja",
+    92610
+   ],
+   [
+    "neįsigaliojęs",
+    633
+   ],
+   [
+    "sustabdytas",
+    18
+   ]
+  ],
+  "text_bytes": 6841558221,
+  "empty_text": 37,
+  "pobudis": [
+   [
+    null,
+    469289
+   ],
+   [
+    "norminis",
+    9431
+   ],
+   [
+    "teisės taikymo",
+    4686
+   ]
+  ],
+  "dok_busena": [
+   [
+    "registruotas TA registre",
+    476329
+   ],
+   [
+    "paskelbtas",
+    7077
+   ]
+  ],
+  "in_force": {
+   "rows": 390145,
+   "text_bytes": 5535533325,
+   "by_group": [
+    [
+     "valstybės institucijų ir įstaigų teisės aktai",
+     205949
+    ],
+    [
+     "savivaldybių teisės aktai",
+     91336
+    ],
+    [
+     "teismų dokumentai",
+     84262
+    ],
+    [
+     null,
+     7059
+    ],
+    [
+     "tarptautiniai dokumentai",
+     1539
+    ]
+   ],
+   "by_kind": [
+    [
+     "Įsakymas",
+     121246
+    ],
+    [
+     "Sprendimas",
+     79300
+    ],
+    [
+     "Nutartis",
+     78283
+    ],
+    [
+     "Nutarimas",
+     54277
+    ],
+    [
+     "Potvarkis",
+     18440
+    ],
+    [
+     "Įstatymas",
+     12381
+    ],
+    [
+     "Dekretas",
+     11796
+    ],
+    [
+     "Informacija",
+     4458
+    ],
+    [
+     "Pranešimas",
+     3097
+    ],
+    [
+     "Atitaisymas",
+     1467
+    ],
+    [
+     "Nutartis dėl teismingumo",
+     1375
+    ],
+    [
+     "Rezoliucija",
+     1104
+    ],
+    [
+     "Protokolas",
+     551
+    ],
+    [
+     "Susitarimas",
+     499
+    ],
+    [
+     "Sutartis",
+     333
+    ],
+    [
+     "Raštas",
+     289
+    ],
+    [
+     "Konvencija",
+     287
+    ],
+    [
+     "Statutas",
+     166
+    ],
+    [
+     "Tarptautinio dokumento protokolas",
+     134
+    ],
+    [
+     "Pareiškimas",
+     88
+    ],
+    [
+     "Aktas",
+     85
+    ],
+    [
+     "Įsakas",
+     76
+    ],
+    [
+     "Kreipimasis",
+     62
+    ],
+    [
+     "Leidimas",
+     51
+    ],
+    [
+     "Apžvalga",
+     39
+    ],
+    [
+     "Išaiškinimas",
+     37
+    ],
+    [
+     "Memorandumas",
+     29
+    ],
+    [
+     "Konstitucinis įstatymas",
+     26
+    ],
+    [
+     "Deklaracija",
+     21
+    ],
+    [
+     "Išvada",
+     16
+    ],
+    [
+     "Protokolinis nutarimas",
+     13
+    ],
+    [
+     "Paaiškinimas",
+     11
+    ],
+    [
+     "Patikslinimas",
+     11
+    ],
+    [
+     "Nuostatai",
+     8
+    ],
+    [
+     "Tvarka",
+     6
+    ],
+    [
+     "Skelbimas",
+     6
+    ],
+    [
+     "Atskiroji nutartis",
+     6
+    ],
+    [
+     "Sąrašas",
+     6
+    ],
+    [
+     "Reglamentas",
+     5
+    ],
+    [
+     "Pataisa",
+     5
+    ]
+   ],
+   "by_group_kind": [
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Įsakymas"
+     ],
+     98909
+    ],
+    [
+     [
+      "teismų dokumentai",
+      "Nutartis"
+     ],
+     78243
+    ],
+    [
+     [
+      "savivaldybių teisės aktai",
+      "Sprendimas"
+     ],
+     64748
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Nutarimas"
+     ],
+     53673
+    ],
+    [
+     [
+      "savivaldybių teisės aktai",
+      "Įsakymas"
+     ],
+     22335
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Potvarkis"
+     ],
+     13654
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Įstatymas"
+     ],
+     12381
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Dekretas"
+     ],
+     11796
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Sprendimas"
+     ],
+     11058
+    ],
+    [
+     [
+      null,
+      "Informacija"
+     ],
+     4376
+    ],
+    [
+     [
+      "savivaldybių teisės aktai",
+      "Potvarkis"
+     ],
+     4248
+    ],
+    [
+     [
+      "teismų dokumentai",
+      "Sprendimas"
+     ],
+     3445
+    ],
+    [
+     [
+      null,
+      "Pranešimas"
+     ],
+     1974
+    ],
+    [
+     [
+      "teismų dokumentai",
+      "Nutartis dėl teismingumo"
+     ],
+     1375
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Pranešimas"
+     ],
+     1093
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Rezoliucija"
+     ],
+     1071
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Atitaisymas"
+     ],
+     865
+    ],
+    [
+     [
+      "teismų dokumentai",
+      "Nutarimas"
+     ],
+     591
+    ],
+    [
+     [
+      null,
+      "Atitaisymas"
+     ],
+     585
+    ],
+    [
+     [
+      "teismų dokumentai",
+      "Potvarkis"
+     ],
+     538
+    ],
+    [
+     [
+      "tarptautiniai dokumentai",
+      "Susitarimas"
+     ],
+     490
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Protokolas"
+     ],
+     409
+    ],
+    [
+     [
+      "tarptautiniai dokumentai",
+      "Sutartis"
+     ],
+     330
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Raštas"
+     ],
+     288
+    ],
+    [
+     [
+      "tarptautiniai dokumentai",
+      "Konvencija"
+     ],
+     287
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Statutas"
+     ],
+     158
+    ],
+    [
+     [
+      "tarptautiniai dokumentai",
+      "Protokolas"
+     ],
+     139
+    ],
+    [
+     [
+      "tarptautiniai dokumentai",
+      "Tarptautinio dokumento protokolas"
+     ],
+     134
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Informacija"
+     ],
+     82
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Pareiškimas"
+     ],
+     81
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Įsakas"
+     ],
+     76
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Aktas"
+     ],
+     60
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Kreipimasis"
+     ],
+     59
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Leidimas"
+     ],
+     51
+    ],
+    [
+     [
+      null,
+      "Apžvalga"
+     ],
+     39
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Išaiškinimas"
+     ],
+     37
+    ],
+    [
+     [
+      null,
+      "Nutartis"
+     ],
+     36
+    ],
+    [
+     [
+      "tarptautiniai dokumentai",
+      "Rezoliucija"
+     ],
+     33
+    ],
+    [
+     [
+      "teismų dokumentai",
+      "Pranešimas"
+     ],
+     30
+    ],
+    [
+     [
+      "tarptautiniai dokumentai",
+      "Memorandumas"
+     ],
+     27
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Konstitucinis įstatymas"
+     ],
+     26
+    ],
+    [
+     [
+      null,
+      "Sprendimas"
+     ],
+     25
+    ],
+    [
+     [
+      "tarptautiniai dokumentai",
+      "Aktas"
+     ],
+     25
+    ],
+    [
+     [
+      "tarptautiniai dokumentai",
+      "Sprendimas"
+     ],
+     24
+    ],
+    [
+     [
+      "teismų dokumentai",
+      "Atitaisymas"
+     ],
+     17
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Deklaracija"
+     ],
+     15
+    ],
+    [
+     [
+      "teismų dokumentai",
+      "Išvada"
+     ],
+     15
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Protokolinis nutarimas"
+     ],
+     13
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Paaiškinimas"
+     ],
+     11
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Patikslinimas"
+     ],
+     11
+    ],
+    [
+     [
+      null,
+      "Nutarimas"
+     ],
+     10
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Susitarimas"
+     ],
+     9
+    ],
+    [
+     [
+      "tarptautiniai dokumentai",
+      "Statutas"
+     ],
+     8
+    ],
+    [
+     [
+      "tarptautiniai dokumentai",
+      "Pareiškimas"
+     ],
+     7
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Tvarka"
+     ],
+     6
+    ],
+    [
+     [
+      "tarptautiniai dokumentai",
+      "Deklaracija"
+     ],
+     6
+    ],
+    [
+     [
+      "teismų dokumentai",
+      "Atskiroji nutartis"
+     ],
+     6
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Sąrašas"
+     ],
+     6
+    ],
+    [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      "Reglamentas"
+     ],
+     5
+    ],
+    [
+     [
+      null,
+      "Skelbimas"
+     ],
+     5
+    ]
+   ],
+   "by_issuer_top": [
+    [
+     "Lietuvos vyriausiasis administracinis teismas",
+     56373
+    ],
+    [
+     "Lietuvos Respublikos Vyriausybė",
+     42925
+    ],
+    [
+     "Lietuvos Aukščiausiasis Teismas",
+     26612
+    ],
+    [
+     "Lietuvos Respublikos Seimas",
+     17736
+    ],
+    [
+     "Lietuvos Respublikos Prezidentas",
+     11600
+    ],
+    [
+     "Lietuvos Respublikos žemės ūkio ministerija",
+     10553
+    ],
+    [
+     "Lietuvos Respublikos vidaus reikalų ministerija",
+     10331
+    ],
+    [
+     "Lietuvos Respublikos Ministras Pirmininkas",
+     10318
+    ],
+    [
+     "Lietuvos Respublikos sveikatos apsaugos ministerija",
+     9584
+    ],
+    [
+     "Lietuvos Respublikos aplinkos ministerija",
+     9143
+    ],
+    [
+     "Seimo valdyba",
+     5222
+    ],
+    [
+     "Lietuvos Respublikos socialinės apsaugos ir darbo ministerija",
+     4397
+    ],
+    [
+     "Lietuvos Respublikos ūkio ministerija",
+     3761
+    ],
+    [
+     "Lietuvos Respublikos finansų ministerija",
+     3704
+    ],
+    [
+     "Lietuvos Respublikos susisiekimo ministerija",
+     3652
+    ],
+    [
+     "Lietuvos Respublikos švietimo ir mokslo ministerija",
+     3611
+    ],
+    [
+     "Lietuvos Respublikos švietimo, mokslo ir sporto ministerija",
+     2975
+    ],
+    [
+     "Lietuvos Respublikos kultūros ministerija",
+     2917
+    ],
+    [
+     "Šiaulių miesto savivaldybės taryba",
+     2697
+    ],
+    [
+     "Valstybinė mokesčių inspekcija prie Lietuvos Respublikos finansų ministerijos",
+     2595
+    ],
+    [
+     "Valstybinė kainų ir energetikos kontrolės komisija",
+     2328
+    ],
+    [
+     "Valstybinė energetikos reguliavimo taryba",
+     2080
+    ],
+    [
+     "Lietuvos Respublikos vyriausioji rinkimų komisija",
+     2000
+    ],
+    [
+     "Vilniaus rajono savivaldybės taryba",
+     1958
+    ],
+    [
+     "Alytaus rajono savivaldybės taryba",
+     1697
+    ],
+    [
+     "Telšių rajono savivaldybės taryba",
+     1695
+    ],
+    [
+     "Kėdainių rajono savivaldybės taryba",
+     1635
+    ],
+    [
+     "Lazdijų rajono savivaldybės taryba",
+     1571
+    ],
+    [
+     "Panevėžio miesto savivaldybės taryba",
+     1561
+    ],
+    [
+     "Kauno miesto savivaldybės administracija",
+     1550
+    ],
+    [
+     "Muitinės departamentas prie Lietuvos Respublikos finansų ministerijos",
+     1537
+    ],
+    [
+     "Tarptautinius dokumentus pasirašiusios šalys",
+     1508
+    ],
+    [
+     "Kauno miesto savivaldybės taryba",
+     1494
+    ],
+    [
+     "Vilkaviškio rajono savivaldybės taryba",
+     1459
+    ],
+    [
+     "Druskininkų savivaldybės taryba",
+     1450
+    ],
+    [
+     "Šiaulių miesto savivaldybės administracija",
+     1450
+    ],
+    [
+     "Lietuvos Respublikos energetikos ministerija",
+     1442
+    ],
+    [
+     "Lietuvos radijo ir televizijos komisija",
+     1418
+    ],
+    [
+     "Lietuvos Respublikos teisingumo ministerija",
+     1392
+    ],
+    [
+     "Pasvalio rajono savivaldybės taryba",
+     1349
+    ]
+   ],
+   "by_decade": [
+    [
+     "1900",
+     1
+    ],
+    [
+     "1920",
+     7
+    ],
+    [
+     "1930",
+     4
+    ],
+    [
+     "1940",
+     29
+    ],
+    [
+     "1950",
+     45
+    ],
+    [
+     "1960",
+     49
+    ],
+    [
+     "1970",
+     81
+    ],
+    [
+     "1980",
+     63
+    ],
+    [
+     "1990",
+     23199
+    ],
+    [
+     "2000",
+     59111
+    ],
+    [
+     "2010",
+     154027
+    ],
+    [
+     "2020",
+     153529
+    ]
+   ],
+   "not_amending_by_title": {
+    "rows": 262440,
+    "by_group": [
+     [
+      "valstybės institucijų ir įstaigų teisės aktai",
+      109729
+     ],
+     [
+      "teismų dokumentai",
+      84147
+     ],
+     [
+      "savivaldybių teisės aktai",
+      60550
+     ],
+     [
+      null,
+      6625
+     ],
+     [
+      "tarptautiniai dokumentai",
+      1389
+     ]
+    ],
+    "by_group_kind": [
+     [
+      [
+       "teismų dokumentai",
+       "Nutartis"
+      ],
+      78243
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Įsakymas"
+      ],
+      41278
+     ],
+     [
+      [
+       "savivaldybių teisės aktai",
+       "Sprendimas"
+      ],
+      40651
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Nutarimas"
+      ],
+      31039
+     ],
+     [
+      [
+       "savivaldybių teisės aktai",
+       "Įsakymas"
+      ],
+      16859
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Potvarkis"
+      ],
+      11673
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Dekretas"
+      ],
+      10939
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Sprendimas"
+      ],
+      8923
+     ],
+     [
+      [
+       null,
+       "Informacija"
+      ],
+      4220
+     ],
+     [
+      [
+       "teismų dokumentai",
+       "Sprendimas"
+      ],
+      3421
+     ],
+     [
+      [
+       "savivaldybių teisės aktai",
+       "Potvarkis"
+      ],
+      3035
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Įstatymas"
+      ],
+      1756
+     ],
+     [
+      [
+       null,
+       "Pranešimas"
+      ],
+      1727
+     ],
+     [
+      [
+       "teismų dokumentai",
+       "Nutartis dėl teismingumo"
+      ],
+      1375
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Rezoliucija"
+      ],
+      1068
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Pranešimas"
+      ],
+      1067
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Atitaisymas"
+      ],
+      772
+     ],
+     [
+      [
+       null,
+       "Atitaisymas"
+      ],
+      561
+     ],
+     [
+      [
+       "teismų dokumentai",
+       "Potvarkis"
+      ],
+      538
+     ],
+     [
+      [
+       "teismų dokumentai",
+       "Nutarimas"
+      ],
+      519
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Susitarimas"
+      ],
+      477
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Protokolas"
+      ],
+      402
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Sutartis"
+      ],
+      326
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Konvencija"
+      ],
+      277
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Raštas"
+      ],
+      264
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Protokolas"
+      ],
+      121
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Pareiškimas"
+      ],
+      81
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Informacija"
+      ],
+      80
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Įsakas"
+      ],
+      74
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Kreipimasis"
+      ],
+      59
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Leidimas"
+      ],
+      51
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Tarptautinio dokumento protokolas"
+      ],
+      42
+     ],
+     [
+      [
+       null,
+       "Apžvalga"
+      ],
+      39
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Aktas"
+      ],
+      39
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Išaiškinimas"
+      ],
+      37
+     ],
+     [
+      [
+       null,
+       "Nutartis"
+      ],
+      34
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Rezoliucija"
+      ],
+      30
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Memorandumas"
+      ],
+      27
+     ],
+     [
+      [
+       null,
+       "Sprendimas"
+      ],
+      24
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Aktas"
+      ],
+      24
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Sprendimas"
+      ],
+      21
+     ],
+     [
+      [
+       "teismų dokumentai",
+       "Atitaisymas"
+      ],
+      17
+     ],
+     [
+      [
+       "teismų dokumentai",
+       "Išvada"
+      ],
+      15
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Deklaracija"
+      ],
+      14
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Protokolinis nutarimas"
+      ],
+      13
+     ],
+     [
+      [
+       "teismų dokumentai",
+       "Pranešimas"
+      ],
+      12
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Paaiškinimas"
+      ],
+      11
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Statutas"
+      ],
+      10
+     ],
+     [
+      [
+       null,
+       "Nutarimas"
+      ],
+      9
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Patikslinimas"
+      ],
+      9
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Konstitucinis įstatymas"
+      ],
+      8
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Pareiškimas"
+      ],
+      7
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Statutas"
+      ],
+      7
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Deklaracija"
+      ],
+      6
+     ],
+     [
+      [
+       "teismų dokumentai",
+       "Atskiroji nutartis"
+      ],
+      6
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Sąrašas"
+      ],
+      6
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Reglamentas"
+      ],
+      5
+     ],
+     [
+      [
+       "valstybės institucijų ir įstaigų teisės aktai",
+       "Tvarka"
+      ],
+      5
+     ],
+     [
+      [
+       null,
+       "Skelbimas"
+      ],
+      5
+     ],
+     [
+      [
+       "tarptautiniai dokumentai",
+       "Pataisa"
+      ],
+      5
+     ]
+    ]
+   }
+  }
+ },
+ "Suvestine": {
+  "rows": 358328,
+  "text_bytes": 11398352059,
+  "acts_with_editions": 199532,
+  "acts_with_open_ended_edition": 179055,
+  "editions_per_act": [
+   [
+    "1",
+    148310
+   ],
+   [
+    "2-5",
+    43054
+   ],
+   [
+    "21+",
+    770
+   ],
+   [
+    "6-20",
+    7398
+   ]
+  ],
+  "in_force_acts_with_editions": 136447,
+  "in_force_not_amending_with_editions": 37302,
+  "most_editions": [
+   [
+    "TAR.E3A145C8DD49",
+    345
+   ],
+   [
+    "TAR.ECCB98F18EFC",
+    269
+   ],
+   [
+    "TAR.7BA621E5D95E",
+    244
+   ],
+   [
+    "TAR.FA9CC3E1430C",
+    236
+   ],
+   [
+    "TAR.FC2B71C84492",
+    226
+   ],
+   [
+    "4ebe66c0262311e5bf92d6af3f6a2e8b",
+    167
+   ],
+   [
+    "TAR.EEE32056E0CA",
+    148
+   ],
+   [
+    "TAR.123B53F30F70",
+    141
+   ],
+   [
+    "TAR.D0CD0966D67F",
+    141
+   ],
+   [
+    "TAR.D3ED3792F52B",
+    138
+   ]
+  ]
+ },
+ "Priedas": {
+  "rows": 127119,
+  "text_bytes": 3696257215,
+  "nearly_empty_text": 68816,
+  "acts_with_annexes": 39513,
+  "in_force_acts_with_annexes": 32951,
+  "by_extension": [
+   [
+    "docx",
+    66440
+   ],
+   [
+    "xlsx",
+    30055
+   ],
+   [
+    "pdf",
+    26896
+   ],
+   [
+    "jpg",
+    3209
+   ],
+   [
+    "doc",
+    135
+   ],
+   [
+    "odt",
+    122
+   ],
+   [
+    "png",
+    63
+   ],
+   [
+    "xls",
+    60
+   ],
+   [
+    "",
+    52
+   ],
+   [
+    "pptx",
+    37
+   ],
+   [
+    "ods",
+    31
+   ],
+   [
+    "tif",
+    12
+   ],
+   [
+    "rtf",
+    2
+   ],
+   [
+    "adoc",
+    1
+   ],
+   [
+    "jpeg",
+    1
+   ]
+  ]
+ }
+}

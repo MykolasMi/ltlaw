@@ -1,0 +1,11 @@
+[
+  {"id": "10e22024a675", "fact": "yes", "defect": "no", "why": "Abipusė išimties nuoroda; abi pusės tekste sutampa, klaidos nėra."},
+  {"id": "3659fb0f2704", "fact": "yes", "defect": "no", "why": "Abipusė nuoroda tarp 19 ir 26 str.; abi pusės sutampa, klaidos nėra."},
+  {"id": "47bdf37ff23c", "fact": "yes", "defect": "no", "why": "Abipusė nuoroda tarp 5 ir 19 str.; abi pusės sutampa, klaidos nėra."},
+  {"id": "749ffa477a67", "fact": "yes", "defect": "no", "why": "Įprasta struktūra: 1 dalis nukreipia į 3 dalį, o ji nurodo taikymo sritį."},
+  {"id": "7d065950a9b5", "fact": "yes", "defect": "no", "why": "Abipusė nuoroda tarp 1 ir 4 dalių; abi pusės sutampa, norma veikia."},
+  {"id": "92f362e0933a", "fact": "yes", "defect": "no", "why": "Punktas nurodo visos 1 dalies sąrašą, kurioje yra pats; norma veikia, numeris teisingas."},
+  {"id": "bb9cc48c3f1b", "fact": "yes", "defect": "no", "why": "Abipusė nuoroda tarp 6 ir 7 dalių; abi pusės sutampa, klaidos nėra."},
+  {"id": "d04cb6a964c6", "fact": "yes", "defect": "no", "why": "Abipusė nuoroda tarp 4 ir 5 dalių; abi pusės sutampa, klaidos nėra."},
+  {"id": "fa1561d1bac1", "fact": "yes", "defect": "no", "why": "Abipusė nuoroda tarp 24 ir 25 str.; abi pusės sutampa, klaidos nėra."}
+]

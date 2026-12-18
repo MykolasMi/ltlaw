@@ -1,0 +1,510 @@
+{
+ "46ff8dee6d2e": {
+  "text": "Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nustatytos procedūros, įstatymuose įtvirtinti leidimai (statybą leidžiantis dokumentas, leidim",
+  "group": "perziureti",
+  "target": "15 str. 3 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "missing_mixed",
+   "word_ordinal"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "10",
+   "point": null
+  }
+ },
+ "9bba1d4a2865": {
+  "text": "Valstybės ir savivaldybės institucija ir įstaiga, planuojamai ūkinei veiklai, kuriai atliktas poveikio aplinkai vertinimas, išdavusi ar pakeitusi šio straipsnio trečiojoje dalyje nurodytą leidimą ar p",
+  "group": "perziureti",
+  "target": "15 str. 10 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "weak": [
+   "missing_mixed",
+   "word_ordinal"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "11",
+   "point": null
+  }
+ },
+ "863e8e7edc4a": {
+  "text": "Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nustatytos procedūros, įstatymuose įtvirtinti leidimai (statybą leidžiantis dokumentas, leidim",
+  "group": "perziureti",
+  "target": "15 str. 3 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "missing_mixed",
+   "word_ordinal"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "4",
+   "point": null
+  }
+ },
+ "606be64dfba6": {
+  "text": "Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nustatytos procedūros, įstatymuose įtvirtinti leidimai (statybą leidžiantis dokumentas, leidim",
+  "group": "perziureti",
+  "target": "15 str. 3 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "weak": [
+   "missing_mixed",
+   "word_ordinal"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "5",
+   "point": null
+  }
+ },
+ "43cf643eea04": {
+  "text": "Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nustatytos procedūros, įstatymuose įtvirtinti leidimai (statybą leidžiantis dokumentas, leidim",
+  "group": "perziureti",
+  "target": "15 str. 3 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "weak": [
+   "missing_mixed",
+   "word_ordinal"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "6",
+   "point": null
+  }
+ },
+ "56a2ade35977": {
+  "text": "Ūkinei veiklai, kuriai turi būti atliktos Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nustatytos procedūros, įstatymuose įtvirtinti leidimai (statybą leidžiantis dokumentas, leidim",
+  "group": "perziureti",
+  "target": "15 str. 3 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "missing_mixed",
+   "word_ordinal"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "8",
+   "point": null
+  }
+ },
+ "bb860e40b959": {
+  "text": "Nepavojingųjų atliekų išmetimas į aplinką, kai išmestas 0,1 kubinio metro ir didesnis, bet mažesnis kaip 1 kubinio metro nepavojingųjų atliekų kiekis, užtraukia baudą nuo trijų šimtų iki aštuonių šimt",
+  "group": "perziureti",
+  "target": "90 str. 1 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "weak": [
+   "citing_readings_differ",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  }
+ },
+ "de398e8f8857": {
+  "text": "Nepavojingųjų atliekų išmetimas į aplinką, kai išmestas 1 kubinio metro ir didesnis, bet mažesnis kaip 5 kubinių metrų nepavojingųjų atliekų kiekis, užtraukia baudą nuo šešių šimtų iki vieno tūkstanči",
+  "group": "perziureti",
+  "target": "90 str. 2 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "citing_readings_differ",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  }
+ },
+ "d0a1d20a397e": {
+  "text": "Nepavojingųjų atliekų išmetimas į aplinką, padarytas pakartotinai, kai išmestas 1 kubinio metro ir didesnis, bet mažesnis kaip 5 kubinių metrų nepavojingųjų atliekų kiekis, užtraukia baudą nuo aštuoni",
+  "group": "perziureti",
+  "target": "90 str. 5 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "weak": [
+   "citing_readings_differ",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  }
+ },
+ "4a4e2c464c51": {
+  "text": "Nepavojingųjų atliekų išmetimas į aplinką, padarytas pakartotinai, kai išmestas 5 kubinių metrų ir didesnis, bet mažesnis kaip 15 kubinių metrų nepavojingųjų atliekų kiekis, užtraukia baudą nuo keturi",
+  "group": "perziureti",
+  "target": "90 str. 6 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "citing_readings_differ",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  }
+ },
+ "f2a1eea253a3": {
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, kai išmestas mažesnis kaip 0,1 kubinio metro pavojingųjų atliekų kiekis, užtraukia baudą nuo aštuonių šimtų penkiasdešimt iki vieno tūkstančio keturių šimtų eu",
+  "group": "perziureti",
+  "target": "91 str. 1 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "weak": [
+   "citing_readings_differ",
+   "inherited_designator",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  }
+ },
+ "42245b344600": {
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, kai išmestas 0,1 kubinio metro ir didesnis, bet mažesnis kaip 1 kubinio metro pavojingųjų atliekų kiekis, užtraukia baudą nuo vieno tūkstančio keturių šimtų ik",
+  "group": "perziureti",
+  "target": "91 str. 2 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "weak": [
+   "citing_readings_differ",
+   "inherited_designator",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  }
+ },
+ "2f1955ec9040": {
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, padarytas pakartotinai, kai išmestas 0,1 kubinio metro ir didesnis, bet mažesnis kaip 1 kubinio metro pavojingųjų atliekų kiekis, užtraukia baudą nuo trijų tūk",
+  "group": "perziureti",
+  "target": "91 str. 6 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "weak": [
+   "citing_readings_differ",
+   "inherited_designator",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  }
+ },
+ "4cc9af2a0cf5": {
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, padarytas pakartotinai, kai išmestas 1 kubinio metro ir didesnis, bet mažesnis kaip 5 kubinių metrų pavojingųjų atliekų kiekis, užtraukia baudą nuo šešių tūkst",
+  "group": "perziureti",
+  "target": "91 str. 7 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "citing_readings_differ",
+   "inherited_designator",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "1",
+   "point": "5"
+  }
+ },
+ "b82f130557e0": {
+  "text": "Nepavojingųjų atliekų išmetimas į aplinką, kai išmestas 5 kubinių metrų ir didesnis, bet mažesnis kaip 15 kubinių metrų nepavojingųjų atliekų kiekis, užtraukia baudą nuo trijų tūkstančių devynių šimtų",
+  "group": "perziureti",
+  "target": "90 str. 3 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "citing_readings_differ",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "2",
+   "point": "3"
+  }
+ },
+ "a7031f0ad3bb": {
+  "text": "Už šio straipsnio antrojoje ir penktojoje dalyse numatytus pažeidimus gali būti skiriamas transporto priemonės, iš kurios ar kuria nepavojingos atliekos išmestos į aplinką, konfiskavimas. Už šio strai",
+  "group": "perziureti",
+  "target": "90 str. 7 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "weak": [
+   "citing_readings_differ",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "2",
+   "point": "3"
+  }
+ },
+ "0e56e8366555": {
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, kai išmestas 1 kubinio metro ir didesnis, bet mažesnis kaip 5 kubinių metrų pavojingųjų atliekų kiekis, užtraukia baudą nuo penkių tūkstančių iki aštuonių tūks",
+  "group": "perziureti",
+  "target": "91 str. 3 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "citing_readings_differ",
+   "inherited_designator",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "2",
+   "point": "3"
+  }
+ },
+ "ae88e9f08f72": {
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, kai išmestas 5 kubinių metrų ir didesnis, bet mažesnis kaip 7 kubinių metrų pavojingųjų atliekų kiekis, užtraukia baudą nuo dvidešimt dviejų tūkstančių iki tri",
+  "group": "perziureti",
+  "target": "91 str. 4 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "citing_readings_differ",
+   "inherited_designator",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "2",
+   "point": "3"
+  }
+ },
+ "32cd9223cc39": {
+  "text": "Pavojingųjų atliekų išmetimas į aplinką, padarytas pakartotinai, kai išmestas 5 kubinių metrų ir didesnis, bet mažesnis kaip 7 kubinių metrų pavojingųjų atliekų kiekis, užtraukia baudą nuo trisdešimt ",
+  "group": "perziureti",
+  "target": "91 str. 8 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "citing_readings_differ",
+   "inherited_designator",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "2",
+   "point": "3"
+  }
+ },
+ "89096f732a3b": {
+  "text": "Už šio straipsnio antrojoje ir šeštojoje dalyse numatytus pažeidimus gali būti skiriamas transporto priemonės, iš kurios ar kuria pavojingos atliekos išmestos į aplinką, konfiskavimas. Už šio straipsn",
+  "group": "perziureti",
+  "target": "91 str. 9 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "weak": [
+   "citing_readings_differ",
+   "inherited_designator",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "2",
+   "point": "3"
+  }
+ },
+ "7ff2e5ae3189": {
+  "text": "Vykdydamas nutarimą dėl ekonominės sankcijos skyrimo, juridinis asmuo jame nurodytą baudą sumoka į nutarime skirti ekonominę sankciją nurodytą sąskaitą ne vėliau kaip per 3 mėnesius nuo šio nutarimo į",
+  "group": "tiketina_ne",
+  "target": "53 str. 1 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "ctx_repeal",
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "53",
+   "part": "2",
+   "point": null
+  }
+ },
+ "1792565fac9d": {
+  "text": "Vykdydamas nutarimą dėl ekonominės sankcijos skyrimo, juridinis asmuo jame nurodytą baudą sumoka į nutarime skirti ekonominę sankciją nurodytą sąskaitą ne vėliau kaip per 3 mėnesius nuo šio nutarimo į",
+  "group": "perziureti",
+  "target": "53 str. 1 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "53",
+   "part": "3",
+   "point": null
+  }
+ },
+ "5efd95603842": {
+  "text": "Jeigu yra pažeidimą padariusio juridinio asmens prašymas, nutarimą skirti ekonominę sankciją priėmęs pareigūnas gali priimti nutarimą pratęsti nutarimo skirti ekonominę sankciją įvykdymo terminą iki v",
+  "group": "perziureti",
+  "target": "53 str. 2 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "53",
+   "part": "3",
+   "point": null
+  }
+ },
+ "9e4588eee2ee": {
+  "text": "Alyvos, apmokestinamųjų gaminių, elektros ir elektroninės įrangos, transporto priemonių apskaitos tvarkymas nesilaikant šių gaminių apskaitą reglamentuojančiuose teisės aktuose nustatytų reikalavimų i",
+  "group": "perziureti",
+  "target": "94 str. 2 d.",
+  "law": " aplinkos apsaugos įstatymas",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": null,
+  "weak": [
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "94",
+   "part": "3",
+   "point": null
+  }
+ },
+ "c55b9cb65b38": {
+  "text": "Planuojant vykdyti ūkinę veiklą, kuriai reikia atlikti Planuojamos ūkinės veiklos poveikio aplinkai vertinimo įstatyme nustatytas procedūras, negali būti priimami iš anksto alternatyvų pasirinkimą apr",
+  "group": "perziureti",
+  "target": "15 str. 1 d.",
+  "law": " įstatymas dėl transeuropinio transporto tinklo įg",
+  "tgt_law": " aplinkos apsaugos įstatymas",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "weak": [
+   "missing_mixed"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "6",
+   "part": "1",
+   "point": null
+  }
+ },
+ "2f10a0555190": {
+  "text": "Žemė iš šio įstatymo 2 straipsnyje nurodytų piliečių išperkama valstybės ir už ją atlyginama pagal šio įstatymo 16 straipsnį, jeigu ji:",
+  "group": "perziureti",
+  "target": "12 str. 1 d.",
+  "law": " žemės įstatymas",
+  "tgt_law": " piliečių nuosavybės teisių į išlikusį nekilnojamą",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "weak": [
+   "missing_mixed",
+   "target_readings_differ"
+  ],
+  "at": {
+   "seg": 0,
+   "art": "9",
+   "part": "17",
+   "point": "4^1"
+  }
+ }
+}

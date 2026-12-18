@@ -1,0 +1,1856 @@
+{
+ "82bf277b6c08": {
+  "state": "re-enacted",
+  "moved_from": "2023-01-01",
+  "changed": [
+   "2023-01-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " administracinių nusižengimų kodekso patvirtinimo, įsigalioj",
+  "at": {
+   "seg": 1,
+   "art": "134",
+   "part": "5",
+   "point": null
+  }
+ },
+ "3951b90576b3": {
+  "state": "re-enacted",
+  "moved_from": "2024-12-24",
+  "changed": [
+   "2024-12-24"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " administracinių nusižengimų kodekso patvirtinimo, įsigalioj",
+  "at": {
+   "seg": 1,
+   "art": "170",
+   "part": "6",
+   "point": null
+  }
+ },
+ "997084d4647a": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " administracinių nusižengimų kodekso patvirtinimo, įsigalioj",
+  "at": {
+   "seg": 1,
+   "art": "256",
+   "part": "2",
+   "point": null
+  }
+ },
+ "31bb8a944545": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " administracinių nusižengimų kodekso patvirtinimo, įsigalioj",
+  "at": {
+   "seg": 1,
+   "art": "256",
+   "part": "6",
+   "point": null
+  }
+ },
+ "1adc65334048": {
+  "state": "re-enacted",
+  "moved_from": "2024-07-02",
+  "changed": [
+   "2024-07-02"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " administracinių nusižengimų kodekso patvirtinimo, įsigalioj",
+  "at": {
+   "seg": 1,
+   "art": "291",
+   "part": "8",
+   "point": null
+  }
+ },
+ "a751ea687536": {
+  "state": "re-enacted",
+  "moved_from": "2022-11-01",
+  "changed": [
+   "2022-11-01"
+  ],
+  "same_law": true,
+  "group": "radinys",
+  "ai": {
+   "haiku": "yes",
+   "sonnet": "yes"
+  },
+  "law": " administracinių nusižengimų kodekso patvirtinimo, įsigalioj",
+  "at": {
+   "seg": 1,
+   "art": "420",
+   "part": "6",
+   "point": null
+  }
+ },
+ "45cfd57bc611": {
+  "state": "re-enacted",
+  "moved_from": "2024-12-24",
+  "changed": [
+   "2024-12-24"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " administracinių nusižengimų kodekso patvirtinimo, įsigalioj",
+  "at": {
+   "seg": 1,
+   "art": "492",
+   "part": "4",
+   "point": null
+  }
+ },
+ "c6dd6da87eb2": {
+  "state": "re-enacted",
+  "moved_from": "2026-01-01",
+  "changed": [
+   "2026-01-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " administracinių nusižengimų kodekso patvirtinimo, įsigalioj",
+  "at": {
+   "seg": 1,
+   "art": "517^4",
+   "part": "2",
+   "point": null
+  }
+ },
+ "6c08edadbae5": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " administracinių nusižengimų kodekso patvirtinimo, įsigalioj",
+  "at": {
+   "seg": 1,
+   "art": "53",
+   "part": "4",
+   "point": null
+  }
+ },
+ "3706a6617887": {
+  "state": "untouched",
+  "moved_from": "2024-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " administracinių nusižengimų kodekso patvirtinimo, įsigalioj",
+  "at": {
+   "seg": 1,
+   "art": "594",
+   "part": "1",
+   "point": null
+  }
+ },
+ "fd7fecbc4c3e": {
+  "state": "re-enacted",
+  "moved_from": "2025-01-01",
+  "changed": [
+   "2025-01-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " administracinių nusižengimų kodekso patvirtinimo, įsigalioj",
+  "at": {
+   "seg": 1,
+   "art": "96",
+   "part": "2",
+   "point": null
+  }
+ },
+ "37bbdc834904": {
+  "state": "re-enacted",
+  "moved_from": "2023-04-01",
+  "changed": [
+   "2027-01-01"
+  ],
+  "same_law": false,
+  "group": "perziureti",
+  "ai": null,
+  "law": " pirkimų, atliekamų vandentvarkos, energetikos, transporto a",
+  "at": {
+   "seg": 0,
+   "art": "19",
+   "part": "2",
+   "point": "2"
+  }
+ },
+ "e5f21656f029": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " pirkimų, atliekamų vandentvarkos, energetikos, transporto a",
+  "at": {
+   "seg": 0,
+   "art": "19",
+   "part": "2",
+   "point": "2"
+  }
+ },
+ "178078fcdec4": {
+  "state": "untouched",
+  "moved_from": "2024-05-01",
+  "changed": [],
+  "same_law": false,
+  "group": "perziureti",
+  "ai": null,
+  "law": " pirkimų, atliekamų vandentvarkos, energetikos, transporto a",
+  "at": {
+   "seg": 0,
+   "art": "33",
+   "part": "2",
+   "point": "2"
+  }
+ },
+ "842df99189fc": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "law": " visuomenės informavimo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "41",
+   "part": "2",
+   "point": "10"
+  }
+ },
+ "02ba0b6a156c": {
+  "state": "re-enacted",
+  "moved_from": "2023-01-01",
+  "changed": [
+   "2023-01-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " ligos ir motinystės socialinio draudimo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "22",
+   "part": "4",
+   "point": null
+  }
+ },
+ "c78dffcb6a24": {
+  "state": "untouched",
+  "moved_from": "2025-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgy",
+  "at": {
+   "seg": 1,
+   "art": "631",
+   "part": "1",
+   "point": "8"
+  }
+ },
+ "2ea3f97c7605": {
+  "state": "re-enacted",
+  "moved_from": "2022-08-01",
+  "changed": [
+   "2022-08-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "unclear"
+  },
+  "law": " įstatymas dėl užsieniečių teisinės padėties",
+  "at": {
+   "seg": 0,
+   "art": "140^25",
+   "part": "2",
+   "point": null
+  }
+ },
+ "58b8ba2a442f": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " įstatymas dėl užsieniečių teisinės padėties",
+  "at": {
+   "seg": 0,
+   "art": "44",
+   "part": "9",
+   "point": "2"
+  }
+ },
+ "6cb790747a9d": {
+  "state": "the edition of the move was not found",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " nacionaliniam saugumui užtikrinti svarbių objektų apsaugos ",
+  "at": {
+   "seg": 0,
+   "art": "12",
+   "part": "15",
+   "point": null
+  }
+ },
+ "08533da0cb30": {
+  "state": "untouched",
+  "moved_from": "2024-05-01",
+  "changed": [],
+  "same_law": false,
+  "group": "radinys",
+  "ai": {
+   "haiku": "yes",
+   "sonnet": "yes"
+  },
+  "law": " koncesijų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "22",
+   "part": "2",
+   "point": "2"
+  }
+ },
+ "4355d5e68019": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " tauriųjų metalų ir brangakmenių valstybinės priežiūros įsta",
+  "at": {
+   "seg": 0,
+   "art": "9",
+   "part": "5",
+   "point": null
+  }
+ },
+ "46ac35f50de8": {
+  "state": "untouched",
+  "moved_from": "2021-07-15",
+  "changed": [],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " civilinio kodekso patvirtinimo, įsigaliojimo ir įgyvendinim",
+  "at": {
+   "seg": 1,
+   "art": "2.131",
+   "part": "4",
+   "point": null
+  }
+ },
+ "31128ebca37c": {
+  "state": "re-enacted",
+  "moved_from": "2026-11-01",
+  "changed": [
+   "2026-11-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " saugios laivybos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "4",
+   "point": "8"
+  }
+ },
+ "ff19fc5105c6": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " pelno mokesčio įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "18",
+   "part": "3",
+   "point": null
+  }
+ },
+ "f4ebf3f42f19": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " mokslo ir studijų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "82^1",
+   "part": "5",
+   "point": null
+  }
+ },
+ "3912f1ff7123": {
+  "state": "untouched",
+  "moved_from": "2023-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įsta",
+  "at": {
+   "seg": 0,
+   "art": "9",
+   "part": "4",
+   "point": null
+  }
+ },
+ "cf984a71580d": {
+  "state": "untouched",
+  "moved_from": "2023-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "radinys",
+  "ai": {
+   "haiku": "yes",
+   "sonnet": "yes"
+  },
+  "law": " viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įsta",
+  "at": {
+   "seg": 0,
+   "art": "9",
+   "part": "4",
+   "point": null
+  }
+ },
+ "d5cec63ab61b": {
+  "state": "untouched",
+  "moved_from": "2023-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " viešųjų pirkimų, atliekamų gynybos ir saugumo srityje, įsta",
+  "at": {
+   "seg": 0,
+   "art": "9",
+   "part": "4",
+   "point": null
+  }
+ },
+ "b301eae8cc2f": {
+  "state": "the edition of the move was not found",
+  "group": "radinys",
+  "ai": {
+   "haiku": "yes",
+   "sonnet": "yes"
+  },
+  "law": "  tiesioginio valdymo savivaldybės teritorijoje įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "5",
+   "part": "1",
+   "point": null
+  }
+ },
+ "d366b45454ff": {
+  "state": "the edition of the move was not found",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " įmonių ir įmonių grupių atskaitomybės įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "31",
+   "part": "1",
+   "point": null
+  }
+ },
+ "69284fa814e8": {
+  "state": "the edition of the move was not found",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " įmonių ir įmonių grupių atskaitomybės įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "31",
+   "part": "3",
+   "point": "1"
+  }
+ },
+ "9478dd181fa3": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " įmonių ir įmonių grupių atskaitomybės įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "31",
+   "part": "3",
+   "point": "2"
+  }
+ },
+ "1bc8c6cd0c73": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " įmonių ir įmonių grupių atskaitomybės įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "31",
+   "part": "3",
+   "point": null
+  }
+ },
+ "57e83cadfe84": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " įmonių ir įmonių grupių atskaitomybės įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "31",
+   "part": "5",
+   "point": null
+  }
+ },
+ "c2896379ee92": {
+  "state": "untouched",
+  "moved_from": "2026-12-01",
+  "changed": [],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " įstatymas dėl Europos Sąjungos valstybių narių sprendimų ba",
+  "at": {
+   "seg": 0,
+   "art": "40",
+   "part": "4",
+   "point": "3"
+  }
+ },
+ "4af443382111": {
+  "state": "re-enacted",
+  "moved_from": "2022-07-01",
+  "changed": [
+   "2022-07-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " užimtumo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "16",
+   "point": "2"
+  }
+ },
+ "498acf4bfa6f": {
+  "state": "re-enacted",
+  "moved_from": "2026-10-20",
+  "changed": [
+   "2026-10-20"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " Seimo statutas",
+  "at": {
+   "seg": 0,
+   "art": "186^13",
+   "part": "1",
+   "point": null
+  }
+ },
+ "d05659463670": {
+  "state": "re-enacted",
+  "moved_from": "2021-12-22",
+  "changed": [
+   "2021-12-22"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " Seimo statutas",
+  "at": {
+   "seg": 0,
+   "art": "33",
+   "part": "6",
+   "point": null
+  }
+ },
+ "acf84e7870e1": {
+  "state": "re-enacted",
+  "moved_from": "2021-12-22",
+  "changed": [
+   "2021-12-22"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " Seimo statutas",
+  "at": {
+   "seg": 0,
+   "art": "53",
+   "part": "9",
+   "point": null
+  }
+ },
+ "8b4fc6b9d0eb": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " krašto apsaugos sistemos organizavimo ir karo tarnybos įsta",
+  "at": {
+   "seg": 0,
+   "art": "67",
+   "part": "2",
+   "point": null
+  }
+ },
+ "9784b5cb2e34": {
+  "state": "the edition of the move was not found",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " krašto apsaugos sistemos organizavimo ir karo tarnybos įsta",
+  "at": {
+   "seg": 0,
+   "art": "67",
+   "part": "5",
+   "point": null
+  }
+ },
+ "a4ab77aa41b8": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " piniginės socialinės paramos nepasiturintiems gyventojams į",
+  "at": {
+   "seg": 0,
+   "art": "10",
+   "part": "1",
+   "point": null
+  }
+ },
+ "303b6e2bf198": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " piniginės socialinės paramos nepasiturintiems gyventojams į",
+  "at": {
+   "seg": 0,
+   "art": "10",
+   "part": "3",
+   "point": null
+  }
+ },
+ "bad18f0815e9": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " piniginės socialinės paramos nepasiturintiems gyventojams į",
+  "at": {
+   "seg": 0,
+   "art": "10",
+   "part": "4",
+   "point": null
+  }
+ },
+ "658509887e8f": {
+  "state": "untouched",
+  "moved_from": "2023-06-01",
+  "changed": [],
+  "same_law": false,
+  "group": "radinys",
+  "ai": {
+   "haiku": "yes",
+   "sonnet": "yes"
+  },
+  "law": " pluoštinių kanapių įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "6",
+   "part": "1",
+   "point": "1"
+  }
+ },
+ "5d07a4416b95": {
+  "state": "re-enacted",
+  "moved_from": "2023-01-01",
+  "changed": [
+   "2023-01-01",
+   "2028-05-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " fizinių asmenų bankroto įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "25",
+   "part": "9",
+   "point": null
+  }
+ },
+ "cc73e3e31c09": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " vidaus tarnybos statuto patvirtinimo įstatymas",
+  "at": {
+   "seg": 1,
+   "art": "39",
+   "part": "6",
+   "point": null
+  }
+ },
+ "18e762426f3f": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " vidaus tarnybos statuto patvirtinimo įstatymas",
+  "at": {
+   "seg": 1,
+   "art": "43",
+   "part": "2",
+   "point": null
+  }
+ },
+ "e4f28ba9fe1f": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " vidaus tarnybos statuto patvirtinimo įstatymas",
+  "at": {
+   "seg": 1,
+   "art": "49",
+   "part": "2",
+   "point": null
+  }
+ },
+ "f429ef71a85e": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " branduolinės energijos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "23",
+   "part": "12",
+   "point": null
+  }
+ },
+ "eb129b0099d1": {
+  "state": "the edition of the move was not found",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " branduolinės energijos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "36",
+   "part": "6",
+   "point": null
+  }
+ },
+ "be2239c880ff": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " branduolinės energijos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "36",
+   "part": "7",
+   "point": null
+  }
+ },
+ "b9aafeb1ee14": {
+  "state": "re-enacted",
+  "moved_from": "2024-06-01",
+  "changed": [
+   "2024-06-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " smulkiojo ir vidutinio verslo plėtros įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "3",
+   "part": "10",
+   "point": null
+  }
+ },
+ "dc1d3014ad5b": {
+  "state": "re-enacted",
+  "moved_from": "2024-06-01",
+  "changed": [
+   "2024-06-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " smulkiojo ir vidutinio verslo plėtros įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "3",
+   "part": "15",
+   "point": null
+  }
+ },
+ "f68fb5275a36": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " smulkiojo ir vidutinio verslo plėtros įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "3",
+   "part": "17",
+   "point": null
+  }
+ },
+ "46581880cd88": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " smulkiojo ir vidutinio verslo plėtros įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "3",
+   "part": "19",
+   "point": null
+  }
+ },
+ "bfbe5df18829": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " smulkiojo ir vidutinio verslo plėtros įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "3",
+   "part": "20",
+   "point": null
+  }
+ },
+ "1381225af476": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " smulkiojo ir vidutinio verslo plėtros įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "3",
+   "part": "4",
+   "point": "3"
+  }
+ },
+ "be91fda4426d": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " geležinkelių transporto kodekso patvirtinimo, įsigaliojimo ",
+  "at": {
+   "seg": 1,
+   "art": "7^1",
+   "part": "8",
+   "point": "2"
+  }
+ },
+ "551eb90d8f47": {
+  "state": "re-enacted",
+  "moved_from": "2025-08-01",
+  "changed": [
+   "2025-08-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " geležinkelių transporto kodekso patvirtinimo, įsigaliojimo ",
+  "at": {
+   "seg": 1,
+   "art": "7^1",
+   "part": "8",
+   "point": "3"
+  }
+ },
+ "a02ec34a7e39": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " geležinkelių transporto kodekso patvirtinimo, įsigaliojimo ",
+  "at": {
+   "seg": 1,
+   "art": "7^1",
+   "part": "8",
+   "point": "4"
+  }
+ },
+ "307dd6a7a3a1": {
+  "state": "untouched",
+  "moved_from": "2023-06-01",
+  "changed": [],
+  "same_law": false,
+  "group": "perziureti",
+  "ai": null,
+  "law": " narkotinių ir psichotropinių medžiagų pirmtakų (prekursorių",
+  "at": {
+   "seg": 0,
+   "art": "3",
+   "part": "1",
+   "point": "1"
+  }
+ },
+ "3f23be626828": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " atliekų tvarkymo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "3^3",
+   "part": "2",
+   "point": null
+  }
+ },
+ "fb678c4a43f5": {
+  "state": "untouched",
+  "moved_from": "2023-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "radinys",
+  "ai": {
+   "haiku": "yes",
+   "sonnet": "yes"
+  },
+  "law": " gyvūnų gerovės ir apsaugos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "20",
+   "part": "2",
+   "point": "4"
+  }
+ },
+ "edb3bbb32839": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " vaiko minimalios ir vidutinės priežiūros įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "12",
+   "part": "5",
+   "point": null
+  }
+ },
+ "b5de84d9e0fa": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " vaiko minimalios ir vidutinės priežiūros įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "12",
+   "part": "8",
+   "point": null
+  }
+ },
+ "73330567d30f": {
+  "state": "untouched",
+  "moved_from": "2019-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " tarptautinių operacijų, pratybų ir kitų karinio bendradarbi",
+  "at": {
+   "seg": 0,
+   "art": "4",
+   "part": "8",
+   "point": null
+  }
+ },
+ "c26b47e875d9": {
+  "state": "untouched",
+  "moved_from": "2022-01-02",
+  "changed": [],
+  "same_law": true,
+  "group": "silpna",
+  "ai": null,
+  "law": " finansinių priemonių rinkų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "10",
+   "part": "1",
+   "point": null
+  }
+ },
+ "0a205a566ca3": {
+  "state": "untouched",
+  "moved_from": "2022-01-02",
+  "changed": [],
+  "same_law": true,
+  "group": "silpna",
+  "ai": null,
+  "law": " finansinių priemonių rinkų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "102",
+   "part": "10",
+   "point": null
+  }
+ },
+ "619804e1ae99": {
+  "state": "untouched",
+  "moved_from": "2022-01-02",
+  "changed": [],
+  "same_law": true,
+  "group": "silpna",
+  "ai": null,
+  "law": " finansinių priemonių rinkų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "102",
+   "part": "7",
+   "point": null
+  }
+ },
+ "9406428e4df0": {
+  "state": "untouched",
+  "moved_from": "2022-01-02",
+  "changed": [],
+  "same_law": true,
+  "group": "silpna",
+  "ai": null,
+  "law": " finansinių priemonių rinkų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "102",
+   "part": "8",
+   "point": null
+  }
+ },
+ "67bac6059cc9": {
+  "state": "untouched",
+  "moved_from": "2022-01-02",
+  "changed": [],
+  "same_law": true,
+  "group": "silpna",
+  "ai": null,
+  "law": " finansinių priemonių rinkų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "104",
+   "part": "1",
+   "point": null
+  }
+ },
+ "43290eeddcd1": {
+  "state": "untouched",
+  "moved_from": "2022-01-02",
+  "changed": [],
+  "same_law": true,
+  "group": "silpna",
+  "ai": null,
+  "law": " finansinių priemonių rinkų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "104",
+   "part": "2",
+   "point": null
+  }
+ },
+ "d65ef08b0855": {
+  "state": "untouched",
+  "moved_from": "2022-01-02",
+  "changed": [],
+  "same_law": true,
+  "group": "silpna",
+  "ai": null,
+  "law": " finansinių priemonių rinkų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "105^1",
+   "part": "1",
+   "point": null
+  }
+ },
+ "f3c2e21cab7c": {
+  "state": "untouched",
+  "moved_from": "2022-01-02",
+  "changed": [],
+  "same_law": true,
+  "group": "silpna",
+  "ai": null,
+  "law": " finansinių priemonių rinkų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "106",
+   "part": "6",
+   "point": null
+  }
+ },
+ "63ad9670586f": {
+  "state": "re-enacted",
+  "moved_from": "2022-01-02",
+  "changed": [
+   "2022-01-02",
+   "2022-12-01",
+   "2026-04-29"
+  ],
+  "same_law": true,
+  "group": "silpna",
+  "ai": null,
+  "law": " finansinių priemonių rinkų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "111",
+   "part": "1",
+   "point": "8"
+  }
+ },
+ "08281c6a3088": {
+  "state": "re-enacted",
+  "moved_from": "2026-06-05",
+  "changed": [
+   "2026-06-05"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " finansinių priemonių rinkų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "76",
+   "part": "3",
+   "point": null
+  }
+ },
+ "9098f7099998": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "yes"
+  },
+  "law": " bankų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "36^1",
+   "part": "1",
+   "point": null
+  }
+ },
+ "3cee1c7cd2c3": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "law": " bankų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "75^2",
+   "part": "1",
+   "point": null
+  }
+ },
+ "0cc46964ddd5": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " bankų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "75^2",
+   "part": "2",
+   "point": null
+  }
+ },
+ "edbb05ce3196": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " bankų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "75^2",
+   "part": "3",
+   "point": null
+  }
+ },
+ "0bb8c37d2715": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "law": " bankų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "75^2",
+   "part": "4",
+   "point": null
+  }
+ },
+ "d241459d2bab": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "law": " bankų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "75^2",
+   "part": "4",
+   "point": null
+  }
+ },
+ "9f1e99cc3aca": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "law": " bankų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "75^2",
+   "part": "5",
+   "point": null
+  }
+ },
+ "aa24cdd89c01": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "yes"
+  },
+  "law": " bankų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "75^2",
+   "part": "6",
+   "point": null
+  }
+ },
+ "f889ee0b64dc": {
+  "state": "re-enacted",
+  "moved_from": "2026-01-01",
+  "changed": [
+   "2026-01-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " akcizų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "1",
+   "part": "8^1",
+   "point": null
+  }
+ },
+ "71f7ee8a0fa8": {
+  "state": "re-enacted",
+  "moved_from": "2023-04-01",
+  "changed": [
+   "2027-01-01"
+  ],
+  "same_law": false,
+  "group": "perziureti",
+  "ai": null,
+  "law": " viešųjų pirkimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "10",
+   "part": "2",
+   "point": "2"
+  }
+ },
+ "d4f62766df05": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " viešųjų pirkimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "10",
+   "part": "2",
+   "point": "2"
+  }
+ },
+ "748658101ee8": {
+  "state": "untouched",
+  "moved_from": "2024-05-01",
+  "changed": [],
+  "same_law": false,
+  "group": "perziureti",
+  "ai": null,
+  "law": " viešųjų pirkimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "21",
+   "part": "2",
+   "point": "2"
+  }
+ },
+ "11615c99dca3": {
+  "state": "untouched",
+  "moved_from": "2023-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " viešųjų pirkimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "95",
+   "part": "3",
+   "point": null
+  }
+ },
+ "9529f0a5434d": {
+  "state": "untouched",
+  "moved_from": "2023-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " viešųjų pirkimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "95",
+   "part": "3",
+   "point": null
+  }
+ },
+ "bd25b47dd4e5": {
+  "state": "untouched",
+  "moved_from": "2023-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "radinys",
+  "ai": {
+   "haiku": "yes",
+   "sonnet": "yes"
+  },
+  "law": " viešųjų pirkimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "95",
+   "part": "3",
+   "point": null
+  }
+ },
+ "fa7d8be63a41": {
+  "state": "untouched",
+  "moved_from": "2023-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "radinys",
+  "ai": {
+   "haiku": "yes",
+   "sonnet": "yes"
+  },
+  "law": " viešųjų pirkimų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "95",
+   "part": "3",
+   "point": null
+  }
+ },
+ "28928cb001c3": {
+  "state": "re-enacted",
+  "moved_from": "2024-01-01",
+  "changed": [
+   "2024-01-01",
+   "2025-07-01",
+   "2026-06-01",
+   "2027-01-01"
+  ],
+  "same_law": true,
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " žemės įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "7",
+   "part": "1",
+   "point": "2"
+  }
+ },
+ "0c5206aa313a": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " kredito unijų įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "78",
+   "part": "12",
+   "point": null
+  }
+ },
+ "0dfc8e7deadf": {
+  "state": "re-enacted",
+  "moved_from": "2023-05-01",
+  "changed": [
+   "2026-07-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " akcinių bendrovių įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "15",
+   "part": "1",
+   "point": "3"
+  }
+ },
+ "a8dfd5dd1db6": {
+  "state": "re-enacted",
+  "moved_from": "2026-05-28",
+  "changed": [
+   "2026-05-28"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " sveikatos sistemos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "59^1",
+   "part": "1",
+   "point": null
+  }
+ },
+ "9edcb91356cf": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " sveikatos sistemos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "59^1",
+   "part": "11",
+   "point": "4"
+  }
+ },
+ "7732deb262a5": {
+  "state": "re-enacted",
+  "moved_from": "2022-07-01",
+  "changed": [
+   "2022-07-01",
+   "2026-05-28"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "law": " sveikatos sistemos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "59^1",
+   "part": "11",
+   "point": "5"
+  }
+ },
+ "d7e11268db3a": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " sveikatos sistemos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "59^1",
+   "part": "11",
+   "point": "5"
+  }
+ },
+ "9a8491059bdf": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "unclear"
+  },
+  "law": " sveikatos sistemos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "59^1",
+   "part": "3",
+   "point": null
+  }
+ },
+ "fcd47a85f8ea": {
+  "state": "re-enacted",
+  "moved_from": "2022-07-01",
+  "changed": [
+   "2022-07-01",
+   "2026-05-28"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " sveikatos sistemos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "59^1",
+   "part": "8",
+   "point": null
+  }
+ },
+ "0c1f5d944c7f": {
+  "state": "re-enacted",
+  "moved_from": "2026-05-28",
+  "changed": [
+   "2026-05-28"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " sveikatos sistemos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "59^5",
+   "part": "1",
+   "point": "10"
+  }
+ },
+ "d0a6b62f437f": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " finansinio tvarumo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "101",
+   "part": "8",
+   "point": null
+  }
+ },
+ "43a697073dd2": {
+  "state": "untouched",
+  "moved_from": "2022-01-02",
+  "changed": [],
+  "same_law": false,
+  "group": "silpna",
+  "ai": null,
+  "law": " finansinio tvarumo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "2",
+   "part": "9^2",
+   "point": null
+  }
+ },
+ "3c0a9a4c69e9": {
+  "state": "the edition of the move was not found",
+  "group": "radinys",
+  "ai": {
+   "haiku": "yes",
+   "sonnet": "yes"
+  },
+  "law": " finansinio tvarumo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "46",
+   "part": "1",
+   "point": "13"
+  }
+ },
+ "873ca483f745": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " finansinio tvarumo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "62",
+   "part": "2",
+   "point": null
+  }
+ },
+ "f12f9f0eaa05": {
+  "state": "re-enacted",
+  "moved_from": "2017-05-06",
+  "changed": [
+   "2017-05-06"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " baudžiamojo proceso kodekso patvirtinimo, įsigaliojimo ir į",
+  "at": {
+   "seg": 1,
+   "art": "71^1",
+   "part": "4",
+   "point": null
+  }
+ },
+ "8e86dbf3d7c3": {
+  "state": "re-enacted",
+  "moved_from": "2025-05-01",
+  "changed": [
+   "2025-05-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " elektros energetikos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "43",
+   "part": "5",
+   "point": "2"
+  }
+ },
+ "9ee5cfdeca89": {
+  "state": "re-enacted",
+  "moved_from": "2025-05-01",
+  "changed": [
+   "2025-05-01"
+  ],
+  "same_law": true,
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " elektros energetikos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "43",
+   "part": "5",
+   "point": "4"
+  }
+ },
+ "14a00a57612a": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " atsinaujinančių išteklių energetikos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "22",
+   "part": "11",
+   "point": "17"
+  }
+ },
+ "d5c674cc0174": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " atsinaujinančių išteklių energetikos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "22",
+   "part": "26",
+   "point": null
+  }
+ },
+ "34d1eb85738c": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " atsinaujinančių išteklių energetikos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "22",
+   "part": "30",
+   "point": null
+  }
+ },
+ "3f42d16fc2ec": {
+  "state": "re-enacted",
+  "moved_from": "2023-12-05",
+  "changed": [
+   "2023-12-05"
+  ],
+  "same_law": true,
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " atsinaujinančių išteklių energetikos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "3",
+   "part": "4",
+   "point": null
+  }
+ },
+ "854e738afe43": {
+  "state": "re-enacted",
+  "moved_from": "2025-07-14",
+  "changed": [
+   "2025-07-14"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " atsinaujinančių išteklių energetikos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "37",
+   "part": "13",
+   "point": null
+  }
+ },
+ "8e75cd6b5691": {
+  "state": "the edition of the move was not found",
+  "group": "tiketina_ne",
+  "ai": {
+   "haiku": "no",
+   "sonnet": "no"
+  },
+  "law": " atsinaujinančių išteklių energetikos įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "38",
+   "part": "11",
+   "point": null
+  }
+ },
+ "9032528b4588": {
+  "state": "untouched",
+  "moved_from": "2016-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "no"
+  },
+  "law": " ūkio subjektų, perkančių–parduodančių žalią pieną ir prekia",
+  "at": {
+   "seg": 0,
+   "art": "11",
+   "part": "2",
+   "point": null
+  }
+ },
+ "c1fa4c23c9cd": {
+  "state": "untouched",
+  "moved_from": "2022-01-02",
+  "changed": [],
+  "same_law": false,
+  "group": "perziureti",
+  "ai": {
+   "haiku": "unclear",
+   "sonnet": "no"
+  },
+  "law": " indėlių ir įsipareigojimų investuotojams draudimo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "33",
+   "part": "1",
+   "point": null
+  }
+ },
+ "332b4257d0e4": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " draudimo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "2",
+   "part": "4",
+   "point": "2"
+  }
+ },
+ "d2e6c70f5ad0": {
+  "state": "re-enacted",
+  "moved_from": "2018-06-15",
+  "changed": [
+   "2018-10-01"
+  ],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " draudimo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "210",
+   "part": "2",
+   "point": "4"
+  }
+ },
+ "167d503bcac3": {
+  "state": "untouched",
+  "moved_from": "2019-01-01",
+  "changed": [],
+  "same_law": true,
+  "group": "perziureti",
+  "ai": null,
+  "law": " draudimo įstatymas",
+  "at": {
+   "seg": 0,
+   "art": "222",
+   "part": "1",
+   "point": null
+  }
+ },
+ "dc02c88d351e": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " pinigų plovimo ir teroristų finansavimo prevencijos įstatym",
+  "at": {
+   "seg": 0,
+   "art": "19",
+   "part": "15",
+   "point": null
+  }
+ },
+ "432d7bba56f3": {
+  "state": "the edition of the move was not found",
+  "group": "perziureti",
+  "ai": null,
+  "law": " pinigų plovimo ir teroristų finansavimo prevencijos įstatym",
+  "at": {
+   "seg": 0,
+   "art": "51",
+   "part": "1",
+   "point": "6"
+  }
+ }
+}

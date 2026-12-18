@@ -1,0 +1,5 @@
+{"law": "L1", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L2", "art": "13 str. 4 d.", "kind": "contradiction", "quote": "kuri turi būti ne trumpesnė kaip 4 valandos per dieną", "against": "ilgiau negu 4 darbo valandas per dieną", "why": "Part 4 sets the minimum daily duration at not shorter than 4 hours, while part 2 point 3, which part 4 incorporates, requires more than 4 hours.", "sure": "medium"}
+{"law": "L2", "art": "II skyriaus antraštė", "kind": "text", "quote": "SAVANORIAI, PRIIMANČIOSios organizacijos IR KOORDINUOJANČIOSios ORGAniZACIJOS", "against": "", "why": "Heading has mixed letter case (PRIIMANČIOSios, ORGAniZACIJOS) inconsistent with the other headings; a typesetting error to correct.", "sure": "medium"}
+{"law": "L3", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L4", "art": "3 str.", "kind": "text", "quote": "475 litai", "against": "", "why": "Numeral 475 takes noun in genitive plural (litų) in Lithuanian; nominative litai is a grammar slip, low certainty and no change of meaning.", "sure": "low"}

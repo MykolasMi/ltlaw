@@ -1,0 +1,15 @@
+{
+ "role": "fin-test",
+ "tally": {
+  "editions": 95,
+  "edition_pairs": 79,
+  "articles_compared": 4174,
+  "articles_changed": 300,
+  "articles_changed_with_new_act": 283,
+  "laws": 12,
+  "editions_not_on_disk": 82,
+  "S3a": 11,
+  "pairs_skipped_whole_law_reenacted": 7,
+  "explained_by_named_act": 6
+ }
+}

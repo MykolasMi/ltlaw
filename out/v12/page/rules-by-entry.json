@@ -1,0 +1,3715 @@
+{
+"1a": {
+"rules": [],
+"several": {
+"what": "2 ir 8 dalys nurodo 140^16 straipsnį, kuris neteko galios 2025-01-01.",
+"law": "Įstatymas dėl užsieniečių teisinės padėties",
+"places": [
+"140^8 str. 2 d.",
+"140^8 str. 8 d."
+],
+"targets": 1
+}
+},
+"1b": {
+"rules": [],
+"several": null
+},
+"2": {
+"rules": [],
+"several": null
+},
+"N1": {
+"rules": [],
+"several": null
+},
+"3": {
+"rules": [
+"1"
+],
+"several": null
+},
+"4": {
+"rules": [],
+"several": null
+},
+"5": {
+"rules": [
+"3"
+],
+"several": {
+"what": "Dalys neturi viršutinės ribos, todėl tas pats kiekis patenka ir į griežtesnes 13, 15, 25 ir 27 dalis. Pvz., už 6 m³ nepavojingų atliekų tinka ir 550–1 500, ir 2 300–2 900 eurų bauda.",
+"law": "Administracinių nusižengimų kodeksas",
+"places": [
+"247 str. 9 d.",
+"247 str. 11 d.",
+"247 str. 21 d.",
+"247 str. 23 d."
+],
+"cls": "PR"
+}
+},
+"6": {
+"rules": [],
+"several": null
+},
+"7": {
+"rules": [],
+"several": null
+},
+"8": {
+"rules": [],
+"several": null
+},
+"9": {
+"rules": [],
+"several": null
+},
+"10": {
+"rules": [],
+"several": null
+},
+"11": {
+"rules": [],
+"several": {
+"what": "360 straipsnio 6 dalis klausimą skiria gyvenamosios vietos teismui, o 362 straipsnio 2 dalis tą patį klausimą – bausmės atlikimo vietos teismui.",
+"law": "Baudžiamojo proceso kodeksas",
+"places": [
+"360 str. 6 d.",
+"362 str. 2 d."
+],
+"cls": "PR"
+}
+},
+"12": {
+"rules": [],
+"several": {
+"what": "Tarp tų sprendimų yra ir prokuroro pareiškimo atmetimas, o 429 straipsnio 3 dalis sako, kad jį galima skųsti.",
+"law": "Baudžiamojo proceso kodeksas",
+"places": [
+"428 str. 3 d.",
+"429 str. 3 d."
+],
+"cls": "PR"
+}
+},
+"13": {
+"rules": [],
+"several": null
+},
+"14": {
+"rules": [],
+"several": null
+},
+"15": {
+"rules": [],
+"several": {
+"what": "Konstitucinis Teismas pripažino prieštaraujančiomis Konstitucijai 7 dalį (nėra pratęsimo kriterijų) ir 9 dalį (skundas apygardos teismo pirmininkui). Abi išspausdintos nepakeistos.",
+"law": "Žvalgybos įstatymas",
+"places": [
+"13 str. 7 d.",
+"13 str. 9 d."
+],
+"cls": "KT"
+}
+},
+"16": {
+"rules": [],
+"several": {
+"what": "Konstitucinis Teismas pripažino prieštaraujančiais Konstitucijai 16 straipsnį (nėra informacijos peržiūros ir sunaikinimo terminų), 17 ir 18 straipsnius (nėra sąlygų, kada žvalgybos informacija naudojama baudžiamajame procese). Registro pastabos tebėra prie visų trijų.",
+"law": "Žvalgybos įstatymas",
+"places": [
+"16 str.",
+"17 str.",
+"18 str."
+],
+"cls": "KT"
+}
+},
+"17": {
+"rules": [],
+"several": null
+},
+"N2": {
+"rules": [],
+"several": null
+},
+"18": {
+"rules": [],
+"several": null
+},
+"19": {
+"rules": [
+"3"
+],
+"several": null
+},
+"20": {
+"rules": [],
+"several": null
+},
+"22": {
+"rules": [
+"1",
+"2"
+],
+"several": null
+},
+"23": {
+"rules": [],
+"several": {
+"what": "Konstitucinis Teismas pripažino prieštaraujančiais Konstitucijai šį pagrindą nemokėti pensijos ir pensijos dydžio taisykles (6 str. 1–3 d.). Visos jos tebėra tekste.",
+"law": "Teisėjų valstybinių pensijų įstatymas",
+"places": [
+"4 str. 6 p.",
+"6 str. 1 d.",
+"6 str. 2 d.",
+"6 str. 3 d."
+],
+"cls": "KT"
+}
+},
+"24": {
+"rules": [
+"2",
+"3"
+],
+"several": {
+"what": "7, 9, 11 ir 13 dalys skiria baudas už pakartotinį pažeidimą, bet nurodo 5, 7, 9 ir 11 dalis – tai pačios pakartotinio pažeidimo normos. Turėjo būti 6, 8, 10 ir 12.",
+"law": "Aplinkos apsaugos įstatymas",
+"places": [
+"122^6 str. 7 d.",
+"122^6 str. 9 d.",
+"122^6 str. 11 d.",
+"122^6 str. 13 d."
+],
+"cls": "ND"
+}
+},
+"25": {
+"rules": [],
+"several": null
+},
+"26": {
+"rules": [],
+"several": {
+"what": "18 straipsnio 4 dalies 2 punkto pažeidimas (alkoholis neblaiviam asmeniui) įrašytas ir į 3 dalį (144–579 eurai), ir į 4 dalį (289–868 eurai).",
+"law": "Alkoholio kontrolės įstatymas",
+"places": [
+"34 str. 3 d.",
+"34 str. 4 d."
+],
+"cls": "PR"
+}
+},
+"27": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"28": {
+"rules": [
+"1"
+],
+"several": null
+},
+"29": {
+"rules": [],
+"several": null
+},
+"30": {
+"rules": [],
+"several": null
+},
+"31": {
+"rules": [],
+"several": null
+},
+"32": {
+"rules": [],
+"several": null
+},
+"33": {
+"rules": [
+"3"
+],
+"several": null
+},
+"34": {
+"rules": [],
+"several": null
+},
+"35": {
+"rules": [],
+"several": null
+},
+"36": {
+"rules": [
+"3"
+],
+"several": null
+},
+"37": {
+"rules": [],
+"several": null
+},
+"N3": {
+"rules": [],
+"several": {
+"what": "13 straipsnio 1 dalyje Prezidento kanceliarija vadinama valstybės įstaiga, o 2 dalyje – viešuoju juridiniu asmeniu. Tai prieštarauja viena kitai.",
+"law": "Lietuvos Respublikos Prezidento įstatymas",
+"places": [
+"13 str. 1 d.",
+"13 str. 2 d."
+],
+"cls": "PR"
+}
+},
+"38": {
+"rules": [
+"2"
+],
+"several": null
+},
+"39": {
+"rules": [
+"1"
+],
+"several": null
+},
+"40": {
+"rules": [],
+"several": null
+},
+"N4": {
+"rules": [],
+"several": null
+},
+"41": {
+"rules": [],
+"several": null
+},
+"42": {
+"rules": [],
+"several": null
+},
+"N5": {
+"rules": [],
+"several": null
+},
+"43": {
+"rules": [],
+"several": null
+},
+"44": {
+"rules": [],
+"several": null
+},
+"45": {
+"rules": [],
+"several": {
+"what": "Ta pati funkcija įrašyta ir kaip savarankiška savivaldybės, ir kaip valstybės perduota.",
+"law": "Vietos savivaldos įstatymas",
+"places": [
+"6 str. 5 p.",
+"7 str. 6 p."
+],
+"cls": "PR"
+}
+},
+"N6": {
+"rules": [
+"3"
+],
+"several": null
+},
+"N7": {
+"rules": [],
+"several": null
+},
+"N8": {
+"rules": [],
+"several": null
+},
+"N9": {
+"rules": [],
+"several": null
+},
+"N10": {
+"rules": [],
+"several": null
+},
+"46": {
+"rules": [],
+"several": {
+"what": "Apie vertėjo poreikį pranešti liepiama likus 10 darbo dienų, o 89 straipsnio 4 dalyje – 14 darbo dienų.",
+"law": "Elektroninių ryšių įstatymas",
+"places": [
+"85 str. 3 d. 3 p.",
+"89 str. 4 d."
+],
+"cls": "PR"
+}
+},
+"N11": {
+"rules": [],
+"several": null
+},
+"N12": {
+"rules": [],
+"several": null
+},
+"47": {
+"rules": [],
+"several": null
+},
+"N13": {
+"rules": [],
+"several": null
+},
+"48": {
+"rules": [
+"1"
+],
+"several": null
+},
+"49": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"50": {
+"rules": [
+"1"
+],
+"several": null
+},
+"N14": {
+"rules": [],
+"several": null
+},
+"N15": {
+"rules": [],
+"several": null
+},
+"51": {
+"rules": [
+"1"
+],
+"several": null
+},
+"52": {
+"rules": [
+"1"
+],
+"several": null
+},
+"53": {
+"rules": [],
+"several": null
+},
+"N16": {
+"rules": [],
+"several": null
+},
+"54": {
+"rules": [],
+"several": {
+"what": "Prieštaravimams 20 dienų skaičiuojama nuo sprendimo įteikimo, o įvykdymui – nuo jo priėmimo, kai atsakovas apie sprendimą dar gali nežinoti.",
+"law": "Civilinio proceso kodeksas",
+"places": [
+"430 str. 1 d.",
+"430 str. 9 d."
+],
+"cls": "PR"
+}
+},
+"55": {
+"rules": [],
+"several": null
+},
+"N17": {
+"rules": [],
+"several": {
+"what": "137 straipsnio 1 dalyje ieškinio priėmimo sprendimas vadinamas rezoliucija, o 3 ir 5 dalyse tas pats sprendimas vadinamas nutartimi. Dėl to neaišku, koks dokumentas priimamas ir ar jį galima skųsti atskiruoju skundu.",
+"law": "Lietuvos Respublikos civilinio proceso kodekso patvirtinimo, įsigaliojimo ir įgyvendinimo įstatymas. Civilinio proceso kodeksas",
+"places": [
+"137 str. 1 d.",
+"137 str. 3 d."
+],
+"cls": "SV"
+}
+},
+"56": {
+"rules": [],
+"several": null
+},
+"57": {
+"rules": [],
+"several": {
+"what": "6.410 straipsnio 1 dalis sako, kad šios taisyklės netaikomos, kai parduodamas įkeistas įmonės turtas arba kai parduoda antstolis.",
+"law": "Civilinis kodeksas",
+"places": [
+"4.192^1 str. 5 d.",
+"6.410 str. 1 d."
+],
+"cls": "PR"
+}
+},
+"58": {
+"rules": [],
+"several": null
+},
+"N18": {
+"rules": [],
+"several": null
+},
+"N19": {
+"rules": [],
+"several": null
+},
+"N20": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"59": {
+"rules": [],
+"several": {
+"what": "Už Reglamento 2022/2065 25 straipsnio pažeidimus baudą pagal 1 dalį skiria Ryšių reguliavimo tarnyba, o pagal 3 dalį – Vartotojų teisių apsaugos tarnyba.",
+"law": "Informacinės visuomenės paslaugų įstatymas",
+"places": [
+"40 str. 1 d.",
+"40 str. 3 d."
+],
+"cls": "PR"
+}
+},
+"60": {
+"rules": [],
+"several": null
+},
+"N21": {
+"rules": [],
+"several": null
+},
+"61": {
+"rules": [],
+"several": null
+},
+"62": {
+"rules": [],
+"several": null
+},
+"N22": {
+"rules": [],
+"several": null
+},
+"N23": {
+"rules": [],
+"several": null
+},
+"64": {
+"rules": [],
+"several": null
+},
+"N24": {
+"rules": [],
+"several": null
+},
+"N25": {
+"rules": [],
+"several": null
+},
+"N26": {
+"rules": [],
+"several": null
+},
+"65": {
+"rules": [],
+"several": {
+"what": "Mokyklos vadovui leista prašyti vidutinės priežiūros, bet 12 straipsnio sąraše, kas gali to prašyti, mokyklos nėra.",
+"law": "Vaiko minimalios ir vidutinės priežiūros įstatymas",
+"places": [
+"31 str. 9 p.",
+"12 str. 2 d. 2 p."
+],
+"cls": "PR"
+}
+},
+"N27": {
+"rules": [],
+"several": null
+},
+"N28": {
+"rules": [],
+"several": null
+},
+"66": {
+"rules": [],
+"several": null
+},
+"N29": {
+"rules": [],
+"several": null
+},
+"N30": {
+"rules": [],
+"several": null
+},
+"67": {
+"rules": [],
+"several": null
+},
+"68": {
+"rules": [],
+"several": {
+"what": "17 straipsnyje mėnesio terminas skųsti nutarimą skaičiuojamas nuo nutarimo priėmimo, o 23 straipsnyje – nuo jo įteikimo.",
+"law": "Nesąžiningos komercinės veiklos vartotojams draudimo įstatymas",
+"places": [
+"17 str. 3 d.",
+"23 str. 1 d."
+],
+"cls": "PR"
+}
+},
+"N31": {
+"rules": [],
+"several": null
+},
+"69": {
+"rules": [],
+"several": {
+"what": "5 punkto įrašai pagal 1 punktą yra nuosavybės įrodymas, o pagal 2 punktą (intervalas 2–5) – nėra. Tikėtina, kad turėjo būti 2–4.",
+"law": "Finansinių priemonių rinkų įstatymas",
+"places": [
+"88 str. 5 d. 1 p.",
+"88 str. 5 d. 2 p."
+],
+"cls": "PR"
+}
+},
+"70": {
+"rules": [],
+"several": {
+"what": "Pagal 2 dalį tokią sąskaitą gali tvarkyti ir sąskaitų tvarkytojas, o pagal 3 dalį ją atidaro ir tvarko centrinis depozitoriumas.",
+"law": "Finansinių priemonių rinkų įstatymas",
+"places": [
+"88 str. 2 d.",
+"88 str. 3 d."
+],
+"cls": "PR"
+}
+},
+"N32": {
+"rules": [],
+"several": null
+},
+"N33": {
+"rules": [],
+"several": null
+},
+"71": {
+"rules": [
+"1"
+],
+"several": {
+"what": "Kelis kartus minimos „67 straipsnio 3 dalyje nustatytos priemonės“ ir tos dalies 5 punktas. Priemonių tekstas, buvęs 3 dalyje, dabar yra 4 dalyje; dabartinė 3 dalis yra apie privalomų nurodymų pagrindus ir turi tik 3 punktus.",
+"law": "Bankų įstatymas",
+"places": [
+"75^2 str. 5 d.",
+"75^2 str. 1 d.",
+"75^2 str. 4 d.",
+"75^2 str. 6 d."
+],
+"targets": 2
+}
+},
+"72": {
+"rules": [
+"1"
+],
+"several": null
+},
+"73": {
+"rules": [],
+"several": null
+},
+"N34": {
+"rules": [],
+"several": null
+},
+"74": {
+"rules": [
+"1"
+],
+"several": null
+},
+"75": {
+"rules": [],
+"several": null
+},
+"N35": {
+"rules": [],
+"several": null
+},
+"76": {
+"rules": [
+"1"
+],
+"several": null
+},
+"N36": {
+"rules": [],
+"several": null
+},
+"77": {
+"rules": [
+"2"
+],
+"several": {
+"what": "Tris kartus nurodomas šio įstatymo 15^3 straipsnis. Tokio straipsnio įstatyme nėra.",
+"law": "Investicijų įstatymas",
+"places": [
+"15^1 str. 2 d. 2 p.",
+"15^1 str. 3 d. 1 p.",
+"15^1 str. 4 d. 1 p."
+],
+"targets": 1
+}
+},
+"78": {
+"rules": [],
+"several": null
+},
+"79": {
+"rules": [],
+"several": null
+},
+"N37": {
+"rules": [],
+"several": null
+},
+"80": {
+"rules": [
+"1"
+],
+"several": null
+},
+"N38": {
+"rules": [],
+"several": null
+},
+"N39": {
+"rules": [],
+"several": null
+},
+"81": {
+"rules": [],
+"several": {
+"what": "9 ir 9^1 straipsniai turi tą patį pavadinimą, bet skirtingus koeficientus (K2 – 0,17 ir 0,2). Nė vienas nepažymėtas netekusiu galios.",
+"law": "Savivaldybių biudžetų pajamų nustatymo metodikos įstatymas",
+"places": [
+"9 str. 1 d. 2 p.",
+"9^1 str. 1 d. 2 p."
+],
+"cls": "PR"
+}
+},
+"N40": {
+"rules": [],
+"several": null
+},
+"82": {
+"rules": [],
+"several": {
+"what": "5 punktas apima visą turtą, nenurodytą 1–3 punktuose, taigi ir tą, kuris jau nurodytas 4 punkte. Tikėtina, kad turėjo būti „1, 2, 3 ir 4 punktuose“.",
+"law": "Nekilnojamojo turto mokesčio įstatymas",
+"places": [
+"9 str. 2 d. 4 p.",
+"9 str. 2 d. 5 p."
+],
+"cls": "PR"
+}
+},
+"83": {
+"rules": [
+"1"
+],
+"several": null
+},
+"84": {
+"rules": [],
+"several": null
+},
+"N41": {
+"rules": [],
+"several": null
+},
+"N42": {
+"rules": [],
+"several": null
+},
+"N43": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"85": {
+"rules": [],
+"several": {
+"what": "18 straipsnis sako, kad prestižas amortizuojamas, jei nenustatyta kitaip, o 19 straipsnio 2 dalis – kad neamortizuojamas, jei nenustatyta kitaip.",
+"law": "Pelno mokesčio įstatymas",
+"places": [
+"18 str. 1 d.",
+"19 str. 2 d."
+],
+"cls": "PR"
+}
+},
+"N44": {
+"rules": [],
+"several": null
+},
+"N45": {
+"rules": [],
+"several": null
+},
+"N46": {
+"rules": [],
+"several": null
+},
+"86": {
+"rules": [],
+"several": {
+"what": "Pagal 4 straipsnį bendrovė savo prievolėms užtikrinti gali įkeisti patikėjimo teise valdomą valstybės turtą, o 6 straipsnis sako, kad iš tokio turto išieškoti negalima.",
+"law": "Centralizuotai valdomo valstybės turto valdytojo įstatymas",
+"places": [
+"4 str. 6 d.",
+"6 str. 3 d."
+],
+"cls": "PR"
+}
+},
+"87": {
+"rules": [],
+"several": {
+"what": "Tris kartus nurodomas Valstybės ir savivaldybių turto valdymo, naudojimo ir disponavimo juo įstatymo 23^1 straipsnis. Tokio straipsnio nėra.",
+"law": "Valstybės ir savivaldybės įmonių įstatymas",
+"places": [
+"10 str. 2 d. 1 p.",
+"10 str. 2 d. 2 p.",
+"10 str. 2 d. 3 p."
+],
+"targets": 1
+}
+},
+"N47": {
+"rules": [],
+"several": null
+},
+"N48": {
+"rules": [],
+"several": null
+},
+"N49": {
+"rules": [],
+"several": null
+},
+"N50": {
+"rules": [],
+"several": null
+},
+"N51": {
+"rules": [],
+"several": null
+},
+"N52": {
+"rules": [],
+"several": null
+},
+"N53": {
+"rules": [],
+"several": null
+},
+"88": {
+"rules": [
+"3"
+],
+"several": null
+},
+"89": {
+"rules": [],
+"several": null
+},
+"90": {
+"rules": [
+"3"
+],
+"several": null
+},
+"N54": {
+"rules": [],
+"several": null
+},
+"N55": {
+"rules": [],
+"several": null
+},
+"91": {
+"rules": [],
+"several": null
+},
+"92": {
+"rules": [],
+"several": null
+},
+"N56": {
+"rules": [],
+"several": null
+},
+"N57": {
+"rules": [],
+"several": null
+},
+"93": {
+"rules": [],
+"several": null
+},
+"94": {
+"rules": [],
+"several": {
+"what": "Kita dalis sako, kad karantino dydį ir ribas tvirtina Vyriausybė.",
+"law": "Žmonių užkrečiamųjų ligų profilaktikos ir kontrolės įstatymas",
+"places": [
+"21 str. 2 d.",
+"21 str. 3 d."
+],
+"cls": "PR"
+}
+},
+"N58": {
+"rules": [],
+"several": {
+"what": "11 straipsnio 5 dalyje kalbama apie nepilnamečius, jaunesnius kaip 10 metų, o 6 dalyje apie vyresnius kaip 10 metų. Tiksliai 10 metų amžiaus vaikai nepatenka į nė vieną iš šių dalių.",
+"law": "Lietuvos Respublikos psichikos sveikatos priežiūros įstatymas",
+"places": [
+"11 str. 5 d.",
+"11 str. 6 d."
+],
+"cls": "TX"
+}
+},
+"95": {
+"rules": [],
+"several": {
+"what": "Pagal 4 dalį pirmininką atleidžia Seimas, o pagal 6 dalį jį gali atšaukti patys komisijos nariai.",
+"law": "Valstybinės kultūros paveldo komisijos įstatymas",
+"places": [
+"4 str. 4 d.",
+"4 str. 6 d."
+],
+"cls": "PR"
+}
+},
+"96": {
+"rules": [],
+"several": null
+},
+"97": {
+"rules": [],
+"several": null
+},
+"98": {
+"rules": [
+"3"
+],
+"several": null
+},
+"99": {
+"rules": [],
+"several": null
+},
+"100": {
+"rules": [],
+"several": {
+"what": "Pagal 26 straipsnį dėl turto perdavimo sprendžia ministras, pagal 40 straipsnį – Vyriausybė.",
+"law": "Profesinio mokymo įstatymas",
+"places": [
+"26 str. 2 d. 7 p.",
+"40 str. 1 d."
+],
+"cls": "PR"
+}
+},
+"101": {
+"rules": [],
+"several": {
+"what": "Profesinius standartus pagal 26 straipsnį rengia ministerija, pagal 13 straipsnį – kvalifikacijų tvarkymo institucija.",
+"law": "Profesinio mokymo įstatymas",
+"places": [
+"26 str. 1 d. 4 p.",
+"13 str. 14 d."
+],
+"cls": "PR"
+}
+},
+"102": {
+"rules": [],
+"several": {
+"what": "16 dalis leidžia atšaukti mokyklos vadovą tik dėl dviejų priežasčių, o 15 dalis leidžia jį atleisti ir dėl blogai įvertintos veiklos.",
+"law": "Švietimo įstatymas",
+"places": [
+"59 str. 15 d.",
+"59 str. 16 d."
+],
+"cls": "PR"
+}
+},
+"103": {
+"rules": [
+"3"
+],
+"several": null
+},
+"104": {
+"rules": [],
+"several": {
+"what": "14^1 straipsnis viešuosius vandens tiekėjus leidžia reorganizuoti tik jungimo būdu.",
+"law": "Geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymas",
+"places": [
+"13 str. 6 d.",
+"14^1 str."
+],
+"cls": "PR"
+}
+},
+"105": {
+"rules": [],
+"several": null
+},
+"N59": {
+"rules": [],
+"several": null
+},
+"106": {
+"rules": [
+"1"
+],
+"several": null
+},
+"107": {
+"rules": [],
+"several": null
+},
+"108": {
+"rules": [],
+"several": {
+"what": "Apie nagrinėjimą galima pranešti likus 10 darbo dienų (71 str. 4 d.), tad 14 dienų paaiškinimams nebelieka.",
+"law": "Žuvininkystės įstatymas",
+"places": [
+"71 str. 4 d.",
+"72 str. 1 d."
+],
+"cls": "PR"
+}
+},
+"N60": {
+"rules": [],
+"several": null
+},
+"N61": {
+"rules": [],
+"several": null
+},
+"N62": {
+"rules": [],
+"several": null
+},
+"N63": {
+"rules": [
+"3"
+],
+"several": null
+},
+"N64": {
+"rules": [
+"3"
+],
+"several": null
+},
+"109": {
+"rules": [
+"2"
+],
+"several": null
+},
+"110": {
+"rules": [
+"2"
+],
+"several": null
+},
+"111": {
+"rules": [
+"2"
+],
+"several": null
+},
+"112": {
+"rules": [
+"2",
+"3"
+],
+"several": null
+},
+"113": {
+"rules": [],
+"several": {
+"what": "Kai projektas būtinas, o leidimas – ne, 24 dalis reikalavimus ima pagal sutarties pasirašymo dieną, o 26 dalis – pagal sutarties įsigaliojimo dieną.",
+"law": "Statybos įstatymas",
+"places": [
+"24 str. 24 d.",
+"24 str. 26 d."
+],
+"cls": "PR"
+}
+},
+"N65": {
+"rules": [],
+"several": null
+},
+"114": {
+"rules": [],
+"several": null
+},
+"115": {
+"rules": [],
+"several": null
+},
+"116": {
+"rules": [],
+"several": null
+},
+"N66": {
+"rules": [],
+"several": null
+},
+"N67": {
+"rules": [],
+"several": null
+},
+"117": {
+"rules": [],
+"several": null
+},
+"118": {
+"rules": [],
+"several": null
+},
+"N68": {
+"rules": [],
+"several": {
+"what": "26 straipsnio 13 dalies 1 punkte pažeidimus už 15, 15^1 ir 16 straipsnius skiria Narkotikų, tabako ir alkoholio kontrolės departamentas, o 4 punkte tuos pačius straipsnius – savivaldybių administracijos. Kompetencija nepaskirstyta.",
+"law": "Lietuvos Respublikos tabako, tabako gaminių ir su jais susijusių gaminių kontrolės įstatymas",
+"places": [
+"26 str. 13 d. 1 p.",
+"26 str. 13 d. 4 p."
+],
+"cls": "PR"
+}
+},
+"119": {
+"rules": [],
+"several": null
+},
+"120": {
+"rules": [],
+"several": null
+},
+"121": {
+"rules": [],
+"several": null
+},
+"122": {
+"rules": [],
+"several": null
+},
+"123": {
+"rules": [],
+"several": null
+},
+"N69": {
+"rules": [],
+"several": null
+},
+"N70": {
+"rules": [
+"3"
+],
+"several": null
+},
+"124": {
+"rules": [],
+"several": null
+},
+"125": {
+"rules": [],
+"several": null
+},
+"126": {
+"rules": [
+"3"
+],
+"several": null
+},
+"N71": {
+"rules": [],
+"several": null
+},
+"127": {
+"rules": [
+"1"
+],
+"several": null
+},
+"128": {
+"rules": [
+"1"
+],
+"several": {
+"what": "Dvi sąvokos – pašarų ūkio subjekto „patvirtinimas“ ir „registravimas“ – atskiriamos pagal veiklą, „nurodytą šio įstatymo 5 straipsnio 4 dalyje“. 5 straipsnyje yra trys dalys.",
+"law": "Pašarų įstatymas",
+"places": [
+"3 str. 16 d.",
+"3 str. 17 d."
+],
+"targets": 1
+}
+},
+"129": {
+"rules": [],
+"several": null
+},
+"130": {
+"rules": [],
+"several": null
+},
+"N72": {
+"rules": [],
+"several": null
+},
+"N73": {
+"rules": [],
+"several": null
+},
+"N74": {
+"rules": [],
+"several": null
+},
+"131": {
+"rules": [
+"3"
+],
+"several": null
+},
+"132": {
+"rules": [],
+"several": null
+},
+"N75": {
+"rules": [],
+"several": null
+},
+"133": {
+"rules": [],
+"several": null
+},
+"134": {
+"rules": [],
+"several": null
+},
+"135": {
+"rules": [],
+"several": null
+},
+"N76": {
+"rules": [],
+"several": {
+"what": "21 straipsnio 4 dalies 6 punkte Institutui priskiriamas sprendimų dėl drausminių nuobaudų priėmimas. 26 straipsnio 6 dalyje nuobaudas gali skirti Patentinių patikėtinių profesinės etikos komisija, todėl kompetentingos institucijos nesutampa.",
+"law": "Lietuvos Respublikos patentinių patikėtinių įstatymas",
+"places": [
+"21 str. 4 d. 6 p.",
+"26 str. 6 d."
+],
+"cls": "PR"
+}
+},
+"136": {
+"rules": [],
+"several": null
+},
+"137": {
+"rules": [],
+"several": null
+},
+"N77": {
+"rules": [],
+"several": null
+},
+"N78": {
+"rules": [],
+"several": null
+},
+"N79": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"N80": {
+"rules": [],
+"several": {
+"what": "2 straipsnio 23 dalyje želdyno pertvarkymas apibrėžiamas kaip šalinimas ne mažiau kaip 20 procentų, o 28 dalyje tvarkymas kaip šalinimas iki 20 procentų. Tiksliai 20 procentų patenka į abu apibrėžimus.",
+"law": "Lietuvos Respublikos želdynų įstatymas",
+"places": [
+"2 str. 23 d.",
+"2 str. 28 d."
+],
+"cls": "PR"
+}
+},
+"138": {
+"rules": [
+"1"
+],
+"several": null
+},
+"139": {
+"rules": [
+"3"
+],
+"several": null
+},
+"N81": {
+"rules": [],
+"several": null
+},
+"140": {
+"rules": [
+"3"
+],
+"several": null
+},
+"N82": {
+"rules": [
+"3"
+],
+"several": null
+},
+"141": {
+"rules": [],
+"several": null
+},
+"142": {
+"rules": [],
+"several": null
+},
+"N83": {
+"rules": [
+"3"
+],
+"several": null
+},
+"143": {
+"rules": [],
+"several": null
+},
+"144": {
+"rules": [],
+"several": {
+"what": "Išimtis – informacija, „nurodyta šio kodekso 2.44 straipsnio 3 dalyje“. Ši dalis neteko galios.",
+"law": "Civilinis kodeksas",
+"places": [
+"2.55 str. 2 d.",
+"2.58 str. 2 d."
+],
+"targets": 1
+}
+},
+"145": {
+"rules": [],
+"several": null
+},
+"146": {
+"rules": [],
+"several": null
+},
+"N84": {
+"rules": [],
+"several": null
+},
+"147": {
+"rules": [],
+"several": null
+},
+"148": {
+"rules": [],
+"several": null
+},
+"149": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"N85": {
+"rules": [],
+"several": null
+},
+"150": {
+"rules": [],
+"several": {
+"what": "Pagalbos poreikis „nuo 4 iki 6 valandų per parą“ ir „ne ilgiau kaip 4 valandas per parą“ – lygiai 4 valandos patenka į abu lygius.",
+"law": "Asmens su negalia teisių apsaugos pagrindų įstatymas",
+"places": [
+"20 str. 2 d. 3 p.",
+"20 str. 2 d. 4 p."
+],
+"cls": "PR"
+}
+},
+"151": {
+"rules": [
+"1"
+],
+"several": {
+"what": "Nutarimo teisinis pagrindas – Lietuvos banko įstatymo 8 straipsnio 1 dalies 7, 8 ar 9 punktas. Tų punktų dabartinis tekstas nebe tas, kuriuo remtasi.",
+"law": "Lietuvos banko valdyba 2003-05-08 nutarimas Nr. 46: Dėl pinigų finansinių institucijų bala",
+"places": [
+"preambulė str.",
+"preambulė str.",
+"preambulė str.",
+"preambulė str.",
+"preambulė str.",
+"preambulė str."
+],
+"targets": 3
+}
+},
+"152": {
+"rules": [],
+"several": {
+"what": "Nutarimo teisinis pagrindas – straipsnis, kuris neteko galios: Kredito unijų įstatymo 69 straipsnis (nuo 2024-01-01), 52 straipsnis (nuo 2023-01-01), Lietuvos banko įstatymo 46^1 straipsnis (nuo 2012-01-01).",
+"law": "Lietuvos banko valdyba 2008-12-16 nutarimas Nr. 195: Dėl Lietuvos banko išduodamų leidimų ",
+"places": [
+"preambulė str.",
+"preambulė str.",
+"preambulė str."
+],
+"targets": 3
+}
+},
+"153": {
+"rules": [
+"1"
+],
+"several": {
+"what": "Nutarimo teisinis pagrindas – įstatymo nuostata, kurios dabartinis tekstas kalba apie ką kita arba kurios nebėra: Statybos įstatymo 37 straipsnio 8 dalis, Vartojimo kredito įstatymo 21^1 straipsnis ir kitos.",
+"law": "Lietuvos banko valdyba 2012-10-23 nutarimas Nr. 03-226: Dėl Statinio statybos techninio pr",
+"places": [
+"preambulė str.",
+"preambulė str.",
+"preambulė str.",
+"preambulė str.",
+"preambulė str.",
+"preambulė str.",
+"preambulė str."
+],
+"targets": 5
+}
+},
+"154": {
+"rules": [],
+"several": null
+},
+"155": {
+"rules": [],
+"several": null
+},
+"156": {
+"rules": [],
+"several": null
+},
+"157": {
+"rules": [],
+"several": null
+},
+"158": {
+"rules": [],
+"several": null
+},
+"159": {
+"rules": [],
+"several": null
+},
+"160": {
+"rules": [],
+"several": null
+},
+"161": {
+"rules": [],
+"several": null
+},
+"162": {
+"rules": [],
+"several": null
+},
+"163": {
+"rules": [
+"3"
+],
+"several": null
+},
+"164": {
+"rules": [],
+"several": null
+},
+"165": {
+"rules": [],
+"several": null
+},
+"N86": {
+"rules": [],
+"several": null
+},
+"166": {
+"rules": [],
+"several": null
+},
+"167": {
+"rules": [
+"3"
+],
+"several": {
+"what": "Paskyrimas į žemesnės pakopos teismą yra 63 straipsnio 3 dalyje; 2 dalis – apie perkėlimą.",
+"law": "Teismų įstatymas",
+"places": [
+"91^1 str. 2 d. 2 p.",
+"91^2 str. 3 d."
+],
+"cls": "ND"
+}
+},
+"168": {
+"rules": [],
+"several": null
+},
+"169": {
+"rules": [
+"3"
+],
+"several": {
+"what": "Skatinimo taisyklėje neminimi Seimo priimti valstybės tarnautojai, nors 25 straipsnis juos mini. Tas pats – 34 straipsnio 2 dalyje.",
+"law": "Valstybės tarnybos įstatymas",
+"places": [
+"22 str. 1 d.",
+"34 str. 2 d."
+],
+"cls": "PR"
+}
+},
+"170": {
+"rules": [],
+"several": null
+},
+"171": {
+"rules": [
+"3"
+],
+"several": {
+"what": "Institucijoms priskirti nusižengimai pagal 333^1, 334 ir 395 straipsnius, kurių kodekse nėra.",
+"law": "Administracinių nusižengimų kodeksas",
+"places": [
+"589 str. 45 p.",
+"589 str. 63 p."
+],
+"cls": "ND"
+}
+},
+"172": {
+"rules": [
+"3"
+],
+"several": null
+},
+"173": {
+"rules": [],
+"several": null
+},
+"N87": {
+"rules": [],
+"several": null
+},
+"174": {
+"rules": [],
+"several": null
+},
+"N88": {
+"rules": [],
+"several": null
+},
+"175": {
+"rules": [],
+"several": null
+},
+"176": {
+"rules": [],
+"several": null
+},
+"N89": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"177": {
+"rules": [],
+"several": null
+},
+"178": {
+"rules": [
+"3"
+],
+"several": null
+},
+"179": {
+"rules": [
+"1"
+],
+"several": null
+},
+"180": {
+"rules": [],
+"several": null
+},
+"181": {
+"rules": [],
+"several": null
+},
+"182": {
+"rules": [
+"3"
+],
+"several": null
+},
+"183": {
+"rules": [],
+"several": null
+},
+"184": {
+"rules": [],
+"several": null
+},
+"185": {
+"rules": [
+"3"
+],
+"several": {
+"what": "Jaunasis policijos rėmėjas – nuo 12 metų, bet policijos rėmėju galima būti tik nuo 16 metų. Aiškios išimties nėra: 7 straipsnio 6 dalis jaunųjų rėmėjų priėmimą palieka komisaro įsakymui.",
+"law": "Policijos rėmėjų įstatymas",
+"places": [
+"2 str. 2 d.",
+"7 str. 1 d."
+],
+"cls": "PR"
+}
+},
+"186": {
+"rules": [],
+"several": null
+},
+"187": {
+"rules": [],
+"several": null
+},
+"188": {
+"rules": [],
+"several": {
+"what": "Viena norma saugo nuomininkus, turinčius nepilnamečių vaikų, kita – turinčius vaikų apskritai. Abi nukreipia viena į kitą.",
+"law": "Civilinis kodeksas",
+"places": [
+"6.578 str. 4 d.",
+"6.587 str. 2 d."
+],
+"cls": "PR"
+}
+},
+"189": {
+"rules": [],
+"several": null
+},
+"190": {
+"rules": [],
+"several": null
+},
+"191": {
+"rules": [],
+"several": null
+},
+"192": {
+"rules": [],
+"several": null
+},
+"193": {
+"rules": [],
+"several": null
+},
+"194": {
+"rules": [],
+"several": null
+},
+"195": {
+"rules": [
+"3"
+],
+"several": null
+},
+"196": {
+"rules": [],
+"several": null
+},
+"197": {
+"rules": [
+"2",
+"3"
+],
+"several": null
+},
+"198": {
+"rules": [],
+"several": null
+},
+"199": {
+"rules": [],
+"several": null
+},
+"200": {
+"rules": [],
+"several": null
+},
+"201": {
+"rules": [],
+"several": null
+},
+"202": {
+"rules": [
+"3"
+],
+"several": null
+},
+"203": {
+"rules": [],
+"several": null
+},
+"N90": {
+"rules": [],
+"several": {
+"what": "4 dalis sako, kad steigiamos asociacijos įstatus per 3 dienas pasirašo steigimo sutartyje nurodytas ar steigiamojo susirinkimo įgaliotas asmuo, o 5 dalis (pakeista 2023 m.) – kad juos pasirašo išrinktas vienasmenis valdymo organas (vadovas). 2023 m. keičiant 5 dalį 4 dalis nebuvo suderinta.",
+"law": "Lietuvos Respublikos asociacijų įstatymas",
+"places": [
+"12 str. 4 d.",
+"12 str. 5 d."
+],
+"cls": "PR"
+}
+},
+"204": {
+"rules": [],
+"several": null
+},
+"205": {
+"rules": [],
+"several": null
+},
+"206": {
+"rules": [],
+"several": null
+},
+"207": {
+"rules": [],
+"several": null
+},
+"208": {
+"rules": [],
+"several": null
+},
+"209": {
+"rules": [],
+"several": null
+},
+"210": {
+"rules": [],
+"several": null
+},
+"211": {
+"rules": [],
+"several": null
+},
+"212": {
+"rules": [],
+"several": null
+},
+"213": {
+"rules": [],
+"several": null
+},
+"214": {
+"rules": [],
+"several": null
+},
+"N91": {
+"rules": [],
+"several": null
+},
+"215": {
+"rules": [],
+"several": null
+},
+"216": {
+"rules": [],
+"several": null
+},
+"217": {
+"rules": [],
+"several": null
+},
+"218": {
+"rules": [],
+"several": null
+},
+"219": {
+"rules": [],
+"several": null
+},
+"220": {
+"rules": [],
+"several": {
+"what": "Tiekėjas, kurio pajamos lygiai 350 mln. eurų, patenka į abi įstatymo taikymo ribas.",
+"law": "Nesąžiningos prekybos praktikos žemės ūkio ir maisto produktų tiekimo grandinėje draudimo įstatymas",
+"places": [
+"1 str. 2 d. 1 p.",
+"1 str. 7 d. 1 p."
+],
+"cls": "PR"
+}
+},
+"221": {
+"rules": [],
+"several": null
+},
+"222": {
+"rules": [],
+"several": null
+},
+"223": {
+"rules": [],
+"several": null
+},
+"224": {
+"rules": [
+"1"
+],
+"several": null
+},
+"225": {
+"rules": [],
+"several": null
+},
+"226": {
+"rules": [],
+"several": null
+},
+"227": {
+"rules": [],
+"several": null
+},
+"228": {
+"rules": [],
+"several": null
+},
+"229": {
+"rules": [],
+"several": null
+},
+"230": {
+"rules": [],
+"several": null
+},
+"231": {
+"rules": [],
+"several": null
+},
+"232": {
+"rules": [
+"3"
+],
+"several": null
+},
+"233": {
+"rules": [],
+"several": null
+},
+"234": {
+"rules": [],
+"several": null
+},
+"235": {
+"rules": [],
+"several": null
+},
+"236": {
+"rules": [],
+"several": null
+},
+"237": {
+"rules": [
+"3"
+],
+"several": null
+},
+"238": {
+"rules": [],
+"several": null
+},
+"240": {
+"rules": [],
+"several": null
+},
+"241": {
+"rules": [],
+"several": null
+},
+"242": {
+"rules": [],
+"several": null
+},
+"243": {
+"rules": [
+"3"
+],
+"several": null
+},
+"244": {
+"rules": [
+"3"
+],
+"several": null
+},
+"245": {
+"rules": [],
+"several": null
+},
+"246": {
+"rules": [],
+"several": null
+},
+"247": {
+"rules": [
+"3"
+],
+"several": null
+},
+"248": {
+"rules": [],
+"several": null
+},
+"N92": {
+"rules": [],
+"several": null
+},
+"249": {
+"rules": [],
+"several": null
+},
+"250": {
+"rules": [],
+"several": null
+},
+"251": {
+"rules": [],
+"several": null
+},
+"N93": {
+"rules": [
+"3"
+],
+"several": null
+},
+"252": {
+"rules": [],
+"several": null
+},
+"253": {
+"rules": [],
+"several": null
+},
+"254": {
+"rules": [],
+"several": null
+},
+"255": {
+"rules": [
+"3"
+],
+"several": null
+},
+"256": {
+"rules": [],
+"several": null
+},
+"257": {
+"rules": [],
+"several": null
+},
+"258": {
+"rules": [
+"3"
+],
+"several": null
+},
+"259": {
+"rules": [
+"2"
+],
+"several": null
+},
+"260": {
+"rules": [],
+"several": null
+},
+"261": {
+"rules": [],
+"several": null
+},
+"262": {
+"rules": [],
+"several": null
+},
+"263": {
+"rules": [],
+"several": null
+},
+"264": {
+"rules": [],
+"several": null
+},
+"265": {
+"rules": [],
+"several": null
+},
+"266": {
+"rules": [
+"3"
+],
+"several": null
+},
+"267": {
+"rules": [],
+"several": null
+},
+"268": {
+"rules": [],
+"several": null
+},
+"269": {
+"rules": [],
+"several": null
+},
+"270": {
+"rules": [
+"3"
+],
+"several": null
+},
+"271": {
+"rules": [],
+"several": null
+},
+"272": {
+"rules": [],
+"several": null
+},
+"273": {
+"rules": [
+"2",
+"3"
+],
+"several": {
+"what": "109^1 straipsnyje yra tik aštuonios dalys, o sąraše minima devintoji.",
+"law": "Aplinkos apsaugos įstatymas",
+"places": [
+"37 str. 1 d. 1 p.",
+"37 str. 1 d. 6 p."
+],
+"cls": "ND"
+}
+},
+"274": {
+"rules": [
+"2"
+],
+"several": null
+},
+"275": {
+"rules": [
+"1",
+"2",
+"3"
+],
+"several": null
+},
+"276": {
+"rules": [],
+"several": null
+},
+"277": {
+"rules": [],
+"several": null
+},
+"278": {
+"rules": [
+"3"
+],
+"several": null
+},
+"279": {
+"rules": [],
+"several": null
+},
+"280": {
+"rules": [],
+"several": null
+},
+"281": {
+"rules": [],
+"several": null
+},
+"282": {
+"rules": [
+"3"
+],
+"several": {
+"what": "Sukeisti 10^1 dalies punktai: pažeidimų ištaisymui skirtas 1 punktas, o cituojamas 2, ir atvirkščiai 11^1 dalyje.",
+"law": "Nekilnojamojo turto kadastro įstatymas",
+"places": [
+"11 str. 11 d.",
+"11 str. 11^1 d."
+],
+"cls": "ND"
+}
+},
+"283": {
+"rules": [],
+"several": null
+},
+"284": {
+"rules": [
+"1",
+"3"
+],
+"several": {
+"what": "Žemės gelmių apibrėžime nėra teritorinės jūros, o 3 straipsnis ją įtraukia.",
+"law": "Žemės gelmių įstatymas",
+"places": [
+"2 str. 18 p.",
+"3 str."
+],
+"cls": "PR"
+}
+},
+"285": {
+"rules": [],
+"several": null
+},
+"286": {
+"rules": [],
+"several": null
+},
+"287": {
+"rules": [],
+"several": null
+},
+"288": {
+"rules": [],
+"several": null
+},
+"289": {
+"rules": [],
+"several": null
+},
+"290": {
+"rules": [],
+"several": null
+},
+"291": {
+"rules": [],
+"several": null
+},
+"292": {
+"rules": [
+"3"
+],
+"several": null
+},
+"293": {
+"rules": [],
+"several": null
+},
+"294": {
+"rules": [
+"3"
+],
+"several": null
+},
+"295": {
+"rules": [],
+"several": null
+},
+"296": {
+"rules": [],
+"several": null
+},
+"297": {
+"rules": [],
+"several": null
+},
+"298": {
+"rules": [],
+"several": null
+},
+"299": {
+"rules": [],
+"several": null
+},
+"300": {
+"rules": [],
+"several": null
+},
+"301": {
+"rules": [
+"1"
+],
+"several": {
+"what": "Septynios nuorodos į Koncesijų ir Statybos įstatymų vietas, kurių po naujų tų įstatymų redakcijų nebėra.",
+"law": "Branduolinės (atominės) elektrinės įstatymas",
+"places": [
+"2 str. 13 d.",
+"10 str. 4 d. 5 p.",
+"10 str. 4 d. 6 p.",
+"10 str. 4 d. 7 p.",
+"16 str. 1 d."
+],
+"targets": 7
+}
+},
+"302": {
+"rules": [],
+"several": null
+},
+"303": {
+"rules": [
+"3"
+],
+"several": null
+},
+"304": {
+"rules": [
+"3"
+],
+"several": null
+},
+"305": {
+"rules": [
+"3"
+],
+"several": null
+},
+"306": {
+"rules": [],
+"several": null
+},
+"307": {
+"rules": [],
+"several": null
+},
+"308": {
+"rules": [],
+"several": null
+},
+"309": {
+"rules": [],
+"several": null
+},
+"310": {
+"rules": [],
+"several": null
+},
+"N94": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"311": {
+"rules": [],
+"several": null
+},
+"312": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"313": {
+"rules": [],
+"several": null
+},
+"314": {
+"rules": [],
+"several": null
+},
+"315": {
+"rules": [],
+"several": null
+},
+"316": {
+"rules": [],
+"several": null
+},
+"317": {
+"rules": [],
+"several": null
+},
+"318": {
+"rules": [],
+"several": null
+},
+"319": {
+"rules": [],
+"several": null
+},
+"320": {
+"rules": [],
+"several": null
+},
+"321": {
+"rules": [],
+"several": null
+},
+"322": {
+"rules": [],
+"several": {
+"what": "43 straipsnis leidimo nekomerciniams užsienio orlaivių skrydžiams nereikalauja niekada, o 45 straipsnis – tik jei orlaivis registruotas ICAO valstybėje.",
+"law": "Aviacijos įstatymas",
+"places": [
+"43 str. 6 d.",
+"45 str. 1 d."
+],
+"cls": "PR"
+}
+},
+"323": {
+"rules": [],
+"several": null
+},
+"324": {
+"rules": [],
+"several": null
+},
+"325": {
+"rules": [],
+"several": null
+},
+"326": {
+"rules": [],
+"several": null
+},
+"327": {
+"rules": [],
+"several": null
+},
+"328": {
+"rules": [],
+"several": null
+},
+"329": {
+"rules": [],
+"several": null
+},
+"330": {
+"rules": [],
+"several": null
+},
+"331": {
+"rules": [],
+"several": null
+},
+"332": {
+"rules": [],
+"several": null
+},
+"333": {
+"rules": [
+"2"
+],
+"several": null
+},
+"334": {
+"rules": [],
+"several": null
+},
+"335": {
+"rules": [
+"3"
+],
+"several": null
+},
+"336": {
+"rules": [],
+"several": null
+},
+"337": {
+"rules": [],
+"several": null
+},
+"338": {
+"rules": [],
+"several": null
+},
+"339": {
+"rules": [],
+"several": null
+},
+"340": {
+"rules": [],
+"several": null
+},
+"341": {
+"rules": [],
+"several": null
+},
+"342": {
+"rules": [
+"3"
+],
+"several": null
+},
+"343": {
+"rules": [],
+"several": null
+},
+"344": {
+"rules": [],
+"several": {
+"what": "Minimas Turto ir verslo vertinimo pagrindų įstatymas. Jis negalioja nuo 2026-05-01.",
+"law": "Turto ir verslo vertintojų rūmų įstatymas",
+"places": [
+"22 str. 2 d.",
+"3 str. 2 d. 3 p.",
+"5 str. 2 d.",
+"161 str. 4 d.",
+"16 str. 10 d."
+],
+"targets": 1
+}
+},
+"345": {
+"rules": [],
+"several": null
+},
+"346": {
+"rules": [],
+"several": null
+},
+"347": {
+"rules": [],
+"several": null
+},
+"348": {
+"rules": [],
+"several": null
+},
+"349": {
+"rules": [],
+"several": null
+},
+"350": {
+"rules": [],
+"several": null
+},
+"N95": {
+"rules": [],
+"several": null
+},
+"351": {
+"rules": [
+"1"
+],
+"several": null
+},
+"352": {
+"rules": [],
+"several": null
+},
+"353": {
+"rules": [],
+"several": null
+},
+"354": {
+"rules": [
+"3"
+],
+"several": null
+},
+"355": {
+"rules": [],
+"several": null
+},
+"356": {
+"rules": [],
+"several": null
+},
+"357": {
+"rules": [],
+"several": null
+},
+"358": {
+"rules": [],
+"several": null
+},
+"359": {
+"rules": [],
+"several": null
+},
+"360": {
+"rules": [],
+"several": null
+},
+"361": {
+"rules": [],
+"several": null
+},
+"362": {
+"rules": [],
+"several": null
+},
+"363": {
+"rules": [
+"3"
+],
+"several": null
+},
+"N96": {
+"rules": [],
+"several": null
+},
+"364": {
+"rules": [],
+"several": null
+},
+"365": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"366": {
+"rules": [],
+"several": null
+},
+"367": {
+"rules": [],
+"several": null
+},
+"368": {
+"rules": [],
+"several": null
+},
+"369": {
+"rules": [],
+"several": null
+},
+"370": {
+"rules": [],
+"several": null
+},
+"371": {
+"rules": [
+"2"
+],
+"several": null
+},
+"372": {
+"rules": [],
+"several": null
+},
+"373": {
+"rules": [],
+"several": null
+},
+"374": {
+"rules": [],
+"several": null
+},
+"375": {
+"rules": [],
+"several": {
+"what": "10 straipsnyje gaminio naudojimą pagrįsta veikla pripažįsta sveikatos apsaugos ministras, o pagal 4 straipsnio 2 dalį ir 9 straipsnį tai daro Radiacinės saugos centras.",
+"law": "Radiacinės saugos įstatymas",
+"places": [
+"10 str. 1 d. 2 p.",
+"4 str. 2 d."
+],
+"cls": "PR"
+}
+},
+"376": {
+"rules": [],
+"several": null
+},
+"377": {
+"rules": [],
+"several": null
+},
+"378": {
+"rules": [
+"3"
+],
+"several": null
+},
+"379": {
+"rules": [],
+"several": null
+},
+"380": {
+"rules": [],
+"several": null
+},
+"381": {
+"rules": [
+"1"
+],
+"several": null
+},
+"382": {
+"rules": [],
+"several": null
+},
+"383": {
+"rules": [],
+"several": null
+},
+"384": {
+"rules": [],
+"several": null
+},
+"385": {
+"rules": [
+"1"
+],
+"several": null
+},
+"386": {
+"rules": [
+"1"
+],
+"several": null
+},
+"387": {
+"rules": [],
+"several": null
+},
+"388": {
+"rules": [
+"1"
+],
+"several": null
+},
+"389": {
+"rules": [],
+"several": null
+},
+"390": {
+"rules": [
+"1"
+],
+"several": null
+},
+"391": {
+"rules": [
+"3"
+],
+"several": null
+},
+"392": {
+"rules": [],
+"several": null
+},
+"393": {
+"rules": [],
+"several": null
+},
+"394": {
+"rules": [],
+"several": null
+},
+"N97": {
+"rules": [
+"3"
+],
+"several": null
+},
+"395": {
+"rules": [],
+"several": null
+},
+"396": {
+"rules": [
+"2"
+],
+"several": null
+},
+"397": {
+"rules": [
+"2"
+],
+"several": null
+},
+"398": {
+"rules": [],
+"several": null
+},
+"399": {
+"rules": [],
+"several": null
+},
+"400": {
+"rules": [],
+"several": null
+},
+"401": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"N98": {
+"rules": [],
+"several": null
+},
+"402": {
+"rules": [
+"2"
+],
+"several": null
+},
+"403": {
+"rules": [],
+"several": null
+},
+"404": {
+"rules": [],
+"several": null
+},
+"N99": {
+"rules": [],
+"several": null
+},
+"405": {
+"rules": [],
+"several": null
+},
+"406": {
+"rules": [],
+"several": null
+},
+"N100": {
+"rules": [],
+"several": null
+},
+"N101": {
+"rules": [],
+"several": null
+},
+"407": {
+"rules": [],
+"several": null
+},
+"408": {
+"rules": [],
+"several": null
+},
+"409": {
+"rules": [],
+"several": null
+},
+"410": {
+"rules": [],
+"several": null
+},
+"411": {
+"rules": [
+"3"
+],
+"several": null
+},
+"412": {
+"rules": [],
+"several": null
+},
+"413": {
+"rules": [
+"3"
+],
+"several": null
+},
+"414": {
+"rules": [],
+"several": null
+},
+"415": {
+"rules": [],
+"several": null
+},
+"416": {
+"rules": [],
+"several": null
+},
+"417": {
+"rules": [],
+"several": null
+},
+"418": {
+"rules": [],
+"several": null
+},
+"419": {
+"rules": [],
+"several": null
+},
+"420": {
+"rules": [],
+"several": null
+},
+"N102": {
+"rules": [],
+"several": null
+},
+"421": {
+"rules": [],
+"several": null
+},
+"N103": {
+"rules": [],
+"several": null
+},
+"422": {
+"rules": [],
+"several": null
+},
+"423": {
+"rules": [
+"2"
+],
+"several": null
+},
+"N104": {
+"rules": [
+"2"
+],
+"several": null
+},
+"424": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"425": {
+"rules": [],
+"several": null
+},
+"426": {
+"rules": [],
+"several": null
+},
+"427": {
+"rules": [],
+"several": null
+},
+"428": {
+"rules": [],
+"several": null
+},
+"429": {
+"rules": [
+"3"
+],
+"several": null
+},
+"430": {
+"rules": [],
+"several": null
+},
+"431": {
+"rules": [],
+"several": null
+},
+"432": {
+"rules": [],
+"several": null
+},
+"433": {
+"rules": [],
+"several": null
+},
+"434": {
+"rules": [],
+"several": null
+},
+"435": {
+"rules": [],
+"several": null
+},
+"436": {
+"rules": [],
+"several": null
+},
+"437": {
+"rules": [
+"2"
+],
+"several": {
+"what": "6 straipsnis nuosavybės dokumentus liepia pridėti prie prašymo, o 5 straipsnis leidžia juos pateikti per metus po jo.",
+"law": "Religinių bendrijų teisės į išlikusį nekilnojamąjį turtą atkūrimo tvarkos įstatymas",
+"places": [
+"5 str.",
+"6 str."
+],
+"cls": "PR"
+}
+},
+"438": {
+"rules": [],
+"several": null
+},
+"442": {
+"rules": [
+"3"
+],
+"several": null
+},
+"443": {
+"rules": [],
+"several": null
+},
+"444": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"N105": {
+"rules": [],
+"several": null
+},
+"N106": {
+"rules": [],
+"several": null
+},
+"445": {
+"rules": [],
+"several": null
+},
+"446": {
+"rules": [
+"3"
+],
+"several": null
+},
+"N107": {
+"rules": [
+"3"
+],
+"several": null
+},
+"447": {
+"rules": [],
+"several": null
+},
+"N108": {
+"rules": [],
+"several": null
+},
+"448": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"N109": {
+"rules": [],
+"several": null
+},
+"449": {
+"rules": [],
+"several": null
+},
+"450": {
+"rules": [
+"3"
+],
+"several": null
+},
+"451": {
+"rules": [],
+"several": null
+},
+"N110": {
+"rules": [],
+"several": null
+},
+"452": {
+"rules": [],
+"several": null
+},
+"453": {
+"rules": [],
+"several": null
+},
+"454": {
+"rules": [],
+"several": null
+},
+"455": {
+"rules": [],
+"several": null
+},
+"456": {
+"rules": [],
+"several": null
+},
+"457": {
+"rules": [],
+"several": null
+},
+"458": {
+"rules": [],
+"several": null
+},
+"459": {
+"rules": [],
+"several": null
+},
+"460": {
+"rules": [],
+"several": null
+},
+"461": {
+"rules": [
+"3"
+],
+"several": null
+},
+"462": {
+"rules": [],
+"several": null
+},
+"463": {
+"rules": [],
+"several": null
+},
+"464": {
+"rules": [],
+"several": null
+},
+"465": {
+"rules": [
+"3"
+],
+"several": null
+},
+"466": {
+"rules": [],
+"several": null
+},
+"467": {
+"rules": [],
+"several": null
+},
+"468": {
+"rules": [],
+"several": null
+},
+"469": {
+"rules": [],
+"several": null
+},
+"470": {
+"rules": [],
+"several": null
+},
+"471": {
+"rules": [],
+"several": null
+},
+"472": {
+"rules": [],
+"several": null
+},
+"473": {
+"rules": [],
+"several": null
+},
+"474": {
+"rules": [],
+"several": null
+},
+"475": {
+"rules": [],
+"several": null
+},
+"476": {
+"rules": [],
+"several": null
+},
+"477": {
+"rules": [],
+"several": null
+},
+"478": {
+"rules": [],
+"several": null
+},
+"479": {
+"rules": [],
+"several": null
+},
+"480": {
+"rules": [],
+"several": null
+},
+"481": {
+"rules": [],
+"several": null
+},
+"482": {
+"rules": [],
+"several": null
+},
+"483": {
+"rules": [],
+"several": null
+},
+"484": {
+"rules": [],
+"several": null
+},
+"485": {
+"rules": [],
+"several": null
+},
+"486": {
+"rules": [],
+"several": null
+},
+"487": {
+"rules": [],
+"several": null
+},
+"488": {
+"rules": [
+"1",
+"3"
+],
+"several": null
+},
+"489": {
+"rules": [
+"2"
+],
+"several": null
+},
+"490": {
+"rules": [
+"2"
+],
+"several": null
+},
+"491": {
+"rules": [],
+"several": null
+},
+"492": {
+"rules": [],
+"several": null
+},
+"493": {
+"rules": [],
+"several": null
+},
+"N111": {
+"rules": [
+"2"
+],
+"several": null
+},
+"494": {
+"rules": [],
+"several": null
+},
+"495": {
+"rules": [
+"2"
+],
+"several": null
+},
+"496": {
+"rules": [],
+"several": null
+},
+"N112": {
+"rules": [],
+"several": null
+},
+"497": {
+"rules": [],
+"several": null
+},
+"498": {
+"rules": [],
+"several": null
+},
+"499": {
+"rules": [],
+"several": null
+},
+"N113": {
+"rules": [],
+"several": null
+},
+"N114": {
+"rules": [],
+"several": null
+},
+"500": {
+"rules": [],
+"several": null
+},
+"501": {
+"rules": [
+"3"
+],
+"several": null
+},
+"502": {
+"rules": [],
+"several": null
+},
+"503": {
+"rules": [],
+"several": null
+},
+"504": {
+"rules": [],
+"several": null
+},
+"505": {
+"rules": [],
+"several": null
+},
+"506": {
+"rules": [],
+"several": null
+},
+"507": {
+"rules": [
+"3"
+],
+"several": null
+},
+"508": {
+"rules": [],
+"several": null
+},
+"509": {
+"rules": [],
+"several": null
+},
+"510": {
+"rules": [],
+"several": null
+},
+"N115": {
+"rules": [],
+"several": null
+},
+"511": {
+"rules": [],
+"several": null
+},
+"512": {
+"rules": [],
+"several": null
+},
+"513": {
+"rules": [],
+"several": null
+},
+"514": {
+"rules": [],
+"several": null
+},
+"515": {
+"rules": [],
+"several": null
+},
+"516": {
+"rules": [],
+"several": null
+},
+"517": {
+"rules": [
+"3"
+],
+"several": null
+},
+"518": {
+"rules": [],
+"several": null
+},
+"519": {
+"rules": [],
+"several": null
+},
+"520": {
+"rules": [],
+"several": null
+},
+"521": {
+"rules": [],
+"several": null
+},
+"522": {
+"rules": [],
+"several": null
+},
+"523": {
+"rules": [],
+"several": null
+},
+"524": {
+"rules": [],
+"several": null
+},
+"525": {
+"rules": [],
+"several": null
+},
+"526": {
+"rules": [],
+"several": null
+},
+"527": {
+"rules": [],
+"several": null
+},
+"528": {
+"rules": [],
+"several": null
+},
+"529": {
+"rules": [],
+"several": null
+},
+"N116": {
+"rules": [],
+"several": null
+},
+"530": {
+"rules": [],
+"several": null
+},
+"531": {
+"rules": [],
+"several": null
+},
+"532": {
+"rules": [],
+"several": null
+},
+"533": {
+"rules": [
+"3"
+],
+"several": {
+"what": "Parašyta „šio straipsnio 5 punktą“, nors punktai yra 20 dalyje; turėtų būti „šios dalies“. Tas pats – 3 punkte.",
+"law": "Geriamojo vandens tiekimo ir nuotekų tvarkymo įstatymas",
+"places": [
+"39 str. 20 d. 3 p.",
+"39 str. 20 d. 6 p."
+],
+"cls": "ND"
+}
+},
+"N117": {
+"rules": [],
+"several": null
+},
+"534": {
+"rules": [],
+"several": null
+},
+"535": {
+"rules": [],
+"several": null
+},
+"536": {
+"rules": [
+"2"
+],
+"several": null
+},
+"537": {
+"rules": [
+"2"
+],
+"several": null
+},
+"538": {
+"rules": [
+"2"
+],
+"several": null
+},
+"539": {
+"rules": [
+"2"
+],
+"several": {
+"what": "Nurodytas „Aplinkos apsaugos valstybinės priežiūros įstatymas“; kitur šiame įstatyme 17 kartų rašoma „valstybinės kontrolės įstatymas“.",
+"law": "Aplinkos apsaugos įstatymas",
+"places": [
+"1 str. 38 p.",
+"8 str. 2 d."
+],
+"cls": "K"
+}
+},
+"N118": {
+"rules": [],
+"several": null
+},
+"540": {
+"rules": [
+"2"
+],
+"several": null
+},
+"541": {
+"rules": [],
+"several": {
+"what": "Lygiai 1 000 mm vamzdis patenka ir į 3, ir į 4 dalį.",
+"law": "Specialiųjų žemės naudojimo sąlygų įstatymas",
+"places": [
+"42 str. 3 d.",
+"42 str. 4 d."
+],
+"cls": "PR"
+}
+},
+"542": {
+"rules": [],
+"several": null
+},
+"543": {
+"rules": [],
+"several": null
+},
+"544": {
+"rules": [],
+"several": null
+},
+"545": {
+"rules": [],
+"several": null
+},
+"546": {
+"rules": [],
+"several": null
+},
+"547": {
+"rules": [],
+"several": null
+},
+"548": {
+"rules": [],
+"several": null
+},
+"549": {
+"rules": [],
+"several": null
+},
+"N119": {
+"rules": [],
+"several": null
+},
+"550": {
+"rules": [],
+"several": null
+},
+"N120": {
+"rules": [],
+"several": null
+},
+"551": {
+"rules": [],
+"several": null
+},
+"552": {
+"rules": [],
+"several": null
+},
+"553": {
+"rules": [],
+"several": null
+},
+"554": {
+"rules": [],
+"several": null
+},
+"555": {
+"rules": [],
+"several": null
+},
+"556": {
+"rules": [],
+"several": null
+},
+"557": {
+"rules": [],
+"several": null
+},
+"558": {
+"rules": [],
+"several": null
+},
+"559": {
+"rules": [],
+"several": null
+},
+"560": {
+"rules": [],
+"several": null
+},
+"561": {
+"rules": [],
+"several": null
+},
+"562": {
+"rules": [],
+"several": null
+},
+"563": {
+"rules": [],
+"several": null
+},
+"564": {
+"rules": [],
+"several": null
+},
+"N121": {
+"rules": [],
+"several": null
+},
+"565": {
+"rules": [],
+"several": null
+},
+"566": {
+"rules": [],
+"several": null
+},
+"567": {
+"rules": [],
+"several": null
+},
+"568": {
+"rules": [],
+"several": null
+},
+"N122": {
+"rules": [],
+"several": null
+},
+"569": {
+"rules": [],
+"several": null
+},
+"570": {
+"rules": [],
+"several": null
+},
+"571": {
+"rules": [],
+"several": null
+},
+"572": {
+"rules": [],
+"several": null
+},
+"N123": {
+"rules": [
+"1",
+"3"
+],
+"several": {
+"what": "2 str. 3 punkte, apibrėžiant civilinę mobilizacijos instituciją, viduryje įvedamas sutrumpinimas „toliau – Institucija, dalyvaujanti formuojant mobilizacijos politiką“, o 10 punkte ta pati sąvoka dar kartą apibrėžiama savarankiškai kitais žodžiais. Abu punktai pakeisti tuo pačiu 2024 m. įstatymu.",
+"law": "Lietuvos Respublikos mobilizacijos ir priimančiosios šalies paramos įstatymas",
+"places": [
+"2 str. 3 p.",
+"2 str. 10 p."
+],
+"cls": "E2"
+}
+},
+"573": {
+"rules": [],
+"several": null
+},
+"574": {
+"rules": [],
+"several": null
+},
+"575": {
+"rules": [],
+"several": null
+},
+"576": {
+"rules": [],
+"several": null
+},
+"577": {
+"rules": [],
+"several": null
+},
+"578": {
+"rules": [],
+"several": null
+},
+"579": {
+"rules": [],
+"several": null
+},
+"580": {
+"rules": [],
+"several": null
+},
+"581": {
+"rules": [],
+"several": null
+},
+"582": {
+"rules": [],
+"several": null
+},
+"583": {
+"rules": [],
+"several": null
+},
+"584": {
+"rules": [],
+"several": null
+},
+"N124": {
+"rules": [],
+"several": null
+},
+"585": {
+"rules": [],
+"several": null
+},
+"586": {
+"rules": [],
+"several": null
+},
+"587": {
+"rules": [],
+"several": null
+},
+"588": {
+"rules": [],
+"several": null
+},
+"589": {
+"rules": [],
+"several": null
+},
+"590": {
+"rules": [
+"3"
+],
+"several": null
+},
+"591": {
+"rules": [],
+"several": null
+},
+"592": {
+"rules": [],
+"several": null
+},
+"593": {
+"rules": [],
+"several": null
+},
+"594": {
+"rules": [],
+"several": null
+},
+"595": {
+"rules": [],
+"several": null
+},
+"596": {
+"rules": [],
+"several": null
+},
+"597": {
+"rules": [],
+"several": null
+},
+"598": {
+"rules": [],
+"several": null
+}
+}

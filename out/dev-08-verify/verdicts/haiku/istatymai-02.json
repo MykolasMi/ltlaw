@@ -1,0 +1,23 @@
+[
+{"id": "8471a3c04943", "fact": "yes", "defect": "yes", "why": "Nurodytas įstatymas registre nebegalioja nuo 2022-09-01; kortelėje nematyti pereinamosios nuostatos ar įpėdinio."},
+{"id": "88d2b68e6715", "fact": "yes", "defect": "yes", "why": "Sakinys nurodo įmonių grupių įstatymą, registre nebegaliojantį nuo 2024-07-01; pereinamosios nuostatos požymių nėra."},
+{"id": "8b537a964431", "fact": "yes", "defect": "yes", "why": "Sakinys nurodo įstatymą, nebegaliojantį nuo 2026-05-01; pereinamosios nuostatos požymių nėra."},
+{"id": "925e87570da1", "fact": "unclear", "defect": "no", "why": "Amnestijos aktas gali sąmoningai nurodyti senojo kodekso straipsnius; sakinys pirminiame tekste, prieštaravimo nematyti."},
+{"id": "92c225a68f31", "fact": "yes", "defect": "unclear", "why": "Nurodo 2004 m. netekusį galios įstatymą; kortelėje nėra įvedimo datos ar pereinamojo konteksto."},
+{"id": "93120024659f", "fact": "unclear", "defect": "unclear", "why": "Sakinys įvestas vėliau nei pirminis tekstas; kortelė nerodo, ar nuoroda į Civilinį kodeksą sena."},
+{"id": "9ee93117310e", "fact": "yes", "defect": "unclear", "why": "Archyvų įstatymas registre nebegalioja nuo 1995-12-30; kortelė neparodo, ar tai to paties pavadinimo naujesnis aktas."},
+{"id": "a5417c411943", "fact": "yes", "defect": "no", "why": "79 str. 1 d. atrodo kaip netekusių galios aktų sąrašas (Žin. nuoroda), todėl nurodymas nėra klaida."},
+{"id": "a72eff75ec17", "fact": "yes", "defect": "yes", "why": "Sakinys nurodo turto ir verslo vertinimo pagrindų įstatymą, nebegaliojantį nuo 2026-05-01; pereinamosios nuostatos nematyti."},
+{"id": "b6aa97803758", "fact": "unclear", "defect": "unclear", "why": "Sakinys įvestas vėliau nei pirminis tekstas; kortelėje nėra datų, ar CK 6.204 nuoroda sena."},
+{"id": "be3e243005eb", "fact": "unclear", "defect": "no", "why": "Amnestijos aktas gali sąmoningai nurodyti senojo kodekso straipsnius; sakinys pirminiame tekste."},
+{"id": "c1b79226282d", "fact": "yes", "defect": "unclear", "why": "Nurodomas galiojantis paslaugų įstatymas (2009); kortelė nerodo, ar sakinys senesnis; kilmė nepatikrinta."},
+{"id": "c6ca42299aa1", "fact": "yes", "defect": "unclear", "why": "Sakinys įvestas vėliau nei pirminis tekstas; kortelė nerodo, ar nuoroda į 2004 m. įstatymą sena."},
+{"id": "c6ef9eaedcb5", "fact": "yes", "defect": "unclear", "why": "Archyvų įstatymas registre nuo 1995-12-30 nebegalioja, bet asociacijų akto data nerodoma; aiškaus prieštaravimo nėra."},
+{"id": "ce731af9fbc9", "fact": "yes", "defect": "yes", "why": "Sakinys nurodo turto ir verslo vertinimo pagrindų įstatymą, nebegaliojantį nuo 2026-05-01; pereinamosios nuostatos nematyti."},
+{"id": "d678480704f9", "fact": "yes", "defect": "no", "why": "Pereinamoji nuostata: senasis įstatymas taikomas procedūroms, pradėtoms iki įsigaliojimo; sąmoninga nuoroda į praeitį."},
+{"id": "d7f3cdc9c704", "fact": "unclear", "defect": "no", "why": "Amnestijos aktas gali sąmoningai nurodyti senojo kodekso straipsnius; sakinys pirminiame tekste, prieštaravimo nematyti."},
+{"id": "df7d4ebc6bc1", "fact": "unclear", "defect": "no", "why": "Pereinamoji nuostata aiškiai mini senojo Baudžiamojo kodekso 53^1 straipsnį; sąmoninga nuoroda į praeitį."},
+{"id": "e6c5ce8d71fc", "fact": "yes", "defect": "no", "why": "79 str. 1 d. atrodo kaip netekusių galios aktų sąrašo punktas (Žin. nuoroda), todėl nurodymas nėra klaida."},
+{"id": "f439bd4d476f", "fact": "yes", "defect": "yes", "why": "Sakinys nurodo Valstybės turto fondo įstatymą, registre nebegaliojantį nuo 2014-10-01; pereinamosios nuostatos požymių nėra."},
+{"id": "fdc33cf3957d", "fact": "unclear", "defect": "no", "why": "Amnestijos aktas gali sąmoningai nurodyti senojo kodekso straipsnius; sakinys pirminiame tekste, prieštaravimo nematyti."}
+]

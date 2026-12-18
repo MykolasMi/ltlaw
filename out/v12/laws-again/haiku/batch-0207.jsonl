@@ -1,0 +1,4 @@
+{"law": "L1", "art": "6.270 str. 4 d.", "kind": "text", "quote": "Jeigu žala trečiajam asmeniu padaryta dėl kelių didesnio pavojaus šaltinių sąveikos", "against": "", "why": "Wrong case: 'padaryta' takes the dative, so it should read 'trečiajam asmeniui'.", "sure": "high"}
+{"law": "L1", "art": "6.245 str. (pirmojo skirsnio antraštė)", "kind": "text", "quote": "BendrOSIOS nuostatOS", "against": "", "why": "Heading wrongly capitalised mid-word; should be ordinary case 'Bendrosios nuostatos'.", "sure": "low"}
+{"law": "L1", "art": "6.246 str. 1 d.", "kind": "text", "quote": "1.Civilinė atsakomybė atsiranda neįvykdžius", "against": "", "why": "Missing space after the paragraph number '1.'.", "sure": "low"}
+{"law": "L1", "art": "6.253 str. 4 d.", "kind": "term", "quote": "Trečiojo asmens veikla – tai asmens", "against": "trečiojo asmens veiksmų", "why": "Same concept named 'veikla' here and 'veiksmų' in part 1 of the same article.", "sure": "low"}

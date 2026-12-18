@@ -1,0 +1,6 @@
+{"law": "L1", "art": "pirmasis skirsnis (antraštė)", "kind": "text", "quote": "pIRMASIS SKIRSNIS", "against": "", "why": "Section heading starts with a lowercase p; the other headings are fully capitalised, so the word should read PIRMASIS.", "sure": "medium"}
+{"law": "L2", "art": "1 str. 2 d.", "kind": "text", "quote": "skatinamųjų finansinių priemonių ir fondų fondų lėšų valdymu", "against": "", "why": "Doubled word: fondų fondų. Should read fondų lėšų valdymu.", "sure": "high"}
+{"law": "L3", "art": "2 str. 2 d. 2 p.", "kind": "term", "quote": "GULAG’o politinių kalinių streikų malšinimo metu", "against": "GULAG’o politinių kalinių sukilimų malšinimo metu", "why": "Point 1 of the same part describes the GULAG uprisings as sukilimų; point 2 uses streikų for the same kind of event. Possibly inconsistent.", "sure": "low"}
+{"law": "L3", "art": "5 str.", "kind": "date", "quote": "Šis įstatymas įsigalioja nuo 1999 m. sausio 1 d.", "against": "", "why": "Entry-into-force date of 1999 is long past; the provision is phrased as current. Probably a normal historical note; flagged for the editor to check.", "sure": "low"}
+{"law": "L4", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L5", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

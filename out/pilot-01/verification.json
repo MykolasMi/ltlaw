@@ -1,0 +1,2131 @@
+{
+ "verifiers": [
+  "sonnet",
+  "haiku",
+  "judge"
+ ],
+ "per_class": {
+  "A1": {
+   "n": 1,
+   "fact_yes": 1,
+   "defect_yes": 1,
+   "adjudicated": 0
+  },
+  "B2": {
+   "n": 2,
+   "fact_yes": 2,
+   "defect_yes": 2,
+   "adjudicated": 0
+  },
+  "C2": {
+   "n": 4,
+   "fact_yes": 4,
+   "defect_yes": 4,
+   "adjudicated": 1
+  },
+  "G1": {
+   "n": 1,
+   "fact_yes": 1,
+   "defect_yes": 1,
+   "adjudicated": 0
+  },
+  "S1": {
+   "n": 36,
+   "fact_yes": 36,
+   "defect_yes": 31,
+   "adjudicated": 5,
+   "defect_unclear": 5
+  },
+  "S2": {
+   "n": 21,
+   "fact_no": 11,
+   "defect_no": 12,
+   "adjudicated": 11,
+   "fact_yes": 10,
+   "defect_yes": 9
+  },
+  "S3a": {
+   "n": 12,
+   "fact_yes": 12,
+   "defect_unclear": 5,
+   "adjudicated": 7,
+   "defect_no": 7
+  },
+  "S4a": {
+   "n": 5,
+   "fact_unclear": 3,
+   "defect_unclear": 3,
+   "adjudicated": 5,
+   "fact_yes": 2,
+   "defect_no": 2
+  },
+  "S5": {
+   "n": 1,
+   "fact_yes": 1,
+   "defect_no": 1,
+   "adjudicated": 0
+  },
+  "S6a": {
+   "n": 1,
+   "fact_yes": 1,
+   "defect_no": 1,
+   "adjudicated": 0
+  },
+  "S6b": {
+   "n": 8,
+   "fact_yes": 8,
+   "defect_no": 8,
+   "adjudicated": 0
+  }
+ },
+ "findings": [
+  {
+   "id": "03439b1cb790",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Preambulė remiasi LBĮ 42 str. 3 d. 1 p.; dabartinėje 3 dalyje punktų nėra."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p. dabar nebėra, punkto 1 nėra; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "06af495d8d96",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Cituojamas Komercinių bankų įstatymas negalioja nuo 2004-05-01; pagrindas pasenęs."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į Komercinių bankų įstatymą, kuris negalioja nuo 2004-05-01; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "06b40b15123c",
+   "class": "S2",
+   "fact": "no",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas tekstas 730 tūkst., 4 d. – 150 tūkst. ir kitos išimtys; ne tas pats. Dabartinė 2 d. (750 tūkst.) sakiniui tinka."
+    },
+    "haiku": {
+     "fact": "no",
+     "defect": "unclear",
+     "why": "Dabartinis 14 str. 2 d. nustato 750 tūkst.; „tada“ tekstas (730 tūkst.) dabar yra 14 str. 4 d. su 150 tūkst. – nesutampa."
+    },
+    "judge": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas 14(2) tekstas (730 tūkst., kitos išimtys) ir dabartinis 14(4) (150 tūkst.) skiriasi turiniu. Dabartinis 14(2) tinka kaip tolesnė reikalavimo redakcija."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "0977ef573016",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 36 str. dabar be 2 dalies; nuoroda į 36 str. 2 d. 3 p. neegzistuoja."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 36 str. 2 dalį, kurios dabar nėra; priimant ji egzistavo, pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "0b4e5b8cb65f",
+   "class": "S2",
+   "fact": "no",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Sumos (730 prieš 150) ir išimtys skiriasi, todėl 4 d. nėra tas pats tekstas; dabartinė 2 d. reikalavimo nustatymui tinka."
+    },
+    "haiku": {
+     "fact": "no",
+     "defect": "unclear",
+     "why": "Dabartinis 14 str. 2 d. nustato 750 tūkst.; „tada“ tekstas (730 tūkst.) dabar yra 14 str. 4 d. su 150 tūkst. – nesutampa."
+    },
+    "judge": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas 14(2) (730 tūkst.) ir dabartinis 14(4) (150 tūkst.) turi skirtingas sumas ir išimtis, tad tekstas neperkeltas. Dabartinis 14(2) sakiniui tinka."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "0d9937733a69",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Kredito unijų įstatymo 52 straipsnis neteko galios nuo 2023-01-01."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į kredito unijų įstatymo 52 straipsnį, kuris neteko galios nuo 2023-01-01."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "0fba1e62466a",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 42 str. 3 dalyje dabar punkto 1 nėra; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p., kurio dabartinėje redakcijoje nėra; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "10e22024a675",
+   "class": "S6b",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Abipusė nuoroda tarp 4 str. 2 d. 3 p. ir 5 str. 8 d.; įprasta, norma veikia."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Abipusė išimties nuoroda; abi pusės tekste sutampa, klaidos nėra."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "14233cc9820b",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Komercinių bankų įstatymas negalioja nuo 2004-05-01; 38 str. pagrindas pasenęs."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 38 str. 1 d. 3 p. Komercinių bankų įstatymo, negaliojančio nuo 2004 m."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "14b37d3140be",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 42 str. 3 dalyje dabar punkto 1 nėra; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p., kurio dabar nėra; priimant egzistavo, pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "16349bb94e8d",
+   "class": "S2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Straipsnio pavadinimas tas pats (akcijų įsigijimas) dabar 11 str.; 10 str. dabar apie visuotinį susirinkimą, sakinio terminams netinka."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Įsigijimo nuostatos dabar 11 str. (tas pats pavadinimas); dabartinis 10 str. kalba apie šaukiamą susirinkimą, ne įsigijimo terminus."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "1c4a6c7d55cc",
+   "class": "S2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Senas 3 d. tekstas beveik tapatus dabartinei 4 d.; dabartinė 3 d. – nurodymų pagrindai, o ne taikomos priemonės."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Sakinys kalba apie 67 str. 3 d. priemones; jos dabar yra 4 d., o dabartinis 3 d. – nurodymų pagrindai."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "2568df3df696",
+   "class": "C2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Lietuvos banko įstatymo 43^7 str. 1 d. dabar be punktų; nuoroda į 4 punktą klaidinga."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "43^7 str. 1 d. dabartiniame tekste punktų nėra, todėl nuoroda į 2–4 punktus klaidinga."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "2cd76c02e07b",
+   "class": "S2",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Senas tekstas dabar 4 d., bet sakinys kalba apie sąlygas; dabartinė 3 d. išvardija pagrindus, taigi iš esmės tinka."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Sakinys mini 67 str. 3 d. sąlygas; dabartinis 3 d. nustato nurodymų pagrindus (sąlygas), todėl tinka."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "2eceefdca87b",
+   "class": "S2",
+   "fact": "no",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "no",
+     "defect": "no",
+     "why": "730 ir 150 tūkst. bei išimčių dalys skiriasi; dabartinė 2 d. nustato pradinio kapitalo reikalavimą, sakiniui tinka."
+    },
+    "haiku": {
+     "fact": "no",
+     "defect": "unclear",
+     "why": "Dabartinis 14 str. 2 d. nustato 750 tūkst.; „tada“ tekstas dabar yra 14 str. 4 d. su 150 tūkst. – nesutampa."
+    },
+    "judge": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas 14(2) (730 tūkst.) ir dabartinis 14(4) (150 tūkst.) turi skirtingas sumas ir išimtis, tad tekstas neperkeltas. Dabartinis 14(2) sakiniui tinka."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "32d328b23d8e",
+   "class": "S2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Senas 3 d. tekstas dabar 4 d.; sakinys kalba apie priemonių taikymą, dabartinė 3 d. – pagrindai."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Sakinys kalba apie 67 str. 3 d. priemonių taikymą; jos dabar yra 4 d., o 3 d. – nurodymų pagrindai."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "3430c7b96bf3",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Kredito unijų įstatymo 69 str. neteko galios nuo 2024-01-01; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nurodytas kredito unijų įstatymo 69 straipsnis neteko galios nuo 2024-01-01."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "349bd2303de2",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Statybos įstatymo 37 str. dabar turi tik 1, 1^1, 2 dalis; 8 dalies nėra."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į statybos įstatymo 37 str. 8 dalį, kurios dabar nėra; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "3659fb0f2704",
+   "class": "S6b",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Abipusė nuoroda tarp informavimo ir atsisakymo teisės normų; įprasta, norma veikia."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Abipusė nuoroda tarp 19 ir 26 str.; abi pusės sutampa, klaidos nėra."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "3952fe181525",
+   "class": "S2",
+   "fact": "no",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas tekstas (730 tūkst.) ir 4 d. (150 tūkst.) turiniu skiriasi; dabartinė 2 d. sakiniui tinka."
+    },
+    "haiku": {
+     "fact": "no",
+     "defect": "unclear",
+     "why": "Dabartinis 14 str. 2 d. nustato 750 tūkst.; „tada“ tekstas dabar yra 14 str. 4 d. su 150 tūkst. – nesutampa."
+    },
+    "judge": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas 14(2) (730 tūkst.) ir dabartinis 14(4) (150 tūkst.) turi skirtingas sumas ir išimtis, tad tekstas neperkeltas. Dabartinis 14(2) sakiniui tinka."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "3c322667d57c",
+   "class": "S4a",
+   "fact": "unclear",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Sakinys nukreipia į kitą įstatymą, bet terminas ten vartojamas dažnai; greičiausiai skaitytuvo praleidimas, ne klaida."
+    },
+    "haiku": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Kortelėje nerodomas apibrėžimų sąrašas; terminas tekste pavartotas 129 kartus, nepakanka."
+    },
+    "judge": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Kortelėje nėra tikslinio įstatymo sąvokų sąrašo; sąvoka pavartota 129 k., apibrėžimas galėjo būti kitoje formoje ar vietoje. Neįmanoma patikrinti."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "42624d538f99",
+   "class": "S2",
+   "fact": "no",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Sumos ir išimtys skiriasi (730 prieš 150 tūkst.); dabartinė 2 d. yra tinkama reikalavimo nuoroda."
+    },
+    "haiku": {
+     "fact": "no",
+     "defect": "unclear",
+     "why": "Dabartinis 14 str. 2 d. nustato 750 tūkst.; „tada“ tekstas dabar yra 14 str. 4 d. su 150 tūkst. – nesutampa."
+    },
+    "judge": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas 14(2) (730 tūkst.) ir dabartinis 14(4) (150 tūkst.) turi skirtingas sumas ir išimtis, tad tekstas neperkeltas. Dabartinis 14(2) sakiniui tinka."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "427b2c78f857",
+   "class": "S4a",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Tai sakinio nuorodos fragmentas, ne sąvoka; „kaip apibrėžta“ vartota laisvai dėl reputacijos ir nešališkumo reikalavimų."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Junginys Juridinių asmenų nemokumo įstatyme nepavartotas, todėl nuoroda į apibrėžimą klaidinga."
+    },
+    "judge": {
+     "fact": "unclear",
+     "defect": "no",
+     "why": "Įrankio sąvoka yra iškraipytas sakinio fragmentas, ne tikra sąvoka. „Apibrėžta“ čia vartojama laisvai, sakinys kartojasi keičiančiame akte."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "4698b126f296",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 42 str. 3 dalyje dabar punkto 1 nėra; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p., kurio dabartinėje redakcijoje nėra; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "47bdf37ff23c",
+   "class": "S6b",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Abipusė nuoroda tarp 5 str. 4 d. ir 19 str. 1 d.; įprasta, prasmė aiški."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Abipusė nuoroda tarp 5 ir 19 str.; abi pusės sutampa, klaidos nėra."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "4a491dec2875",
+   "class": "S3a",
+   "fact": "yes",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Draudimo įmonės apibrėžimas pašalintas; be keičiančio akto teksto neaišku, ar klaida, ar numatytas pakeitimas."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Tekstai skiriasi (apibrėžties dalis dingo), bet pastabose nurodytas XII-1695; ar tai tylus pataisymas, neaišku."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "4e91ccb43fa3",
+   "class": "S3a",
+   "fact": "yes",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Pridėtas sakinys apie diferencijavimą; 2017-02-01 data gali rodyti atidėtą įsigaliojimą, neaišku."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Skirtumas tikras (pridėtas sakinys); pakeitimas nurodytas akte XII-2699, todėl ne tylus."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Redakcijų tekstas tikrai skiriasi (pridėtas sakinys), bet pastabose yra XII-2699; galimas vėlesnis įsigaliojimas. Kortelė neleidžia atskirti nuo tylaus pataisymo."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "4ec85bbf20df",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 42 str. 3 dalyje dabar punkto 1 nėra; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p., kurio dabar nėra; pagrindas pasenęs, peržiūrėtinas."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "512edb5bcc3c",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 42 str. 3 dalyje dabar punkto 1 nėra; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p., kurio dabar nėra; priimant egzistavo, pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "53127ef5e708",
+   "class": "S3a",
+   "fact": "yes",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Straipsnis iš esmės pakeistas; naujo akto nėra, bet 2016-01-01 gali būti įstatymo numatytas etapinis įsigaliojimas."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Turinys pasikeitęs, bet susijusio akto nėra; ar tylus pataisymas ar etapinis pakeitimas, neaišku."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "53c127649b0d",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 42 str. 3 dalyje dabar punkto 1 nėra; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p., kurio dabartinėje redakcijoje nėra; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "590472b77efc",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 42 str. 3 dalyje dabar punkto 1 nėra; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p., kurio dabar nėra; priimant egzistavo, pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "60e7c970e927",
+   "class": "S2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Akcijų įsigijimo straipsnis perkeltas į 11 str. su tuo pačiu pavadinimu; 10 str. dabar apie susirinkimo šaukimą."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Sakinys kalba apie 10 str. įsigijimo vertinimo terminus; dabartinis 10 str. – apie šaukiamą susirinkimą."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "624480a04e47",
+   "class": "C2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Lietuvos banko įstatymo 43^7 str. 1 d. dabar be punktų; nuoroda į 3 punktą klaidinga."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "43^7 str. 1 d. 3 punkto nėra, dabartiniame tekste punktų nerasta; nuoroda klaidinga."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "682e7a2c0b99",
+   "class": "S2",
+   "fact": "no",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas tekstas (730 tūkst.) ne tas pats kaip 4 d. (150 tūkst.); dabartinė 2 d. reikalavimo prasme tinka."
+    },
+    "haiku": {
+     "fact": "no",
+     "defect": "unclear",
+     "why": "Dabartinis 14 str. 2 d. nustato 750 tūkst.; „tada“ tekstas dabar yra 14 str. 4 d. su 150 tūkst. – nesutampa."
+    },
+    "judge": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas 14(2) (730 tūkst.) ir dabartinis 14(4) (150 tūkst.) turi skirtingas sumas ir išimtis, tad tekstas neperkeltas. Dabartinis 14(2) sakiniui tinka."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "69739519d03a",
+   "class": "S3a",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Išmokų terminai 20/15/10/7 darbo dienų – aiškiai etapiniai, įstatymo numatyti; ne rengimo klaida."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Pakeitime ta pati 2 dalis pasikartoja su skirtingais terminais (15, 10, 7 d.) be akto – rengimo klaida tikėtina."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Tekstas skiriasi, bet 20, 15, 10 ir 7 darbo dienų variantai rodo etapais įsigaliojančią nuostatą, ne rengimo klaidą."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "6aba93e86c7e",
+   "class": "C2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda veda į Civilinį kodeksą, bet 6.923 str. kortelėje pateiktas tik nenumeruotas tekstas, 2 dalies nėra; galiojančiame sakinyje nuoroda neegzistuojanti."
+    },
+    "haiku": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Kortelės tekstas rodo, kad 6.923 str. 2 d. nėra, bet kilmė nepatikrinta ir įrankis abejoja dėl numeracijos."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "CK 6.923 straipsnis kortelėje turi tik nenumeruotą tekstą, 2 dalies nėra; nuoroda veda į CK ir nėra sąmoningai praeičiai skirta, todėl taisytina."
+    }
+   },
+   "adjudicated": true,
+   "reissued": true
+  },
+  {
+   "id": "6e5b4a5b8a8b",
+   "class": "G1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "2 straipsnyje yra dvi galiojančios dalys, abi sunumeruotos 65, su skirtingu turiniu; numeraciją reikia ištaisyti."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Tame pačiame 2 str. dvi „65.“ dalys su skirtingu turiniu; numeracija dubliuojasi, taisytina."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "71a5512f6116",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Informuotiesiems investuotojams skirtų KIS įstatymo 40 str. dabar tik 1 ir 2 dalys; 5 dalies nėra."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 40 str. 5 dalį, kurios dabartinėje redakcijoje nėra; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "725e29842beb",
+   "class": "S3a",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Pridėta nuoroda į Reglamentą 2020/852; 2022-01-01 data rodo galimą atidėtą įsigaliojimą, neaišku."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Pridėta Reglamento 2020/852 nuoroda; pakeitimas nurodytas aktams XIV-802, XIII-2362."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Pridėta nuoroda į Reglamentą 2020/852; pastabose yra XIV-802, panašus pakeitimas kituose straipsniuose, tad tai greičiausiai to akto pakeitimas, ne tylus pataisymas."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "749ffa477a67",
+   "class": "S6b",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Punktas nukreipia į 3 dalį, o ši atgal į 1 dalį; įprasta struktūra, klaidos nėra."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Įprasta struktūra: 1 dalis nukreipia į 3 dalį, o ji nurodo taikymo sritį."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "7a2da08a1111",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 8 str. 1 dalyje dabar punktai tik 1-5; 9 punkto nėra."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 8 str. 1 d. 9 p., kurio dabar nėra; priimant egzistavo, pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "7c9f6b539ca3",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 42 str. 3 dalyje dabar punkto 1 nėra; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p., kurio dabar nėra; priimant egzistavo, pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "7d065950a9b5",
+   "class": "S6b",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "1 dalis nukreipia į 4 dalies išimtį, 4 dalis atgal į 1 dalies reikalavimus; įprasta."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Abipusė nuoroda tarp 1 ir 4 dalių; abi pusės sutampa, norma veikia."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "8352edc281a7",
+   "class": "S3a",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Pridėta nuoroda į Reglamentą 2020/852; data 2022-01-01 gali būti etapinio įsigaliojimo, neaišku."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Formuluotė pasikeitė (pridėta 2020/852, „Nr.“); pastabose nurodyti aktai XIV-802, XIII-2658, XIII-2362."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Tekstas skiriasi (pridėta nuoroda į Reglamentą 2020/852); pastabose yra XIV-802, pakeitimas suderintas su kitais straipsniais. Tylaus pataisymo požymių nėra."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "86919f7b7f71",
+   "class": "S2",
+   "fact": "no",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Skirtingos sumos ir išimtys; 4 d. nėra tas pats turinys, o dabartinė 2 d. nustato kapitalo reikalavimą."
+    },
+    "haiku": {
+     "fact": "no",
+     "defect": "unclear",
+     "why": "Dabartinis 14 str. 2 d. nustato 750 tūkst.; „tada“ tekstas dabar yra 14 str. 4 d. su 150 tūkst. – nesutampa."
+    },
+    "judge": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas 14(2) (730 tūkst.) ir dabartinis 14(4) (150 tūkst.) turi skirtingas sumas ir išimtis, tad tekstas neperkeltas. Dabartinis 14(2) sakiniui tinka."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "86936bbc7974",
+   "class": "S3a",
+   "fact": "yes",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Netekęs galios straipsnis gavo naują tekstą be nurodyto akto; galėjo būti teisėtas pakeitimas, neaišku."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Nuostata „neteko galios“ pakeista pilnu tekstu, bet susijusio akto nėra; neaišku, ar tai etapinis pakeitimas."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "883c1ebf51df",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Kortelė nerodo, kad cituotos 18 str. 2 d. dabar nėra ar senasis įstatymas panaikintas."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Nurodyta ankstesnė to pavadinimo įstatymo redakcija; kortelė neparodo, ar nuostata dabar nebegalioja."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Registras rodo, kad to pavadinimo įstatymas galioja nuo 2012-01-01, o nutarimas 2009 m., tad cituotas ankstesnis. Ar tai taisytina, kortelė nerodo."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "8c2475295b12",
+   "class": "S2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Išklotinės punktas dabar 4 p.; dabartinis 3 p. kalba apie ataskaitų pateikimą, ne išklotinę."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Sakinys kalba apie išklotinę, dabar ji yra 76 str. 1 d. 4 p.; dabartinis 3 p. – ataskaitos ESMA."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "8c3638ee1d39",
+   "class": "S2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Senas 3 d. tekstas dabar 4 d.; sakinys kalba apie priemones, dabartinė 3 d. – nurodymų pagrindai."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Sakinys kalba apie 67 str. 3 d. priemones; jos dabar yra 4 d., o dabartinis 3 d. – nurodymų pagrindai."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "92f362e0933a",
+   "class": "S6a",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Punktas 54 str. 1 d. nurodo tos pačios dalies poveikio priemones; įprasta nuoroda, norma veikia."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Punktas nurodo visos 1 dalies sąrašą, kurioje yra pats; norma veikia, numeris teisingas."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "93afde943731",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Rodoma tik, kad dabartinis tokio pavadinimo įstatymas naujesnis; cituotos dalies likimas nežinomas."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Nurodyta ankstesnė to pavadinimo įstatymo redakcija; kortelė neparodo, ar nuostata dabar nebegalioja."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Cituojamas elektroninių pinigų įstatymas datuotas anksčiau už dabartinį (2012-01-01). Ar nuostatos dabar nėra ir ar reikia taisyti, kortelė nerodo."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "996dc450170d",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 8 str. 1 d. punktų tik 1-5; 8 punkto nėra, ir tuomet nebuvo."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 8 str. 1 d. 8 p., kurio dabar nėra ir nebuvo priimant; klaidinga nuoroda."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "9cba6c4712d3",
+   "class": "S2",
+   "fact": "no",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "no",
+     "defect": "no",
+     "why": "730 ir 150 tūkst. skiriasi, išimtys kitos; dabartinė 2 d. kaip kapitalo reikalavimas sakiniui tinka."
+    },
+    "haiku": {
+     "fact": "no",
+     "defect": "unclear",
+     "why": "Dabartinis 14 str. 2 d. nustato 750 tūkst.; „tada“ tekstas dabar yra 14 str. 4 d. su 150 tūkst. – nesutampa."
+    },
+    "judge": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas 14(2) (730 tūkst.) ir dabartinis 14(4) (150 tūkst.) turi skirtingas sumas ir išimtis, tad tekstas neperkeltas. Dabartinis 14(2) sakiniui tinka."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "9e90f33f195b",
+   "class": "B2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Sakinys pavadina Turto ir verslo vertinimo pagrindų įstatymą, kuris pagal registrą negalioja nuo 2026-05-01; nuorodą reikia atnaujinti."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Įstatymas nuo 2026-05-01 nebegalioja, o norma jį vis dar nurodo; reikėtų atnaujinti."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "a6b16359021a",
+   "class": "S4a",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Tai sakinio nuorodos fragmentas, ne sąvoka; „kaip apibrėžta“ vartota laisvai dėl reputacijos ir nešališkumo reikalavimų."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Junginys Juridinių asmenų nemokumo įstatyme nepavartotas, todėl nuoroda į apibrėžimą klaidinga."
+    },
+    "judge": {
+     "fact": "unclear",
+     "defect": "no",
+     "why": "Įrankio sąvoka yra iškraipytas sakinio fragmentas, ne tikra sąvoka. „Apibrėžta“ čia vartojama laisvai, sakinys kartojasi keičiančiame akte."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "a6cf498bdb95",
+   "class": "S2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Senas 3 d. tekstas dabar 4 d.; sakinys kalba apie taikomas priemones, dabartinė 3 d. nurodo tik pagrindus."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Sakinys kalba apie 67 str. 3 d. priemones; jos dabar yra 4 d., o dabartinis 3 d. – nurodymų pagrindai."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "ab65f513248e",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Finansinių priemonių rinkų įstatymo 20 str. dabar be numeruotų dalių; 3 ir 5 dalių nėra."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 20 str. 3 dalį, kurios dabartinėje redakcijoje nėra; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "aece03d3535d",
+   "class": "S5",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Kariuomenės vado pareigybė tebeegzistuoja; tai tik asmenų kategorija PEP apibrėžime, o registre aktų neturėjimas nereiškia panaikinimo."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Institucija minima kaip asmenų kategorija (PEP); pareigos ar teisės jai nepriskiriamos, registras nerodo panaikinimo."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "b123629b5e4d",
+   "class": "C2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Lietuvos banko įstatymo 43^7 str. 1 d. dabar be punktų; nuoroda į 2 punktą klaidinga."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "43^7 str. 1 d. 2 punkto nėra, dabartiniame tekste punktų nerasta; nuoroda klaidinga."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "b4a25068d1b3",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Rodoma tik, kad dabartinis tokio pavadinimo įstatymas naujesnis; 5 dalies likimas nežinomas."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Nurodyta ankstesnė to pavadinimo įstatymo redakcija; kortelė neparodo, ar nuostata dabar nebegalioja."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Cituojamas elektroninių pinigų įstatymas datuotas anksčiau už dabartinį (2012-01-01). Ar nuostatos dabar nėra ir ar reikia taisyti, kortelė nerodo."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "b535179ba279",
+   "class": "S3a",
+   "fact": "yes",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Pridėtas sakinys apie Bendros pertvarkymo valdybos įmokas; 2016-01-01 gali būti etapinis įsigaliojimas, neaišku."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Pridėtas naujas sakinys, bet susijusio akto nėra; tylus pataisymas neatmestinas, neaišku."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "bb9cc48c3f1b",
+   "class": "S6b",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Abipusė nuoroda tarp 6 d. 1 p. ir 7 d.; įprasta, norma veikia."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Abipusė nuoroda tarp 6 ir 7 dalių; abi pusės sutampa, klaidos nėra."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "beb719268849",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Rodoma tik, kad dabartinis tokio pavadinimo įstatymas naujesnis; 27^1 str. likimas nežinomas."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Nurodyta ankstesnė to pavadinimo įstatymo redakcija; kortelė neparodo, ar nuostata dabar nebegalioja."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Cituojamas elektroninių pinigų įstatymas datuotas anksčiau už dabartinį (2012-01-01). Ar nuostatos dabar nėra ir ar reikia taisyti, kortelė nerodo."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "c2a9755cd271",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 42 str. 3 dalyje dabar punkto 1 nėra; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p., kurio dabar nėra; priimant egzistavo, pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "c5e6e8b1770e",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Vartojimo kredito įstatyme 21^1 straipsnio antraštės nėra (gretimi 21, 22); nuoroda neegzistuoja."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 21^1 straipsnį, kurio antraštės dabar nerasta; priimant jis egzistavo, pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "c745d3cd4dee",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 42 str. 3 dalyje dabar punkto 1 nėra; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p., kurio dabar nėra; priimant egzistavo, pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "c977542e1e41",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 42 str. 3 dalyje dabar punkto 1 nėra; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p., kurio dabar nėra; priimant egzistavo, pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "cc4fe8dc0604",
+   "class": "S2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Senas 3 d. tekstas dabar 4 d.; analogiškų priemonių nuoroda dabar veda į pagrindų dalį."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Sakinys kalba apie 67 str. 3 d. priemones; jos dabar yra 4 d., o dabartinis 3 d. – nurodymų pagrindai."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "cc66ac19c267",
+   "class": "S4a",
+   "fact": "unclear",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Nuoroda į Finansų įstaigų įstatymą yra, terminas jame vartojamas 241 kartą; apibrėžimas greičiausiai kitoje formoje ar vietoje."
+    },
+    "haiku": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Terminas tekste pavartotas 241 kartą; kortelėje nerodomas apibrėžimas, todėl nesprendžiama."
+    },
+    "judge": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Sąvoka tiksliniame akte pavartota 241 k., pirmą kartą 1 str. 1 d., tad apibrėžimas galėjo būti ne 2 straipsnio sąraše. Kortelė to neparodo."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "ce9fbdbabe56",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "LBĮ 42 str. 3 dalyje dabar punkto 1 nėra; nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda į 42 str. 3 d. 1 p., kurio dabartinėje redakcijoje nėra; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "cf35d13e29a9",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Preambulė remiasi 42 str. 3 d. 1 p.; dabar 3 dalyje punktų nėra, pagrindas pasenęs."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nurodytas 42 str. 3 d. 1 p. dabartiniame tekste nerastas, punktų nėra; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "cf8ae6781543",
+   "class": "S2",
+   "fact": "no",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas tekstas 730 tūkst., dabartinė 4 d. 150 tūkst.; skiriasi. Dabartinė 2 d. sakiniui tinka."
+    },
+    "haiku": {
+     "fact": "no",
+     "defect": "unclear",
+     "why": "Dabartinis 14 str. 2 d. nustato 750 tūkst.; „tada“ tekstas dabar yra 14 str. 4 d. su 150 tūkst. – nesutampa."
+    },
+    "judge": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas 14(2) (730 tūkst.) ir dabartinis 14(4) (150 tūkst.) turi skirtingas sumas ir išimtis, tad tekstas neperkeltas. Dabartinis 14(2) sakiniui tinka."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "d04cb6a964c6",
+   "class": "S6b",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "4 dalis turi išimtį 5 dalyje, 5 dalis nurodo 4 dalį; įprasta abipusė nuoroda."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Abipusė nuoroda tarp 4 ir 5 dalių; abi pusės sutampa, klaidos nėra."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "d48859e92f86",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Cituojamo 21^1 straipsnio vartojimo kredito įstatyme dabar nėra; nuostata egzistavo priimant, bet pagrindą reikia peržiūrėti."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nurodytas 21^1 str. 7 d. dabartiniame tekste nerastas; pagrindas pasenęs, verta peržiūrėti."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "d5169587342c",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Cituojamas 8 str. 1 d. 9 p., o dabar tėra 1–5 punktai; pagrindas pasenęs."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nurodytas 8 str. 1 d. 9 p., bet dabartiniame tekste rasti tik 1–5 punktai; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "de01fa5cec28",
+   "class": "S3a",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Pridėtas 6 punktas; 2024-01-01 data gali būti atidėto įsigaliojimo, iš kortelės neaišku."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Pridėtas 6 punktas ir pakeistas 5 dalies tekstas; pakeitimas priskirtas aktams XIV-107, XIV-1691."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Pridėtas 6 punktas dėl Finansinio tvarumo įstatymo; pastabose yra XIV-107 ir XIV-1691, atitinkantys esminį turinio pakeitimą nuo 2024-01-01."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "dfbe5e23151c",
+   "class": "S2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Senas 3 d. tekstas dabar 4 d.; sakinys kalba apie priemones, dabartinė 3 d. – nurodymų pagrindai."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Sakinys kalba apie 67 str. 3 d. priemones; jos dabar yra 4 d., o dabartinis 3 d. – nurodymų pagrindai."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "e033bd09b903",
+   "class": "S3a",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Pridėta nuoroda į Reglamentą 2020/852; 2022-01-01 data gali būti etapinio įsigaliojimo, neaišku."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Pridėta Reglamento 2020/852 nuoroda; pakeitimas priskirtas aktui XIV-802."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Pridėta nuoroda į Reglamentą 2020/852; pastabose yra XIV-802, pakeitimas suderintas su kitais straipsniais. Tylaus pataisymo požymių nėra."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "e042e9d2bb5d",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Cituojamas 8 str. 1 d. 7 p., o dabar tėra 1–5 punktai; pagrindas pasenęs."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nurodytas 8 str. 1 d. 7 p., bet dabartiniame tekste rasti tik 1–5 punktai; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "e1798eeabb4f",
+   "class": "A1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "9 str. 1 d. 6 p. neteko galios nuo 2026-01-01, o intervalas 2–6 jį vis dar apima."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nuoroda apima 9 str. 1 d. 6 p., kuris neteko galios nuo 2026-01-01; reikėtų atnaujinti."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "e4e52b5875ef",
+   "class": "S4a",
+   "fact": "unclear",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Nuoroda į Finansų įstaigų įstatymą yra, terminas jame vartojamas 241 kartą; apibrėžimas greičiausiai kitoje formoje ar vietoje."
+    },
+    "haiku": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Terminas tekste pavartotas 241 kartą; kortelėje nerodomas apibrėžimas, todėl nesprendžiama."
+    },
+    "judge": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Sąvoka tiksliniame akte pavartota 241 k., pirmą kartą 1 str. 1 d., tad apibrėžimas galėjo būti ne 2 straipsnio sąraše. Kortelė to neparodo."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "e4fa0f4e2d1b",
+   "class": "S3a",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Pridėtas punktas pats nurodo datą nuo 2018-11-01; tai etapinis limitų didinimas, ne klaida."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Pridėtas 4 punktas nuo 2018-11-01; pakeitimas priskirtas aktui XIII-769 ir atitinka galiojimo datą."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "e64c58267562",
+   "class": "S2",
+   "fact": "no",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas tekstas (730 tūkst.) skiriasi nuo 4 d. (150 tūkst.); dabartinė 2 d. nustato pradinio kapitalo reikalavimą."
+    },
+    "haiku": {
+     "fact": "no",
+     "defect": "unclear",
+     "why": "Dabartinis 14 str. 2 d. nustato 750 tūkst.; „tada“ tekstas dabar yra 14 str. 4 d. su 150 tūkst. – nesutampa."
+    },
+    "judge": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas 14(2) (730 tūkst.) ir dabartinis 14(4) (150 tūkst.) turi skirtingas sumas ir išimtis, tad tekstas neperkeltas. Dabartinis 14(2) sakiniui tinka."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "e86ce3b53ca3",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "unclear",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Preambulė cituoja ankstesnį to paties pavadinimo įstatymą (dabartinis nuo 2012-01-01); nuoroda pasenusi, reikia peržiūrėti."
+    },
+    "haiku": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Kortelėje nėra cituojamo straipsnio teksto; vien registro data nepakanka išvadai."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "unclear",
+     "why": "Cituojamas elektroninių pinigų įstatymas datuotas anksčiau už dabartinį (2012-01-01). Ar nuostatos dabar nėra ir ar reikia taisyti, kortelė nerodo."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "eadb9cd77d1e",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Cituojamas 8 str. 1 d. 9 p., o dabar tėra 1–5 punktai; pagrindas pasenęs."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nurodytas 8 str. 1 d. 9 p., bet dabartiniame tekste rasti tik 1–5 punktai; pagrindas pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "ee76a72be894",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Cituojama 20 str. 5 dalis, bet straipsnyje dabar nenumeruotas tekstas; nuostata egzistavo, bet pagrindas pasenęs."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nurodytas 20 str. 5 d., kurios dabartiniame tekste nėra; priimant galiojo, dabar pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "f4b3c81c8970",
+   "class": "S3a",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Išnyko 20 darbo dienų terminas; atitinka etapinę išmokų terminų lentelę, pasibaigus pereinamajam laikotarpiui."
+    },
+    "haiku": {
+     "fact": "unclear",
+     "defect": "unclear",
+     "why": "Ištraukos nutrūksta viduryje sakinio; ar 20 darbo dienų frazė išnyko, iš kortelės nesimato, nėra aktų."
+    },
+    "judge": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Nuo 2019-02-01 dingo 20 dienų išmokų terminas; tai atitinka etapais mažinamą terminą, ne rengimo klaidą."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "f56377ea6ac8",
+   "class": "B2",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Sakinys pavadina Įmonių bankroto įstatymą, negaliojantį nuo 2020-01-01; galiojančioje normoje nuoroda pasenusi."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Įstatymas nuo 2020-01-01 nebegalioja, o norma jį tebenurodo; reikėtų atnaujinti."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "f932c1781667",
+   "class": "S2",
+   "fact": "no",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Skirtingos sumos ir išimtys; dabartinė 2 d. reikalavimo prasme tinka sakiniui."
+    },
+    "haiku": {
+     "fact": "no",
+     "defect": "unclear",
+     "why": "Dabartinis 14 str. 2 d. nustato 750 tūkst.; „tada“ tekstas dabar yra 14 str. 4 d. su 150 tūkst. – nesutampa."
+    },
+    "judge": {
+     "fact": "no",
+     "defect": "no",
+     "why": "Senas 14(2) (730 tūkst.) ir dabartinis 14(4) (150 tūkst.) turi skirtingas sumas ir išimtis, tad tekstas neperkeltas. Dabartinis 14(2) sakiniui tinka."
+    }
+   },
+   "adjudicated": true,
+   "reissued": false
+  },
+  {
+   "id": "fa1561d1bac1",
+   "class": "S6b",
+   "fact": "yes",
+   "defect": "no",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "24 str. 3 d. ir 25 str. 1 d. nuorodos viena į kitą yra tikslios ir įprastos."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "no",
+     "why": "Abipusė nuoroda tarp 24 ir 25 str.; abi pusės sutampa, klaidos nėra."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  },
+  {
+   "id": "fa3dbb95968c",
+   "class": "S1",
+   "fact": "yes",
+   "defect": "yes",
+   "votes": {
+    "sonnet": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Cituojamas 42 str. 3 d. 1 p., kurio dabar nėra; nuostata egzistavo, bet pagrindas pasenęs."
+    },
+    "haiku": {
+     "fact": "yes",
+     "defect": "yes",
+     "why": "Nurodytas 42 str. 3 d. 1 p., kurio dabartinėje redakcijoje nėra; priimant galiojo, dabar pasenęs."
+    },
+    "judge": null
+   },
+   "adjudicated": false,
+   "reissued": false
+  }
+ ]
+}

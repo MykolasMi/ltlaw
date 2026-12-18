@@ -1,0 +1,7 @@
+{"law": "L1", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L2", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L3", "art": "3 straipsnio 2 dalis", "kind": "text", "quote": "nuo 100-ųjų metinių – kas 25 metai", "against": "iki 100-ųjų metinių – kas 10 metų", "why": "Wrong form after 'kas' with 25; 'kas 25 metų' expected, as 'kas 10 metų' in the same sentence.", "sure": "low"}
+{"law": "L3", "art": "1 priedėlis", "kind": "term", "quote": "BDPS Prezidiumo ir BDPS Karo Tarybos", "against": "", "why": "Abbreviation BDPS is used repeatedly in the declaration but is never expanded or introduced.", "sure": "low"}
+{"law": "L4", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L5", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L6", "art": "2 straipsnis", "kind": "date", "quote": "Buvę VSK kadriniai darbuotojai nuo šio įstatymo įsigaliojimo 10 metų negali dirbti", "against": "Šis įstatymas įsigalioja nuo 1999 m. sausio 1 d.", "why": "The 10-year bar from 1999 expired in 2009, but the provision reads as in force with no note.", "sure": "low"}

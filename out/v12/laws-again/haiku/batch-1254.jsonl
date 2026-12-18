@@ -1,0 +1,7 @@
+{"law": "L1", "art": "10 str. 6 d.", "kind": "text", "quote": "mažiau kaip prieš vienus metus prieš pradėdamas eiti", "against": "", "why": "Two consecutive 'prieš' in one time phrase; the sentence reads garbled and the period before taking office is unclear.", "sure": "low"}
+{"law": "L2", "art": "1 str. 1 d.", "kind": "text", "quote": "Tarnybos vidaus reikalų sistemoje statuto nustatyta tvarka", "against": "", "why": "Capitalised 'Tarnybos' in mid-sentence is a wrong case; the phrase reads as an undefined proper name.", "sure": "low"}
+{"law": "L2", "art": "2 str. 1 d.", "kind": "term", "quote": "nuo šio Statuto įsigaliojimo dienos", "against": "Statuto patvirtinimo įstatymo įsigaliojimo", "why": "The act is defined as Statuto patvirtinimo įstatymas, but here it is called 'šis Statutas'; the name for the same act differs.", "sure": "low"}
+{"law": "L2", "art": "2 str. 4 d.", "kind": "date", "quote": "pradedamos taikyti nuo 2005 m. sausio 1 d.", "against": "", "why": "Future-tense provision with a start date already long past; possibly an expired transitional date left in force.", "sure": "low"}
+{"law": "L3", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L4", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L5", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}

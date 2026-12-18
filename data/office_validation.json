@@ -1,0 +1,754 @@
+[
+ {
+  "doc": "TAR.769B541DD7F7",
+  "edition": "hwmUbSheAo",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 0,
+  "source_sha256": "7ef2ebb47cfb2d12af9b3e5c4ac9b86c9e38aed45e9b0b421fa5f689a0ac98d3",
+  "notes": {
+   "chars_carried": 11221,
+   "italic_paragraphs": 27,
+   "paragraphs": 147,
+   "superscripts": 1,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 147,
+   "paragraphs_b": 147,
+   "paragraphs_same": 147,
+   "chars_a": 11222,
+   "chars_b": 11222,
+   "whole_text_same": true,
+   "first_differences": [],
+   "differences": 0
+  },
+  "italic_paragraphs": {
+   "page": 17,
+   "file": 17,
+   "both": 17
+  }
+ },
+ {
+  "doc": "TAR.8DDDD8D87491",
+  "edition": "IHSjNTPbgD",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 0,
+  "source_sha256": "33e3090c6787eb3ab2eff76b82489f32894eb30ea2e4281db2fa995af26f5b68",
+  "notes": {
+   "chars_carried": 46347,
+   "italic_paragraphs": 110,
+   "paragraphs": 464,
+   "superscripts": 3,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 464,
+   "paragraphs_b": 464,
+   "paragraphs_same": 464,
+   "chars_a": 46350,
+   "chars_b": 46350,
+   "whole_text_same": true,
+   "first_differences": [],
+   "differences": 0
+  },
+  "italic_paragraphs": {
+   "page": 25,
+   "file": 25,
+   "both": 25
+  }
+ },
+ {
+  "doc": "TAR.769B541DD7F7",
+  "edition": "APBgyquyDk",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 0,
+  "source_sha256": "fbe7a7fe7167da561a4fc6b0af9b11d8054b8379d4f8769b5b697fdb8edd1cdc",
+  "notes": {
+   "chars_carried": 13798,
+   "italic_paragraphs": 5,
+   "paragraphs": 135,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 135,
+   "paragraphs_b": 135,
+   "paragraphs_same": 135,
+   "chars_a": 13798,
+   "chars_b": 13798,
+   "whole_text_same": true,
+   "first_differences": [],
+   "differences": 0
+  },
+  "italic_paragraphs": {
+   "page": 5,
+   "file": 5,
+   "both": 5
+  }
+ },
+ {
+  "doc": "TAR.C51D9C259EFE",
+  "edition": "rHaxkkVwOi",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 0,
+  "source_sha256": "d5524d62b174256271a97da7e59181176e8d6e78d65f03915b246125cabe4f83",
+  "notes": {
+   "chars_carried": 61427,
+   "italic_paragraphs": 192,
+   "paragraphs": 582,
+   "superscripts": 11,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 582,
+   "paragraphs_b": 582,
+   "paragraphs_same": 582,
+   "chars_a": 61435,
+   "chars_b": 61435,
+   "whole_text_same": true,
+   "first_differences": [],
+   "differences": 0
+  },
+  "italic_paragraphs": {
+   "page": 33,
+   "file": 33,
+   "both": 33
+  }
+ },
+ {
+  "doc": "TAR.AB5C4F8C996B",
+  "edition": "IZUqXVzrfm",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 0,
+  "source_sha256": "d9b29e2d4209b11affe0ffc1cba0059484584fd9e99e119d3ec8a3bea119a7c3",
+  "notes": {
+   "chars_carried": 27592,
+   "italic_paragraphs": 18,
+   "paragraphs": 195,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 195,
+   "paragraphs_b": 195,
+   "paragraphs_same": 195,
+   "chars_a": 27592,
+   "chars_b": 27592,
+   "whole_text_same": true,
+   "first_differences": [],
+   "differences": 0
+  },
+  "italic_paragraphs": {
+   "page": 12,
+   "file": 12,
+   "both": 12
+  }
+ },
+ {
+  "doc": "TAR.DEBA0718FB0F",
+  "edition": "HLyyzvdbEs",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 0,
+  "source_sha256": "8cf1a42da5bd4bcefb4187f0e8682370d2711543b70a33fb84d506e5f654812c",
+  "notes": {
+   "chars_carried": 73460,
+   "italic_paragraphs": 167,
+   "paragraphs": 671,
+   "superscripts": 4,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 671,
+   "paragraphs_b": 671,
+   "paragraphs_same": 671,
+   "chars_a": 73461,
+   "chars_b": 73461,
+   "whole_text_same": true,
+   "first_differences": [],
+   "differences": 0
+  },
+  "italic_paragraphs": {
+   "page": 27,
+   "file": 27,
+   "both": 27
+  }
+ },
+ {
+  "doc": "TAR.AB0E44DE47D8",
+  "edition": "sDTwAYuGvV",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 0,
+  "source_sha256": "f145e97a6da33d13bd707568012317c7cd44955b25f7fa26bc1b6105f7a36ba6",
+  "notes": {
+   "chars_carried": 31669,
+   "italic_paragraphs": 87,
+   "paragraphs": 281,
+   "superscripts": 2,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 281,
+   "paragraphs_b": 281,
+   "paragraphs_same": 281,
+   "chars_a": 31667,
+   "chars_b": 31667,
+   "whole_text_same": true,
+   "first_differences": [],
+   "differences": 0
+  },
+  "italic_paragraphs": {
+   "page": 23,
+   "file": 23,
+   "both": 23
+  }
+ },
+ {
+  "doc": "TAR.DEBA0718FB0F",
+  "edition": "IouNdqlRbM",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 0,
+  "source_sha256": "21e50a42d133a78370bdab41631a65c53cdc9f1baecfee39c73e153813511cfd",
+  "notes": {
+   "chars_carried": 74334,
+   "italic_paragraphs": 216,
+   "paragraphs": 724,
+   "superscripts": 3,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 724,
+   "paragraphs_b": 724,
+   "paragraphs_same": 724,
+   "chars_a": 74335,
+   "chars_b": 74335,
+   "whole_text_same": true,
+   "first_differences": [],
+   "differences": 0
+  },
+  "italic_paragraphs": {
+   "page": 28,
+   "file": 28,
+   "both": 28
+  }
+ },
+ {
+  "doc": "TAR.4325B0C38B2F",
+  "edition": "TAIS_478773",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2003_DOC",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 12,
+  "source_sha256": "1887d62e6a751bbbed4bd413266d69739bdc0a8a2e750a2505820670c4b9525c",
+  "notes": {
+   "chars_carried": 50366,
+   "italic_paragraphs": 92,
+   "paragraphs": 434,
+   "soft_hyphens": 2,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 434,
+   "paragraphs_b": 434,
+   "paragraphs_same": 433,
+   "chars_a": 50357,
+   "chars_b": 50368,
+   "whole_text_same": false,
+   "first_differences": [
+    [
+     "replace",
+     [
+      "[email protected]"
+     ],
+     [
+      "[el. paštas]"
+     ]
+    ]
+   ],
+   "differences": 1
+  },
+  "italic_paragraphs": {
+   "page": 27,
+   "file": 27,
+   "both": 27
+  }
+ },
+ {
+  "doc": "TAR.1B4D7B687895",
+  "edition": "TAIS_41759",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2003_DOC",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 0,
+  "source_sha256": "15d8b197f2b81d561ee9bb2b13da15138e1d06d1c2bfa1f8d75343ef7a4fc76c",
+  "notes": {
+   "chars_carried": 28326,
+   "line_ends_as_paragraphs": 423,
+   "paragraphs": 345,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 345,
+   "paragraphs_b": 345,
+   "paragraphs_same": 345,
+   "chars_a": 28326,
+   "chars_b": 28326,
+   "whole_text_same": true,
+   "first_differences": [],
+   "differences": 0
+  },
+  "italic_paragraphs": {
+   "page": 0,
+   "file": 0,
+   "both": 0
+  }
+ },
+ {
+  "doc": "TAR.CC10C5274343",
+  "edition": "TAIS_397949",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2003_DOC",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 14,
+  "source_sha256": "bc1a86d00fa19e65aba0f52da207364792a175200d3cfe3ac3d7847137822148",
+  "notes": {
+   "chars_carried": 142539,
+   "italic_paragraphs": 125,
+   "line_ends_as_paragraphs": 1,
+   "paragraphs": 866,
+   "symbols": 6,
+   "text_not_carried": 0
+  },
+  "blocking": {
+   "symbols": 6
+  },
+  "text": {
+   "paragraphs_a": 866,
+   "paragraphs_b": 866,
+   "paragraphs_same": 862,
+   "chars_a": 142534,
+   "chars_b": 142539,
+   "whole_text_same": false,
+   "first_differences": [
+    [
+     "replace",
+     [
+      "5. Valstybinės žemės sklypo, perduodamo patikėjimo teise šio straipsnio 2 ir 3 dalyse nurodytiems subjektams, perdavimo-priėmimo aktą pasirašo Vyriausybės įgali"
+     ],
+     [
+      "5. Valstybinės žemės sklypo, perduodamo patikėjimo teise šio straipsnio 2 ir 3 dalyse nurodytiems subjektams, perdavimopriėmimo aktą pasirašo Vyriausybės įgalio"
+     ]
+    ],
+    [
+     "replace",
+     [
+      "2. Valstybinės žemės pirkimo-pardavimo sutartyje turi būti numatoma, kad pirkėjas savo lėšomis per 3 mėnesius nuo žemės sklypo perdavimo privalo įregistruoti nu"
+     ],
+     [
+      "2. Valstybinės žemės pirkimopardavimo sutartyje turi būti numatoma, kad pirkėjas savo lėšomis per 3 mėnesius nuo žemės sklypo perdavimo privalo įregistruoti nuo"
+     ]
+    ],
+    [
+     "replace",
+     [
+      "4. Patikėjimo teisė į perduodamą savivaldybės žemės sklypą atsiranda nuo žemės sklypo perdavimo patikėjimo teisės subjektui ir žemės sklypo perdavimo-priėmimo a"
+     ],
+     [
+      "4. Patikėjimo teisė į perduodamą savivaldybės žemės sklypą atsiranda nuo žemės sklypo perdavimo patikėjimo teisės subjektui ir žemės sklypo perdavimopriėmimo ak"
+     ]
+    ],
+    [
+     "replace",
+     [
+      "[email protected]"
+     ],
+     [
+      "[el. paštas]"
+     ]
+    ]
+   ],
+   "differences": 4
+  },
+  "italic_paragraphs": {
+   "page": 21,
+   "file": 21,
+   "both": 21
+  }
+ },
+ {
+  "doc": "TAR.9D1ADB9E1518",
+  "edition": "TAIS_458080",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2003_DOC",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 4,
+  "source_sha256": "df4f0473bdc4862b60aba8e2fc737d1797170d7b5e9354407aae421111da962a",
+  "notes": {
+   "chars_carried": 29953,
+   "italic_paragraphs": 47,
+   "paragraphs": 273,
+   "superscripts": 5,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 273,
+   "paragraphs_b": 273,
+   "paragraphs_same": 272,
+   "chars_a": 29947,
+   "chars_b": 29958,
+   "whole_text_same": false,
+   "first_differences": [
+    [
+     "replace",
+     [
+      "[email protected]"
+     ],
+     [
+      "[el. paštas]"
+     ]
+    ]
+   ],
+   "differences": 1
+  },
+  "italic_paragraphs": {
+   "page": 11,
+   "file": 11,
+   "both": 11
+  }
+ },
+ {
+  "doc": "TAR.CC10C5274343",
+  "edition": "TAIS_302032",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2003_DOC",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 14,
+  "source_sha256": "16b36825b3039fb305cee6c34eb596839d3d88bfe456a1007f7df5c8a6abdbaa",
+  "notes": {
+   "auto_numbered": 2,
+   "chars_carried": 113595,
+   "italic_paragraphs": 38,
+   "line_ends_as_paragraphs": 1,
+   "paragraphs": 699,
+   "symbols": 7,
+   "text_not_carried": 0
+  },
+  "blocking": {
+   "auto_numbered": 2,
+   "symbols": 7
+  },
+  "text": {
+   "paragraphs_a": 699,
+   "paragraphs_b": 699,
+   "paragraphs_same": 694,
+   "chars_a": 113605,
+   "chars_b": 113595,
+   "whole_text_same": false,
+   "first_differences": [
+    [
+     "replace",
+     [
+      "5. Valstybinės žemės sklypo, perduodamo patikėjimo teise šio straipsnio 2 ir 3 dalyse nurodytiems subjektams, perdavimo-priėmimo aktą pasirašo Vyriausybės įgali"
+     ],
+     [
+      "5. Valstybinės žemės sklypo, perduodamo patikėjimo teise šio straipsnio 2 ir 3 dalyse nurodytiems subjektams, perdavimopriėmimo aktą pasirašo Vyriausybės įgalio"
+     ]
+    ],
+    [
+     "replace",
+     [
+      "11. Neužstatyta žemė, grąžintina pagal įstatymus, reglamentuojančius piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimą, iki jos sugrąžinimo pri"
+     ],
+     [
+      "11. Neužstatyta žemė, grąžintina pagal įstatymus, reglamentuojančius piliečių nuosavybės teisių į išlikusį nekilnojamąjį turtą atkūrimą, iki jos sugrąžinimo pri"
+     ]
+    ],
+    [
+     "replace",
+     [
+      "2. Valstybinės žemės pirkimo-pardavimo ar kitoje perleidimo sutartyje turi būti numatoma, kad pirkėjas ar kitas įgijėjas savo lėšomis per 3 mėnesius nuo žemės s"
+     ],
+     [
+      "2. Valstybinės žemės pirkimopardavimo ar kitoje perleidimo sutartyje turi būti numatoma, kad pirkėjas ar kitas įgijėjas savo lėšomis per 3 mėnesius nuo žemės sk"
+     ]
+    ],
+    [
+     "replace",
+     [
+      "4. Patikėjimo teisė į perduodamą savivaldybės žemės sklypą atsiranda nuo žemės sklypo perdavimo patikėjimo teisės subjektui ir žemės sklypo perdavimo-priėmimo a"
+     ],
+     [
+      "4. Patikėjimo teisė į perduodamą savivaldybės žemės sklypą atsiranda nuo žemės sklypo perdavimo patikėjimo teisės subjektui ir žemės sklypo perdavimopriėmimo ak"
+     ]
+    ],
+    [
+     "replace",
+     [
+      "[email protected]"
+     ],
+     [
+      "[el. paštas]"
+     ]
+    ]
+   ],
+   "differences": 5
+  },
+  "italic_paragraphs": {
+   "page": 12,
+   "file": 12,
+   "both": 12
+  }
+ },
+ {
+  "doc": "TAR.3F4F3D955AA9",
+  "edition": "TAIS_56896",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2003_DOC",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 0,
+  "source_sha256": "79fa9ac989e3f7b0db0d388db435332f8fced85a5047e8e8ad06fd31cb6d96b8",
+  "notes": {
+   "chars_carried": 1049,
+   "italic_paragraphs": 1,
+   "paragraphs": 20,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 20,
+   "paragraphs_b": 20,
+   "paragraphs_same": 20,
+   "chars_a": 1049,
+   "chars_b": 1049,
+   "whole_text_same": true,
+   "first_differences": [],
+   "differences": 0
+  },
+  "italic_paragraphs": {
+   "page": 1,
+   "file": 1,
+   "both": 1
+  }
+ },
+ {
+  "doc": "TAR.1B4D7B687895",
+  "edition": "TAIS_340488",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2003_DOC",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 11,
+  "source_sha256": "a959500830568e4368e521500014e5c891463b8e21c6e5c2f1a646f50a386334",
+  "notes": {
+   "chars_carried": 62063,
+   "italic_paragraphs": 117,
+   "line_ends_as_paragraphs": 12,
+   "paragraphs": 617,
+   "superscripts": 6,
+   "symbols": 4,
+   "text_not_carried": 0
+  },
+  "blocking": {
+   "symbols": 4
+  },
+  "text": {
+   "paragraphs_a": 617,
+   "paragraphs_b": 617,
+   "paragraphs_same": 612,
+   "chars_a": 62064,
+   "chars_b": 62057,
+   "whole_text_same": false,
+   "first_differences": [
+    [
+     "replace",
+     [
+      "1) licencijavimas - prašymų dėl įstatymuose nustatytų licencijų, leidimų, sutikimų išdavimo nagrinėjimas ir sprendimų priėmimas bei kita su tuo susijusi veikla;"
+     ],
+     [
+      "1) licencijavimas prašymų dėl įstatymuose nustatytų licencijų, leidimų, sutikimų išdavimo nagrinėjimas ir sprendimų priėmimas bei kita su tuo susijusi veikla;"
+     ]
+    ],
+    [
+     "replace",
+     [
+      "3) kredito įstaigų inspektavimas - tikrinimas, ar teisingai sudarytos Lietuvos bankui pateiktos finansinės ataskaitos, taip pat kredito įstaigos veiklos bei fin"
+     ],
+     [
+      "3) kredito įstaigų inspektavimas tikrinimas, ar teisingai sudarytos Lietuvos bankui pateiktos finansinės ataskaitos, taip pat kredito įstaigos veiklos bei finan"
+     ]
+    ],
+    [
+     "replace",
+     [
+      "2) inspektuoti (tikrinti) Lietuvos banko išduotą licenciją turinčias kredito įstaigas, o įstatymų nustatytais atvejais - ir kitus asmenis;"
+     ],
+     [
+      "2) inspektuoti (tikrinti) Lietuvos banko išduotą licenciją turinčias kredito įstaigas, o įstatymų nustatytais atvejais ir kitus asmenis;"
+     ]
+    ],
+    [
+     "replace",
+     [
+      "2. Lietuvos bankas gali teikti informaciją Europos centriniam bankui, Europos Sąjungos valstybių centriniams bankams, tarptautinėms pinigų ir finansų institucij"
+     ],
+     [
+      "2. Lietuvos bankas gali teikti informaciją Europos centriniam bankui, Europos Sąjungos valstybių centriniams bankams, tarptautinėms pinigų ir finansų institucij"
+     ]
+    ],
+    [
+     "replace",
+     [
+      "[email protected]"
+     ],
+     [
+      "[el. paštas]"
+     ]
+    ]
+   ],
+   "differences": 5
+  },
+  "italic_paragraphs": {
+   "page": 16,
+   "file": 16,
+   "both": 16
+  }
+ },
+ {
+  "doc": "TAR.082C8C244DCC",
+  "edition": "TAIS_305071",
+  "format": "MSO2010_DOCX",
+  "offered": [
+   "ISO_PDF",
+   "MSO2003_DOC",
+   "MSO2010_DOCX",
+   "OO3_ODT"
+  ],
+  "page_shown": true,
+  "page_text_outside_p": 27,
+  "source_sha256": "b34a6f71d6e4c617e18e259ce32991cc1a87c1112c7a473e2986e109560cb17f",
+  "notes": {
+   "chars_carried": 37295,
+   "italic_paragraphs": 45,
+   "paragraphs": 2355,
+   "superscripts": 1,
+   "tables": 11,
+   "text_not_carried": 0
+  },
+  "blocking": {},
+  "text": {
+   "paragraphs_a": 2355,
+   "paragraphs_b": 2355,
+   "paragraphs_same": 2354,
+   "chars_a": 37297,
+   "chars_b": 37294,
+   "whole_text_same": false,
+   "first_differences": [
+    [
+     "replace",
+     [
+      "[email protected]"
+     ],
+     [
+      "[el. paštas]"
+     ]
+    ]
+   ],
+   "differences": 1
+  },
+  "italic_paragraphs": {
+   "page": 8,
+   "file": 8,
+   "both": 8
+  }
+ }
+]

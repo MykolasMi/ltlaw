@@ -1,0 +1,127 @@
+[
+ {
+  "id": "3026c0426ed1",
+  "verdict": "no",
+  "reason": "The 31 July 2026 filing deadline in art. 8(3) has passed, so this is a spent transitional duty rather than an error."
+ },
+ {
+  "id": "edfc372a372e",
+  "verdict": "error",
+  "reason": "Art. 22(7) writes 'saugos tyrimų vadovas' while the defined term in art. 2(10) and art. 22(4) is 'saugos tyrimo vadovas'."
+ },
+ {
+  "id": "4192a8187dfb",
+  "verdict": "no",
+  "reason": "The 1 August 2025 deadline in art. 9(5) has passed, so the present-tense duty is a spent transitional rule."
+ },
+ {
+  "id": "7555cce647f3",
+  "verdict": "no",
+  "reason": "Art. 2(60) defines 'tinklų operatorius' as the transmission system operator and/or the distribution operator, so art. 48^6(6) using that term is consistent with parts 2 to 5."
+ },
+ {
+  "id": "bc16476fd75d",
+  "verdict": "error",
+  "reason": "Art. 160(1)(2) names the party as pareiškėjas but then says 'jeigu apeliantas turi', using the appellant term for the petitioner."
+ },
+ {
+  "id": "bf5fa1af8537",
+  "verdict": "likely",
+  "reason": "Chapter 18 equates 'kariuomenė (ginkluotosios pajėgos)', but the chapter 7 definition makes the armed forces the army plus reserve in peacetime, with more bodies added in wartime."
+ },
+ {
+  "id": "3c9de06e063d",
+  "verdict": "likely",
+  "reason": "The second clause of art. 21(7) has no clear verb, so it is unclear who approves the education and health staff listed after the minister's approval of the position list."
+ },
+ {
+  "id": "83b7c31363ab",
+  "verdict": "no",
+  "reason": "The 31 December 2025 deadline in art. 9(2) has passed, so the duty to adopt implementing acts is a spent transitional rule."
+ },
+ {
+  "id": "46f9fcca8f99",
+  "verdict": "no",
+  "reason": "The 31 December 2023 claims deadline in art. 3(2) has passed, which is not an error under the rules."
+ },
+ {
+  "id": "84cbf60f010d",
+  "verdict": "likely",
+  "reason": "Art. 11(3) requires resignation the same day as the no-confidence vote, while art. 10(3) lets a removed minister give notice to the PM on the next day."
+ },
+ {
+  "id": "681c9e5f1d38",
+  "verdict": "likely",
+  "reason": "Art. 31(4) names 'Universiteto strateginės raidos planą' while arts. 28(5), 28(7) and 31(5) use 'strateginis veiklos planas' for the same university planning document."
+ },
+ {
+  "id": "818b0b4f1d2d",
+  "verdict": "no",
+  "reason": "The 1 January 2002 registration deadline in art. 1(5) has long passed, so it is a spent transitional rule."
+ },
+ {
+  "id": "e82cde831189",
+  "verdict": "no",
+  "reason": "The 31 December 2004 interest deadline in art. 26(3) has passed, so the present-tense wording is a spent transitional rule rather than an error."
+ },
+ {
+  "id": "108e0089b70d",
+  "verdict": "error",
+  "reason": "Art. 22(6) writes 'profesinės įstaigos' where 'profesinio mokymo įstaigos' is required, and 'metų' where art. 17(1)(1) uses 'metinės'."
+ },
+ {
+  "id": "d209ec4fe068",
+  "verdict": "doubtful",
+  "reason": "Art. 31(1) ties the unit valuation to the contract request and the conversion to the payment request, and the text does not settle which request triggers conversion."
+ },
+ {
+  "id": "096415787fb9",
+  "verdict": "likely",
+  "reason": "Art. 5(1) names 'Energetikos ministerija' while arts. 3(8) and 4(1)(3) of the same law refer to the 'ūkio ministras', so one ministry appears under two names."
+ },
+ {
+  "id": "2b50cd5abaaf",
+  "verdict": "no",
+  "reason": "The 1 August 2001 deadline in art. 3(2)(1) has passed, so the wording is a spent transitional duty."
+ },
+ {
+  "id": "0c3f9cde744f",
+  "verdict": "error",
+  "reason": "Art. 54(1) and 54(2)-(3) use the old 'švietimo ir mokslo ministras' while art. 52(8) of the same law uses the current 'švietimo, mokslo ir sporto ministras'."
+ },
+ {
+  "id": "4fa0821d8211",
+  "verdict": "doubtful",
+  "reason": "Art. 1 is a purpose summary that omits the police academy group defined in art. 2(2)(6), and the text does not show whether that omission is a mistake or a deliberate summary."
+ },
+ {
+  "id": "d463f219e148",
+  "verdict": "likely",
+  "reason": "Art. 5(3) names the register 'Privačių interesų registre' while art. 3(2) of the enacting act names it 'Politikų privačių interesų registro', an inconsistent name for the same register."
+ },
+ {
+  "id": "0a8ff601800c",
+  "verdict": "doubtful",
+  "reason": "The 'iš jų' list sums to 4 300 000 of the 7 370 000 limit, but 'iš jų' may introduce a partial list, so the text does not clearly show a mistake."
+ },
+ {
+  "id": "10cf8653053e",
+  "verdict": "error",
+  "reason": "The same defined role is called 'veiksianti' in art. 29(5) but 'veikianti' in art. 29(6) and in the definition in art. 34^1."
+ },
+ {
+  "id": "cb8cd03c1610",
+  "verdict": "doubtful",
+  "reason": "Art. 18 assigns the embalming order to the 'Sveikatos apsaugos ministerija' while art. 1(2) assigns similar orders to the minister, but an institution and a minister are different legal objects, so the text is inconsistent without being clearly wrong."
+ },
+ {
+  "id": "26ebb8717954",
+  "verdict": "error",
+  "reason": "Art. 21(3) cites 'šio įstatymo 39 straipsnio 1 dalies 9 punkte', but art. 39 has no numbered parts, only points under the lead-in 'privalo:'."
+ },
+ {
+  "id": "b6369ef60452",
+  "verdict": "doubtful",
+  "reason": "Art. 1(3) excludes insurance-law provisions while art. 2(43) takes definitions from that law, so the two conflict unless definitions are read as separate from provisions."
+ }
+]

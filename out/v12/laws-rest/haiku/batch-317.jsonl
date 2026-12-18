@@ -1,0 +1,2 @@
+{"law": "L1", "art": "72 str. 1 d.", "kind": "term", "quote": "suteikiančioji organizacija arba įgaliotoji institucija", "against": "suteikiančioji institucija", "why": "The contracting authority is named 'suteikiančioji organizacija' here but 'suteikiančioji institucija' everywhere else in the law.", "sure": "high"}
+{"law": "L1", "art": "78 str. 2 d.", "kind": "text", "quote": "kurių atsirado dėl to", "against": "", "why": "Relative pronoun in genitive ('kurių') cannot be the subject of 'atsirado'; nominative plural 'kurie' is needed.", "sure": "medium"}

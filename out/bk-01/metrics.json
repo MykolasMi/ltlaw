@@ -1,0 +1,54 @@
+{
+ "split": "pilot:bk-dev",
+ "tally": {
+  "laws": 1,
+  "laws_flat_page": 0,
+  "laws_multi_segment": 1,
+  "laws_no_articles": 0,
+  "laws_structure_not_ok": 0,
+  "outcome_bare": 77,
+  "outcome_checked": 316,
+  "outcome_foreign": 5,
+  "refs": 398,
+  "residue_tokens": 1,
+  "units_article": 409,
+  "units_implicit_part": 153,
+  "units_part": 1245,
+  "units_point": 310,
+  "units_repealed": 15,
+  "units_sub": 25
+ },
+ "refs_by_designator": {
+  "this_art": 220,
+  "self": 80,
+  "bare": 68,
+  "self+inherited": 14,
+  "bare+inherited": 9,
+  "foreign": 5,
+  "title": 1,
+  "this_art+inherited": 1
+ },
+ "findings_by_class_tier": {
+  "A1/candidate": 1,
+  "G1/candidate": 1
+ },
+ "weak_reasons": {
+  "range_endpoint": 1
+ },
+ "laws_with_findings": 1,
+ "per_law": [
+  {
+   "doc": "TAR.2B866DFF7D43",
+   "articles": 409,
+   "flat_page": false,
+   "structure_ok": true,
+   "version_from": "2026-07-03",
+   "findings": 2,
+   "anomalies": {
+    "dropped_sups": 0,
+    "orphan_numbered": 41,
+    "nested_article": 0
+   }
+  }
+ ]
+}

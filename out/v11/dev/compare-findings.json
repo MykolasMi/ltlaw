@@ -1,0 +1,155 @@
+{
+ "lost": [
+  {
+   "id": "10f9ca34a462",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "missing_none",
+    "range_endpoint"
+   ],
+   "doc": "TAR.94F6B680E8B8",
+   "law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "31^1",
+    "part": "2",
+    "point": null
+   },
+   "ref": "2–4 punktuose",
+   "designator": "this_part",
+   "level": "point",
+   "target": "31^1 str. 2 d. 2 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "31^1",
+    "part": "2",
+    "point": "2"
+   },
+   "status": "missing",
+   "target_doc": "TAR.94F6B680E8B8",
+   "target_law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2024-06-25",
+   "timing": "unknown",
+   "quote": "Nustačius įstatymų ir (arba) kitų teisės aktų reikalavimų pažeidimo faktą, kuris vertintinas kaip mažareikšmis teisės aktų reikalavimų pažeidimas, Valstybinės ligonių kasos direktoriaus šio straipsnio 1 dalies 5 punkte nurodytas sprendimas nutraukti sutartį arba jos dalį neįvykdžius šios dalies 2–4 punktuose nurodyto sprendimo iki sutarties arba jos dalies galiojimo sustabdymo termino pabaigos negali būti priimamas.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.94F6B680E8B8/asr"
+  },
+  {
+   "id": "d2c8a1ed9da4",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "missing_none",
+    "range_endpoint"
+   ],
+   "doc": "TAR.94F6B680E8B8",
+   "law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "31^1",
+    "part": "2",
+    "point": null
+   },
+   "ref": "2–4 punktuose",
+   "designator": "this_part",
+   "level": "point",
+   "target": "31^1 str. 2 d. 4 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "31^1",
+    "part": "2",
+    "point": "4"
+   },
+   "status": "missing",
+   "target_doc": "TAR.94F6B680E8B8",
+   "target_law": "Lietuvos Respublikos sveikatos draudimo įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "2024-06-25",
+   "timing": "unknown",
+   "quote": "Nustačius įstatymų ir (arba) kitų teisės aktų reikalavimų pažeidimo faktą, kuris vertintinas kaip mažareikšmis teisės aktų reikalavimų pažeidimas, Valstybinės ligonių kasos direktoriaus šio straipsnio 1 dalies 5 punkte nurodytas sprendimas nutraukti sutartį arba jos dalį neįvykdžius šios dalies 2–4 punktuose nurodyto sprendimo iki sutarties arba jos dalies galiojimo sustabdymo termino pabaigos negali būti priimamas.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.94F6B680E8B8/asr"
+  },
+  {
+   "id": "c646c95876b7",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "citing_structure",
+    "missing_none"
+   ],
+   "doc": "TAR.B4DC70F7969B",
+   "law": "Lietuvos Respublikos akcinės bendrovės Lietuvos akcinio inovacinio banko prievolių banko kreditoriams įvykdymo bei jo turto perėmimo įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "4",
+    "part": "3",
+    "point": null
+   },
+   "ref": "2 punkte",
+   "designator": "this_part",
+   "level": "point",
+   "target": "4 str. 3 d. 2 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "4",
+    "part": "3",
+    "point": "2"
+   },
+   "status": "missing",
+   "target_doc": "TAR.B4DC70F7969B",
+   "target_law": "Lietuvos Respublikos akcinės bendrovės Lietuvos akcinio inovacinio banko prievolių banko kreditoriams įvykdymo bei jo turto perėmimo įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "1997-04-22",
+   "timing": "unknown",
+   "quote": "Pasibaigus šio įstatymo 2 straipsnio 1 dalies 1 ir 4 punktuose nurodytose sąskaitose esančių lėšų išmokėjimui, taip pat šios dalies 2 punkte nurodytų VVP išpirkimui, Vyriausybė paskelbia apie tai „Valstybės žiniose“ ir pakviečia valstybės garantijas turinčius kreditorius atsiimti jiems priklausančių lėšų.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.B4DC70F7969B/asr"
+  },
+  {
+   "id": "1087bedb4881",
+   "class": "A2",
+   "tier": "candidate",
+   "weak": [
+    "citing_structure",
+    "missing_none"
+   ],
+   "doc": "TAR.B4DC70F7969B",
+   "law": "Lietuvos Respublikos akcinės bendrovės Lietuvos akcinio inovacinio banko prievolių banko kreditoriams įvykdymo bei jo turto perėmimo įstatymas",
+   "at": {
+    "seg": 0,
+    "art": "4",
+    "part": "3",
+    "point": null
+   },
+   "ref": "2 punkte",
+   "designator": "this_part",
+   "level": "point",
+   "target": "4 str. 3 d. 2 p.",
+   "tgt": {
+    "seg": 0,
+    "art": "4",
+    "part": "3",
+    "point": "2"
+   },
+   "status": "missing",
+   "target_doc": "TAR.B4DC70F7969B",
+   "target_law": "Lietuvos Respublikos akcinės bendrovės Lietuvos akcinio inovacinio banko prievolių banko kreditoriams įvykdymo bei jo turto perėmimo įstatymas",
+   "repealed_from": "",
+   "repeal_act": null,
+   "section": null,
+   "citing_changed": "1997-04-22",
+   "timing": "unknown",
+   "quote": "Pasibaigus šio įstatymo 2 straipsnio 1 dalies 1 ir 4 punktuose nurodytose sąskaitose esančių lėšų išmokėjimui, taip pat šios dalies 2 punkte nurodytų VVP išpirkimui, Vyriausybė paskelbia apie tai „Valstybės žiniose“ ir pakviečia valstybės garantijas turinčius kreditorius atsiimti jiems priklausančių lėšų.",
+   "url": "https://www.e-tar.lt/portal/lt/legalAct/TAR.B4DC70F7969B/asr"
+  }
+ ],
+ "new": [],
+ "same_place_new_id": [],
+ "tier": []
+}

@@ -1,0 +1,31 @@
+{
+ "created": "2026-12-11T15:39:09",
+ "split": "pilot:bk-dev",
+ "python": "3.11.9",
+ "code": {
+  "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "cards.py": "a698fdfbed716286fb8abc7b413fcd9ef5a3d63d55cbe5b112b069486b1659df",
+  "check.py": "128171da4da0c45a8427f794b2b990c4d0359716d077c66c31a98d30a4370da9",
+  "consol.py": "979a859528d12585e7320759bdf1e24cdbf36c6b9b24debd33528e20a656d799",
+  "corpus.py": "eabac31f3a4ded7867641398a6958f7bf41c76d18e89af48640004784d168a7b",
+  "download.py": "33040953b709f34dd83f7d23fc8f89cdf9174ebfa514540060d458d7ae9fb715",
+  "fetch.py": "01f52d08b4e23bdeab45459f1c800c64e0c0db5ae382f6d0d6cf0166db084f1f",
+  "history.py": "d70ae245b7c03d4a60f67e26da8dbaaed9ce13731fdcd3c52c9e0804b6c69e53",
+  "mutate.py": "3e036487a8810a49e2875b1b250e9a3aeb4a1439bf0e8660708aa7783d973091",
+  "parse.py": "0243ccb1e9c6256c5319026b5ab1d58d79ec87f277f39259866f3812e8b1ca3e",
+  "pilot_fetch.py": "81358f4d23e3a4895a87cb918320e91b95fb971b44a1249c5d58264ccb31478a",
+  "refs.py": "5bb34ff23e5e99cdfc29d9d8ea24ca37f46b7a1c57491c7cc60593c764eb0084",
+  "report.py": "64d43c33b70bd16425ff7b2cd959ce58476f76f7e2cae397406d53ac825ce444",
+  "review.py": "b136431db2987bee3ea2262f4e529d1af847f6a6fa13b263e8f1d546898bfa0d",
+  "run_check.py": "3f5ee9539ce2ab6d4ac2277dbeb37d5e62cdbd5fc4ef761dbfa1c170eec82d5e",
+  "serious.py": "1d28f793f8aaef9b1e34b676cfb4b227f203e2acb5779a4f383fdde759a89ed5",
+  "store.py": "e3e148d8a98317bbe1a56de4f185d36ab870c26f4c6cc9eedfc1d9690a16ed06",
+  "verify.py": "323050c59a58fb53efb5e6b4f80be3d1bee31260ee800dacae1458490c2710c5"
+ },
+ "corpus_csv": "1ec7dce5e3fe22f9e5cdb173eab327fc15997394e60a4240c1e8f050448bbdd4",
+ "titles_csv": "c0ae4970bed277c85d5236cf6fa7eb2f41d99df34e4babdbfa6a5d38a74850a3",
+ "laws_checked": 1,
+ "laws_read_as_targets_only": 0,
+ "raw_snapshot_sha256": "5990c8e6fce435d565409a9e661aed73854aa27660aef8ae31e1407c6eb1b51d",
+ "findings_sha256": "120f824517c08d4e99f3f3cfe384cb9a74b8c95c6255fa4704ed230cb6b97a3b"
+}

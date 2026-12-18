@@ -1,0 +1,2491 @@
+{
+"cf44aa040592": {
+"id": "cf44aa040592",
+"fact": "yes",
+"defect": "yes",
+"quote": "Vadovaudamasi Lietuvos Respublikos vietos savivaldos įstatymo [[7 straipsnio 18 dalimi]]",
+"why": "Article 7 of the local government law has only points (38 at adoption, 36 today), no parts. The cited 18 part does not exist in either edition.",
+"more": "",
+"verdict": "error",
+"stratum": "V3",
+"first": {}
+},
+"e3398d80f676": {
+"id": "e3398d80f676",
+"fact": "yes",
+"defect": "yes",
+"quote": "Vadovaudamasi Lietuvos Respublikos vietos savivaldos įstatymo [[6 straipsnio 8 dalimi]]",
+"why": "Article 6 has only points (46) in both the adoption-day and current editions; the cited 8 part does not exist. The sentence is read today.",
+"more": "",
+"verdict": "error",
+"stratum": "V3",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"d572eea5b960": {
+"id": "d572eea5b960",
+"fact": "unclear",
+"defect": "no",
+"quote": "pagal Lietuvos Respublikos valdininkų įstatymo [[20 straipsnio antrąją dalį]]",
+"why": "A 1999 dismissal of a state adviser is a one-off individual act already carried out. The card shows no text or register record proving the cited law is not in force.",
+"more": "The register record of the Valdininkų įstatymas (its repeal date), to confirm the claim that it ceased on 1999-07-30.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"4b2c8a4d0b2d": {
+"id": "4b2c8a4d0b2d",
+"fact": "yes",
+"defect": "yes",
+"quote": "Vadovaudamasi Lietuvos Respublikos vietos savivaldos įstatymo [[6 straipsnio 2 dalimi]]",
+"why": "Article 6 has only points in both the 2018 and current editions, with no parts; the cited 2 part is absent. The sentence is read today.",
+"more": "",
+"verdict": "error",
+"stratum": "V3",
+"first": {}
+},
+"448ffa5b25b0": {
+"id": "448ffa5b25b0",
+"fact": "unclear",
+"defect": "no",
+"quote": "[[22 straipsnio 1 dalies 1 ir 2 punktais]]",
+"why": "Part 1 points 1 and 2 existed on adoption day and are absent in the 2026-11-01 edition. The 2026-06-01 date is not shown. One-off write-off, already carried out.",
+"more": "The edition in force between 2026-06-01 and 2026-11-01, to confirm when points 1 and 2 disappeared.",
+"verdict": "not an error",
+"stratum": "V4",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"2f037401a6b5": {
+"id": "2f037401a6b5",
+"fact": "yes",
+"defect": "yes",
+"quote": "6 straipsnio 8 dalies",
+"why": "Art. 6 of the local government law has only points (46), no parts; the sentence cites part 8, which does not exist.",
+"more": "",
+"verdict": "error",
+"stratum": "V3",
+"first": {}
+},
+"7b68c4da77aa": {
+"id": "7b68c4da77aa",
+"fact": "yes",
+"defect": "no",
+"quote": "Nuodingųjų medžiagų kontrolės įstatymo [[1, 2, 4, 5, 6, 8, 9, 10, 13, 15, 16, 17 straipsnių]]",
+"why": "The marked place is the title of a draft amending law, so the stated reason holds and it is not a live reference.",
+"more": "",
+"verdict": "not an error",
+"stratum": "A",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"aa4f262f5589": {
+"id": "aa4f262f5589",
+"fact": "yes",
+"defect": "yes",
+"quote": "[[7 straipsnio 1–3 ir 6 dalimis]]",
+"why": "Part 6 of art. 7 was already repealed from 2025-01-15, before the act was adopted; the preamble still cites it as basis.",
+"more": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"d1c96d6eb8b9": {
+"id": "d1c96d6eb8b9",
+"fact": "yes",
+"defect": "unclear",
+"quote": "redakcija, galiojusi iki 2023 m. sausio 1 d.",
+"why": "The act does name an earlier edition, but in the same sentence the phrase is attached to 3 dalies 2 punktu. Whether it covers 2 dalies 19 punktu is ambiguous. Day-of-adoption text has part 2 without points.",
+"more": "Whether the earlier-edition phrase applies to the whole citation list or only to 3 dalies 2 punktu; the act's own wording on this point.",
+"other": "",
+"verdict": "open",
+"stratum": "H",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+},
+"before": "open"
+},
+"e13495a16254": {
+"id": "e13495a16254",
+"fact": "yes",
+"defect": "no",
+"quote": "indėlių ir įsipareigojimų investuotojams draudimo įstatymo [[2, 4, 5, 7, 9, 10, 13, 18, 20, 21, 26 straipsnių]]",
+"why": "The marked place is the title of a 2009 amending law, described in the past; the stated reason holds and it is not a live reference.",
+"more": "",
+"verdict": "not an error",
+"stratum": "A",
+"first": {}
+},
+"2761290c1776": {
+"id": "2761290c1776",
+"fact": "no",
+"defect": "no",
+"quote": ".4) turi teisę savivaldybės tarybos nustatyta tvarka",
+"why": "Today's art. 15 part 4 still has point 4, written with a stray dot as '.4)'. The claim that point 4 is absent since 2024-01-01 is false.",
+"more": "",
+"other": "The stray dot in '.4)' likely made the tool miss point 4, so its count '4 punkto nėra' is wrong. The act's reference to 15 str. 4 d. 4 p. is correct.",
+"verdict": "not an error",
+"stratum": "V1",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+},
+"before": "not an error"
+},
+"68481a189aa6": {
+"id": "68481a189aa6",
+"fact": "no",
+"defect": "no",
+"quote": "5) nustato gyvenamųjų vietovių, kurioms siekiama kurorto ar kurortinės teritorijos statuso, bendruosius ir specialiuosius reikalavimus",
+"why": "The card shows no newer law of this title. The 2023-05-18 edition has art. 4 part 1 point 5 as cited, so the stated reason is unsupported and the reference is fine.",
+"more": "",
+"verdict": "not an error",
+"stratum": "Xn",
+"first": {
+"haiku": "open",
+"sonnet": "not an error"
+}
+},
+"5d503cff19b3": {
+"id": "5d503cff19b3",
+"fact": "no",
+"defect": "unclear",
+"quote": "(nuo priėmimo nekeistas)",
+"why": "The act is marked unchanged since adoption and the 2023 and 2026 editions are shown, so the time-axis reason is false. Whether part 29 exists is not visible: only parts 1-2 show.",
+"more": "Full text of Vietos savivaldos istatymas art. 15 today, showing all its parts and whether part 29 exists.",
+"verdict": "not an error",
+"stratum": "Xo",
+"first": {}
+},
+"d5615a5af48c": {
+"id": "d5615a5af48c",
+"fact": "yes",
+"defect": "yes",
+"quote": "Savivaldybių tarybų rinkimų įstatymo [[85 straipsnyje]] numatytu atveju",
+"why": "Register says the Law on Municipal Council Elections ceased on 2022-09-01, and no same-title law is in force. The act still cites it as current.",
+"more": "",
+"other": "Heading typo 'BENDROSIO S NUOSTATOS'; stray dot in 'Išimtiniais .atvejais' (art. 3 part 4).",
+"verdict": "error",
+"stratum": "L-m",
+"first": {},
+"before": "open"
+},
+"3e1ec1ce5111": {
+"id": "3e1ec1ce5111",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos Respublikos pelno mokesčio įstatymo Nr. IX-675 401 straipsnio pripažinimo netekusiu galios įstatymo",
+"why": "The marked place is the title of an amending law (pripažinimo netekusiu galios įstatymo), not a live reference to art. 401 content.",
+"more": "",
+"verdict": "not an error",
+"stratum": "A",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"9cbb9aa33ba3": {
+"id": "9cbb9aa33ba3",
+"fact": "yes",
+"defect": "yes",
+"quote": "17 straipsnis. Valdybos narių atranka",
+"why": "Clause 19.2 cites art. 17 part 10, which the current edition lacks (only parts 1 and 2); read today it points to nothing.",
+"more": "the edition or amending act from 2024-05-01 that removed part 10 is not shown on the card",
+"verdict": "error",
+"stratum": "V1b",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"5743c7262bea": {
+"id": "5743c7262bea",
+"fact": "yes",
+"defect": "yes",
+"quote": "11 straipsnis. Neteko galios nuo 2023-09-01",
+"why": "Art. 11 of the profesinio mokymo įstatymas was repealed from 2023-09-01, but the annex still cites it in the present tense.",
+"more": "",
+"verdict": "error",
+"stratum": "V1",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"2750c0c9944c": {
+"id": "2750c0c9944c",
+"fact": "yes",
+"defect": "yes",
+"quote": "Vadovaudamasi Lietuvos Respublikos vietos savivaldos įstatymo [[29 straipsnio 8 dalies 2 punktu]]",
+"why": "Part 8 point 2 of art. 29 existed in the 2015 edition; current art. 29 has parts 1-7 and 31 only, so the preamble basis points to nothing.",
+"more": "the exact removal date 2023-04-01 is not shown on the card",
+"verdict": "error",
+"stratum": "V4",
+"first": {}
+},
+"6876e45696be": {
+"id": "6876e45696be",
+"fact": "yes",
+"defect": "no",
+"quote": "[[16 straipsnio 2 dalies 19 punktu]] (redakcija, galiojusi iki 2023 m. sausio 1 d.)",
+"why": "The act itself says the cited point is from the edition valid before 2023-01-01, so naming an earlier edition is deliberate.",
+"more": "",
+"verdict": "not an error",
+"stratum": "H",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"dfcdb827ea07": {
+"id": "dfcdb827ea07",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "557 straipsnio šioje redakcijoje nėra.",
+"why": "Card has no text of the earlier same-title law, so the claim that the act refers to it cannot be checked. Article 557 is absent today.",
+"more": "Text of the earlier civil code or law named in the act, showing whether article 557 parts 2 and 3 existed; the act number.",
+"other": "Act is dated 1998 but cites Civil Code articles 519, 528, 547, 557 (Civil Code adopted 2000-07-18); act number missing in Aktas line ('Nr.  –').",
+"verdict": "open",
+"stratum": "P",
+"first": {
+"haiku": "error",
+"sonnet": "not an error"
+},
+"before": "not an error"
+},
+"f4b44446ab80": {
+"id": "f4b44446ab80",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos vietos savivaldos įstatymo [[6 straipsnio 8 dalimi]]",
+"why": "On adoption day article 6 had only points 1-44, no parts, so part 8 never existed. One-off decision, already carried out.",
+"more": "",
+"other": "Probably meant point 8 of article 6 (ikimokyklinio ugdymo organizavimas), not part 8.",
+"verdict": "error",
+"stratum": "V3",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+},
+"before": "open"
+},
+"0a072c4c5adc": {
+"id": "0a072c4c5adc",
+"fact": "yes",
+"defect": "yes",
+"quote": "141 straipsnio šioje redakcijoje nėra.",
+"why": "Reference to article 141 part 3 matches the text; part 3 exists at adoption, the current edition has no article 141, and the act was never amended.",
+"more": "The edition from 2024-03-01 to confirm the date the provision disappeared.",
+"verdict": "error",
+"stratum": "V1b",
+"first": {
+"haiku": "error",
+"sonnet": "not an error"
+}
+},
+"506fe176160b": {
+"id": "506fe176160b",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos banko įstatymo [[1, 6, 7, 8, 11, 12, 14, 19, 20, 25, 31, 33, 35, 36, 38, 47, 49, 50, 53, 54, 54.1, 55 straipsnių]]",
+"why": "The marked place sits inside the title of a bill amending the Bank of Lithuania law, so the atidėta reason holds; it is not a live reference.",
+"more": "",
+"verdict": "not an error",
+"stratum": "A",
+"first": {}
+},
+"d9daa44700f1": {
+"id": "d9daa44700f1",
+"fact": "no",
+"defect": "no",
+"quote": "6. Naujos kainos įsigalioja ne anksčiau kaip po 30 dienų nuo jų viešo paskelbimo.",
+"why": "Card text shows part 6 present in the day-of-adoption edition, so the claim that it was missing then is false. Act is a one-off 2003 price decision, already carried out.",
+"more": "",
+"other": "The tool note says the adoption-day edition has 2 parts and no part 6, but the card text shows parts 1-7 including part 6. Today's Art. 14 has only 3 parts, so the act's citation to 14 str. 6 d. points to nothing today.",
+"verdict": "not an error",
+"stratum": "V2",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+},
+"before": "not an error"
+},
+"4b441991ca90": {
+"id": "4b441991ca90",
+"fact": "yes",
+"defect": "yes",
+"quote": "[[6 straipsnio 41 dalimi]]",
+"why": "Article 6 of the local government law shows only numbered points, no parts, so a 41st part does not exist; the wrong unit is cited.",
+"more": "The visible text stops at point 38; confirm that no numbered parts follow in the rest of article 6.",
+"verdict": "error",
+"stratum": "V3",
+"first": {}
+},
+"78cbcf5cfb18": {
+"id": "78cbcf5cfb18",
+"fact": "yes",
+"defect": "yes",
+"quote": "16 dalies nėra",
+"why": "Marked sentence cites parts 15-16 of art. 23 of the Construction Act. Adoption-day edition had part 16; today's edition has only 3 parts. Claim true.",
+"more": "",
+"other": "Same sentence also cites part 15, which is also absent today; the tool's claim names only part 16.",
+"verdict": "error",
+"stratum": "V1",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+},
+"before": "open"
+},
+"8913876aec91": {
+"id": "8913876aec91",
+"fact": "yes",
+"defect": "yes",
+"quote": "nebegalioja nuo 2024-07-01",
+"why": "Cited law is recorded as not in force since 2024-07-01; register finds no same-title law in force. Standing scheme rule, so defect applies.",
+"more": "",
+"other": "",
+"verdict": "error",
+"stratum": "L-m",
+"first": {
+"haiku": "open",
+"sonnet": "open"
+},
+"before": "open"
+},
+"605fb4dfa357": {
+"id": "605fb4dfa357",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos vietos savivaldos įstatymo (redakcija iki 2023 m. kovo 31 d.) [[16 straipsnio 4 dalimi]]",
+"why": "Part 4 of art. 16 is absent in the edition in force on adoption day. The act pins an edition that had already lapsed; mistake existed at signing.",
+"more": "",
+"other": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {},
+"before": "not an error"
+},
+"16ba72951bd0": {
+"id": "16ba72951bd0",
+"fact": "no",
+"defect": "no",
+"quote": ".4) turi teisę savivaldybės tarybos nustatyta tvarka",
+"why": "Current law text still shows part 4 point 4 (typo '.4)'), so the tool's 'no point 4' claim is false; the reference is live.",
+"more": "",
+"verdict": "not an error",
+"stratum": "V1",
+"first": {}
+},
+"e327a3b15641": {
+"id": "e327a3b15641",
+"fact": "unclear",
+"defect": "no",
+"quote": "9) savivaldybės infrastruktūros plėtros iniciatoriaus",
+"why": "Point 9 exists in the current law text, so the reference is not dead. The 'newer law' reason is not shown: the card has no other same-title law.",
+"more": "Whether another law with this title is in force; the cited law's text at 2024-08-28, when the preamble was amended.",
+"verdict": "not an error",
+"stratum": "Xn",
+"first": {}
+},
+"abc7fb3f9fd1": {
+"id": "abc7fb3f9fd1",
+"fact": "yes",
+"defect": "yes",
+"quote": "141 straipsnio šioje redakcijoje nėra.",
+"why": "Art. 141 part 3 existed on the adoption day and is absent from the 2026 edition, while the preamble still cites it as the basis.",
+"more": "What the parenthetical '(tik statistika)' means in the tool's claim.",
+"verdict": "error",
+"stratum": "V4",
+"first": {}
+},
+"dd6742d8507b": {
+"id": "dd6742d8507b",
+"fact": "yes",
+"defect": "no",
+"quote": "straipsnyje punktų – 0; 1 punkto nėra",
+"why": "Art. 9 point 1 is absent from the current edition, as the card shows. But the act is a one-off fine already carried out.",
+"more": "The edition in force on 2024-12-13, to confirm the stated date.",
+"verdict": "not an error",
+"stratum": "V1b",
+"first": {}
+},
+"12024532c7a3": {
+"id": "12024532c7a3",
+"fact": "yes",
+"defect": "no",
+"quote": "iki 2003 m. gegužės 1 d. galiojusio Lietuvos Respublikos baudžiamojo kodekso [[3401 straipsnyje]]",
+"why": "The act itself names the earlier Criminal Code edition in force until 2003-05-01, so the stated reason is true. The sentence speaks about the past.",
+"more": "",
+"verdict": "not an error",
+"stratum": "H",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"809233f712c1": {
+"id": "809233f712c1",
+"fact": "no",
+"defect": "no",
+"quote": "vadovaudamasi Lietuvos Respublikos savivaldybių tarybų rinkimų įstatymo 88 straipsnio 1 dalies 10 punktu",
+"why": "The act is a one-off electoral commission decision on named councillors, not a maintained rules text. The card shows no repeal record for the cited law.",
+"more": "Register record of the Savivaldybių tarybų rinkimų įstatymas, if the repeal claim is to be checked.",
+"verdict": "not an error",
+"stratum": "L-m",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"0d9f5f2528a2": {
+"id": "0d9f5f2528a2",
+"fact": "no",
+"defect": "no",
+"quote": "Suderinti įstatymo nuostatas su Lietuvos Respublikos Vyriausybės įstatymo [[9, 13, 14, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 311, 33, 34, 35, 37, 38, 39, 40, 41, 42, 43, 44, 441, 45, 46 straipsnių]]",
+"why": "The marked place is the aim text of a 2007 draft entry, not the title of an amending law. The article 33 lapsed in 2010 but the sentence is a past plan.",
+"more": "",
+"verdict": "not an error",
+"stratum": "A",
+"first": {}
+},
+"1cf196a235b1": {
+"id": "1cf196a235b1",
+"fact": "no",
+"defect": "no",
+"quote": "Vadovaujantis Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo [[5 straipsnio 4 dalies 2 punktu]]",
+"why": "The card shows both editions dated 1997-12-01, so the citation could be placed on the time axis. The stated reason is not shown. The act is a one-off 2007 sale approval, already carried out.",
+"more": "",
+"verdict": "not an error",
+"stratum": "Xo",
+"first": {
+"haiku": "open",
+"sonnet": "open"
+}
+},
+"b630574c26ae": {
+"id": "b630574c26ae",
+"fact": "yes",
+"defect": "yes",
+"quote": "Šiuo Tvarkos aprašu siekiama užtikrinti tinkamą Lietuvos Respublikos narkotinių ir psichotropinių medžiagų pirmtakų (prekursorių) kontrolės įstatymo [[8 straipsnio 1 ir 3 dalyse]]",
+"why": "Today's edition of article 8 has only points, no parts, so parts 1 and 3 are absent. The maintained procedure sends the reader to provisions that are not there.",
+"more": "",
+"verdict": "error",
+"stratum": "V1",
+"first": {}
+},
+"2233a2f5233b": {
+"id": "2233a2f5233b",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos Respublikos aviacijos įstatymo [[2, 8, 44, 70 straipsnių]] ir priedo pakeitimo įstatymo",
+"why": "The marked text is the title of an amending law (draft) inside the list of drafts, so the stated reason is true. A title of another act is not a live reference.",
+"more": "",
+"verdict": "not an error",
+"stratum": "A",
+"first": {}
+},
+"50dabc92e3f2": {
+"id": "50dabc92e3f2",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos turizmo įstatymo [[30 straipsnio 1 dalies 1 punkte]]",
+"why": "Adoption-day art 30 part 1 point 1 listed accommodation types. Today art 30 part 1 has no points, so the cited point is gone. Scheme is time-limited but a general procedure, not an individual act.",
+"more": "",
+"other": "Approval line says the resolution is dated 21 April 2022 (PATVIRTINTA ... 2022 m. balandžio 21 d. nutarimu Nr. 389), but the resolution itself is dated 20 April 2022.",
+"verdict": "error",
+"stratum": "V1",
+"first": {},
+"before": "open"
+},
+"feff1d420882": {
+"id": "feff1d420882",
+"fact": "yes",
+"defect": "yes",
+"quote": "10 straipsnio 1 dalies 9, 10 ir 11 punktuose",
+"why": "Today article 10 part 1 has only points 1-4 and no point 11; the card does not show the 2024-05-01 date.",
+"more": "The edition record for the 2024-05-01 date, if the exact date matters.",
+"verdict": "error",
+"stratum": "V1b",
+"first": {}
+},
+"9361729bc216": {
+"id": "9361729bc216",
+"fact": "unclear",
+"defect": "no",
+"quote": "Specialiųjų žemės naudojimo sąlygų įstatymo [[16 straipsnyje]] nurodytais atvejais",
+"why": "Article 16 exists today and covers military aerodrome zones; the card does not show whether an older law of this title existed.",
+"more": "Whether an older law with the same title existed before 2019, and the act's cited law text at the time of the 2012 adoption.",
+"verdict": "not an error",
+"stratum": "Xn",
+"first": {}
+},
+"03fc9cb1eb39": {
+"id": "03fc9cb1eb39",
+"fact": "unclear",
+"defect": "no",
+"quote": "14 straipsnio 2 dalimi, bus išduotos licencijos",
+"why": "The card shows no law text or register record for the repeal; the sentence is a transitional rule until EU accession.",
+"more": "The register record of the 2002 animal waste law and its text showing article 14 part 2 and the repeal date.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {}
+},
+"3054a2bc64bd": {
+"id": "3054a2bc64bd",
+"fact": "yes",
+"defect": "yes",
+"quote": "6 straipsnio 33 dalimi",
+"why": "Article 6 has numbered points with point 33 on passenger routes and no numbered parts, so part 33 does not exist.",
+"more": "The cut-off end of article 6 (points 38-46) would confirm that no numbered parts exist.",
+"verdict": "error",
+"stratum": "V3",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"767cdb350cdc": {
+"id": "767cdb350cdc",
+"fact": "yes",
+"defect": "unclear",
+"quote": "Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo 18 straipsnio 2 dalimi",
+"why": "Act is from 2004 but the cited law was adopted 2011-12-15, so the sentence can only mean a newer law. Card does not show article 18 or a marked place.",
+"more": "Current text of article 18 part 2 of the 2011 law (card shows article 24 only), and the marked place in the act.",
+"other": "Preamble of a 2004 act cites a law adopted in 2011; no [[ ]] marker appears on this reference in the card text.",
+"verdict": "open",
+"stratum": "Xn",
+"first": {},
+"before": "open"
+},
+"3d81367dfbe1": {
+"id": "3d81367dfbe1",
+"fact": "unclear",
+"defect": "no",
+"quote": "pagal Lietuvos Respublikos darbo sutarties įstatymo [[27 straipsnį]] (šalių susitarimu)",
+"why": "The card only repeats the tool's claim that the labour contract law is repealed; no register record or law text shown. The 1992 act is a one-off individual dismissal, already carried out.",
+"more": "Registro įrašas for the Labour Contract Law showing its repeal from 2003-01-01.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {}
+},
+"85ccbb8eba63": {
+"id": "85ccbb8eba63",
+"fact": "yes",
+"defect": "yes",
+"quote": "būsena – negalioja; priimtas 1984-12-13; įsigaliojo 1985-04-01; nebegalioja nuo 2017-01-01",
+"why": "Register shows the Administrative Offences Code repealed since 2017-01-01 with no same-title law in force; the rules still cite it as in force in 7.11.",
+"more": "",
+"other": "",
+"verdict": "error",
+"stratum": "L-m",
+"first": {},
+"before": "open"
+},
+"66434e31fe23": {
+"id": "66434e31fe23",
+"fact": "yes",
+"defect": "no",
+"quote": "76 straipsnio šioje redakcijoje nėra.",
+"why": "Current edition of the State Service Law has no article 76, though it existed on adoption day. The 2000 correction is a completed one-off change to an order text.",
+"more": "",
+"verdict": "not an error",
+"stratum": "V1b",
+"first": {}
+},
+"d67647c0da8e": {
+"id": "d67647c0da8e",
+"fact": "yes",
+"defect": "no",
+"quote": "biudžeto sandaros įstatymo [[141 straipsnio 3 dalies]] įgyvendinimo",
+"why": "The marked reference is inside the quoted title of another government resolution. Article 141 of the budget law is absent from the current edition, so the claim holds.",
+"more": "",
+"verdict": "not an error",
+"stratum": "V1",
+"first": {}
+},
+"bf04d56aa4ab": {
+"id": "bf04d56aa4ab",
+"fact": "unclear",
+"defect": "no",
+"quote": "Lietuvos Respublikos valstybės ir savivaldybių turto privatizavimo įstatymo [[5 straipsnio 4 dalies 1 punktu]]",
+"why": "Card shows article 5 has no part 4 in both editions, but nothing shows why the tool could not place the reference on the time axis. The 2010 decision is a one-off approval of specific sales.",
+"more": "The tool's log or the reason it could not place the reference on the timeline.",
+"verdict": "not an error",
+"stratum": "Xo",
+"first": {}
+},
+"69746eb572e5": {
+"id": "69746eb572e5",
+"fact": "yes",
+"defect": "no",
+"quote": "įstatymas tokiu pavadinimu priimtas 2016-09-14",
+"why": "Act of 2012 cites the Labour Code of that time; the same-title law dates from 2016, so the reference is to the earlier code. Sentence describes a past violation.",
+"more": "The text of art. 144 part 5 of the earlier Labour Code, which the card does not show.",
+"other": "",
+"verdict": "not an error",
+"stratum": "P",
+"first": {
+"haiku": "error",
+"sonnet": "not an error"
+},
+"before": "not an error"
+},
+"d0f2a9aba9ac": {
+"id": "d0f2a9aba9ac",
+"fact": "unclear",
+"defect": "no",
+"quote": "Telekomunikacijų įstatymo [[11, 12, 13, 14, 15, 16, 21, 22, 24 straipsniuose]] nurodytus įpareigojimus",
+"why": "The repeal date of the telecommunications law is claimed but not shown on the card. The act itself defines that law as the earlier one and gives transitional rules under the new law.",
+"more": "Registro įrašas for the Telecommunications Law showing its repeal from 2004-05-01.",
+"verdict": "not an error",
+"stratum": "L-m",
+"first": {
+"haiku": "open",
+"sonnet": "not an error"
+}
+},
+"9659f19f5c05": {
+"id": "9659f19f5c05",
+"fact": "unclear",
+"defect": "no",
+"quote": "604 straipsnis. Neteisėtai pastatytų, laikomų ar apgyvendinimui",
+"why": "Article 604 of the current code exists with the same subject, so the reference hits a provision in force. Whether the act meant a newer law cannot be settled from the card.",
+"more": "Text of the 2013 order's preamble before the 2016 change, to see what the act meant.",
+"verdict": "not an error",
+"stratum": "Xn",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"4803caa68480": {
+"id": "4803caa68480",
+"fact": "yes",
+"defect": "no",
+"quote": "papildyti Lietuvos Respublikos baudžiamojo kodekso [[190 straipsnį]] „Melagingi parodymai“",
+"why": "The 1994 act predates the 2000 Criminal Code, so it cites the earlier same-title code. The amendment is a 1994-95 plan, so it speaks of the past.",
+"more": "Text of article 190 of the earlier criminal code, to confirm it is the same-title law.",
+"verdict": "not an error",
+"stratum": "P",
+"first": {}
+},
+"80aadd5c35b3": {
+"id": "80aadd5c35b3",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos Respublikos kelių fondo įstatymo [[2 straipsnio]] ir 1 priedėlio pakeitimo įstatymo projektams",
+"why": "The marked place is the title of a draft amending law, not a reference to a provision of the Road Fund law. The stated reason is true.",
+"more": "",
+"verdict": "not an error",
+"stratum": "A",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"d34caf7ec685": {
+"id": "d34caf7ec685",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnis turi tik punktus (46), dalių nėra; 13 dalies nėra",
+"why": "Article 6 has only numbered points; point 13 is the meant unit, not a part. The act is unchanged, so the sentence is wrong today.",
+"more": "The cut-off end of article 6 after point 38, to confirm no numbered part follows the points.",
+"verdict": "error",
+"stratum": "V3",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"e246e1ff0e5e": {
+"id": "e246e1ff0e5e",
+"fact": "unclear",
+"defect": "no",
+"quote": "įstatymas nebegalioja nuo 2022-09-01",
+"why": "Card shows only the tool's statement that the referendum law is repealed, with no register record. The decision is a one-off registration, already carried out.",
+"more": "Register record of the Referendum Law and its repeal date, plus the text of its article 10 part 1.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"7bc974e304ac": {
+"id": "7bc974e304ac",
+"fact": "unclear",
+"defect": "no",
+"quote": "įstatymas nebegalioja nuo 2003-01-01",
+"why": "Card shows no register record or text of article 30 proving the repeal. The act is a one-off dismissal, already carried out.",
+"more": "Register record of the Labour Contract Law and the text of its article 30 as it stood in 1993.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"19dd91d5c00d": {
+"id": "19dd91d5c00d",
+"fact": "yes",
+"defect": "yes",
+"quote": "Įgyvendinant Lietuvos Respublikos socialinių paslaugų įstatymo [[13 straipsnio 6 dalį]]",
+"why": "Adoption-day art 13 had part 6 (quality control of social services). Today art 13 is a ministry-competence article with points only, no parts. Plan is for 2024, but a general act, not one-off.",
+"more": "",
+"other": "Today's art 13 is a different article (ministry competence), so the same number now points at unrelated text.",
+"verdict": "error",
+"stratum": "V1b",
+"first": {
+"haiku": "error",
+"sonnet": "not an error"
+},
+"before": "open"
+},
+"20d596e6b9f6": {
+"id": "20d596e6b9f6",
+"fact": "yes",
+"defect": "yes",
+"quote": "7 straipsnis. Neteko galios nuo 2026-01-01",
+"why": "Cited art. 7 lost force on 2026-01-01 per the current law text. The act was never amended, so the sentence still points to a repealed provision.",
+"more": "",
+"verdict": "error",
+"stratum": "V1b",
+"first": {}
+},
+"d9c40b9d72da": {
+"id": "d9c40b9d72da",
+"fact": "yes",
+"defect": "yes",
+"quote": "(Įrankio išvada apie šį tekstą: 16 straipsnis. Savivaldybės tarybos veiklos formos – 2 dalyje punktų – 0; 6 punkto nėra.)",
+"why": "Basis point 16(2)(6) is absent on the adoption-day edition and today. The 2023 act's preamble cites a provision that does not exist.",
+"more": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {}
+},
+"cd537104cc3c": {
+"id": "cd537104cc3c",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "akto tekste – ankstesnis to paties pavadinimo įstatymas.",
+"why": "Act is from 2015 and the cited Labour Code is from 2016, so the sentence may mean an earlier same-title law. The card does not show that earlier law.",
+"more": "Text of the earlier Labour Code (2002 edition) art 146 part 1, or the register record of that earlier law.",
+"other": "The sentence on part-time hours cites art 146 part 1, which today regulates pay dates (card shows this), so the number now points to unrelated text.",
+"verdict": "open",
+"stratum": "P",
+"first": {},
+"before": "open"
+},
+"db3a30148ec8": {
+"id": "db3a30148ec8",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnyje dalių – 3; 4 dalies nėra.",
+"why": "Adoption-day art 16 had part 4 (unused powers go to the council). Today art 16 has only parts 1-3, so the cited part is gone. Act repealed from 2015-04-03; fix is historical.",
+"more": "",
+"other": "",
+"verdict": "error",
+"stratum": "V4",
+"first": {
+"haiku": "error",
+"sonnet": "not an error"
+},
+"before": "not an error"
+},
+"4a8cecff201b": {
+"id": "4a8cecff201b",
+"fact": "unclear",
+"defect": "no",
+"quote": "Įgalioju Aplinkos ministerijos Teisės ir personalo departamento direktorių Robertą Klovą atstovauti",
+"why": "Card shows only the tool's claim that the cited law lapsed 2014-01-01, with no register record. The act is a one-off authorization already carried out.",
+"more": "Register record (Registro įrašas) of the cited law showing it is no longer in force.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {}
+},
+"64bdae28fdc1": {
+"id": "64bdae28fdc1",
+"fact": "unclear",
+"defect": "no",
+"quote": "Pagal šiuo metu galiojantį reglamentavimą pagrindinis Lietuvos Respublikos piliečio dokumentas",
+"why": "Card asserts the ID card law lapsed 2015-03-02 but shows no register record or cited text. The sentence describes the law in force in 2010.",
+"more": "Register record of the ID card law and the text of its art. 2 part 1.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {}
+},
+"0d6f35a10c1c": {
+"id": "0d6f35a10c1c",
+"fact": "yes",
+"defect": "no",
+"quote": "2 dalyje punktų – 0; 15 punkto nėra.",
+"why": "Point 15 existed on the adoption-day edition and is absent today. The act is a one-year 2016 budget amendment, already carried out.",
+"more": "",
+"verdict": "not an error",
+"stratum": "V4",
+"first": {}
+},
+"5ffe02cbd679": {
+"id": "5ffe02cbd679",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos vietos savivaldos įstatymo [[6 straipsnio 32 dalimi]]",
+"why": "Article 6 shows only numbered points (1 to 39 visible) and no parts, so the cited part 32 does not exist in either edition.",
+"more": "Points 40 to 46 are cut off on the card; the tool's count says no parts, which the visible text supports.",
+"verdict": "error",
+"stratum": "V3",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"9eea21de6fcb": {
+"id": "9eea21de6fcb",
+"fact": "no",
+"defect": "no",
+"quote": "straipsnyje dalių – 1; 1 dalies nėra",
+"why": "Adoption-day article 12 has an unnumbered first part plus numbered part 2, so part 1 exists. The tool miscounted parts; the claim is false.",
+"more": "",
+"other": "Preamble typo '1 6 straipsnio 4 dalimi' (probably 16 straipsnio 4 dalimi).",
+"verdict": "not an error",
+"stratum": "V2",
+"first": {
+"haiku": "open",
+"sonnet": "open"
+},
+"before": "not an error"
+},
+"76d0ffe89d6e": {
+"id": "76d0ffe89d6e",
+"fact": "yes",
+"defect": "yes",
+"quote": "1 dalyje punktų – 5; 6 punkto nėra.",
+"why": "Today's article 10(1) has only points 1 to 5, so the cited point 6 is absent and the sentence points to nothing in force.",
+"more": "The 2005-09-01 date in the tool's note is not on the card; an edition from that date would confirm it.",
+"verdict": "error",
+"stratum": "V1b",
+"first": {}
+},
+"f68f788768f2": {
+"id": "f68f788768f2",
+"fact": "yes",
+"defect": "no",
+"quote": "Pagal Lietuvos Respublikos 2004 m. birželio 22 d. Darbo kodekso Nr. IX-926",
+"why": "The sentence names the 2004 Labour Code by date and number, an earlier law of the same title than the 2016 code; the earlier law is named deliberately.",
+"more": "",
+"verdict": "not an error",
+"stratum": "P",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"f7b2c8335671": {
+"id": "f7b2c8335671",
+"fact": "unclear",
+"defect": "no",
+"quote": "pagal Lietuvos Respublikos darbo sutarties įstatymo [[27 straipsnį]] (šalių susitarimu)",
+"why": "The 2003-01-01 repeal date is only the tool's note; no register record or law text is on the card. The act is a one-off dismissal already carried out.",
+"more": "Official register record of the Labour Contract Law showing its repeal date.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"7e99d2485752": {
+"id": "7e99d2485752",
+"fact": "yes",
+"defect": "yes",
+"quote": "vadovaujantis Lietuvos Respublikos socialinių paslaugų įstatymo [[252 straipsnyje]] nustatytais atvejais",
+"why": "Today's edition of the law has no article 252 (numbers jump from 151 to 16), while the act is unamended and still cites it in the present tense.",
+"more": "The card does not show the date 2024-07-01 when the article was dropped; only today's edition is shown.",
+"verdict": "error",
+"stratum": "V1b",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"df5f5dd27ccf": {
+"id": "df5f5dd27ccf",
+"fact": "no",
+"defect": "no",
+"quote": "Lietuvos Respublikos baudžiamojo proceso kodekso [[1952 straipsnio]] panaikinimo įstatymo",
+"why": "The marked words are part of the title of a bill to repeal an article of the code, not a reference to the cited code article.",
+"more": "",
+"verdict": "not an error",
+"stratum": "P",
+"first": {}
+},
+"ce5d86dc7f81": {
+"id": "ce5d86dc7f81",
+"fact": "yes",
+"defect": "no",
+"quote": "remiantis Civilinio kodekso [[38 straipsniu]]",
+"why": "Act of 1994 predates the 2000 Civil Code law, so the article must be the earlier Civil Code. The sentence is quoted 1990s text, not a live reference.",
+"more": "Text of the earlier 1964 Civil Code article 38 would confirm the reading.",
+"other": "",
+"verdict": "not an error",
+"stratum": "P",
+"first": {},
+"before": "open"
+},
+"bd5f7815f5d3": {
+"id": "bd5f7815f5d3",
+"fact": "yes",
+"defect": "yes",
+"quote": "nurodytos Lietuvos Respublikos viešųjų pirkimų įstatymo [[4 straipsnio 1 dalies 1–3 punktuose]], lėšos",
+"why": "Today part 1 of art. 4 has only points 1 and 2, and art. 4 is about value thresholds, not the list of contracting bodies the sentence needs.",
+"more": "The card does not show when point 3 was removed (the claim says 2017-07-01).",
+"verdict": "error",
+"stratum": "V1",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"ade95c8d5a42": {
+"id": "ade95c8d5a42",
+"fact": "yes",
+"defect": "no",
+"quote": "[[1, 2, 3, 8, 10, 14, 17, 18, 19, 20, 21, 24, 30, 31, 32, 33, 35, 37 straipsnių]], penktojo skirsnio pavadinimo pakeitimo",
+"why": "The marked article list sits inside the title of a 2012 amending law approved by the Seimas, so the set-aside reason holds.",
+"more": "",
+"verdict": "not an error",
+"stratum": "A",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"5341625c22fe": {
+"id": "5341625c22fe",
+"fact": "no",
+"defect": "yes",
+"quote": "4 dalies nėra",
+"why": "Tool says the act names an earlier edition. It names one only for the planning law, not for art. 16(4). Part 4 is absent today.",
+"more": "",
+"verdict": "not an error",
+"stratum": "H",
+"first": {
+"haiku": "open",
+"sonnet": "not an error"
+}
+},
+"faf983f97a76": {
+"id": "faf983f97a76",
+"fact": "yes",
+"defect": "no",
+"quote": "(redakcija galiojusi iki 2023 m. kovo 31 d.)",
+"why": "The act itself names the earlier edition valid to 2023-03-31, so the stated reason is true. The adoption-day text has no point 21.",
+"more": "Full text of art. 16(2) in the 2023-01-01 edition, since the card cuts off before point 21.",
+"verdict": "not an error",
+"stratum": "H",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"9a5ca9c60f10": {
+"id": "9a5ca9c60f10",
+"fact": "yes",
+"defect": "yes",
+"quote": "8 dalies nėra",
+"why": "Art. 29 in the edition valid at adoption (2023-04-01) and today has seven parts. Part 8, which the act cites, does not exist.",
+"more": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"78adb3861806": {
+"id": "78adb3861806",
+"fact": "yes",
+"defect": "yes",
+"quote": "būsena – negalioja; priimtas 1984-12-13; įsigaliojo 1985-04-01; nebegalioja nuo 2017-01-01",
+"why": "Register confirms the 1984 ATPK ceased 2017-01-01 and no same-titled law is in force. The standing order still cites it as current (272, 2591, 2601), so the reference misleads.",
+"more": "",
+"other": "Act text is cut on the card in two places: after point 2 of the order, and in the protocol form ('administrac …' and '…dresas'). The protocol form has the typo 'Aie bylos nagrinėjimą' (should be 'Apie').",
+"verdict": "error",
+"stratum": "L-1",
+"first": {
+"haiku": "open",
+"sonnet": "error"
+},
+"before": "open"
+},
+"51908cbf3077": {
+"id": "51908cbf3077",
+"fact": "yes",
+"defect": "yes",
+"quote": "6 straipsnio 42 dalimi",
+"why": "Article 6 of the law has only points (1-46) and no parts, both on adoption day and today. The sentence should cite point 42, not part 42.",
+"more": "",
+"other": "",
+"verdict": "error",
+"stratum": "V3",
+"first": {},
+"before": "open"
+},
+"98ea1be3a8a8": {
+"id": "98ea1be3a8a8",
+"fact": "yes",
+"defect": "no",
+"quote": "Nuo 2014 m. rugpjūčio 31 d. reorganizuoti Alytaus r. Krokialaukio daugiafunkcį centrą",
+"why": "Art. 16(2) point 21 is in the adoption-day text and absent in today's edition, so the basis is gone. But the 2014 reorganisation is a one-off act, already carried out.",
+"more": "",
+"other": "",
+"verdict": "not an error",
+"stratum": "V4",
+"first": {
+"haiku": "error",
+"sonnet": "not an error"
+},
+"before": "not an error"
+},
+"bb84e81cc851": {
+"id": "bb84e81cc851",
+"fact": "unclear",
+"defect": "no",
+"quote": "1. Atleisti 2004 m. spalio 20 d.",
+"why": "The card shows article 44 absent only from the 2026-07-01 edition, not the stated 2024-01-01 date. The act is a one-off dismissal already carried out.",
+"more": "The edition of the Civil Service Law in force on 2024-01-01, to confirm when article 44 disappeared.",
+"verdict": "not an error",
+"stratum": "V1b",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"6162e6fe5e0f": {
+"id": "6162e6fe5e0f",
+"fact": "unclear",
+"defect": "no",
+"quote": "13 straipsnio 1 ir 2 dalyse",
+"why": "The tool's reason (a newer same-title law may be meant) is only a hypothesis. Article 13 parts 1 and 2 do exist in the current law, so the address is not broken.",
+"more": "The 2010 and 2024 history of point 9.5.2 and the earlier same-title fertiliser law, to see which law the act meant.",
+"verdict": "not an error",
+"stratum": "Xn",
+"first": {}
+},
+"08c9c26e4d7f": {
+"id": "08c9c26e4d7f",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnis turi tik punktus (17), dalių nėra; 2 dalies nėra.",
+"why": "Article 3 of the Phytosanitary Law in the 2026-11-01 edition has only points and no part 2. The act's point 9.1.1 still cites parts 1 and 2 of article 3.",
+"more": "",
+"verdict": "error",
+"stratum": "V1",
+"first": {}
+},
+"a996697cb8c9": {
+"id": "a996697cb8c9",
+"fact": "yes",
+"defect": "yes",
+"quote": "pagal Viešųjų pirkimų įstatymo [[18 straipsnio 6 dalį]]",
+"why": "Today's art. 18 has only parts 1-3 (6 dalies nėra), so the claimed absence is shown; the 2014 sentence points to a missing part.",
+"more": "The 2017-07-01 edition, to confirm the date in the claim.",
+"verdict": "error",
+"stratum": "V1b",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"f9569c3ee447": {
+"id": "f9569c3ee447",
+"fact": "yes",
+"defect": "yes",
+"quote": "6. Neteko galios nuo 2025-01-15",
+"why": "Part 6 was repealed from 2025-01-15, before the 2025-10-22 act; the cited part is absent then and today.",
+"more": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"25a1a1057d5d": {
+"id": "25a1a1057d5d",
+"fact": "yes",
+"defect": "yes",
+"quote": "1 dalyje punktų – 5; 10 punkto nėra.",
+"why": "Part 1 of art. 10 has only points 1-5 on the adoption day and today; point 10 exists only in part 2.",
+"more": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"928d8aa5f36b": {
+"id": "928d8aa5f36b",
+"fact": "no",
+"defect": "no",
+"quote": "17) sprendimų dėl papildomų ir planą viršijančių savivaldybės biudžeto pajamų",
+"why": "The card does place the point on the timeline: point 17 is in the 2013-01-01 edition. The 2013 fund budget is a one-year act already carried out.",
+"more": "",
+"verdict": "not an error",
+"stratum": "Xo",
+"first": {}
+},
+"c5f2916d709d": {
+"id": "c5f2916d709d",
+"fact": "yes",
+"defect": "yes",
+"quote": "17) sprendimų dėl papildomų ir planą viršijančių savivaldybės biudžeto pajamų",
+"why": "Art. 16 part 2 point 17 existed on adoption day, but the current edition of art. 16 has no part 2 points. The cited point is gone today.",
+"more": "The 2023-04-01 edition, to confirm when point 17 was removed.",
+"verdict": "error",
+"stratum": "V4",
+"first": {}
+},
+"d9258ce49dc8": {
+"id": "d9258ce49dc8",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnyje dalių – 7; 8 dalies nėra.",
+"why": "On adoption day (2023-04-01 edition) article 29 has only 7 parts, no part 8, so the cite was already wrong. One-off order, already carried out, so defect yes anyway.",
+"more": "",
+"other": "Header says 'direktorius' but the signer is 'direktorė Dalija Irena Einikienė' (title gender mismatch). Typos: 'balandžio20 d.' (missing space) and 'Nr.1-297'. The power the sentence seems to mean (order-making, part 8 point 2) existed only in the 2023-01-01 edition.",
+"verdict": "error",
+"stratum": "V2",
+"first": {},
+"before": "not an error"
+},
+"e4fb915d03e8": {
+"id": "e4fb915d03e8",
+"fact": "yes",
+"defect": "yes",
+"quote": "Vadovaudamasi Lietuvos Respublikos vietos savivaldos įstatymo [[6 straipsnio 28 dalimi]]",
+"why": "Article 6 has only points 1-46 in both editions; no part 28 exists, though point 28 (environment) does. One-off 2021 decision, but the error existed at signing.",
+"more": "",
+"other": "Contract numbering skips section VII (I-VI then VIII); clause 3.2 says 'Neringos m. savivaldybės' (stray 'm.'); contract date left blank '2021 m. mėn. d.'.",
+"verdict": "error",
+"stratum": "V3",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+},
+"before": "not an error"
+},
+"e8ac5528861d": {
+"id": "e8ac5528861d",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos savivaldybių tarybų rinkimų įstatymo [[86 straipsnyje]]",
+"why": "The rule is in the present tense and cites the municipal elections law, which the register says has not been in force since 2022-09-01. No same-title law is in force today.",
+"more": "",
+"other": "",
+"verdict": "error",
+"stratum": "L-m",
+"first": {
+"haiku": "open",
+"sonnet": "error"
+},
+"before": "open"
+},
+"e4f2475e7e05": {
+"id": "e4f2475e7e05",
+"fact": "yes",
+"defect": "yes",
+"quote": "Įmonių įstatymo [[13 straipsniu]]",
+"why": "Regulation point 2 states present-tense reliance on the Companies Act, which the register says has not been in force since 2004-01-01. No same-title law is in force today.",
+"more": "",
+"other": "Typo licenijavimo in the committee title; quotation mark after Nr.1492 is not closed.",
+"verdict": "error",
+"stratum": "L-m",
+"first": {
+"haiku": "open",
+"sonnet": "error"
+},
+"before": "open"
+},
+"9ca1946facd5": {
+"id": "9ca1946facd5",
+"fact": "yes",
+"defect": "yes",
+"quote": "atitinka Aukštojo mokslo įstatymo (Žin., 2000, Nr. 27-715; 2002, Nr. 3-75; 2003, Nr. 47-2058) [[37 straipsnio 6 dalies]]",
+"why": "Point 16 states present-tense that candidates meet the requirements of the Higher Education Act, which the register says has not been in force since 2009-05-12. No same-title law is in force today.",
+"more": "",
+"other": "",
+"verdict": "error",
+"stratum": "L-m",
+"first": {
+"haiku": "open",
+"sonnet": "open"
+},
+"before": "open"
+},
+"22666d133345": {
+"id": "22666d133345",
+"fact": "unclear",
+"defect": "no",
+"quote": "Lietuvos Respublikos darbo sutarties įstatymo [[27 straipsnį]]",
+"why": "Repeal from 2003-01-01 is asserted but not shown on the card. The act is a 1999 dismissal already carried out, so no defect.",
+"more": "Registro įrašas of the Labour Contract Act and its art. 27 text.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {}
+},
+"413c709843a2": {
+"id": "413c709843a2",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos Respublikos darbo kodekso [[187 straipsnio 1 dalis]]",
+"why": "Act dated 2007-01-11 predates the 2016 law, so it must cite the earlier same-title Labour Code. One-off authorization for court cases, already carried out.",
+"more": "Text of the earlier Labour Code art. 187 part 1 would confirm the content; not on card.",
+"verdict": "not an error",
+"stratum": "P",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"e7c3a0289c6e": {
+"id": "e7c3a0289c6e",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos peticijų įstatymo [[10 straipsnyje]]",
+"why": "Point 37 states present-tense that the appeal procedure is set by the Petitions Act art. 10, which the register says has not been in force since 2023-07-01. No same-title law is in force today.",
+"more": "",
+"other": "Opening line reads PANEVĖŽIO MIESTO SAVIVALDYBĖS for a Pagėgiai act; may be a card artifact.",
+"verdict": "error",
+"stratum": "L-m",
+"first": {},
+"before": "open"
+},
+"eb4b46e73df3": {
+"id": "eb4b46e73df3",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos turto ir verslo vertinimo pagrindų įstatymo [[22 straipsnyje]]",
+"why": "Point 47.6 states present-tense that the report must meet art. 22 of the Property and Business Valuation Act, which the register says has not been in force since 2026-05-01. No same-title law is in force today.",
+"more": "",
+"other": "",
+"verdict": "error",
+"stratum": "L-m",
+"first": {},
+"before": "open"
+},
+"6a1f09c8ad50": {
+"id": "6a1f09c8ad50",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos Respublikos mokesčių administravimo įstatymo [[43 straipsnyje]] nustatyta tvarka",
+"why": "Act dated 2003-12-24 predates the 2004 law, so it cites the earlier same-title law. Art. 43 exists today and the reference is historically correct.",
+"more": "Text of art. 43 in the 1995 edition, to confirm the cited part; not on card.",
+"verdict": "not an error",
+"stratum": "P",
+"first": {}
+},
+"bf9cfcd1efad": {
+"id": "bf9cfcd1efad",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos administracinių teisės pažeidimų kodekso [[272 straipsnyje]]",
+"why": "Register shows the cited Administrative Offences Code repealed from 2017-01-01, with no same-title law in force. The form's sentence reads as if the code still applies.",
+"more": "",
+"other": "",
+"verdict": "error",
+"stratum": "L-m",
+"first": {
+"haiku": "open",
+"sonnet": "open"
+},
+"before": "open"
+},
+"d512711cd9f0": {
+"id": "d512711cd9f0",
+"fact": "yes",
+"defect": "yes",
+"quote": "(Įrankio išvada apie šį tekstą: 16 straipsnis. Savivaldybės tarybos veiklos formos – 2 dalyje punktų – 0; 19 punkto nėra.)",
+"why": "Point 19 of Article 16(2) is absent both on the adoption day and today, so the cited reference never pointed to anything.",
+"more": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {}
+},
+"01a884de3c9d": {
+"id": "01a884de3c9d",
+"fact": "unclear",
+"defect": "no",
+"quote": "Lietuvos Respublikos mokslo ir studijų įstatymo (Žin., 2009, Nr. 54-2140) [[17 straipsnio 1 dalies 1 punktu]]",
+"why": "Stated reason unverifiable: point 1 existed in the 2016 edition, but the adoption-day text is missing. Defect no: one-off accreditation, carried out.",
+"more": "The 2011 adoption-day edition of Mokslo ir studijų įstatymas art. 17 part 1, to see whether point 1 existed on 2011-03-15.",
+"other": "Typo 'SOCIALINIų'; duplicate heading line 'STUDIJŲ KOKYBĖS VERTINIMO CENTRO DIREKTORIAUS'; annex lists code 65304S102, 653L10002 for two different colleges.",
+"verdict": "not an error",
+"stratum": "Xo",
+"first": {
+"haiku": "open",
+"sonnet": "open"
+},
+"before": "open"
+},
+"b5104c1316eb": {
+"id": "b5104c1316eb",
+"fact": "no",
+"defect": "no",
+"quote": "Biudžeto sandaros įstatymo [[101 straipsnio]]",
+"why": "The edition wording attaches to other laws, not to the Budget law Article 101 reference. The act is a one-off disciplinary penalty for a past violation.",
+"more": "",
+"verdict": "not an error",
+"stratum": "H",
+"first": {}
+},
+"7963ec0432b9": {
+"id": "7963ec0432b9",
+"fact": "yes",
+"defect": "no",
+"quote": "4) žymių Lietuvos visuomenės veikėjų laidotuvių išlaidoms padengti",
+"why": "Point 4 of Article 15(2) existed on the adoption day and is absent today. The basis was valid when cited; a one-off allocation already carried out.",
+"more": "",
+"verdict": "not an error",
+"stratum": "V4",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"94d943f3150d": {
+"id": "94d943f3150d",
+"fact": "yes",
+"defect": "no",
+"quote": "5) tvirtina mokyklos nuostatus (statutą), jų (jo) pakeitimus ir papildymus;",
+"why": "Point 5 of Article 60(1) existed on the adoption day and is absent today. The preamble cites the basis valid in 2010 for a past decision.",
+"more": "",
+"verdict": "not an error",
+"stratum": "V4",
+"first": {}
+},
+"3e9cd1529551": {
+"id": "3e9cd1529551",
+"fact": "yes",
+"defect": "yes",
+"quote": "pagal Lietuvos Respublikos nekilnojamojo kultūros paveldo apsaugos įstatymo [[23 straipsnio 10 dalį]] nustačiusi",
+"why": "Act's suspension power cites article 23 part 10 of the heritage law; today's edition of article 23 has only parts 1-3, so part 10 is absent.",
+"more": "",
+"verdict": "error",
+"stratum": "V1",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"f3e8b95957a2": {
+"id": "f3e8b95957a2",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos Respublikos darbo kodekso (Žin., 2002, Nr. 64-2569) [[130 straipsniu]]",
+"why": "The text names the 2002 Labour Code, an earlier law of the same title (new code adopted 2016-09-14). Naming an earlier edition deliberately, so no defect.",
+"more": "",
+"other": "Gazette number conflict: education law 'Žin., 1991, Nr. 23-593' in the preamble vs 'Nr. 25-593' in point 17; 'Sis sprendimas' should be 'Šis sprendimas'.",
+"verdict": "not an error",
+"stratum": "P",
+"first": {},
+"before": "open"
+},
+"e84d6c6dbea0": {
+"id": "e84d6c6dbea0",
+"fact": "no",
+"defect": "unclear",
+"quote": "[11 straipsnio 3 dalies redakcija iki 2000 m. sausio 1 d.]",
+"why": "Tool claims the article has only points, but the card's part markers (parts 1 and 3) and today's 3 numbered parts contradict it. Whether part 4 existed at signing is not shown. One-off 1999 order.",
+"more": "Numbered text of article 11 in the 1999 edition, to see whether the unnumbered paragraph on excluded persons was part 4.",
+"other": "Tool counts 12 points; the card shows 11 numbered points (1-7 and 1-4). The adoption-day text has no part numbers at all, so the part structure is only inferred from the editorial markers.",
+"verdict": "not an error",
+"stratum": "V3",
+"first": {},
+"before": "not an error"
+},
+"0c0fc1a26390": {
+"id": "0c0fc1a26390",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos biudžeto sandaros įstatymo [[141 straipsnio 3 dalies]] įgyvendinimo",
+"why": "Article 141 is absent from the 2026-02-01 edition of the budget structure law, which the act's note still cites as a live reference.",
+"more": "The card does not show the 2024-03-01 date the tool gives; only absence in the 2026-02-01 edition is shown.",
+"verdict": "error",
+"stratum": "V1",
+"first": {
+"haiku": "error",
+"sonnet": "not an error"
+}
+},
+"cfd5c071ea8c": {
+"id": "cfd5c071ea8c",
+"fact": "yes",
+"defect": "yes",
+"quote": "ir [[16 straipsnio 4 dalimi]]",
+"why": "Article 16 part 4 is absent from the edition in force on adoption (2023-04-01) and from today's text, yet the act's legal basis cites it.",
+"more": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {}
+},
+"e587e1e0238b": {
+"id": "e587e1e0238b",
+"fact": "yes",
+"defect": "no",
+"quote": "Pagal Lietuvos Respublikos 2004 m. birželio 22 d. Darbo kodekso Nr. IX-926",
+"why": "The act text names the 2004 Labour Code (IX-926), an earlier law of the same title, so the claim holds. The marked 144 follows that explicit mention, so it deliberately refers to the earlier edition.",
+"more": "",
+"verdict": "not an error",
+"stratum": "P",
+"first": {
+"haiku": "open",
+"sonnet": "not an error"
+}
+},
+"ac619f6606f5": {
+"id": "ac619f6606f5",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnis turi tik punktus (37), dalių nėra",
+"why": "Article 7 of the Local Government Act has only numbered points, no parts, at adoption and today. The preamble cites 7 straipsnio 7 dalimi, a part that does not exist.",
+"more": "",
+"verdict": "error",
+"stratum": "V3",
+"first": {}
+},
+"8b67e5da978c": {
+"id": "8b67e5da978c",
+"fact": "yes",
+"defect": "no",
+"quote": "141 straipsnio šioje redakcijoje nėra.",
+"why": "The current edition has no article 141, so the claim holds. The marked reference sits inside the quoted title of another resolution (Nr. 292), so it is not a live reference.",
+"more": "The card does not show the 2024-03-01 date given in the claim.",
+"verdict": "not an error",
+"stratum": "V1b",
+"first": {}
+},
+"666b3b35bfaf": {
+"id": "666b3b35bfaf",
+"fact": "yes",
+"defect": "yes",
+"quote": "85 straipsnio šioje redakcijoje nėra.",
+"why": "Article 85 of the Radiation Safety Act was present in the 2017 edition and is absent in the 2025 edition. The live basis sentence therefore points to a provision no longer there.",
+"more": "Article 86, also in the marked reference, is not shown on the card; the 2018-09-01 date is not shown either.",
+"verdict": "error",
+"stratum": "V1",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"0c87ba99c1e1": {
+"id": "0c87ba99c1e1",
+"fact": "unclear",
+"defect": "no",
+"quote": "įstatymas nebegalioja nuo 2003-01-01",
+"why": "The card gives only the tool's own statement that the Labour Contract Act lapsed in 2003, with no law text or register record. The act is a one-off dismissal already carried out.",
+"more": "The law text or the official register record of the Labour Contract Act, showing whether it is in force.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"46c48101b12b": {
+"id": "46c48101b12b",
+"fact": "yes",
+"defect": "no",
+"quote": "Šis dekretas įsigalioja Pilietybės įstatymo [[28 straipsnio 3 dalyje]] nustatyta tvarka.",
+"why": "The 2005 decree predates the law of the same title adopted 2010-12-02, so it does name an earlier law. The decree is a one-off grant already carried out and deliberately names the earlier edition.",
+"more": "Text of the pre-2010 citizenship law, article 28 part 3, to confirm that the provision existed there.",
+"other": "",
+"verdict": "not an error",
+"stratum": "P",
+"first": {
+"haiku": "error",
+"sonnet": "not an error"
+},
+"before": "not an error"
+},
+"c88cfc8df0f4": {
+"id": "c88cfc8df0f4",
+"fact": "yes",
+"defect": "yes",
+"quote": "neatitinkantį Vietos savivaldos įstatymo [[151 straipsnyje]] nustatytų reikalavimų",
+"why": "Live clause in the current act requires conformity with Art. 151 of the Local Government Act. Today's edition has no Art. 151, so the reference points to nothing.",
+"more": "The exact removal date (2023-04-01) is not shown on the card.",
+"verdict": "error",
+"stratum": "V1",
+"first": {}
+},
+"c99dec95db05": {
+"id": "c99dec95db05",
+"fact": "yes",
+"defect": "yes",
+"quote": "6. Neteko galios nuo 2025-01-15",
+"why": "Act cites Art. 7 parts 1-3 and 6 of the Budget Institutions Act. Part 6 was already repealed on 2025-01-15, before adoption, and is still absent today.",
+"more": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"c2b386cc6a25": {
+"id": "c2b386cc6a25",
+"fact": "unclear",
+"defect": "no",
+"quote": "Lietuvos Respublikos darbo sutarties įstatymo [[27 straipsnį]] (šalių susitarimu)",
+"why": "One-off 1994 dismissal, already carried out. The card shows no register record or law text proving the Labour Contract Act is repealed.",
+"more": "The Registro įrašas for the Labour Contract Act, or its text, showing it is no longer in force.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"84e2649ad720": {
+"id": "84e2649ad720",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnis turi tik punktus (36), dalių nėra; 7 dalies nėra.",
+"why": "Art. 7 of the Local Government Act has only points 1-36 in both editions shown. No part 7 exists, so the cited part is wrong.",
+"more": "",
+"verdict": "error",
+"stratum": "V3",
+"first": {}
+},
+"59376fd146c3": {
+"id": "59376fd146c3",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos Respublikos žuvininkystės įstatymo [[142 straipsnio]] (2014 m. kovo 13 d. redakcija)",
+"why": "The reference explicitly names the 2014 edition. Art. 142 is absent from the current edition, so the claim holds. The 2026-01-10 date is not shown.",
+"more": "The edition in which Art. 142 was removed, to confirm the 2026-01-10 date.",
+"verdict": "not an error",
+"stratum": "V1b",
+"first": {}
+},
+"974c2bc1897a": {
+"id": "974c2bc1897a",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos policijos įstatymo [[41–43 straipsniais]]",
+"why": "The 1992 order can only mean the earlier police law, since the 2000 law postdates it. Read today it hits the current law, which has no Art. 43.",
+"more": "",
+"verdict": "error",
+"stratum": "P",
+"first": {}
+},
+"f81cf075ad79": {
+"id": "f81cf075ad79",
+"fact": "yes",
+"defect": "yes",
+"quote": "(toliau – ATPK) [[282 straipsnio 3 dalyje]]",
+"why": "Register says the ATPK is not in force since 2017-01-01 and no same-title law is in force. Sentence cites ATPK 282(3) as a live option with no time limit.",
+"more": "Full 2015 Nuostatai text (card truncates 'Admini ...' and parts of sections 1 and 3.10); whether ATPK is meant only for pre-2017 cases (transitional).",
+"other": "Title typo 'patvirtinimO' (capital O). Card omits the middle of the Nuostatai, so other references there cannot be checked.",
+"verdict": "error",
+"stratum": "L-m",
+"first": {},
+"before": "open"
+},
+"0239d26443f5": {
+"id": "0239d26443f5",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnyje dalių – 2; 3 dalies nėra.",
+"why": "Cited Art. 13 part 3 point 3 existed in the 2017 edition. Today's Art. 13 has two parts and no part 3, so the reference points to nothing.",
+"more": "The 2021-01-01 removal date is not shown on the card.",
+"verdict": "error",
+"stratum": "V1b",
+"first": {}
+},
+"d7936cd2ed73": {
+"id": "d7936cd2ed73",
+"fact": "unclear",
+"defect": "no",
+"quote": "(Žin., 1997, Nr. 64-1500) [[15 straipsnio 5 dalies]]",
+"why": "Correction of a 1997 law, named by its 1997 publication number, so it refers to the historical text. The card shows no current or register text of the law, so the repeal claim is unproven.",
+"more": "Register record of the bankruptcy law, or its current text, showing it is no longer in force from 2020-01-01.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"774d45bfc97d": {
+"id": "774d45bfc97d",
+"fact": "unclear",
+"defect": "no",
+"quote": "Lietuvos Respublikos baudžiamojo kodekso [[122 straipsnis]]",
+"why": "The act of 2000-01-11 cites the code in force for 1998 crimes. Card shows only the current art. 122, not the earlier code text, so the earlier-law claim is unproven.",
+"more": "Text of art. 122 of the earlier Criminal Code, and confirmation of which code edition the act names.",
+"verdict": "not an error",
+"stratum": "P",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"7e0548253e78": {
+"id": "7e0548253e78",
+"fact": "yes",
+"defect": "no",
+"quote": "1 dalyje punktų – 0; 1 punkto nėra.",
+"why": "Part 1 of art. 14 has no points in the 2026-06-30 edition. The 2010 decision is a one-off fine for a past violation, already carried out.",
+"more": "",
+"other": "",
+"verdict": "not an error",
+"stratum": "V1b",
+"first": {
+"haiku": "error",
+"sonnet": "not an error"
+},
+"before": "not an error"
+},
+"ba1628775de3": {
+"id": "ba1628775de3",
+"fact": "no",
+"defect": "no",
+"quote": "3) tvirtina piniginės socialinės paramos teikimo tvarkos aprašą",
+"why": "The stated reason, that the place cannot be placed on the time axis, is contradicted: point 3 of art. 30 part 1 is in the 2013-12-10 edition, the one at adoption.",
+"more": "",
+"verdict": "not an error",
+"stratum": "Xo",
+"first": {}
+},
+"8c778f731838": {
+"id": "8c778f731838",
+"fact": "unclear",
+"defect": "no",
+"quote": "Lietuvos Respublikos vietos savivaldos pagrindų įstatymo [[28 straipsnį]]",
+"why": "A 1992 resolution setting elections that were then held, a one-off act already carried out. Card does not show the law's repeal record or the text of art. 28.",
+"more": "Register record of the 1992 local self-government law and the text of its art. 28.",
+"verdict": "not an error",
+"stratum": "L-m",
+"first": {}
+},
+"a6642cebab08": {
+"id": "a6642cebab08",
+"fact": "yes",
+"defect": "no",
+"quote": "įstatymas tokiu pavadinimu priimtas 2003-09-18",
+"why": "Act of 1990 cites the Draudimo istatymas then in force; the same-title law dates from 2003. One-off liquidation decision, already carried out.",
+"more": "The 1990 text of art. 19 of the earlier Draudimo istatymas, which the card does not show.",
+"other": "",
+"verdict": "not an error",
+"stratum": "P",
+"first": {
+"haiku": "not an error",
+"sonnet": "error"
+},
+"before": "not an error"
+},
+"e455cc723e27": {
+"id": "e455cc723e27",
+"fact": "unclear",
+"defect": "no",
+"quote": "Pakeičia nustatytą Telekomunikacijų įstatymo [[12 straipsnyje]] nurodytą įpareigojimą",
+"why": "Editorial note says the telecom law's obligation is replaced, with ongoing duties under Electronic Communications Law art. 79. The 2004 repeal date is not shown on the card.",
+"more": "Register record of the telecom law showing repeal from 2004-05-01.",
+"verdict": "not an error",
+"stratum": "L-m",
+"first": {}
+},
+"7611feaad72e": {
+"id": "7611feaad72e",
+"fact": "unclear",
+"defect": "no",
+"quote": "vadovaujantis Lietuvos Respublikos piliečių įstatymų leidybos iniciatyvos įstatymo [[5 ir 7 straipsniais]]",
+"why": "A 2002 registration of an initiative group, a one-off act already carried out. Card does not show the repeal record of the initiative law.",
+"more": "Register record of the citizens' initiative law showing it is no longer in force from 2024-09-01.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {}
+},
+"380db4d128a1": {
+"id": "380db4d128a1",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos administracinių teisės pažeidimų kodekso [[272 straipsnyje]]",
+"why": "The marked sentence cites the ATPK as in force; the register says the ATPK has not been in force since 2017-01-01 and no same-title law is in force today.",
+"more": "",
+"other": "Form text still uses the fine in litas (Lt), which is outdated after the euro changeover.",
+"verdict": "error",
+"stratum": "L-m",
+"first": {},
+"before": "open"
+},
+"61374a983232": {
+"id": "61374a983232",
+"fact": "yes",
+"defect": "yes",
+"quote": "31 straipsnio 8 dalimi",
+"why": "Card shows art. 31 had only points (1-11) on adoption day, no parts; the tool's claim is true. Sentence cites part 8 that does not exist.",
+"more": "",
+"verdict": "error",
+"stratum": "V3",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"a3d90c67afed": {
+"id": "a3d90c67afed",
+"fact": "yes",
+"defect": "yes",
+"quote": "73 straipsnio šioje redakcijoje nėra.",
+"why": "Point 15 cites Aviation Act art. 73(1); today's edition has no article 73, so the reference points to nothing.",
+"more": "",
+"verdict": "error",
+"stratum": "V1",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"9ee0e0278f8b": {
+"id": "9ee0e0278f8b",
+"fact": "yes",
+"defect": "yes",
+"quote": "2 dalyje punktų – 0; 21 punkto nėra.",
+"why": "Preamble and point 1 cite Local Self-Government Act art. 16(2) item 21; today's part 2 has no item 21.",
+"more": "Date of removal (2023-04-01) is not on the card; the adoption-day text is cut off before item 21.",
+"verdict": "error",
+"stratum": "V1b",
+"first": {}
+},
+"4f66c43203ef": {
+"id": "4f66c43203ef",
+"fact": "yes",
+"defect": "no",
+"quote": "įstatymas tokiu pavadinimu priimtas 2016-11-03",
+"why": "Act is dated 2014, before the same-titled law of 2016; art. 6(1) exists today, so the reference is not dangling.",
+"more": "The 2014 predecessor law text, to see whether art. 6(1) matched then.",
+"verdict": "not an error",
+"stratum": "Xn",
+"first": {
+"haiku": "not an error",
+"sonnet": "open"
+}
+},
+"b883a64388fe": {
+"id": "b883a64388fe",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos Respublikos darbo kodekso (Žin., 2002, Nr. 64-2569) [[130 straipsniu]]",
+"why": "Sentence deliberately cites the 2002 Labour Code by its gazette number, an earlier edition of the same title; the stated reason is true.",
+"more": "",
+"verdict": "not an error",
+"stratum": "P",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"29d1d8f92c41": {
+"id": "29d1d8f92c41",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnyje dalių – 5; 7 dalies nėra.",
+"why": "Sentence cites Land Act art. 30(7); today's art. 30 has five parts and no part 7, so the reference is dangling.",
+"more": "Date 2023-01-04 of removal is not shown; only today's edition is on the card.",
+"verdict": "error",
+"stratum": "V1",
+"first": {}
+},
+"c78cfd03afef": {
+"id": "c78cfd03afef",
+"fact": "yes",
+"defect": "yes",
+"quote": "2 dalyje punktų – 0; 30 punkto nėra.",
+"why": "Point 30 of part 2 is in the 2020-09-01 edition (adoption day) and absent from the 2026-05-01 edition; the act still cites it today.",
+"more": "",
+"other": "Decision text says 'nuo šio įsakymo paskelbimo' though the act is a sprendimas (drafting error).",
+"verdict": "error",
+"stratum": "V4",
+"first": {
+"haiku": "error",
+"sonnet": "not an error"
+},
+"before": "open"
+},
+"9bad845bd9f6": {
+"id": "9bad845bd9f6",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnyje dalių – 7; 45 dalies nėra.",
+"why": "Article 16 has no part 45 in either edition; part 2 point 45 exists, so the reference uses a wrong unit and cannot be placed. Not a one-off act.",
+"more": "",
+"other": "Item 9 says 'Prekės ženklo' where the defined term is 'Kurorto prekės ženklo'.",
+"verdict": "error",
+"stratum": "Xo",
+"first": {},
+"before": "open"
+},
+"0e29cadba2d8": {
+"id": "0e29cadba2d8",
+"fact": "unclear",
+"defect": "no",
+"quote": "įstatymas nebegalioja nuo 2003-01-01",
+"why": "The repeal claim has no register record or current text on the card. The sentence states the 1994 profit rule, a one-off past period, so it is not a defect.",
+"more": "Registro įrašas or text of the Corporate Profit Tax Act showing repeal from 2003-01-01.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {
+"haiku": "open",
+"sonnet": "not an error"
+}
+},
+"9e332fd4422e": {
+"id": "9e332fd4422e",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnyje dalių – 8; 8 dalies nėra",
+"why": "Adoption-day edition (from 2023-04-01) of art. 29 has no part 8. Part 8 point 2 appears only in the 2023-01-01 edition. Today's text also has no part 8.",
+"more": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"1574153fea1d": {
+"id": "1574153fea1d",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnis turi tik punktus (46), dalių nėra",
+"why": "Art. 6 is shown as numbered points only, with no parts, so the cited 5th part does not exist. The unit is named wrongly.",
+"more": "",
+"verdict": "error",
+"stratum": "V3",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"f3574b50fc28": {
+"id": "f3574b50fc28",
+"fact": "unclear",
+"defect": "no",
+"quote": "18 straipsnio 2 dalyje",
+"why": "Cited 18 str. 2 d. exists in the current edition and matches the sentence. The card shows no newer law of the same title, so the deferral reason is unverified.",
+"more": "Registry record or any newer law with the same title in force today, to test the atidėta reason.",
+"verdict": "not an error",
+"stratum": "Xn",
+"first": {
+"haiku": "not an error",
+"sonnet": "open"
+}
+},
+"77ed896cde9d": {
+"id": "77ed896cde9d",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos peticijų įstatymo [[9 straipsnio 1 dalyje]] nurodyta tvarka",
+"why": "Registry: peticijų įstatymas not in force since 2023-07-01, and no same-titled law in force. Sentence refers to it in present tense as current procedure.",
+"more": "Whether a replacement law with another title took over the 9 straipsnio 1 dalis procedure; the card shows none.",
+"other": "Same repealed law is also cited unmarked: preamble (6 straipsnio 5 dalimi), items 17.2, 17.4, 18.5, 19.6 (9 straipsnio 8 dalyje) and 24 (peticijų įstatymo nustatyta tvarka).",
+"verdict": "error",
+"stratum": "L-m",
+"first": {
+"haiku": "open",
+"sonnet": "open"
+},
+"before": "open"
+},
+"3d087bf37d62": {
+"id": "3d087bf37d62",
+"fact": "no",
+"defect": "yes",
+"quote": "[[16 straipsnio 2 dalies 19 punktu]], 3 dalies 2 punktu (redakcija, galiojusi iki 2023 m. sausio 1 d.)",
+"why": "Earlier-edition note attaches to 3 dalies 2 punktu, not to marked 2 dalies 19 punktu, absent on adoption day and today. One-off act.",
+"more": "",
+"other": "Heading above the act title reads 'DĖL IGNALINOS RAJONO SAVIVALDYBĖS BENDROJO UGDYMO MOKYKLŲ APTARNAVIMO TERITORIJŲ NUSTATYMO', a different subject from the school report approval.",
+"verdict": "not an error",
+"stratum": "H",
+"first": {},
+"before": "open"
+},
+"681b256d220f": {
+"id": "681b256d220f",
+"fact": "unclear",
+"defect": "no",
+"quote": "pagal Lietuvos Respublikos darbo sutarties įstatymo 26 straipsnio 12 punktą",
+"why": "A 1999 one-off dismissal order citing the labour contract law. It is a carried-out individual act, and the card gives no registry record or law text.",
+"more": "Registry record of the labour contract law confirming it expired 2003-01-01.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {}
+},
+"31065691b117": {
+"id": "31065691b117",
+"fact": "yes",
+"defect": "yes",
+"quote": "Neteko galios nuo 2026-01-01",
+"why": "Current pension accumulation law article 6 was repealed from 2026-01-01, yet the act's live text in 126.61.2 cites its part 1, read today.",
+"more": "",
+"verdict": "error",
+"stratum": "V1",
+"first": {}
+},
+"06fc4f29c32e": {
+"id": "06fc4f29c32e",
+"fact": "yes",
+"defect": "yes",
+"quote": "(toliau – ATPK) [[158 straipsnį]]",
+"why": "Register record: ATPK ceased 2017-01-01, no same-title law in force; the rules cite it as current law.",
+"more": "Full rules text: card omits parts ('…' after clause 1 and before clause 9.3), so other references may be unseen.",
+"other": "Clauses 16-18 also cite ATPK 185(1), 178 and 183 (same repealed code), not marked. Card date 2014-11-04 differs from text 2014 m. spalio 30 d.",
+"verdict": "error",
+"stratum": "L-m",
+"first": {
+"haiku": "open",
+"sonnet": "error"
+},
+"before": "open"
+},
+"8ed0800b2c7c": {
+"id": "8ed0800b2c7c",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnis turi tik punktus (4), dalių nėra",
+"why": "Article 47 of the crisis management law has only points 1) to 4) and no parts in adoption-day and current editions, so the cited 3 dalis does not exist.",
+"more": "",
+"verdict": "error",
+"stratum": "V3",
+"first": {}
+},
+"30c61118f92a": {
+"id": "30c61118f92a",
+"fact": "yes",
+"defect": "no",
+"quote": "Pelno mokesčio įstatymo Nr. IX-675 [[32, 33, 34, 35, 36, 401, 47, 51, 53 straipsnių]] ir 3 priedėlio pakeitimo įstatymo projektas",
+"why": "The marked text is the title of a draft amending law, so the set-aside reason holds. A title of another act is not a reference to correct.",
+"more": "",
+"verdict": "not an error",
+"stratum": "A",
+"first": {}
+},
+"4107361a7316": {
+"id": "4107361a7316",
+"fact": "unclear",
+"defect": "no",
+"quote": "(Lietuvos Respublikos 1994 m. gegužės 10 d. įstatymo Nr. I-454 redakcija)",
+"why": "Card gives no register record or current text showing the Code is out of force. The sentence deliberately names the 1994 edition.",
+"more": "Register record of the administrative offences code, or its current text, showing article 47 absent.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {}
+},
+"8ad661f1301a": {
+"id": "8ad661f1301a",
+"fact": "yes",
+"defect": "yes",
+"quote": "Baudžiamojo kodekso [[75 straipsnio 5 dalies 7 punkte]] nustatyta pareiga",
+"why": "Current edition of article 75 has part 5 without points, so point 7 does not exist. The in-force order still cites it as current.",
+"more": "",
+"verdict": "error",
+"stratum": "V1",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"f92aff97dfa8": {
+"id": "f92aff97dfa8",
+"fact": "unclear",
+"defect": "no",
+"quote": "elektroninių ryšių įstatymo (Žin., 2004, Nr. 69-2382) [[51 straipsnio 8 dalimi]]",
+"why": "Card does not show why placement failed. The sentence is a 2004 one-off call for applications for number 1822 with a 14-day window, already spent.",
+"more": "Why the tool could not place the reference on the timeline, and whether the 2004 number allocation was completed.",
+"verdict": "not an error",
+"stratum": "Xo",
+"first": {
+"haiku": "open",
+"sonnet": "open"
+}
+},
+"c9e5d5106096": {
+"id": "c9e5d5106096",
+"fact": "yes",
+"defect": "no",
+"quote": "[[14 straipsnio 5–8 dalių]]",
+"why": "The cited part 8 is gone today, but this one-off act is already carried out, so no correction is needed.",
+"more": "Edition of 2024 to date when part 8 disappeared (not needed for the verdict).",
+"other": "Tool label calls the act 'taisyklių (aprašo, nuostatų)', but it is a government consent resolution. Part 5 still exists, so the 5-8 range partly points to a different subject.",
+"verdict": "not an error",
+"stratum": "V1b",
+"first": {
+"haiku": "error",
+"sonnet": "not an error"
+},
+"before": "open"
+},
+"b6b5e371fbfd": {
+"id": "b6b5e371fbfd",
+"fact": "yes",
+"defect": "yes",
+"quote": "Užimtumo įstatymo [[25 straipsnio 14 punkte]]",
+"why": "Article 25 point 14 is absent from the current law (13 points); the order's present-tense procedure still points to it.",
+"more": "The 2024-07-01 edition is not shown on the card; only the current edition (2026-07-01) is.",
+"verdict": "error",
+"stratum": "V1",
+"first": {}
+},
+"a180237b3d0a": {
+"id": "a180237b3d0a",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos vietos savivaldos įstatymo [[151 straipsnyje]]",
+"why": "Article 151 is absent from the 2026-05-01 edition; the commission-chair rule still cites it as operative law.",
+"more": "The 2023-04-01 date is not shown on the card; only the current edition is.",
+"verdict": "error",
+"stratum": "V1b",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"c97c3bcca161": {
+"id": "c97c3bcca161",
+"fact": "yes",
+"defect": "no",
+"quote": "redakcija, galiojusi nuo 2015 m. sausio 1 d. iki 2017 m. birželio 30 d.",
+"why": "Claim true: art. 18 on adoption day (2019-01-01 edition) has 3 parts, no part 11. But the act deliberately names the 2015-2017 edition, so the reference is to the past.",
+"more": "Text of Viešųjų pirkimų įstatymas art. 18 in the 2015-2017 edition, to confirm part 11 existed there.",
+"other": "",
+"verdict": "not an error",
+"stratum": "V2",
+"first": {},
+"before": "not an error"
+},
+"8076df5242dc": {
+"id": "8076df5242dc",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos valstybės informacinių išteklių valdymo įstatymo [[24 straipsnio 5 ir 6 dalyse]]",
+"why": "Article 24 has only parts 1-4 in the current edition; the resolution's present-tense duty still cites parts 5 and 6.",
+"more": "The 2024-01-01 edition is not shown on the card; only the current edition (2026-01-01) is.",
+"verdict": "error",
+"stratum": "V1",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"c063f4c6b130": {
+"id": "c063f4c6b130",
+"fact": "no",
+"defect": "no",
+"quote": "[[14 straipsnio 5 dalies]]",
+"why": "Part 5 is in the adoption-day edition (2003-01-28) as shown. The tool's note '2 dalių' contradicts the text. Claim that it was missing on adoption day is false.",
+"more": "",
+"other": "Recital says 'm-3' for 'm3' (4.2). Point 4.3: 414,59 Lt per 1000 m3 without VAT does not match 0,50 Lt per m3 with VAT (414,59 x 1,18 = 0,489; the other VAT conversions imply 18%).",
+"verdict": "not an error",
+"stratum": "V2",
+"first": {},
+"before": "not an error"
+},
+"ddbecbf6ac59": {
+"id": "ddbecbf6ac59",
+"fact": "no",
+"defect": "yes",
+"quote": "16 straipsnio 2 dalies 19 punktu",
+"why": "Earlier-edition note covers only 3 dalies 2 punktas. Marked 2 dalies 19 punktas absent on adoption day (2023-04-01 edition). One-off act; mistake existed at signing.",
+"more": "",
+"other": "Top title block names a different act (ikimokyklinio ugdymo atlyginimas), apparently a page-header artifact; the Aktas field gives the correct title.",
+"verdict": "not an error",
+"stratum": "H",
+"first": {},
+"before": "open"
+},
+"37b9e4a9e3aa": {
+"id": "37b9e4a9e3aa",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnis turi tik punktus (46), dalių nėra; 5 dalies nėra.",
+"why": "Article 6 has only numbered points, no parts, in both the adoption-day and current editions. The preamble cites its 5 dalimi, a unit that does not exist.",
+"more": "",
+"verdict": "error",
+"stratum": "V3",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"10118d812d77": {
+"id": "10118d812d77",
+"fact": "unclear",
+"defect": "no",
+"quote": "Lietuvos Respublikos kultūros politikos pagrindų įstatymo [[6 straipsnio 1 dalimi]]",
+"why": "Set-aside guess that a newer same-title law is meant; card shows no 2017 text or older law. Cited 6 straipsnio 1 dalis exists in the 2024 law today.",
+"more": "Text of the same-titled law in force on 2017-11-29, and day-of-adoption text of 6 straipsnis 1 dalis, to test the guess.",
+"other": "Top title block reads DĖL JONIŠKIO RAJONO SAVIVALDYBĖS ADMINISTRACIJOS, different from the act title in Aktas; likely a page-header artifact. Card text cut ('sk …').",
+"verdict": "not an error",
+"stratum": "Xn",
+"first": {
+"haiku": "open",
+"sonnet": "not an error"
+},
+"before": "open"
+},
+"c4a2e24a3753": {
+"id": "c4a2e24a3753",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos Respublikos darbo kodekso (Žin., 2002, Nr. 64-2569) [[144 straipsnyje]]",
+"why": "Act deliberately cites the 2002 Labour Code by its Žin. number, which was the earlier same-titled law. The card's 144 text is from the 2016 code, about pay.",
+"more": "The 2002 Labour Code article 144 as in force on 2005-02-23, to check whether it covered working-time norms as the sentence says.",
+"other": "Card text is cut mid-sentence ('…informaciją;') in places, so parts of the 2005 guideline are missing.",
+"verdict": "not an error",
+"stratum": "P",
+"first": {
+"haiku": "error",
+"sonnet": "not an error"
+},
+"before": "not an error"
+},
+"4fba29a1cd56": {
+"id": "4fba29a1cd56",
+"fact": "yes",
+"defect": "yes",
+"quote": "Lietuvos Respublikos administracinių teisės pažeidimų kodekso (Žin., 1985, Nr. 1-1) [[181 ir 1811 straipsniuose]]",
+"why": "Registry says the cited code has not been in force since 2017-01-01, and no same-titled law is in force. The act cites it in the present tense as current.",
+"more": "Provisions of the law that replaced the code for these subjects, to name the correct target; none shown on the card.",
+"other": "Heading has stray capitals (įPAREIGOJIMO, kursUS), a drafting slip.",
+"verdict": "error",
+"stratum": "L-m",
+"first": {
+"haiku": "open",
+"sonnet": "open"
+},
+"before": "open"
+},
+"20b395e40f39": {
+"id": "20b395e40f39",
+"fact": "yes",
+"defect": "yes",
+"quote": "(Įrankio išvada apie šį tekstą: 27 straipsnis. Mero įgaliojimai – straipsnyje dalių – 5; 9 dalies nėra.)",
+"why": "Cited art. 27 part 9 point 15 existed in the 2015 edition; the card's current edition of art. 27 has no part 9, so the reference points nowhere today.",
+"more": "Full current text of art. 27 (card is truncated) and the 2023-04-01 date, which the card does not show.",
+"verdict": "error",
+"stratum": "V1b",
+"first": {}
+},
+"52e4f6757042": {
+"id": "52e4f6757042",
+"fact": "yes",
+"defect": "no",
+"quote": "1. Neteko galios.",
+"why": "The 2008 decision cites the Labour Code then in force (the earlier code); the 2016 law cannot be cited in 2008. The sentence also reports a past termination.",
+"more": "The text of the 2002 Labour Code art. 127 part 1 to confirm the provision existed under the earlier code.",
+"verdict": "not an error",
+"stratum": "P",
+"first": {}
+},
+"e7d7683eb571": {
+"id": "e7d7683eb571",
+"fact": "no",
+"defect": "yes",
+"quote": "21 straipsnio 1 dalies 2 punkte",
+"why": "Stated reason (cannot place on time axis) is unsupported: the act and law editions are dated. Reference to 21 str. 1 d. 2 p. points nowhere: part 1 has no points in either edition.",
+"more": "",
+"other": "Act dated 2012-09-04 but its text cites BSR-1.6.1-2019 as approved on 2012-04-04 and carries a 2021 redaction title (BST-1.6.1-2021); date/title inconsistency.",
+"verdict": "not an error",
+"stratum": "Xo",
+"first": {
+"haiku": "open",
+"sonnet": "open"
+},
+"before": "open"
+},
+"d71e8fff6537": {
+"id": "d71e8fff6537",
+"fact": "yes",
+"defect": "yes",
+"quote": "6. Neteko galios nuo 2025-01-15",
+"why": "Cited art. 7 part 6 of the Budgetary Institutions Law was repealed from 2025-01-15, before the 2025-02-14 decision, and remains absent in the current edition.",
+"more": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"a4afe450d661": {
+"id": "a4afe450d661",
+"fact": "no",
+"defect": "no",
+"quote": "3) iki 1995 m. birželio 1 d. buvo miestams nustatyta tvarka priskirtose teritorijose",
+"why": "Point 3 of part 1 exists on adoption day and today; the tool's 'part 1 absent' count is wrong, part 1 has points 1-14.",
+"more": "",
+"other": "",
+"verdict": "not an error",
+"stratum": "V2",
+"first": {},
+"before": "not an error"
+},
+"c4b8c7366fbb": {
+"id": "c4b8c7366fbb",
+"fact": "yes",
+"defect": "no",
+"quote": "įstatymas tokiu pavadinimu priimtas 2024-11-12",
+"why": "A law with the same title was adopted 2024-11-12, after the act's 2024 text, so the ambiguity is real. Art. 6(3) exists today, so no defect.",
+"more": "The earlier NPB law text, to confirm what the 2024 wording referred to.",
+"verdict": "not an error",
+"stratum": "Xn",
+"first": {}
+},
+"c08995e09df1": {
+"id": "c08995e09df1",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "44 straipsnio šioje redakcijoje nėra.",
+"why": "Article 44 is missing from both shown editions, but the law text lists only articles 1-37, and the tool says the structure was read inaccurately.",
+"more": "Complete law text of the energy law, with article 44 in the edition in force on 2022-11-11.",
+"other": "Typo 'Bedrovės' in section 6 (should be Bendrovės); header case 'aB „lifosa“'; preamble cites elektros energetikos įstatymo 69 straipsnio 9 dalis, which the tool did not check.",
+"verdict": "open",
+"stratum": "Xo",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+},
+"before": "open"
+},
+"25e945621b12": {
+"id": "25e945621b12",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnyje dalių – 3; 7 dalies nėra.",
+"why": "Art. 27 part 7 is absent from the edition in force on adoption day and today. The tool misnames the law, but the target is the Labour Code.",
+"more": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+}
+},
+"3751c9259e4c": {
+"id": "3751c9259e4c",
+"fact": "yes",
+"defect": "no",
+"quote": "ir Lietuvos Respublikos biudžeto sandaros įstatymo [[141 straipsnio 3 dalies]] įgyvendinimo",
+"why": "Art. 141 is absent from the current law, but the cited text sits inside the quoted title of Government resolution Nr. 292, not a live reference.",
+"more": "",
+"verdict": "not an error",
+"stratum": "V1",
+"first": {}
+},
+"a60b068cc75e": {
+"id": "a60b068cc75e",
+"fact": "unclear",
+"defect": "no",
+"quote": "pagal 1995 01 01 dienos būklę",
+"why": "Repeal since 2002 is only the tool's note; no register record shown. The sentence describes the 1995 position, so it is about the past.",
+"more": "Registro įrašas for the Buhalterinės apskaitos pagrindų įstatymas, to confirm it is not in force.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {}
+},
+"f797810c7ebf": {
+"id": "f797810c7ebf",
+"fact": "no",
+"defect": "unclear",
+"quote": "[[1, 2, 3, 4, 5, 6, 111, 12, 14, 15, 17, 18, 22, 24, 26, 27, 271, 28, 34, 37, 39, 47, 49, 51, 521, 53, 55, 56, 57, 59 straipsnių]]",
+"why": "Marked text is a list of Statybos law articles inside a sentence, not the title of an amending law. Article 111 is absent in both editions shown.",
+"more": "The text of amending law XIV-2413, and whether article 111 existed when that law amended it.",
+"verdict": "not an error",
+"stratum": "A",
+"first": {
+"haiku": "not an error",
+"sonnet": "not an error"
+}
+},
+"94fe24924f50": {
+"id": "94fe24924f50",
+"fact": "yes",
+"defect": "yes",
+"quote": "9 dalyje punktų – 0; 2 punkto nėra",
+"why": "The adoption-day edition of article 16 has no point 2 in paragraph 9, and today's edition has none either. The form cites that point.",
+"more": "",
+"verdict": "error",
+"stratum": "V2",
+"first": {}
+},
+"501113fc422e": {
+"id": "501113fc422e",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos Respublikos viešojo sektoriaus atskaitomybės įstatymo (redakcija, galiojusi iki 2022-12-31) [[32 straipsnio 1 dalimi]]",
+"why": "The act itself names the earlier edition valid until 2022-12-31, so the stated reason is true and the reference is deliberate.",
+"more": "",
+"verdict": "not an error",
+"stratum": "H",
+"first": {}
+},
+"f8d08a44f38c": {
+"id": "f8d08a44f38c",
+"fact": "yes",
+"defect": "no",
+"quote": "Lietuvos Respublikos mokesčių administravimo įstatymo [[5 straipsnio 3 dalies]]",
+"why": "The cited title was first adopted in 2004, so the 2001 order refers to an earlier law of that name. It is a one-off order already carried out.",
+"more": "",
+"verdict": "not an error",
+"stratum": "P",
+"first": {}
+},
+"a1093bb2fc7d": {
+"id": "a1093bb2fc7d",
+"fact": "yes",
+"defect": "yes",
+"quote": "įmonė šiuo atveju gali vadovautis Lietuvos Respublikos valstybinių įmonių įstatymo [[26 straipsnio 4 punktu]]",
+"why": "Present-tense guidance points to the State Enterprises Law, repealed since 1994-12-31. It is a 1992 explanatory letter, not a one-off act already carried out.",
+"more": "",
+"other": "",
+"verdict": "error",
+"stratum": "L-1",
+"first": {
+"haiku": "open",
+"sonnet": "not an error"
+},
+"before": "open"
+},
+"adff26b16cc6": {
+"id": "adff26b16cc6",
+"fact": "yes",
+"defect": "no",
+"quote": "Vadovaujantis Lietuvos Respublikos darbo kodekso",
+"why": "The 2009 act cites the earlier Labour Code, since the current code dates from 2016. The sentence describes the 2007 training situation, so it is historical.",
+"more": "The text of the 2002 Labour Code article 268, to confirm the number.",
+"verdict": "not an error",
+"stratum": "P",
+"first": {}
+},
+"d75c933190bb": {
+"id": "d75c933190bb",
+"fact": "yes",
+"defect": "no",
+"quote": "(redakcija, galiojusi iki 2023-04-01)",
+"why": "The act itself names the earlier edition of the law's article 29 part 8 point 2, so the deliberate reference to the past edition is correct.",
+"more": "",
+"verdict": "not an error",
+"stratum": "H",
+"first": {}
+},
+"7b7c9cd79d5f": {
+"id": "7b7c9cd79d5f",
+"fact": "unclear",
+"defect": "no",
+"quote": "įstatymas nebegalioja nuo 2011-08-01",
+"why": "No register record or law text on the card, so the 2011 repeal cannot be checked. The sentence concerns the past 2006-2008 programme deadline.",
+"more": "Registro įrašas or the savings restoration law text showing its repeal in 2011.",
+"verdict": "not an error",
+"stratum": "L-m",
+"first": {}
+},
+"be3ef0975a31": {
+"id": "be3ef0975a31",
+"fact": "yes",
+"defect": "yes",
+"quote": "141 straipsnio šioje redakcijoje nėra.",
+"why": "Art. 141 was already absent from the edition in force on the adoption day (2025-01-01). The act is a one-off plan approval, but the rule still gives yes.",
+"more": "",
+"other": "The header line about the amending decision Nr. T-72 is copied into the act text before its real heading; likely a copying artifact.",
+"verdict": "error",
+"stratum": "V2",
+"first": {},
+"before": "not an error"
+},
+"d5abccb09ce6": {
+"id": "d5abccb09ce6",
+"fact": "unclear",
+"defect": "no",
+"quote": "įstatymas nebegalioja nuo 2003-01-01",
+"why": "No register record or law text on the card, so the repeal cannot be checked. The act is a one-off dismissal already carried out.",
+"more": "Registro įrašas for the labour contract law showing its repeal date.",
+"verdict": "not an error",
+"stratum": "L-1",
+"first": {}
+},
+"af49e26d5d30": {
+"id": "af49e26d5d30",
+"fact": "yes",
+"defect": "yes",
+"quote": "Vadovaudiesi Vietos savivaldos įstatymo [[32 straipsnio 3 dalies 17 punktu]]",
+"why": "Point 17 of art. 32(3) is in the adoption-day text and gone today. The act was never amended, so the standing reference is stale.",
+"more": "",
+"other": "Numbering in section III skips 12, and the item number 14 is used twice (before section IV and in section IV).",
+"verdict": "error",
+"stratum": "V1b",
+"first": {
+"haiku": "error",
+"sonnet": "error"
+},
+"before": "open"
+},
+"e42bcad4646f": {
+"id": "e42bcad4646f",
+"fact": "yes",
+"defect": "unclear",
+"quote": "būsena – negalioja",
+"why": "The cited commercial banks law has been repealed since 2004 and no same-titled law is in force. Whether the one-off liquidation is already completed is not shown on the card.",
+"more": "Whether the liquidation of the bank was completed (one-off act carried out) or is still running.",
+"other": "",
+"verdict": "open",
+"stratum": "L-m",
+"first": {},
+"before": "open"
+},
+"bf7a9eb691b9": {
+"id": "bf7a9eb691b9",
+"fact": "yes",
+"defect": "yes",
+"quote": "straipsnis turi tik punktus (9), dalių nėra; 2 dalies nėra.",
+"why": "On the adoption day article 4 has only points and no parts, so the cited part 2 does not exist. The card's own text confirms this.",
+"more": "",
+"verdict": "error",
+"stratum": "V3",
+"first": {
+"haiku": "error",
+"sonnet": "open"
+}
+},
+"a4ec7018f5a1": {
+"id": "a4ec7018f5a1",
+"fact": "unclear",
+"defect": "unclear",
+"quote": "Teisę gauti pirmojo laipsnio valstybinę pensiją turi šie Lietuvos Respublikos piliečiai",
+"why": "The card's flat text shows unnumbered paragraphs that look like parts, and the cited point 3 matches the culture-prize paragraph. The note saying no parts exist is not clearly shown.",
+"more": "The 2021-01-01 edition of art. 4 with its part numbers, which the card text has stripped.",
+"other": "",
+"verdict": "open",
+"stratum": "V3",
+"first": {},
+"before": "not an error"
+}
+}

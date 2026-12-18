@@ -1,0 +1,145 @@
+{
+ "reader": "sonnet-1",
+ "cards": 95,
+ "answered": 95,
+ "missing": [],
+ "bad_lines": [],
+ "strata": {
+  "V1": {
+   "n": 10,
+   "fact_yes": 10,
+   "defect_yes": 9,
+   "both_yes": 9,
+   "defect_no": 1,
+   "wilson": [
+    0.596,
+    0.982
+   ]
+  },
+  "V1b": {
+   "n": 10,
+   "fact_yes": 10,
+   "defect_yes": 5,
+   "both_yes": 5,
+   "defect_no": 5,
+   "wilson": [
+    0.237,
+    0.763
+   ]
+  },
+  "V2": {
+   "n": 10,
+   "fact_yes": 9,
+   "defect_yes": 9,
+   "both_yes": 9,
+   "fact_unclear": 1,
+   "defect_unclear": 1,
+   "wilson": [
+    0.596,
+    0.982
+   ]
+  },
+  "V3": {
+   "n": 10,
+   "fact_yes": 10,
+   "defect_yes": 9,
+   "both_yes": 9,
+   "defect_unclear": 1,
+   "wilson": [
+    0.596,
+    0.982
+   ]
+  },
+  "L-m": {
+   "n": 10,
+   "fact_unclear": 7,
+   "defect_no": 2,
+   "both_yes": 3,
+   "defect_unclear": 1,
+   "defect_yes": 7,
+   "fact_yes": 3,
+   "wilson": [
+    0.108,
+    0.603
+   ]
+  },
+  "L-1": {
+   "n": 10,
+   "fact_unclear": 3,
+   "defect_no": 9,
+   "both_yes": 1,
+   "fact_yes": 7,
+   "defect_yes": 1,
+   "wilson": [
+    0.018,
+    0.404
+   ]
+  },
+  "P": {
+   "n": 10,
+   "fact_yes": 10,
+   "defect_no": 9,
+   "both_yes": 1,
+   "defect_yes": 1,
+   "wilson": [
+    0.018,
+    0.404
+   ]
+  },
+  "V4": {
+   "n": 5,
+   "fact_yes": 5,
+   "defect_no": 5,
+   "both_yes": 0,
+   "wilson": [
+    0.0,
+    0.434
+   ]
+  },
+  "A": {
+   "n": 5,
+   "fact_yes": 5,
+   "defect_no": 5,
+   "both_yes": 0,
+   "wilson": [
+    0.0,
+    0.434
+   ]
+  },
+  "H": {
+   "n": 5,
+   "fact_yes": 4,
+   "defect_no": 5,
+   "both_yes": 0,
+   "fact_no": 1,
+   "wilson": [
+    0.0,
+    0.434
+   ]
+  },
+  "Xn": {
+   "n": 5,
+   "fact_yes": 5,
+   "defect_no": 3,
+   "both_yes": 0,
+   "defect_unclear": 2,
+   "wilson": [
+    0.0,
+    0.434
+   ]
+  },
+  "Xo": {
+   "n": 5,
+   "fact_unclear": 3,
+   "defect_unclear": 3,
+   "both_yes": 0,
+   "fact_yes": 2,
+   "defect_yes": 1,
+   "defect_no": 1,
+   "wilson": [
+    0.0,
+    0.434
+   ]
+  }
+ }
+}

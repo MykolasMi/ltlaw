@@ -1,0 +1,518 @@
+[
+{
+"law": " vyriausiosios rinkimų komisijos įstatymas",
+"repealed": "2022-09-01",
+"doc": "TAR.9230A563A7BE",
+"sign": [
+"number",
+"XI-1106 vs IX-985",
+"o (Žin., 2002, Nr. 68-2774) 3 straipsnio 8 dalies 1 punktu ir 2010 m. lapkričio 11 d. Lietuvos Respublikos Sei"
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " vyriausiosios rinkimų komisijos įstatymas",
+"repealed": "2022-09-01",
+"doc": "50103b50fc6e11e39cfacd978b6fd9bb",
+"sign": [
+"number",
+"XII-962 vs IX-985",
+"o 3 straipsnio 3 dalies 3 punktu ir remdamasi Lietuvos Respublikos Seimo 2014 m. birželio 19 d. nutarimu Nr. X"
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " vyriausiosios rinkimų komisijos įstatymas",
+"repealed": "2022-09-01",
+"doc": "66e5ed20004711e4bfca9cc6968de163",
+"sign": [
+"number",
+"XII-977 vs IX-985",
+"o 3 straipsnio 3 dalies 3 punktu ir Lietuvos Respublikos Seimo 2014 m. birželio 26 d. nutarimu Nr. XII-977 „Dė"
+],
+"group": "teisininkui",
+"run": "v3-test1"
+},
+{
+"law": " prisitaikymo prie klimato kaitos įstatymas",
+"repealed": "9999",
+"doc": "c111d0c2de5611f1baf5938282b7b257",
+"sign": [
+"number",
+"XV-1 vs XV-1029",
+"Ą 2026 m. lapkričio 11 d. Nr. 850 Vilnius Vadovaudamasi Lietuvos Respublikos prisitaikymo prie klimato kaitos "
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " užimtumo rėmimo įstatymas",
+"repealed": "2017-07-01",
+"doc": "f41e1e80e86e11e68503b67e3b82e8bd",
+"sign": [
+"number",
+"XII-2470 vs X-694",
+"o 28 straipsnio 1, 3 ir 4 dalimis, Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 63 straipsnio pakeitimo"
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " užimtumo rėmimo įstatymas",
+"repealed": "2017-07-01",
+"doc": "6de5cfb0f1de11e692c5977c7316c9b5",
+"sign": [
+"number",
+"XII-2470 vs X-694",
+"o 5 straipsnio 1 dalies 4 punktu, 28 straipsnio 4 dalimi, Lietuvos Respublikos užimtumo įstatymo Nr. XII-2470 "
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " administracinių teisės pažeidimų kodeksas",
+"repealed": "2017-01-01",
+"doc": "SAV.504514",
+"sign": [
+"number",
+"V-117 vs X-4449",
+"e (toliau – ATPK) ir Dokumentų rengimo taisyklėse, patvirtintose Lietuvos vyriausiojo archyvaro 2011 m. liepos"
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " administracinių teisės pažeidimų kodeksas",
+"repealed": "2017-01-01",
+"doc": "TAR.18F8442A3E11",
+"sign": [
+"number",
+"VIII-1017 vs X-4449",
+"o (1999 m. sausio 5 d. įstatymo redakcija Nr. VIII-1017) 416 straipsnis nustato atsakomybę už moterų ir vyrų l"
+],
+"group": "perziureti",
+"run": "v3-dev"
+},
+{
+"law": " administracinių teisės pažeidimų kodeksas",
+"repealed": "2017-01-01",
+"doc": "TAR.7C99D552290D",
+"sign": [
+"number",
+"VIII-1543 vs X-4449",
+"o pakeitimo ir papildymo įstatymu Nr. VIII-1543 (Žin., 2000, Nr. 22-552), TVIRTINU: 1. Administracinio teisės "
+],
+"group": "perziureti",
+"run": "v3-dev"
+},
+{
+"law": " administracinių teisės pažeidimų kodeksas",
+"repealed": "2017-01-01",
+"doc": "TAR.E89058179902",
+"sign": [
+"number",
+"VIII-1543 vs X-4449",
+"o pakeitimo ir papildymo įstatymu Nr. VIII-1543 (Žin., 2000, Nr. 22-552), suteikiu įgaliojimus Valstybės dokum"
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " administracinių teisės pažeidimų kodeksas",
+"repealed": "2017-01-01",
+"doc": "a976f660a2ab11e3aeb49a67165e3ad3",
+"sign": [
+"number",
+"V-117 vs X-4449",
+"u (toliau – ATPK) ir Lietuvos vyriausiojo archyvaro 2011 m. liepos 4 d. įsakymu Nr. V-117 patvirtintomis Dokum"
+],
+"group": "teisininkui",
+"run": "v3-test1"
+},
+{
+"law": " administracinių teisės pažeidimų kodeksas",
+"repealed": "2017-01-01",
+"doc": "TAR.DAD75BEBFF90",
+"sign": [
+"number",
+"VIII-1543 vs X-4449",
+"o pakeitimo ir papildymo įstatymu Nr. VIII-1543 (Žin., 2000, Nr. 22-552), suteikiu įgaliojimus Valstybės dokum"
+],
+"group": "teisininkui",
+"run": "v3-test1"
+},
+{
+"law": " administracinių teisės pažeidimų kodeksas",
+"repealed": "2017-01-01",
+"doc": "a3c594809d3111e3a4affcaaa513aa57",
+"sign": [
+"number",
+"I-53 vs X-4449",
+"o 2012 ir 222 straipsnių pakeitimo įstatymo projektas Lydimasis įstatymo projektas birželis 73.2. L D. A. Bara"
+],
+"group": "silpna",
+"run": "v3-test1"
+},
+{
+"law": " administracinių teisės pažeidimų kodeksas",
+"repealed": "2017-01-01",
+"doc": "TAR.92B70FF96F3E",
+"sign": [
+"number",
+"X-249 vs X-4449",
+"e (Žin., 1985, Nr. 1-1) (2005 m. birželio 16 d. įstatymo Nr. X-249 redakcija) nustatyta administracinė atsakom"
+],
+"group": "perziureti",
+"run": "v3-test2"
+},
+{
+"law": " administracinių teisės pažeidimų kodeksas",
+"repealed": "2017-01-01",
+"doc": "TAR.05FA0FC70D8D",
+"sign": [
+"number",
+"VIII-1543 vs X-4449",
+"o pakeitimo ir papildymo įstatymu Nr. VIII-1543 (Žin., 2000, Nr. 22-552), 1. Suteikiu įgaliojimus vyriausiajam"
+],
+"group": "silpna",
+"run": "v3-test2"
+},
+{
+"law": " referendumo įstatymas",
+"repealed": "2022-09-01",
+"doc": "TAR.42D94BB4034F",
+"sign": [
+"number",
+"I-2335 vs IX-929",
+"o 12 ir 13 straipsniais, Lietuvos Respublikos Aukščiausiosios Tarybos Prezidiumo 1992 m. vasario 19 d. nutarim"
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " gyventojų turto ir pajamų deklaravimo įstatymas",
+"repealed": "1996-05-29",
+"doc": "TAR.284FC5AFE2A9",
+"sign": [
+"published",
+"2000",
+"o 2, 3, 5, 6, 10, 11 straipsnių, 1, 2 priedėlių pakeitimo ir papildymo įstatymui Nr. VIII – 1887 (toliau – Pak"
+],
+"group": "tiketina_ne",
+"run": "v3-dev"
+},
+{
+"law": " gyventojų turto ir pajamų deklaravimo įstatymas",
+"repealed": "1996-05-29",
+"doc": "TAR.16D11041CE59",
+"sign": [
+"published",
+"1996",
+"o (Žin., 1996, Nr. 501197; 2001, Nr. 48-1658) 4 straipsniu, Lietuvos Respublikos Vyriausybė nutaria: Įgalioti "
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " gyventojų turto ir pajamų deklaravimo įstatymas",
+"repealed": "1996-05-29",
+"doc": "TAR.7720BE287DD1",
+"sign": [
+"published",
+"2000",
+"o 10 straipsnio 2 dalį (2000 07 20 įstatymo Nr. VIII-1887 redakcija; Žin., 2000, Nr. 67-2017) paskutinių kalen"
+],
+"group": "radinys",
+"run": "v3-dev"
+},
+{
+"law": " gyventojų turto ir pajamų deklaravimo įstatymas",
+"repealed": "1996-05-29",
+"doc": "TAR.ECE3F79B818F",
+"sign": [
+"published",
+"1996",
+"ą (Žin., 1996, Nr. 50-1197) laikomi kartu su deklaruotoju (deklaruotojais) gyvenantys nepilnamečiai asmenys ir"
+],
+"group": "radinys",
+"run": "v3-dev"
+},
+{
+"law": " gyventojų turto ir pajamų deklaravimo įstatymas",
+"repealed": "1996-05-29",
+"doc": "TAR.0256FC6FDBEE",
+"sign": [
+"published",
+"1996",
+"o (Žin., 1996, Nr. 50-1197; 1997, Nr. 23-542; 1998, Nr. 20-504; 2000, Nr. 67-2017) 10 straipsnio 2 dalimi, 1 p"
+],
+"group": "teisininkui",
+"run": "v3-test2"
+},
+{
+"law": " darbo sutarties įstatymas",
+"repealed": "2003-01-01",
+"doc": "TAR.D17A6FF43DE0",
+"sign": [
+"number",
+"I-2050 vs I-2048",
+"O ĮSIGALIOJIMO 1991 m. lapkričio 28 d. Nr. I-2050 Vilnius Lietuvos Respublikos Aukščiausioji Taryba nutaria: 1"
+],
+"group": "silpna",
+"run": "v3-dev"
+},
+{
+"law": " darbo apmokėjimo įstatymas",
+"repealed": "2003-01-01",
+"doc": "TAR.F94DA11BECA4",
+"sign": [
+"number",
+"I-925 vs I-924",
+"O ĮSIGALIOJIMO 1991 m. sausio 9 d. Nr. I-925 Vilnius Lietuvos Respublikos Aukščiausioji Taryba nutaria: 1. Nus"
+],
+"group": "silpna",
+"run": "v3-dev"
+},
+{
+"law": " Seimo rinkimų įstatymas",
+"repealed": "2022-09-01",
+"doc": "TAR.C1F025196A83",
+"sign": [
+"number",
+"I-2898 vs I-2721",
+"O 22 STRAIPSNIO TAIKYMO 1992 m. rugsėjo 22 d. Nr. I-2898 Vilnius Remdamasi Lietuvos Respublikos Laikinojo Pagr"
+],
+"group": "silpna",
+"run": "v3-dev"
+},
+{
+"law": " Seimo rinkimų įstatymas",
+"repealed": "2022-09-01",
+"doc": "TAR.146A54ADC4DB",
+"sign": [
+"number",
+"XI-2417 vs I-2721",
+"as“, taip pat Lietuvos Respublikos Seimo 2012 m. lapkričio 14 d. nutarimu Nr. XI-2417 „Dėl 2012 m. spalio 14 d"
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " Seimo rinkimų įstatymas",
+"repealed": "2022-09-01",
+"doc": "744e22d0003311e88bcec397524184ce",
+"sign": [
+"number",
+"XIII-988 vs I-2721",
+"o 97 straipsniu ir Lietuvos Respublikos Seimo 2018 m. sausio 12 d. nutarimu Nr. XIII-988 „Dėl Kęstučio Pūko at"
+],
+"group": "teisininkui",
+"run": "v3-test2"
+},
+{
+"law": " Seimo rinkimų įstatymas",
+"repealed": "2022-09-01",
+"doc": "056d0d00ed7b11e3bb22becb572235f5",
+"sign": [
+"number",
+"XI-2420 vs I-2721",
+"o 1, 2, 3, 4, 5, 89 ir 90 straipsniai; 2) ar nebuvo pažeista tikroji rinkėjų valia Seimo 2012 m. lapkričio 14 "
+],
+"group": "silpna",
+"run": "v3-test2"
+},
+{
+"law": " įmonių ir organizacijų nekilnojamojo turto mokesčio įs",
+"repealed": "2006-01-01",
+"doc": "TAR.FD3BC89CDBD3",
+"sign": [
+"number",
+"I-1436 vs I-565",
+"o 5 straipsnio 1 dalies 7 punkte (1996 07 04 įstatymo Nr. I-1436 redakcija) nustatyta, kad šiuo mokesčiu neapm"
+],
+"group": "silpna",
+"run": "v3-dev"
+},
+{
+"law": " archyvų įstatymas",
+"repealed": "1995-12-30",
+"doc": "TAR.5C1CF8BEB697",
+"sign": [
+"published",
+"1995",
+"o (Žin., 1995, Nr. 107-2389) 14 straipsniu ir Lietuvos Respublikos valstybės ir savivaldybių turto valdymo, na"
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " archyvų įstatymas",
+"repealed": "1995-12-30",
+"doc": "TAR.E567112AAAE6",
+"sign": [
+"published",
+"1995",
+"o (Žin., 1995, Nr. 107-2389) 6 straipsniu, Lietuvos Respublikos Vyriausybės 2002 m. lapkričio 13 d. nutarimu N"
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " archyvų įstatymas",
+"repealed": "1995-12-30",
+"doc": "TAR.40ED58089B11",
+"sign": [
+"published",
+"1995",
+"o (Žin., 1995, Nr. 107-2389) 6, 12 straipsniais ir atsižvelgdamas į Lietuvos archyvų departamento Centrinės ek"
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " archyvų įstatymas",
+"repealed": "1995-12-30",
+"doc": "TAR.30B3CC3C1533",
+"sign": [
+"published",
+"1995",
+"o (Žin., 1995, Nr. 107-2389) 4 ir 6 straipsnių nuostatomis bei Lietuvos archyvų departamento nuostatų (Žin., 1"
+],
+"group": "teisininkui",
+"run": "v3-test2"
+},
+{
+"law": " kelių fondo įstatymas",
+"repealed": "2002-01-01",
+"doc": "TAR.23570C404F26",
+"sign": [
+"number",
+"VIII-521 vs I-766",
+"ą (1997 11 18 įstatymo Nr. VIII-521 redakcija; Žin., 1997, Nr. 109-256). 3. Nuo šių atskaitymų mokėjimo į Keli"
+],
+"group": "silpna",
+"run": "v3-dev"
+},
+{
+"law": " visuomeninių organizacijų įstatymas",
+"repealed": "2004-02-14",
+"doc": "TAR.6510E31ADADF",
+"sign": [
+"number",
+"VIII-784 vs I-784",
+"o (1995 m. vasario 2 d. Nr. VIII-784, nebegalioja nuo 2004 m. vasario 14 d.) 2 straipsnis nustatė, kad visuome"
+],
+"group": "perziureti",
+"run": "v3-dev"
+},
+{
+"law": " valstybės registrų įstatymas",
+"repealed": "2012-01-01",
+"doc": "TAR.EE5A42D3798E",
+"sign": [
+"number",
+"V-211 vs I-1490",
+"o (Žin., 1996, Nr. 86-2043; 2004, Nr. 124-4488) 6 straipsnio 5 dalimi: 1. Steigiu Mokinių registrą. 2. Neteko "
+],
+"group": "teisininkui",
+"run": "v3-dev"
+},
+{
+"law": " įstatymų ir kitų teisės aktų skelbimo ir įsigaliojimo ",
+"repealed": "2014-01-01",
+"doc": "TAR.BEBDA3BF4C12",
+"sign": [
+"number",
+"X-331 vs I-119",
+"o (2005 m. liepos 7 d. įstatymo Nr. X-331 redakcija) 2 straipsniui, 3 straipsnio 1 dalies 4 punktui, 9 straips"
+],
+"group": "tiketina_ne",
+"run": "v3-test1"
+},
+{
+"law": " juridinių asmenų pelno mokesčio įstatymas",
+"repealed": "2003-01-01",
+"doc": "TAR.152EB0DFA97C",
+"sign": [
+"number",
+"VIII-836 vs I-442",
+"o 21 straipsnyje (1998 07 02 įstatymo Nr. VIII-836 redakcija) nustatytos investicijų apskaičiavimo tvarkos, to"
+],
+"group": "perziureti",
+"run": "v3-test1"
+},
+{
+"law": " vietos savivaldos pagrindų įstatymas",
+"repealed": "1995-03-26",
+"doc": "TAR.601870A90DC6",
+"sign": [
+"number",
+"I-256 vs XI-3676",
+"O 18 STRAIPSNIO ANTROJO PUNKTO TAIKYMO 1990 m. gegužės 30 d. Nr. I-256 Vilnius Lietuvos Respublikos Aukščiausi"
+],
+"group": "silpna",
+"run": "v3-test2"
+},
+{
+"law": " atostogų įstatymas",
+"repealed": "2003-01-01",
+"doc": "TAR.E808F377E88F",
+"sign": [
+"number",
+"VIII-271 vs I-2113",
+"o 15 straipsnio pakeitimo įstatymą, priimtą 1997 m. birželio 17 d. Nr. VIII-271). Apskaičiuojant užmokestį už "
+],
+"group": "perziureti",
+"run": "v3-test2"
+},
+{
+"law": " buhalterinės apskaitos pagrindų įstatymas",
+"repealed": "2002-01-01",
+"doc": "TAR.9BFC44099656",
+"sign": [
+"number",
+"I-1410 vs I-2654",
+"o 9, 10 ir 20 straipsnių pakeitimo įstatymu Nr. I-1410 (Žin., 1996, Nr. 64-1509), buvo priimtas Lietuvos Respu"
+],
+"group": "teisininkui",
+"run": "v3-test2"
+},
+{
+"law": " savivaldybių tarybų rinkimų įstatymas",
+"repealed": "2022-09-01",
+"doc": "60ed41100b2f11e8a5fc9d9b3a58917b",
+"sign": [
+"number",
+"XIII-988 vs I-532",
+"o 89 straipsnio 3 dalimi, Lietuvos Respublikos Seimo 2018 m. sausio 12 d. nutarimu Nr. XIII-988 „Dėl Kęstučio "
+],
+"group": "perziureti",
+"run": "v3-test2"
+},
+{
+"law": " vietos savivaldybės Tarybos deputato statuso įstatymas",
+"repealed": "1995-03-26",
+"doc": "TAR.B12FE4386CC1",
+"sign": [
+"number",
+"I-395 vs I-242",
+"O TREČIOJO STRAIPSNIO TAIKYMO TVARKOS 1990 m. liepos 19 d. Nr. I-395 Vilnius Lietuvos Respublikos Aukščiausioj"
+],
+"group": "perziureti",
+"run": "v3-test2"
+},
+{
+"law": " telekomunikacijų įstatymas",
+"repealed": "2004-05-01",
+"doc": "TAR.9A81B5D05B19",
+"sign": [
+"number",
+"IV-31 vs VIII-774",
+"o 24 straipsnio 10 dalies (tik išankstiniam operatoriaus pasirinkimui) vykdymui. Ryšių reguliavimo tarnybos di"
+],
+"group": "perziureti",
+"run": "v3-test2"
+}
+]

@@ -1,0 +1,95 @@
+{"card": "K-A-001", "fact": "yes", "defect": "no", "note": "Cited text is part of an amending law's title, not a reference."}
+{"card": "K-A-002", "fact": "yes", "defect": "no", "note": "Reference sits in the title of an amending law; the stated reason holds."}
+{"card": "K-A-003", "fact": "yes", "defect": "no", "note": "Marked number is inside the title of an amending law"}
+{"card": "K-A-004", "fact": "no", "defect": "no", "note": "Marked text is a list of articles of the amended law, not a title"}
+{"card": "K-A-005", "fact": "no", "defect": "no", "note": "Marked text is a list of amended articles, not an amending law title; past amendment"}
+{"card": "K-H-001", "fact": "unclear", "defect": "unclear", "note": "Earlier-edition remark applies to another law, not the marked reference"}
+{"card": "K-H-002", "fact": "yes", "defect": "no", "note": "Act itself names earlier edition (galiojusi iki 2023 m.); deliberate reference to past"}
+{"card": "K-H-003", "fact": "yes", "defect": "no", "note": "Act says the earlier Criminal Code was in force; past reference"}
+{"card": "K-H-004", "fact": "yes", "defect": "no", "note": "Act itself names the pre-2023 edition it relies on."}
+{"card": "K-H-005", "fact": "yes", "defect": "no", "note": "Act itself names the earlier edition valid before 2023."}
+{"card": "K-L-1-001", "fact": "unclear", "defect": "no", "note": "Card shows no law text for repeal; one-off appointment already carried out"}
+{"card": "K-L-1-002", "fact": "unclear", "defect": "no", "note": "Card shows no law text; one-off dismissal already carried out."}
+{"card": "K-L-1-003", "fact": "unclear", "defect": "unclear", "note": "Card shows no law text confirming the code's status."}
+{"card": "K-L-1-004", "fact": "unclear", "defect": "no", "note": "No law text on card; one-off registration decision already carried out"}
+{"card": "K-L-1-005", "fact": "unclear", "defect": "unclear", "note": "Card shows no law text; repeal date is only the tool's claim."}
+{"card": "K-L-1-006", "fact": "unclear", "defect": "no", "note": "Law text not shown; 1999 dismissal is a one-off already carried out."}
+{"card": "K-L-1-007", "fact": "unclear", "defect": "no", "note": "No law text on card; one-off dismissal already carried out"}
+{"card": "K-L-1-008", "fact": "unclear", "defect": "no", "note": "Card shows no law text for repeal; one-off dismissal already carried out"}
+{"card": "K-L-1-009", "fact": "unclear", "defect": "unclear", "note": "Card shows no law text; repeal is only the tool's claim."}
+{"card": "K-L-1-010", "fact": "unclear", "defect": "no", "note": "1997 correction describes a past amendment; sentence is historical."}
+{"card": "K-L-m-001", "fact": "unclear", "defect": "unclear", "note": "Card shows no law text; the 2017 repeal is not shown."}
+{"card": "K-L-m-002", "fact": "unclear", "defect": "unclear", "note": "Card shows no law text confirming the company law's status."}
+{"card": "K-L-m-003", "fact": "unclear", "defect": "unclear", "note": "Card shows no law text confirming the election law's status."}
+{"card": "K-L-m-004", "fact": "unclear", "defect": "unclear", "note": "Card shows no Petitions Law text; repeal status not verifiable"}
+{"card": "K-L-m-005", "fact": "unclear", "defect": "no", "note": "Law text not shown; sentence describes past 2020 mandate terminations."}
+{"card": "K-L-m-006", "fact": "unclear", "defect": "unclear", "note": "Card shows no law text on whether the code is still in force"}
+{"card": "K-L-m-007", "fact": "unclear", "defect": "unclear", "note": "No law text shown for the cited higher-education law; status unverified."}
+{"card": "K-L-m-008", "fact": "unclear", "defect": "unclear", "note": "No law text shown for the cited telecom law; status unverified."}
+{"card": "K-L-m-009", "fact": "unclear", "defect": "unclear", "note": "Card shows no law text for repeal; cannot verify status or article"}
+{"card": "K-L-m-010", "fact": "unclear", "defect": "unclear", "note": "No law text shown for the cited code; its status is unverified."}
+{"card": "K-P-001", "fact": "yes", "defect": "yes", "note": "Decree predates 2010 law; cited part 3 now concerns different content."}
+{"card": "K-P-002", "fact": "yes", "defect": "no", "note": "1990 act cites the earlier law of same title; refers to the past"}
+{"card": "K-P-003", "fact": "yes", "defect": "yes", "note": "1998 act predates 2000 law; article 557 absent in current law."}
+{"card": "K-P-004", "fact": "yes", "defect": "yes", "note": "Act predates 2016 code; article 144 today concerns pay, not working time norms."}
+{"card": "K-P-005", "fact": "yes", "defect": "no", "note": "Act predates 2016 code; cited article 130 still matches vacation subject."}
+{"card": "K-P-006", "fact": "yes", "defect": "no", "note": "Old Labour Code named with its gazette number, so deliberately an earlier edition."}
+{"card": "K-P-007", "fact": "yes", "defect": "no", "note": "Act predates 2016 code; sentence describes a past constitutional case."}
+{"card": "K-P-008", "fact": "yes", "defect": "no", "note": "Act predates the 2000 Code law; sentence describes past cases"}
+{"card": "K-P-009", "fact": "yes", "defect": "yes", "note": "Art. 144 part 5 today has different content; same-titled code cited in present tense."}
+{"card": "K-P-010", "fact": "yes", "defect": "unclear", "note": "Act predates 2016 Labour Code; card does not show art. 144 is wrong"}
+{"card": "K-V1-001", "fact": "yes", "defect": "yes", "note": "Art. 141 absent today; resolution cites its part 3 in present tense."}
+{"card": "K-V1-002", "fact": "yes", "defect": "yes", "note": "Art. 4(1) point 3 absent in current edition; sentence still cites it."}
+{"card": "K-V1-003", "fact": "yes", "defect": "yes", "note": "Part 6 of art. 24 absent today; sentence cites it in present tense."}
+{"card": "K-V1-004", "fact": "yes", "defect": "yes", "note": "Art. 75 pt 7 of part 5 absent today; act uses present tense"}
+{"card": "K-V1-005", "fact": "yes", "defect": "yes", "note": "Art. 23 has 3 parts today; part 16 cited in present tense is absent."}
+{"card": "K-V1-006", "fact": "yes", "defect": "yes", "note": "Point 4 absent today; act cites part 4 point 4 as current."}
+{"card": "K-V1-007", "fact": "yes", "defect": "yes", "note": "Article 11 lost force 2023-09-01; act still cites it."}
+{"card": "K-V1-008", "fact": "yes", "defect": "yes", "note": "Art. 23 part 10 absent today; act uses present tense"}
+{"card": "K-V1-009", "fact": "yes", "defect": "yes", "note": "Art. 85 absent today while act cites it as current basis"}
+{"card": "K-V1-010", "fact": "yes", "defect": "yes", "note": "Art. 73 absent in current edition; act sentence still cites it as present."}
+{"card": "K-V1b-001", "fact": "yes", "defect": "yes", "note": "Article 141 absent today; act cites part 3 in present tense."}
+{"card": "K-V1b-002", "fact": "yes", "defect": "yes", "note": "Art. 13 part 6 present at adoption, absent today; cited as current"}
+{"card": "K-V1b-003", "fact": "yes", "defect": "yes", "note": "Part 10 of article 17 absent today; act never amended."}
+{"card": "K-V1b-004", "fact": "yes", "defect": "yes", "note": "Art. 18 part 6 absent today; act sentence is in present tense"}
+{"card": "K-V1b-005", "fact": "yes", "defect": "no", "note": "Article 44 absent today, but the 2004 dismissal is one-off and carried out."}
+{"card": "K-V1b-006", "fact": "yes", "defect": "yes", "note": "Art. 32 pt 3 part has no point 17 today; act is in present tense"}
+{"card": "K-V1b-007", "fact": "yes", "defect": "yes", "note": "Art. 14 part 1 has no points today; point 1 cited is absent"}
+{"card": "K-V1b-008", "fact": "yes", "defect": "yes", "note": "Art. 252 existed at adoption, absent today; act sentence present tense"}
+{"card": "K-V1b-009", "fact": "yes", "defect": "yes", "note": "Article 151 absent today; act cites it in present tense."}
+{"card": "K-V1b-010", "fact": "yes", "defect": "yes", "note": "Part 8 of article 14 absent today; never-amended act still cites it."}
+{"card": "K-V2-001", "fact": "yes", "defect": "yes", "note": "Part 7 absent on adoption day; act cites it as current."}
+{"card": "K-V2-002", "fact": "yes", "defect": "yes", "note": "Art. 10 pt 1 point 10 already absent on adoption date"}
+{"card": "K-V2-003", "fact": "yes", "defect": "yes", "note": "Part 6 of art. 7 removed 2025-01-15, before the 2025-10-22 act."}
+{"card": "K-V2-004", "fact": "yes", "defect": "yes", "note": "Art. 7(6) lost force 2025-01-15, before act adopted 2025-02-14."}
+{"card": "K-V2-005", "fact": "yes", "defect": "yes", "note": "Art. 29 part 8 already absent on adoption day; cited anyway"}
+{"card": "K-V2-006", "fact": "yes", "defect": "yes", "note": "Part 6 of art. 7 removed 2025-01-15, before the 2025-09-24 act."}
+{"card": "K-V2-007", "fact": "yes", "defect": "yes", "note": "Part 6 absent on adoption day; sentence cites it as if present."}
+{"card": "K-V2-008", "fact": "yes", "defect": "yes", "note": "Art. 7 part 6 already repealed (from 2025-01-15) before adoption date"}
+{"card": "K-V2-009", "fact": "unclear", "defect": "unclear", "note": "Card's structure line is self-contradictory: 1 part, yet part 1 absent."}
+{"card": "K-V2-010", "fact": "yes", "defect": "yes", "note": "Art. 29(8) absent on adoption day; sentence cites it then."}
+{"card": "K-V3-001", "fact": "yes", "defect": "yes", "note": "Art. 6 has only points, no parts; sentence cites part 8."}
+{"card": "K-V3-002", "fact": "yes", "defect": "yes", "note": "Art. 31 had only points at adoption; cited part 8 never existed"}
+{"card": "K-V3-003", "fact": "yes", "defect": "yes", "note": "Art. 6 has only points, no parts; sentence cites part 5."}
+{"card": "K-V3-004", "fact": "yes", "defect": "yes", "note": "Article 6 has only points, no parts; act cites part 32."}
+{"card": "K-V3-005", "fact": "yes", "defect": "yes", "note": "Art. 6 has only points, no parts; sentence cites part 33."}
+{"card": "K-V3-006", "fact": "yes", "defect": "yes", "note": "Article 6 has only points; part 28 cited, none exists today"}
+{"card": "K-V3-007", "fact": "yes", "defect": "yes", "note": "Article 4 has only points; cited part 2 absent in current text."}
+{"card": "K-V3-008", "fact": "yes", "defect": "yes", "note": "Article 6 has only points; cited part 13 does not exist."}
+{"card": "K-V3-009", "fact": "yes", "defect": "yes", "note": "Article 6 has only points; part 5 cited, none exists today"}
+{"card": "K-V3-010", "fact": "yes", "defect": "yes", "note": "Art. 6 has only points both at adoption and today; part 8 cited"}
+{"card": "K-V4-001", "fact": "yes", "defect": "yes", "note": "Art. 16(2) point 30 existed at adoption, absent now; sentence cites it."}
+{"card": "K-V4-002", "fact": "yes", "defect": "no", "note": "Point 4 existed on adoption day, gone today; one-off allocation already carried out."}
+{"card": "K-V4-003", "fact": "yes", "defect": "yes", "note": "Art. 16 part 4 existed at adoption, absent today; cited as basis"}
+{"card": "K-V4-004", "fact": "yes", "defect": "yes", "note": "Point 21 existed at adoption, absent today; act cites it as current."}
+{"card": "K-V4-005", "fact": "yes", "defect": "no", "note": "Point 2 of Art. 22(1) now absent, but one-off write-off already carried out."}
+{"card": "K-Xn-001", "fact": "unclear", "defect": "no", "note": "Act was amended later; cited art. 6 part 1 exists today."}
+{"card": "K-Xn-002", "fact": "unclear", "defect": "unclear", "note": "Card does not show an earlier law of this title; reason is speculative."}
+{"card": "K-Xn-003", "fact": "unclear", "defect": "unclear", "note": "Card does not show whether an earlier law of this title existed."}
+{"card": "K-Xn-004", "fact": "unclear", "defect": "no", "note": "Newer-law reason not shown; article 604 exists today with matching subject."}
+{"card": "K-Xn-005", "fact": "unclear", "defect": "no", "note": "Newer-law reason only consistent with dates, not shown; cited point exists today."}
+{"card": "K-Xo-001", "fact": "unclear", "defect": "yes", "note": "Timeline reason not visible; no adoption-day text; part 8 absent today, still cited."}
+{"card": "K-Xo-002", "fact": "unclear", "defect": "no", "note": "Art. 44 absent on both dates; a one-year 2023 price act is carried out."}
+{"card": "K-Xo-003", "fact": "unclear", "defect": "unclear", "note": "Both editions dated 1997; card cannot confirm current text or placement reason."}
+{"card": "K-Xo-004", "fact": "unclear", "defect": "yes", "note": "Cited point 2 of part 1 absent today; placement reason not verifiable."}
+{"card": "K-Xo-005", "fact": "unclear", "defect": "unclear", "note": "Card lacks adoption-day text to check the claimed structure problem."}

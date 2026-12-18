@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visos klaidos – ltlaw</title>
+<meta name="description" content="13 488 galimos klaidos Lietuvos įstatymuose ir kituose teisės aktuose. Ieškokite pagal įstatymą, straipsnį ar klaidos rūšį.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --white: #ffffff;
+  --grey: #f3f4f6;
+  --dark: #222425;
+  --ink: #000000;
+  --text: #222425;
+  --soft: #5f6368;
+  --fade: #84888d;
+  --line: #e2e4e8;
+  --line-strong: #cfd3d8;
+  --pen: #d4302a;
+  --ok: #1f7a3a;
+  --wait: #b5600b;
+  --orange: #d9822b;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --wrap: min(100% - 7.5rem, 76rem);
+}
+* { box-sizing: border-box; }
+em, i { font-style: normal; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--white); color: var(--text); font-family: var(--sans); font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+p, h1, h2, h3, h4, h5 { margin: 0; }
+.wrap { width: var(--wrap); margin: 0 auto; }
+.fade { color: var(--fade); }
+
+.pill { display: inline-flex; align-items: center; gap: .4rem; padding: .55rem 1.05rem .6rem; border: 1px solid var(--ink); border-radius: 999px; background: var(--ink); color: #fff; font-family: var(--sans); font-size: 1rem; font-weight: 500; letter-spacing: .01em; line-height: 1.3; text-decoration: none; white-space: nowrap; transition: background .2s, color .2s; }
+.pill:hover { background: #333; border-color: #333; }
+.pill.ghost { background: transparent; color: var(--ink); }
+.pill.ghost:hover { background: var(--ink); color: #fff; }
+
+.site-nav { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, .96); border-bottom: 1px solid var(--line); backdrop-filter: saturate(1.4) blur(8px); }
+.site-nav .wrap { height: 4rem; display: flex; align-items: center; gap: 2.25rem; }
+.logo { position: relative; display: inline-block; text-decoration: none; color: var(--ink); font-family: var(--serif); font-variation-settings: "opsz" 22; font-weight: 500; font-size: 1.55rem; line-height: 1; letter-spacing: -.035em; white-space: nowrap; }
+.logo svg { position: absolute; left: -3px; bottom: -7px; width: calc(100% + 6px); height: 8px; overflow: visible; filter: url(#pen-tex); }
+.logo path { fill: none; stroke: var(--pen); stroke-width: 2.6; stroke-linecap: round; }
+.links { display: flex; gap: 1.75rem; font-size: .92rem; }
+.links a { text-decoration: none; color: #222; white-space: nowrap; }
+.links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.links a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--pen); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.site-nav .right { margin-left: auto; display: flex; gap: .5rem; }
+
+footer { border-top: 1px solid var(--line); }
+footer .wrap { display: flex; justify-content: space-between; gap: 2rem; padding: 2.25rem 0 3rem; font-size: .85rem; line-height: 1.55; color: #666; }
+footer p { max-width: 40rem; }
+footer nav { display: flex; gap: 1.5rem; white-space: nowrap; }
+footer a { color: #444; }
+
+@media (max-width: 1150px) {
+  .site-nav .wrap { gap: 1.6rem; }
+  .links { gap: 1.15rem; }
+}
+@media (max-width: 1000px) {
+  :root { --wrap: min(100% - 3rem, 76rem); }
+  .links { display: none; }
+}
+@media (max-width: 700px) {
+  :root { --wrap: min(100% - 2.5rem, 76rem); }
+  .site-nav .wrap { gap: 1rem; }
+  .site-nav .right .ghost { display: none; }
+  .logo { font-size: 1.4rem; }
+  footer .wrap { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pill { transition: none; }
+}
+
+.page-head { padding: 5rem 0 0; }
+h1 { font-family: var(--serif); font-variation-settings: "opsz" 22; font-weight: 400; font-size: clamp(2.5rem, 4.6vw, 3.8rem); line-height: 1.03; letter-spacing: -.02em; color: var(--ink); }
+.page-head p { max-width: 38rem; margin-top: 1.2rem; font-size: 1.12rem; line-height: 1.5; color: #222; }
+
+/* what each status means; a click shows only that status */
+.sts { margin-top: 2.75rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.st { display: flex; flex-direction: column; align-items: flex-start; padding: 1.5rem 1.5rem 1.6rem; border: 2px solid transparent; border-radius: 16px; background: var(--grey); color: var(--ink); font: inherit; text-align: left; cursor: pointer; transition: background .2s; }
+.st:hover { background: #e9ebee; }
+.st[aria-pressed="true"] { border-color: var(--ink); background: #fff; }
+.st .big { font-family: var(--serif); font-variation-settings: "opsz" 22; font-size: clamp(2.3rem, 3.6vw, 3rem); line-height: 1; letter-spacing: -.02em; }
+.st .nm { display: flex; align-items: center; gap: .5rem; margin-top: .9rem; font-size: 1.1rem; font-weight: 500; line-height: 1.3; }
+.st .nm i, .e .s i { flex: none; width: 10px; height: 10px; border-radius: 2px; }
+.st .df { margin-top: .6rem; font-size: .95rem; line-height: 1.45; color: #3a3d40; }
+
+.find { margin-top: 2.75rem; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .75rem; }
+.find input, .find select { min-width: 0; font: inherit; font-size: 1rem; line-height: 1.3; padding: .85rem 1.25rem; border: 1px solid #c9cdd2; border-radius: 999px; background: #fff; color: var(--ink); }
+.find select { padding-right: 2.6rem; appearance: none; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23222' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 1.1rem center; cursor: pointer; }
+.find input::placeholder { color: #777c82; }
+.find input:focus, .find select:focus { outline: 2px solid var(--ink); outline-offset: -1px; }
+.tys { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .45rem; }
+.tys button { font: inherit; font-size: .92rem; line-height: 1.3; padding: .48rem .95rem; border: 1px solid #d5d9de; border-radius: 999px; background: #fff; color: var(--ink); white-space: nowrap; cursor: pointer; }
+.tys button span { color: #777c82; font-variant-numeric: tabular-nums; }
+.tys button:hover { border-color: var(--ink); }
+.tys button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.tys button[aria-pressed="true"] span { color: #c9cdd2; }
+.tys button.none { opacity: .4; }
+
+.count { margin-top: 2.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 2rem; padding-bottom: .9rem; border-bottom: 1px solid var(--ink); font-size: .95rem; color: #555a60; }
+.count b { font-weight: 500; color: var(--ink); }
+.count button, .more button { font: inherit; padding: 0; border: 0; background: none; color: #555a60; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.count button:hover { color: var(--ink); }
+#list { min-height: 60vh; padding-bottom: 5rem; }
+
+/* one entry: the status, where it is, what is wrong, what kind of mistake */
+.e { border-bottom: 1px solid var(--line); }
+.e > summary { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 11.5rem 1.2rem; gap: .2rem 1.5rem; padding: 1.15rem 0 1.2rem; list-style: none; cursor: pointer; }
+.e > summary::-webkit-details-marker { display: none; }
+.e > summary::after { content: "+"; grid-area: 1 / 4; justify-self: end; font-family: var(--serif); font-size: 1.4rem; line-height: 1; color: #777c82; }
+.e[open] > summary::after { content: "\2013"; }
+.e > summary:hover .t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.e .s { display: flex; align-items: center; gap: .5rem; align-self: start; padding-top: .12rem; font-size: .9rem; line-height: 1.4; color: #3a3d40; white-space: nowrap; }
+.e .k { grid-area: 1 / 3; padding-top: .12rem; font-size: .9rem; line-height: 1.4; color: #3a3d40; }
+.e .m { min-width: 0; overflow-wrap: anywhere; }
+.e .t { display: block; font-size: 1.05rem; font-weight: 500; line-height: 1.4; color: var(--ink); }
+.e:not([open]) .t { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.e .p { font-weight: 400; color: #555a60; }
+.e .w { display: block; margin-top: .3rem; font-size: 1rem; line-height: 1.5; color: #222; }
+.e .w.q { font-family: var(--serif); font-size: 1.04rem; }
+.e:not([open]) .w { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.e .in { display: flex; flex-direction: column; gap: 1.1rem; padding: .4rem 2.7rem 2.2rem 11rem; }
+.e .in .wait { color: #777c82; font-size: .95rem; }
+.wrong { max-width: 48rem; font-size: 1rem; line-height: 1.6; color: #222; }
+.wrong b { font-weight: 600; color: var(--ink); }
+.go { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-size: .95rem; }
+.go a { color: var(--ink); text-underline-offset: 3px; }
+.go .nr { color: #777c82; }
+.more { padding: 2rem 0 0; text-align: center; }
+.none-found { padding: 3rem 0; font-size: 1.1rem; color: #555a60; }
+sup { font-size: .68em; line-height: 0; }
+
+.rows { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: .55rem 1.1rem; margin: 0; font-size: .95rem; line-height: 1.55; }
+.rows dt { padding-top: .12rem; font-size: .82rem; line-height: 1.45; color: var(--soft); }
+.rows dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.rows dt.sep, .rows dd.sep { padding-top: .6rem; border-top: 1px dashed var(--line-strong); }
+.quote { display: block; padding: .6rem .85rem; background: var(--grey); border-radius: 8px; font-family: var(--serif); font-size: 1rem; line-height: 1.55; color: #1d1d1d; overflow-wrap: anywhere; }
+.quote.no { border-left: 3px solid var(--pen); border-radius: 0 8px 8px 0; }
+.edl { display: block; margin-top: .25rem; font-size: .8rem; line-height: 1.45; color: var(--soft); }
+.e .in details > summary { font-size: .88rem; color: #444; }
+.e .in details > summary:hover { color: var(--ink); }
+.e .in details ul { margin: .45rem 0 0; padding-left: 1.2rem; font-size: .88rem; line-height: 1.5; }
+.src { margin: .5rem 0 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: .3rem; font-size: .88rem; line-height: 1.5; color: #444; overflow-wrap: anywhere; }
+.rows .src { margin-top: 0; }
+.src b { font-weight: 500; color: var(--ink); }
+
+/* ---------- The texts: where the mistake is, the place it points to, what was there before ---------- */
+.texts { display: grid; gap: .75rem; align-items: start; }
+@media (min-width: 860px) { .texts.n2 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.col { display: flex; flex-direction: column; gap: .75rem; min-width: 0; }
+.txt { --ap: .95rem; display: block; min-width: 0; overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+.txt h5 { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .7rem; padding: .6rem var(--ap); background: var(--grey); border-bottom: 1px solid var(--line); font-size: .88rem; font-weight: 600; line-height: 1.35; color: var(--ink); }
+.txt h5 span { font-size: .8rem; font-weight: 400; color: var(--soft); }
+.txt.here { border-color: #e9d27c; }
+.txt.here h5 { background: #fdf7dc; border-bottom-color: #f0e3a8; }
+.txt.there { border-color: #bcd2f0; }
+.txt.there h5 { background: #eff5fd; border-bottom-color: #d6e4f7; }
+.txt.then { border-style: dashed; border-color: #b4b9bf; }
+.txt > p.cut { padding: .6rem var(--ap) 0; }
+.art { display: flex; flex-direction: column; gap: .5rem; padding: .8rem var(--ap) .9rem; font-family: var(--serif); font-size: 1rem; line-height: 1.6; color: #1d1d1d; overflow-wrap: anywhere; }
+.art p { color: #5f6368; }
+.art p.h { font-weight: 500; color: var(--ink); }
+.art p.hit { margin-left: calc(-1 * var(--ap)); padding-left: calc(var(--ap) - 3px); border-left: 3px solid #e2b52a; color: #1d1d1d; }
+.txt.there .art p.hit { border-left-color: #6d9fe2; }
+.txt.then .art p.hit { border-left-color: #b4b9bf; }
+.art p.hit.end { border-left-color: var(--pen); }
+.art p.none, p.none { font-family: var(--sans); font-size: .92rem; font-weight: 600; color: var(--pen); }
+.art p.cut, .art p.cnote { font-family: var(--sans); font-size: .82rem; line-height: 1.5; color: var(--soft); }
+.art:not(.open) .far { display: none; }
+.art.open .gap { display: none; }
+.gap { align-self: flex-start; padding: .15rem 0; border: 0; background: none; font: inherit; font-family: var(--sans); font-size: .85rem; color: #1d1d1d; text-align: left; text-decoration: underline; text-decoration-color: #b4b9bf; text-underline-offset: 3px; cursor: pointer; }
+.gap:hover { text-decoration-color: currentColor; }
+mark { padding: 0 .12em; border-radius: 3px; background: #fff0a6; color: inherit; }
+mark.o { background: #dce9fb; }
+.art mark { font-weight: 500; color: #000; }
+.art p.cnr { position: relative; padding-left: 2.3rem; }
+.art p.hit.cnr { padding-left: calc(var(--ap) - 3px + 2.3rem); }
+.cn { position: absolute; left: 0; top: .2rem; padding: 0 .3rem; border: 1px dashed var(--fade); border-radius: 4px; font-family: var(--sans); font-size: .72rem; line-height: 1.45; color: var(--soft); }
+.art p.hit .cn { left: calc(var(--ap) - 3px); }
+.lb { display: block; font-family: var(--sans); font-size: .75rem; font-weight: 600; line-height: 1.5; color: #8a6a00; }
+.txt.there .lb { color: #2d5d9f; }
+
+
+@media (max-width: 1000px) {
+  .e > summary { grid-template-columns: auto minmax(0, 1fr) 1.2rem; gap: .45rem 1.2rem; }
+  .e > summary::after { grid-area: 1 / 3; }
+  .e .k { grid-area: 1 / 2; }
+  .e .m { grid-area: 2 / 1 / 3 / 4; }
+  .e .in { padding: .2rem 0 2rem; }
+}
+@media (max-width: 700px) {
+  .page-head { padding-top: 3rem; }
+  .sts { grid-template-columns: 1fr; gap: .6rem; margin-top: 2rem; }
+  .st { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem 1rem; padding: 1.1rem 1.15rem 1.15rem; }
+  .st .big { grid-area: 1 / 2; font-size: 1.6rem; }
+  .st .nm { grid-area: 1 / 1; margin: 0; }
+  .st .df { grid-area: 2 / 1 / 3 / 3; margin: 0; }
+  .find { grid-template-columns: 1fr; }
+  .tys { flex-wrap: nowrap; overflow-x: auto; margin-right: -1.25rem; padding-right: 1.25rem; scrollbar-width: none; }
+  .txt { --ap: .8rem; }
+  .rows { grid-template-columns: minmax(0, 1fr); gap: .15rem; }
+  .rows dd { margin-bottom: .55rem; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="pen-tex" x="-10%" y="-30%" width="120%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="2" result="wob"/>
+    <feDisplacementMap in="SourceGraphic" in2="wob" scale="2.6" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+    <feTurbulence type="fractalNoise" baseFrequency="1.3" numOctaves="1" seed="9" result="grain"/>
+    <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.5 1.55" result="mask"/>
+    <feComposite in="rough" in2="mask" operator="in"/>
+  </filter>
+</svg>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="ltlaw, į pradžią">ltlaw<svg viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true"><path d="M2 5 C 22 2, 48 7, 70 4 S 92 3, 98 5"/></svg></a>
+    <nav class="links" aria-label="Puslapiai">
+      <a href="./">Pradžia</a>
+      <a href="radiniai.html" aria-current="page">Radiniai</a>
+      <a href="metodika.html">Metodika</a>
+    </nav>
+    <div class="right">
+      <!-- TODO: nuoroda veiks, kai repozitorija bus vieša -->
+      <a class="pill ghost" href="https://github.com/MykolasMi/ltlaw">GitHub</a>
+      <a class="pill" href="radiniai.html">Visos klaidos</a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Visos klaidos</h1>
+      <p>13&nbsp;488 galimos klaidos 908 įstatymuose ir kodeksuose bei kituose teisės aktuose. Prie kiekvienos parašyta, kiek ji patikima.</p>
+    </header>
+
+    <div class="sts" role="group" aria-label="Patikimumas">
+      <button type="button" class="st" data-st="0" aria-pressed="false">
+        <span class="big">613</span>
+        <span class="nm"><i style="background:#3f9b5e"></i>Patikrinta</span>
+        <span class="df">Stipresnis DI modelis sulygino vietą su oficialiu tekstu ir patvirtino klaidą.</span>
+      </button>
+      <button type="button" class="st" data-st="1" aria-pressed="false">
+        <span class="big">6&nbsp;543</span>
+        <span class="nm"><i style="background:#d9822b"></i>Tikėtina klaida</span>
+        <span class="df">Dvi patikros sutaria, kad tai klaida, bet su oficialiu tekstu jos dar nelyginome. Dalis pasirodys ne klaidos.</span>
+      </button>
+      <button type="button" class="st" data-st="2" aria-pressed="false">
+        <span class="big">6&nbsp;332</span>
+        <span class="nm"><i style="background:#6b7075"></i>Reikia pažiūrėti</span>
+        <span class="df">Antra patikra abejojo arba programa negalėjo nustatyti. Daug šių vietų pasirodys ne klaidos.</span>
+      </button>
+    </div>
+
+    <div class="find">
+      <input id="q" type="search" placeholder="Įstatymas, straipsnis ar žodis" aria-label="Ieškoti" autocomplete="off">
+      <select id="src" aria-label="Kur ieškoti">
+        <option value="">Visi teisės aktai</option>
+        <option value="0">Tik įstatymai ir kodeksai</option>
+        <option value="1">Tik kiti teisės aktai</option>
+      </select>
+    </div>
+    <div class="tys" role="group" aria-label="Klaidos rūšis"><button type="button" data-ty="0" aria-pressed="false">Bloga nuoroda <span></span></button><button type="button" data-ty="1" aria-pressed="false">Teksto klaida <span></span></button><button type="button" data-ty="2" aria-pressed="false">Nevienodos sąvokos <span></span></button><button type="button" data-ty="3" aria-pressed="false">Prieštaravimas <span></span></button><button type="button" data-ty="4" aria-pressed="false">Blogas terminas ar data <span></span></button><button type="button" data-ty="5" aria-pressed="false">Neaiškus pakeitimas <span></span></button><button type="button" data-ty="6" aria-pressed="false">Numeracijos klaida <span></span></button><button type="button" data-ty="7" aria-pressed="false">Institucijų painiava <span></span></button><button type="button" data-ty="8" aria-pressed="false">Kita <span></span></button></div>
+
+    <div class="count"><span id="n" role="status">Kraunama…</span><button type="button" id="ne" aria-pressed="false">Vietos, kurias patikros atmetė (3&nbsp;240)</button></div>
+    <noscript><p class="none-found">Sąrašui parodyti reikia „JavaScript“.</p></noscript>
+    <div id="list"></div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Nepriklausomas studentų projektas. Įstatymų tekstai paimti iš Teisės aktų registro (e-tar.lt).</p>
+    <nav aria-label="Apačia">
+      <a href="./">Pradžia</a>
+      <a href="radiniai.html">Visos klaidos</a>
+      <a href="https://github.com/MykolasMi/ltlaw">GitHub</a>
+    </nav>
+  </div>
+</footer>
+<script>
+(function () {
+  var ST = [["Patikrinta", "#3f9b5e"], ["Tikėtina klaida", "#d9822b"], ["Reikia pažiūrėti", "#6b7075"], ["Atmesta", "#b4b9bf"]], TY = ["Bloga nuoroda", "Teksto klaida", "Nevienodos sąvokos", "Prieštaravimas", "Blogas terminas ar data", "Neaiškus pakeitimas", "Numeracijos klaida", "Institucijų painiava", "Kita"], KEY = ["ref", "text", "term", "contra", "date", "upd", "num", "body", "other"], SK = ["patikrinta", "tiketina", "ziureti", "atmesta"], STEP = 40;
+  var $ = function (id) { return document.getElementById(id); };
+  var q = $("q"), src = $("src"), list = $("list"), n = $("n"), ne = $("ne");
+  var stB = [].slice.call(document.querySelectorAll(".st")), tyB = [].slice.call(document.querySelectorAll(".tys button"));
+  var rows = [], parts = [], keys = [], show = [], drawn = 0, st = null, ty = null, one = null, io = null, timer;
+  var fold = function (s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); };
+  var num = function (x) { return String(x).replace(/\B(?=(\d{3})+$)/g, "\u00a0"); };
+
+  function row(i) {
+    var r = rows[i], s = ST[r[0]];
+    return '<details class="e" data-i="' + i + '"><summary><span class="s"><i style="background:' + s[1] + '"></i>' + s[0] + '</span><span class="m"><span class="t">' + r[3] +
+      (r[4] ? ' <span class="p">' + r[4] + "</span>" : "") + (r[5] ? ' <span class="p">(' + r[5] + ")</span>" : "") + '</span><span class="w' + (r[6].charAt(0) === "„" ? " q" : "") + '">' + r[6] +
+      '</span></span><span class="k">' + TY[r[1]] + '</span></summary><div class="in"></div></details>';
+  }
+  function draw() {
+    var end = Math.min(drawn + STEP, show.length), h = "", m = list.querySelector(".more");
+    if (m) m.remove();
+    for (; drawn < end; drawn++) h += row(show[drawn]);
+    if (drawn < show.length) h += '<div class="more"><button type="button">Rodyti daugiau</button></div>';
+    list.insertAdjacentHTML("beforeend", h);
+    m = list.querySelector(".more");
+    if (m && window.IntersectionObserver) {
+      if (io) io.disconnect();
+      io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); draw(); } }, { rootMargin: "700px" });
+      io.observe(m);
+    }
+  }
+  function run() {
+    var words = fold(q.value).split(/\s+/).filter(Boolean), per = TY.map(function () { return 0; });
+    show = [];
+    rows.forEach(function (r, i) {
+      if (one !== null) { if (r[7] === one) show.push(i); return; }
+      if (st === null ? r[0] === 3 : r[0] !== st) return;
+      if (src.value !== "" && r[2] !== +src.value) return;
+      for (var k = 0; k < words.length; k++) if (keys[i].indexOf(words[k]) < 0) return;
+      per[r[1]]++;
+      if (ty === null || r[1] === ty) show.push(i);
+    });
+    stB.forEach(function (b, i) { b.setAttribute("aria-pressed", st === i); });
+    ne.setAttribute("aria-pressed", st === 3);
+    ne.textContent = st === 3 ? "Grįžti prie klaidų" : "Vietos, kurias patikros atmetė (" + num(3240) + ")";
+    tyB.forEach(function (b, i) { b.setAttribute("aria-pressed", ty === i); b.lastChild.textContent = one !== null ? "" : num(per[i]); b.classList.toggle("none", one === null && !per[i]); });
+    n.innerHTML = one !== null ? "Rodoma viena klaida, Nr. " + one + '. <button type="button" id="all">Rodyti visas</button>' : (st === 3 ? "Atmesta, ne klaidos: <b>" : "Rodoma: <b>") + num(show.length) + "</b>";
+    list.innerHTML = show.length ? "" : '<p class="none-found">Nieko neradome. Pabandykite trumpesnį žodį arba kitą rūšį.</p>';
+    drawn = 0;
+    if (show.length) draw();
+    if (one !== null && show.length) list.querySelector(".e").open = true;
+  }
+  function hash() {
+    var h = one !== null ? "nr-" + one : [st === null ? "" : SK[st], ty === null ? "" : KEY[ty]].filter(Boolean).join(",");
+    history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
+  }
+  function read() {
+    var h = decodeURIComponent(location.hash.slice(1)), m = /^nr-(N?\d+)$/.exec(h);
+    one = m ? m[1] : null; st = ty = null;
+    h.split(",").forEach(function (p) { if (SK.indexOf(p) >= 0) st = SK.indexOf(p); if (KEY.indexOf(p) >= 0) ty = KEY.indexOf(p); });
+  }
+  function change() { one = null; hash(); run(); }
+  stB.forEach(function (b, i) { b.addEventListener("click", function () { st = st === i ? null : i; change(); }); });
+  tyB.forEach(function (b, i) { b.addEventListener("click", function () { ty = ty === i ? null : i; change(); }); });
+  ne.addEventListener("click", function () { st = st === 3 ? null : 3; change(); });
+  src.addEventListener("change", change);
+  q.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(change, 160); });
+  window.addEventListener("hashchange", function () { read(); run(); });
+
+  var got = {};
+  function json(u) { return got[u] || (got[u] = fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(function (e) { delete got[u]; throw e; })); }
+  function text(t) {
+    return json("tekstai/" + Math.floor(t / 100) + ".json").then(function (o) {
+      if (o.list) return o.list;
+      var b = Uint8Array.from(atob(o.gz), function (c) { return c.charCodeAt(0); });
+      return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("gzip"))).json().then(function (a) { return (o.list = a); });
+    }).then(function (a) { return a[t % 100]; });
+  }
+  list.addEventListener("toggle", function (e) {
+    var d = e.target;
+    if (!d.classList.contains("e") || !d.open) return;
+    var box = d.querySelector(".in"), i = +d.getAttribute("data-i"), k = parts.length - 1;
+    if (box.firstChild) return;
+    while (parts[k] > i) k--;
+    box.innerHTML = '<p class="wait">Kraunama…</p>';
+    json("radiniai/" + k + ".json").then(function (a) {
+      box.innerHTML = a[i - parts[k]];
+      var f = box.querySelector("[data-t]");
+      if (f) { f.innerHTML = '<p class="wait">Kraunamas visas tekstas…</p>'; text(+f.getAttribute("data-t")).then(function (h) { f.innerHTML = h; }, function () { f.remove(); }); }
+    }, function () { box.innerHTML = '<p class="wait">Nepavyko įkelti. Uždarykite ir atidarykite dar kartą.</p>'; d.addEventListener("toggle", function x() { if (!d.open) { box.innerHTML = ""; d.removeEventListener("toggle", x); } }); });
+  }, true);
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest(".gap, .more button, #all") : null;
+    if (!b) return;
+    if (b.id === "all") { one = null; change(); } else if (b.classList.contains("gap")) b.parentNode.classList.add("open"); else draw();
+  });
+  fetch("radiniai/sarasas.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (o) {
+    rows = o.rows; parts = o.parts;
+    keys = rows.map(function (r) { return fold((r[3] + " " + r[4] + " " + r[5] + " " + r[6] + (r[7] ? " nr. " + r[7] : "")).replace(/<[^>]+>/g, "").replace(/&amp;/g, "&")); });
+    read(); run();
+  }).catch(function () { n.textContent = "Sąrašo įkelti nepavyko. Perkraukite puslapį."; });
+})();
+</script>
+</body>
+</html>

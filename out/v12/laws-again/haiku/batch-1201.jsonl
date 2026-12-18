@@ -1,0 +1,7 @@
+{"law": "L1", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L2", "art": "7 str. 7 d.", "kind": "text", "quote": "uosto žemės naudotojo inciatyva", "against": "", "why": "Misspelled word; the correct form is iniciatyva.", "sure": "high"}
+{"law": "L2", "art": "8 str. 2 d.", "kind": "date", "quote": "Vyriausybė iki 2026 m. liepos 31 d. priima šio įstatymo įgyvendinamuosius teisės aktus", "against": "", "why": "Future-tense duty with a deadline of 31 July 2026, long past at the current date (2026-12-16).", "sure": "medium"}
+{"law": "L2", "art": "4 str. 1 d. 1 p.", "kind": "term", "quote": "nuomininko (-ų)", "against": "uosto žemės naudotojo", "why": "The same lessee is called nuomininkas here but uosto žemės naudotojas in art. 7.", "sure": "low"}
+{"law": "L3", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L4", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
+{"law": "L5", "art": "", "kind": "none", "quote": "", "against": "", "why": "nothing found", "sure": "high"}
