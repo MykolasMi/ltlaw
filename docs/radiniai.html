@@ -30,9 +30,11 @@
 }
 * { box-sizing: border-box; }
 em, i { font-style: normal; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--white); color: var(--text); font-family: var(--sans); font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+body { margin: 0; background: var(--white); color: var(--text); font-family: var(--sans); font-size: 1rem; line-height: 1.5; -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 20; padding: .6rem 1rem; border-radius: 0 0 8px 8px; background: var(--ink); color: #fff; font-size: .95rem; font-weight: 500; text-decoration: none; }
+.skip:focus { top: 0; }
 p, h1, h2, h3, h4, h5 { margin: 0; }
 .wrap { width: var(--wrap); margin: 0 auto; }
 .fade { color: var(--fade); }
@@ -56,7 +58,7 @@ p, h1, h2, h3, h4, h5 { margin: 0; }
 footer { border-top: 1px solid var(--line); }
 footer .wrap { display: flex; justify-content: space-between; gap: 2rem; padding: 2.25rem 0 3rem; font-size: .85rem; line-height: 1.55; color: #666; }
 footer p { max-width: 40rem; }
-footer nav { display: flex; gap: 1.5rem; white-space: nowrap; }
+footer nav { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; white-space: nowrap; }
 footer a { color: #444; }
 
 @media (max-width: 1150px) {
@@ -65,12 +67,12 @@ footer a { color: #444; }
 }
 @media (max-width: 1000px) {
   :root { --wrap: min(100% - 3rem, 76rem); }
-  .links { display: none; }
 }
 @media (max-width: 700px) {
   :root { --wrap: min(100% - 2.5rem, 76rem); }
   .site-nav .wrap { gap: 1rem; }
-  .site-nav .right .ghost { display: none; }
+  .site-nav .right { display: none; }
+  .links { margin-left: auto; gap: 1.1rem; }
   .logo { font-size: 1.4rem; }
   footer .wrap { flex-direction: column; }
 }
@@ -95,11 +97,11 @@ h1 { font-family: var(--serif); font-variation-settings: "opsz" 22; font-weight:
 .find { margin-top: 2.75rem; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .75rem; }
 .find input, .find select { min-width: 0; font: inherit; font-size: 1rem; line-height: 1.3; padding: .85rem 1.25rem; border: 1px solid #c9cdd2; border-radius: 999px; background: #fff; color: var(--ink); }
 .find select { padding-right: 2.6rem; appearance: none; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23222' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 1.1rem center; cursor: pointer; }
-.find input::placeholder { color: #777c82; }
+.find input::placeholder { color: #666b70; }
 .find input:focus, .find select:focus { outline: 2px solid var(--ink); outline-offset: -1px; }
 .tys { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .45rem; }
 .tys button { font: inherit; font-size: .92rem; line-height: 1.3; padding: .48rem .95rem; border: 1px solid #d5d9de; border-radius: 999px; background: #fff; color: var(--ink); white-space: nowrap; cursor: pointer; }
-.tys button span { color: #777c82; font-variant-numeric: tabular-nums; }
+.tys button span { color: #666b70; font-variant-numeric: tabular-nums; }
 .tys button:hover { border-color: var(--ink); }
 .tys button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
 .tys button[aria-pressed="true"] span { color: #c9cdd2; }
@@ -107,7 +109,7 @@ h1 { font-family: var(--serif); font-variation-settings: "opsz" 22; font-weight:
 
 .count { margin-top: 2.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 2rem; padding-bottom: .9rem; border-bottom: 1px solid var(--ink); font-size: .95rem; color: #555a60; }
 .count b { font-weight: 500; color: var(--ink); }
-.count button, .more button { font: inherit; padding: 0; border: 0; background: none; color: #555a60; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.count button { font: inherit; padding: 0; border: 0; background: none; color: #555a60; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .count button:hover { color: var(--ink); }
 #list { min-height: 60vh; padding-bottom: 5rem; }
 
@@ -115,8 +117,8 @@ h1 { font-family: var(--serif); font-variation-settings: "opsz" 22; font-weight:
 .e { border-bottom: 1px solid var(--line); }
 .e > summary { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 11.5rem 1.2rem; gap: .2rem 1.5rem; padding: 1.15rem 0 1.2rem; list-style: none; cursor: pointer; }
 .e > summary::-webkit-details-marker { display: none; }
-.e > summary::after { content: "+"; grid-area: 1 / 4; justify-self: end; font-family: var(--serif); font-size: 1.4rem; line-height: 1; color: #777c82; }
-.e[open] > summary::after { content: "\2013"; }
+.e > summary::after { content: "+"; content: "+" / ""; grid-area: 1 / 4; justify-self: end; font-family: var(--serif); font-size: 1.4rem; line-height: 1; color: #666b70; }
+.e[open] > summary::after { content: "\2013"; content: "\2013" / ""; }
 .e > summary:hover .t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .e .s { display: flex; align-items: center; gap: .5rem; align-self: start; padding-top: .12rem; font-size: .9rem; line-height: 1.4; color: #3a3d40; white-space: nowrap; }
 .e .k { grid-area: 1 / 3; padding-top: .12rem; font-size: .9rem; line-height: 1.4; color: #3a3d40; }
@@ -128,13 +130,14 @@ h1 { font-family: var(--serif); font-variation-settings: "opsz" 22; font-weight:
 .e .w.q { font-family: var(--serif); font-size: 1.04rem; }
 .e:not([open]) .w { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .e .in { display: flex; flex-direction: column; gap: 1.1rem; padding: .4rem 2.7rem 2.2rem 11rem; }
-.e .in .wait { color: #777c82; font-size: .95rem; }
+.e .in .wait { color: #666b70; font-size: .95rem; }
 .wrong { max-width: 48rem; font-size: 1rem; line-height: 1.6; color: #222; }
 .wrong b { font-weight: 600; color: var(--ink); }
 .go { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-size: .95rem; }
 .go a { color: var(--ink); text-underline-offset: 3px; }
-.go .nr { color: #777c82; }
+.go .nr { color: #666b70; }
 .more { padding: 2rem 0 0; text-align: center; }
+.more .pill { cursor: pointer; }
 .none-found { padding: 3rem 0; font-size: 1.1rem; color: #555a60; }
 sup { font-size: .68em; line-height: 0; }
 
@@ -212,6 +215,7 @@ mark.o { background: #dce9fb; }
 </style>
 </head>
 <body>
+<a class="skip" href="#turinys">Pereiti prie turinio</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <filter id="pen-tex" x="-10%" y="-30%" width="120%" height="160%">
     <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="2" result="wob"/>
@@ -230,13 +234,12 @@ mark.o { background: #dce9fb; }
       <a href="metodika.html">Metodika</a>
     </nav>
     <div class="right">
-      <!-- TODO: nuoroda veiks, kai repozitorija bus vieša -->
       <a class="pill ghost" href="https://github.com/MykolasMi/ltlaw">GitHub</a>
       <a class="pill" href="radiniai.html">Visos klaidos</a>
     </div>
   </div>
 </header>
-<main>
+<main id="turinys">
   <div class="wrap">
     <header class="page-head">
       <h1>Visos klaidos</h1>
@@ -282,6 +285,7 @@ mark.o { background: #dce9fb; }
     <nav aria-label="Apačia">
       <a href="./">Pradžia</a>
       <a href="radiniai.html">Visos klaidos</a>
+      <a href="metodika.html">Metodika</a>
       <a href="https://github.com/MykolasMi/ltlaw">GitHub</a>
     </nav>
   </div>
@@ -292,7 +296,7 @@ mark.o { background: #dce9fb; }
   var $ = function (id) { return document.getElementById(id); };
   var q = $("q"), src = $("src"), list = $("list"), n = $("n"), ne = $("ne");
   var stB = [].slice.call(document.querySelectorAll(".st")), tyB = [].slice.call(document.querySelectorAll(".tys button"));
-  var rows = [], parts = [], keys = [], show = [], drawn = 0, st = null, ty = null, one = null, io = null, timer;
+  var rows = [], parts = [], keys = [], show = [], drawn = 0, st = null, ty = null, one = null, timer;
   var fold = function (s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); };
   var num = function (x) { return String(x).replace(/\B(?=(\d{3})+$)/g, "\u00a0"); };
 
@@ -302,18 +306,15 @@ mark.o { background: #dce9fb; }
       (r[4] ? ' <span class="p">' + r[4] + "</span>" : "") + (r[5] ? ' <span class="p">(' + r[5] + ")</span>" : "") + '</span><span class="w' + (r[6].charAt(0) === "„" ? " q" : "") + '">' + r[6] +
       '</span></span><span class="k">' + TY[r[1]] + '</span></summary><div class="in"></div></details>';
   }
-  function draw() {
-    var end = Math.min(drawn + STEP, show.length), h = "", m = list.querySelector(".more");
+  // More rows come on the button, not on scrolling: with the keyboard the footer could never be reached.
+  function draw(focus) {
+    var end = Math.min(drawn + STEP, show.length), h = "", m = list.querySelector(".more"), first = drawn;
     if (m) m.remove();
     for (; drawn < end; drawn++) h += row(show[drawn]);
-    if (drawn < show.length) h += '<div class="more"><button type="button">Rodyti daugiau</button></div>';
+    if (drawn < show.length) h += '<div class="more"><button type="button" class="pill ghost">Rodyti daugiau</button></div>';
     list.insertAdjacentHTML("beforeend", h);
-    m = list.querySelector(".more");
-    if (m && window.IntersectionObserver) {
-      if (io) io.disconnect();
-      io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); draw(); } }, { rootMargin: "700px" });
-      io.observe(m);
-    }
+    // the button is gone, so focus goes to the first new row
+    if (focus) list.querySelector('.e[data-i="' + show[first] + '"] > summary').focus();
   }
   function run() {
     var words = fold(q.value).split(/\s+/).filter(Boolean), per = TY.map(function () { return 0; });
@@ -378,7 +379,7 @@ mark.o { background: #dce9fb; }
   document.addEventListener("click", function (e) {
     var b = e.target.closest ? e.target.closest(".gap, .more button, #all") : null;
     if (!b) return;
-    if (b.id === "all") { one = null; change(); } else if (b.classList.contains("gap")) b.parentNode.classList.add("open"); else draw();
+    if (b.id === "all") { one = null; change(); } else if (b.classList.contains("gap")) b.parentNode.classList.add("open"); else draw(true);
   });
   fetch("radiniai/sarasas.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (o) {
     rows = o.rows; parts = o.parts;
