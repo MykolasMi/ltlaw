@@ -33,9 +33,11 @@
   }
   * { box-sizing: border-box; }
   em, i { font-style: normal; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: var(--white); color: var(--text); font-family: var(--sans); font-size: 16px; line-height: 1.4; -webkit-font-smoothing: antialiased; }
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { margin: 0; background: var(--white); color: var(--text); font-family: var(--sans); font-size: 1rem; line-height: 1.4; -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
+  .skip { position: absolute; left: 1rem; top: -5rem; z-index: 20; padding: .6rem 1rem; border-radius: 0 0 8px 8px; background: var(--ink); color: #fff; font-size: .95rem; font-weight: 500; text-decoration: none; }
+  .skip:focus { top: 0; }
   p, h1, h2, h3, h4 { margin: 0; }
   .wrap { width: var(--wrap); margin: 0 auto; }
   .fade { color: var(--fade); }
@@ -163,8 +165,8 @@
   .fold { margin-top: 2rem; border-top: 1px solid #d3d6da; border-bottom: 1px solid #d3d6da; }
   .fold summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 0; list-style: none; cursor: pointer; font-weight: 500; line-height: 1.35; color: var(--ink); }
   .fold summary::-webkit-details-marker { display: none; }
-  .fold summary::after { content: "+"; flex: none; font-family: var(--serif); font-size: 1.4rem; font-weight: 400; line-height: 1; color: #777c82; }
-  .fold[open] summary::after { content: "\2013"; }
+  .fold summary::after { content: "+"; content: "+" / ""; flex: none; font-family: var(--serif); font-size: 1.4rem; font-weight: 400; line-height: 1; color: #666b70; }
+  .fold[open] summary::after { content: "\2013"; content: "\2013" / ""; }
   .fold summary:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
   .fold .line { margin: .6rem 0 1.75rem; }
   .fold .quote { padding: .2rem 0 1.5rem; }
@@ -247,7 +249,7 @@
   .person .ph { width: 4.75rem; height: 4.75rem; border-radius: 50%; overflow: hidden; background: #3a3d3f; }
   .person .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .person b { display: block; font-family: var(--serif); font-variation-settings: "opsz" 22; font-weight: 400; font-size: 1.25rem; line-height: 1.15; color: #fff; }
-  .person .role { display: block; margin-top: .25rem; font-size: .88rem; color: var(--fade-dark); }
+  .person .role { display: block; margin-top: .25rem; font-size: .88rem; color: #a9adb2; }
   .person p { margin-top: .55rem; font-size: .92rem; line-height: 1.45; color: #cfd2d5; }
   .person a { display: inline-block; margin-top: .55rem; font-size: .86rem; color: #cfd2d5; }
   .person a:hover { color: #fff; }
@@ -258,7 +260,7 @@
   .cta-card h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 3.2vw, 2.7rem); line-height: 1.05; color: var(--ink); }
   .cta-card p { margin-top: 1.2rem; max-width: 32rem; font-size: 1.05rem; line-height: 1.5; }
   .cta-card .btns { margin-top: 2rem; display: flex; gap: .6rem; flex-wrap: wrap; }
-  .cta-card .lic { margin-top: 1.5rem; font-size: .85rem; color: var(--fade); }
+  .cta-card .lic { margin-top: 1.5rem; font-size: .85rem; color: #666b70; }
   .doodle { width: 100%; max-width: 22rem; justify-self: center; overflow: visible; }
   .doodle path { stroke-width: 3.6; }
   .doodle .mac { stroke-width: 2; }
@@ -268,7 +270,7 @@
   footer { border-top: 1px solid var(--line); }
   footer .wrap { display: flex; justify-content: space-between; gap: 2rem; padding: 2.25rem 0 3rem; font-size: .85rem; line-height: 1.55; color: #666; }
   footer p { max-width: 40rem; }
-  footer nav { display: flex; gap: 1.5rem; white-space: nowrap; }
+  footer nav { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; white-space: nowrap; }
   footer a { color: #444; }
 
   @media (prefers-reduced-motion: reduce) {
@@ -281,16 +283,15 @@
 
   @media (max-width: 1000px) {
     :root { --wrap: min(100% - 3rem, 76rem); }
-    .links { display: none; }
     .how { grid-template-columns: 1fr; }
     .kinds { padding: 1.3rem 1.4rem .6rem; }
     .kinds .grid { margin-top: 0; grid-template-columns: 1fr; gap: 0; }
     .kinds details, .kinds details + details { margin: 0; border-bottom: 1px solid var(--line); }
     .kinds .grid > div:last-child details:last-child { border-bottom: 0; }
     .kinds summary { display: flex; justify-content: space-between; padding: .85rem 0; cursor: pointer; }
-    .kinds summary span { display: inline; font-weight: 400; color: #777c82; }
-    .kinds summary span::after { content: "+"; display: inline-block; width: 1.4rem; text-align: right; font-family: var(--serif); font-size: 1.2rem; line-height: 1; }
-    .kinds details[open] summary span::after { content: "\2013"; }
+    .kinds summary span { display: inline; font-weight: 400; color: #666b70; }
+    .kinds summary span::after { content: "+"; content: "+" / ""; display: inline-block; width: 1.4rem; text-align: right; font-family: var(--serif); font-size: 1.2rem; line-height: 1; }
+    .kinds details[open] summary span::after { content: "\2013"; content: "\2013" / ""; }
     .key b { width: 100%; }
     .kinds ul { margin: -.2rem 0 1rem; }
     .types { padding-right: 0; }
@@ -303,7 +304,8 @@
   @media (max-width: 700px) {
     :root { --wrap: min(100% - 2.5rem, 76rem); }
     .nav .wrap { gap: 1rem; }
-    .nav .right .ghost { display: none; }
+    .nav .right { display: none; }
+    .links { margin-left: auto; gap: 1.1rem; }
     .logo { font-size: 1.4rem; }
     .hero { padding: 4rem 0 4.5rem; }
     .sub { font-size: 1.02rem; }
@@ -354,6 +356,7 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#turinys">Pereiti prie turinio</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <filter id="pen-tex" x="-10%" y="-30%" width="120%" height="160%">
@@ -380,14 +383,13 @@
       <a href="metodika.html">Metodika</a>
     </nav>
     <div class="right">
-      <!-- TODO: nuoroda veiks, kai repozitorija bus vieša -->
       <a class="pill ghost" href="https://github.com/MykolasMi/ltlaw">GitHub</a>
       <a class="pill" href="radiniai.html">Visos klaidos</a>
     </div>
   </div>
 </header>
 
-<main>
+<main id="turinys">
 
   <!-- Hero -->
   <section class="hero">
@@ -685,6 +687,7 @@
   <div class="wrap">
     <p>Nepriklausomas studentų projektas. Įstatymų tekstai paimti iš Teisės aktų registro (e-tar.lt).</p>
     <nav aria-label="Apačia">
+      <a href="./">Pradžia</a>
       <a href="radiniai.html">Visos klaidos</a>
       <a href="metodika.html">Metodika</a>
       <a href="https://github.com/MykolasMi/ltlaw">GitHub</a>

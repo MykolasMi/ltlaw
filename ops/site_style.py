@@ -34,9 +34,11 @@ CSS = r"""
 }
 * { box-sizing: border-box; }
 em, i { font-style: normal; }
-html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--white); color: var(--text); font-family: var(--sans); font-size: 16px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+body { margin: 0; background: var(--white); color: var(--text); font-family: var(--sans); font-size: 1rem; line-height: 1.5; -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 20; padding: .6rem 1rem; border-radius: 0 0 8px 8px; background: var(--ink); color: #fff; font-size: .95rem; font-weight: 500; text-decoration: none; }
+.skip:focus { top: 0; }
 p, h1, h2, h3, h4, h5 { margin: 0; }
 .wrap { width: var(--wrap); margin: 0 auto; }
 .fade { color: var(--fade); }
@@ -60,7 +62,7 @@ p, h1, h2, h3, h4, h5 { margin: 0; }
 footer { border-top: 1px solid var(--line); }
 footer .wrap { display: flex; justify-content: space-between; gap: 2rem; padding: 2.25rem 0 3rem; font-size: .85rem; line-height: 1.55; color: #666; }
 footer p { max-width: 40rem; }
-footer nav { display: flex; gap: 1.5rem; white-space: nowrap; }
+footer nav { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; white-space: nowrap; }
 footer a { color: #444; }
 
 @media (max-width: 1150px) {
@@ -69,12 +71,12 @@ footer a { color: #444; }
 }
 @media (max-width: 1000px) {
   :root { --wrap: min(100% - 3rem, 76rem); }
-  .links { display: none; }
 }
 @media (max-width: 700px) {
   :root { --wrap: min(100% - 2.5rem, 76rem); }
   .site-nav .wrap { gap: 1rem; }
-  .site-nav .right .ghost { display: none; }
+  .site-nav .right { display: none; }
+  .links { margin-left: auto; gap: 1.1rem; }
   .logo { font-size: 1.4rem; }
   footer .wrap { flex-direction: column; }
 }
@@ -104,7 +106,6 @@ TOPNAV = """<header class="site-nav">
       <a href="metodika.html">Metodika</a>
     </nav>
     <div class="right">
-      <!-- TODO: nuoroda veiks, kai repozitorija bus vieša -->
       <a class="pill ghost" href="https://github.com/MykolasMi/ltlaw">GitHub</a>
       <a class="pill" href="radiniai.html">Visos klaidos</a>
     </div>
@@ -117,6 +118,7 @@ FOOTER = """<footer>
     <nav aria-label="Apačia">
       <a href="./">Pradžia</a>
       <a href="radiniai.html">Visos klaidos</a>
+      <a href="metodika.html">Metodika</a>
       <a href="https://github.com/MykolasMi/ltlaw">GitHub</a>
     </nav>
   </div>

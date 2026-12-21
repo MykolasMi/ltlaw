@@ -33,9 +33,11 @@
   }
   * { box-sizing: border-box; }
   em, i { font-style: normal; }
-  html { scroll-behavior: smooth; }
-  body { margin: 0; background: var(--white); color: var(--text); font-family: var(--sans); font-size: 16px; line-height: 1.4; -webkit-font-smoothing: antialiased; }
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { margin: 0; background: var(--white); color: var(--text); font-family: var(--sans); font-size: 1rem; line-height: 1.4; -webkit-font-smoothing: antialiased; }
   a { color: inherit; }
+  .skip { position: absolute; left: 1rem; top: -5rem; z-index: 20; padding: .6rem 1rem; border-radius: 0 0 8px 8px; background: var(--ink); color: #fff; font-size: .95rem; font-weight: 500; text-decoration: none; }
+  .skip:focus { top: 0; }
   p, h1, h2, h3, h4 { margin: 0; }
   .wrap { width: var(--wrap); margin: 0 auto; }
   .fade { color: var(--fade); }
@@ -136,7 +138,7 @@
   .stat:first-child { padding-left: 0; border-left: 0; }
   .stat .num { font-family: var(--serif); font-size: clamp(2.6rem, 4vw, 3.3rem); line-height: 1; letter-spacing: -.02em; color: var(--ink); }
   .stat p { margin-top: 1.1rem; font-size: 1rem; line-height: 1.4; max-width: 15rem; }
-  .source { padding: 3.25rem 0 4.5rem; text-align: center; font-size: .82rem; color: var(--fade); }
+  .source { padding: 3.25rem 0 4.5rem; text-align: center; font-size: .82rem; color: #666b70; }
 
   /* ---------- Findings: staggered cards ---------- */
   .findings { padding: 7rem 0 7rem; }
@@ -205,7 +207,7 @@
   .cta-card h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 3.2vw, 2.7rem); line-height: 1.05; color: var(--ink); }
   .cta-card p { margin-top: 1.2rem; max-width: 32rem; font-size: 1.05rem; line-height: 1.5; }
   .cta-card .btns { margin-top: 2rem; display: flex; gap: .6rem; flex-wrap: wrap; }
-  .cta-card .lic { margin-top: 1.5rem; font-size: .85rem; color: var(--fade); }
+  .cta-card .lic { margin-top: 1.5rem; font-size: .85rem; color: #666b70; }
   .doodle { width: 100%; max-width: 22rem; justify-self: center; overflow: visible; }
   .doodle path { stroke-width: 3.6; }
   .doodle text { font-family: var(--hand); font-size: 30px; fill: var(--pen); transition: opacity .6s ease 1.2s; }
@@ -214,7 +216,7 @@
   footer { border-top: 1px solid var(--line); }
   footer .wrap { display: flex; justify-content: space-between; gap: 2rem; padding: 2.25rem 0 3rem; font-size: .85rem; line-height: 1.55; color: #666; }
   footer p { max-width: 40rem; }
-  footer nav { display: flex; gap: 1.5rem; white-space: nowrap; }
+  footer nav { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; white-space: nowrap; }
   footer a { color: #444; }
 
   @media (prefers-reduced-motion: reduce) {
@@ -227,7 +229,6 @@
 
   @media (max-width: 1000px) {
     :root { --wrap: min(100% - 3rem, 76rem); }
-    .links { display: none; }
     .split { grid-template-columns: 1fr; gap: 3.5rem; }
     .cards { grid-template-columns: 1fr; gap: 0; }
     .col:nth-child(n) { padding-top: 0; }
@@ -240,7 +241,8 @@
   @media (max-width: 700px) {
     :root { --wrap: min(100% - 2.5rem, 76rem); }
     .nav .wrap { gap: 1rem; }
-    .nav .right .ghost { display: none; }
+    .nav .right { display: none; }
+    .links { margin-left: auto; gap: 1.1rem; }
     .logo { font-size: 1.4rem; }
     .hero { padding: 4rem 0 4.5rem; }
     .sub { font-size: 1.02rem; }
@@ -280,7 +282,7 @@
   .page-head { padding: 5rem 0 4rem; }
   .page-head h1 { margin: 0; max-width: none; font-size: clamp(2.3rem, 4.6vw, 3.5rem); line-height: 1.06; }
   .page-head .lead { margin-top: 1.5rem; font-size: 1.15rem; line-height: 1.55; color: #222; }
-  .page-head .by { margin-top: 1.1rem; font-size: .9rem; line-height: 1.5; color: var(--fade); }
+  .page-head .by { margin-top: 1.1rem; font-size: .9rem; line-height: 1.5; color: #666b70; }
   .page-head .by a { color: #444; text-underline-offset: 3px; }
   .toc { margin-top: 2.5rem; padding: 1.2rem 1.4rem 1.3rem; background: var(--grey); border-radius: 12px; }
   .toc p { font-size: .92rem; font-weight: 500; color: var(--ink); }
@@ -307,8 +309,8 @@
   details.more { margin-top: 2.25rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
   details.more summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .95rem 0; cursor: pointer; list-style: none; font-size: .97rem; font-weight: 500; line-height: 1.35; color: var(--ink); }
   details.more summary::-webkit-details-marker { display: none; }
-  details.more summary::after { content: "+"; flex: none; font-family: var(--serif); font-size: 1.4rem; line-height: 1; color: var(--fade); }
-  details.more[open] summary::after { content: "\2013"; }
+  details.more summary::after { content: "+"; content: "+" / ""; flex: none; font-family: var(--serif); font-size: 1.4rem; line-height: 1; color: var(--fade); }
+  details.more[open] summary::after { content: "\2013"; content: "\2013" / ""; }
   details.more summary:hover { text-decoration: underline; text-underline-offset: 3px; }
   details.more .in { padding: 0 0 1.4rem; font-size: .95rem; line-height: 1.55; color: #3a3d40; }
   details.more .in p + p, details.more .in p + h4, details.more .in table + p { margin-top: .8rem; }
@@ -336,7 +338,7 @@
   .flow .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
   .flow .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
   .flow .box { height: 100%; padding: 1.05rem 1.2rem 1.1rem; background: #fff; border-radius: 12px; text-align: center; }
-  .flow .box small { display: block; margin-bottom: .35rem; font-size: .8rem; color: var(--fade); }
+  .flow .box small { display: block; margin-bottom: .35rem; font-size: .8rem; color: #666b70; }
   .flow .box b { display: block; font-family: var(--serif); font-variation-settings: "opsz" 22; font-weight: 400; font-size: 1.15rem; line-height: 1.25; color: var(--ink); }
   .flow .box span { display: block; margin-top: .35rem; font-size: .9rem; line-height: 1.4; color: #555; }
   .flow .trio b { font-size: 1.75rem; line-height: 1.05; letter-spacing: -.01em; }
@@ -390,6 +392,7 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#turinys">Pereiti prie turinio</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <filter id="pen-tex" x="-10%" y="-30%" width="120%" height="160%">
@@ -416,14 +419,13 @@
       <a href="metodika.html" aria-current="page">Metodika</a>
     </nav>
     <div class="right">
-      <!-- TODO: nuoroda veiks, kai repozitorija bus vieša -->
       <a class="pill ghost" href="https://github.com/MykolasMi/ltlaw">GitHub</a>
       <a class="pill" href="radiniai.html">Visos klaidos</a>
     </div>
   </div>
 </header>
 
-<main>
+<main id="turinys">
 
   <!-- Title -->
   <section class="page-head">
@@ -721,7 +723,6 @@
           <div class="btns">
             <a class="pill lg" href="radiniai.html">Žiūrėti visas klaidas</a>
             <a class="pill ghost lg" href="./#padeti">Kaip prisidėti</a>
-            <!-- TODO: nuoroda veiks, kai repozitorija bus vieša -->
             <a class="pill ghost lg" href="https://github.com/MykolasMi/ltlaw">GitHub</a>
           </div>
         </div>
@@ -737,6 +738,7 @@
     <nav aria-label="Apačia">
       <a href="./">Pradžia</a>
       <a href="radiniai.html">Visos klaidos</a>
+      <a href="metodika.html">Metodika</a>
       <a href="https://github.com/MykolasMi/ltlaw">GitHub</a>
     </nav>
   </div>
